@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zollfreiheit der Stadt Luzern auf der Reuß</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1926-01-01" to-custom="1926-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_2-9-1</idno>
+        <idno type="uuid">1c61d691-cbe9-4752-847d-194f625d4842</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zollfreiheit der Stadt Luzern auf der Reuß</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Herzog Rudolf IV. von Österreich bestätigt den Bürgern von Luzern solich friheit und recht, das ir lib und ir gült, wie das genannt ist, * Doppel an gemache.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1361-03-06" calendar="julian">1361 III. 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/2 (Die Oberämter Königsfelden, Biberstein und Kasteln, S. 16–17), Nr. 9; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_2/AG_II_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="16" facs="0028"/>
+      <div>
+        <p><pb n="17" facs="0029"/><lb/>allez zoles fry und ledig sin sol... von fand Gothards berge uber
+<lb/>lant untz gen <placeName>Reiden</placeName> an die flü und uber wazzer untz gan Windesch.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. im StALuzern. Druck: H. von Liebenau a. O. 566 n° 365^b. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weibelgarbe</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-179-1</idno>
+        <idno type="uuid">bbd75030-1193-4866-9c28-4e17da29b829</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weibelgarbe</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1610-05-22" calendar="unknown">1610 V. 22./VI. 1</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg), Nr. 179; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="462" facs="0482"/>
+      <div>
+        <p><lb/>In der Dorflade Sur war früher ein alt briefli wegen des Weibel-
+<lb/>amts, das dann verloren ging; auf Grund von Kundschaften erkennt nun
+<lb/>der Rat zu Bern: Sur; jeder so ein pflüg braucht, foll dem weibel
+<lb/>die garben aufrichten; item wann einer schon 2 güther besitzen
+<lb/>wurde, von jedem güth eine, vnd so einer sein güth vertheilte, jeder
+<lb/>besitzer ihme eine entrichten foll.
+<lb/>Lenzb. Aktenbuch H 31 im StAArgau.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

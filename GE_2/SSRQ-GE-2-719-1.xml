@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Cène. — Baptêmes. — Mariages</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-719-1</idno>
+        <idno type="uuid">34dc39df-24c0-43b6-a7fa-46dfdbcd9fe3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Cène. — Baptêmes. — Mariages</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1537-01-16" calendar="julian">16. I. 1537</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 333–334), Nr. 719; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="333" facs="0357"/>
+      <div>
+        <p><lb/>Icy est esté parlé et sont estés leuz les articles donnés par maistre
+<lb/>Guill^e <persName>Farel</persName> et les aultres predicans^1. Est arresté mettre en conseil
+<lb/>de Deux Centz nostre advys qu'est que de la cene elle se face quattres
+<lb/>foys l'an; que le batesme se doege faire tous les jours en la congre-
+<lb/>gation; que les mariages se doegent anuncer trois dimanches et
+<lb/>esposer tous les jours en la congregation; et qu'il y aye ung homme
+<lb/>de bien au quel l'on se adressera pour cognoistre les mariés pour
+<lb/>leur signer leurs anuces, tellement que personne ne soit annuncé
+<lb/>ny exposé qu'il ne soit cogneu, aussi pour eviter le broillement, que l'on
+<lb/>se presente aujourd'huy à ung, demain à ung aultre pour annuncer.
+<lb/>Des causes matrimoniales, nous en demorons qu'elles soyent co-
+<lb/>gnees en conseil ordinaire, sans appellation; mais premierement l'on
+<lb/>en aura conference avecque les prescheurs et ministres pour se guyder
+<lb/>juxte la parolle de Dieu. La reste des articles est passee ainsi qu'il
+<lb/>sont escriptz, adjoinct que l'on deffende aux femmes obstetrices de ne
+<lb/>baptiser point.
+</p>
+        <p><pb n="334" facs="0358"/><lb/>(En CC, le même jour<hi rend="sup">1</hi>.) — Icy sont estéés leus les articles et la
+<lb/>resolution sus faicte en conseil ordinaire et est arresté que l'arrest
+<lb/>du conseil ordinaire est bien.
+<lb/>R. C., vol. 30, fol. 151 et v<hi rend="sup">o</hi>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^1 Les articles concernant l'organisation de <placeName>l'église</placeName> et du culte à Genève, proposés au Conseil par les ministres (P. H., n° 1170), sont imprimés et commentés dans les <hi rend="italic">Opera</hi> <hi rend="italic">Calvini</hi>, t. X, 1^re partie, col. 5–14; t. XXI, col. 206; — et par <persName>Hermineard</persName>, <hi rend="italic">Correspondance</hi> <hi rend="italic">des réformateurs dans les pays de langue française</hi>, t. IV, p. 154–166. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

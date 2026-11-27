@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gemeinwerke</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_4-0.4.39-1</idno>
+        <idno type="uuid">a81dd18e-f6d5-4597-9ede-2f838dca2f9e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Gemeinwerke</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1780-01-01" to-custom="1780-12-31" calendar="unknown">1780</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1713), Nr. 48B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1713" facs="0233"/>
+      <div>
+        <p><lb/>Die 4 falten gemein werk sollend abgetan sein und selbige arbeit soll nur mit
+<lb/>manschafft gemacht werden, so vil der tagmenvogt nothwendig befindet, und
+<lb/>soll ein öhrli gemeinwerk darvor gemacht werden. Welche aber vorige tag-
+<lb/>men im bauch haben, so soll ihnen alle jahr 25 tagmen vor 4 öhrli gemein werk
+<lb/>abgethan werden, das ist der tagmen an 2 ß.
+<lb/>Ist erkent, das der tagmenvogt mit gautten arbeitern solle anfangen wuhren
+<lb/>auf dem taglohn und solle jedem des tags geben 9 bz ohne einichen kosten, und
+<lb/>soll so lang arbeiten lasen beis das auf jedes tagmenrecht ein öhrli aufgezert
+<lb/>ist, und solle keiner gehen, ohne er sie von dem tagmenvogt darzu beruffen,
+<lb/>damit als der tagmenvogt kein streit mit jemandem haben dörffe. Wann aber
+<lb/>obiges gelt aufgezehrt ist, so soll man wider gemein werksweis arbeiten und
+<lb/>wuhren.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Gem. A Ennenda Tagwensbuch 1 S. 76/77 Bemerkungen: Am 15. März 1780 bestimmte man, dass unter 16jährige Knaben zum Gemeinwerk nicht angenommen werden sollten (S. 78). 1783 bestimmten die Tagwenleute, dass, wenn der Tagwenvogt arbeiter um den taglohn müse haben, so solle er ihnen kein zabend mer geben sondernen jetwederen zum taglohn 9 bz bezahlen (Tagwensbuch 1 S. 121). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

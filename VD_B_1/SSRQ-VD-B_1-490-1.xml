@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance sur le commerce du blé</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-490-1</idno>
+        <idno type="uuid">e509e169-0024-4693-8100-52e8e791eca1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordonnance sur le commerce du blé</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1483-01-01" to-custom="1483-12-31" calendar="julian">20 II 1483</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 490; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="712" facs="0744"/>
+      <div>
+        <p><lb/>AVL D 3, p. 876
+<lb/>Die iovis ante festum Cathedre sancti Petri..., fuerunt facta statuta
+<lb/>infrascripta, respectu politie bladorum vendendorum et emendorum in civi-
+<lb/>tate et ballivatu Lausanne per nobilem Iohannem <persName>Banquete</persName>, sindicos et
+<lb/>consilium Lausanne.
+<lb/>Et primo quod nullus bolengerius debeat emere blada nisi in foro, et
+<lb/>post duodecimam horam et non ante, sub pena banni sexaginta solidorum
+<lb/>et perditione bladi.
+</p>
+        <p><pb facs="0745"/><lb/>Item similiter quod nullus emat bladum, nisi in foro et platea fori et
+<lb/>post duodecimam horam, nisi burgenses et de terra Vallis, sub banno et
+<lb/>pena predictis.
+<lb/>Item quod sub consimili pena, nullus debeat emere bladum, nisi pro
+<lb/>sua necessitate pro una septimana tantum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Cf. P. G. art. 106, publié sous n° 190, p. 229 supra. <hi rend="sup">1</hi> Cf. P. G. art. 98, publié sous n° 190, p. 229 supra. </p>
+      </div>
+      <div>
+        <p>712 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

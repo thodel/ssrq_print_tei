@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bewirtung des neugewählten Schultheissen durch die Gesellschaften</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-176-1</idno>
+        <idno type="uuid">d322ac39-85e8-4798-85be-72fc3363ba90</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 329r: Eintrag Johannes Schillings</idno>
+          </msIdentifier>
+          <head>Bewirtung des neugewählten Schultheissen durch die Gesellschaften</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Wie man eim schulth[eisse]n schencken sol.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1478-12-26" calendar="julian">1478 Dezember 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 196–197), Nr. 176; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="196" facs="0244"/>
+      <div>
+        <p><lb/>Uff sant <persName>Stephans</persName> tag zǔ Wiehenechten anno etc. lxxviiij<hi rend="sup">0</hi> a 1 hand sich
+<lb/>rǔte und hundert einhelliglich bekent und uffgsetzt, damit dz ein gemeind
+<lb/>und unnser statt geselschaften desterminder beschetzt werden, welher nǔ zǔ
+<lb/>unnserm schulth[eisse]n fürbashin gsetzt wirt, dz man dem nit witer dann jn
+<lb/>siner geselschaft, da er geselle ist, schencken sol, und sust jn keiner andern ge-
+<lb/>selschaft.
+<pb n="197" facs="0245"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 329r: <hi rend="italic">Eintrag Johannes Schillings</hi>. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Die Bestimmung wird mit inhaltlichen Abweichungen wiederholt in Nr. 338 Art. 39.3 (dort Nachtrag d–d) und in Nr. 340 Art. 8. </p>
+      </div>
+      <div>
+        <p>a Korr. aus lxxvij<hi rend="sup">0</hi>. </p>
+      </div>
+      <div>
+        <p>1 1478 Dezember 26 (Weihnachtsjahreswechsel). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

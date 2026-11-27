@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hasle. Landsvenner</title>
+        <editor>
+          <persName>
+            <forename>Josef</forename>
+            <surname>Brülisauer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_7-189-1</idno>
+        <idno type="uuid">e21bd81b-3bd1-4dc0-9eb9-4da4ee25b67e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Hasle. Landsvenner</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1723-07-14" calendar="unknown">1723 Juli 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/7 (Das Recht des Amtes Oberhasli, S. 307), Nr. 189; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_7/BE_II_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="307" facs="0351"/>
+      <div>
+        <p><lb/>Auß seinem schreiben habind ihr gnaden verstanden, wie er zwahr nach absterben
+<lb/>des landtvenner Köhlis den landtspaner zu seinen handen genommen, benebens
+<lb/>aber ze wüßen verlangt, wie ins künfftighin er sich in dergleichen fählen zu verhal-
+<lb/>ten habe. Worüber ihr gnaden ihme hiemit zur wegweisung anfüegen und befehlen
+<lb/>wollen, fürohin in dergleichen occasionen nach alter übung, alß worbey ihr gna-
+<lb/>den es lediglich bewenden laßind, den paner durch den außbedienten landtsvenner
+<lb/>oder uff deßen absterben durch einen gerichtsgeschwornen alherzessenden. Wie ze
+<lb/>thun er wüßen werde.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABern RM 94.338; Ämterbuch Oberhasle A 141. Bemerkungen: 1762 April 19. Die Kriegsräte teilen dem Landammann mit, der Landsvenner werde als überzählig im Oberländer Regiment eingeteilt und sei bei einem Aufbruch des ganzen Regiments dessen Bannerträger (LA Meiringen, Landurbar [1781] 645). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

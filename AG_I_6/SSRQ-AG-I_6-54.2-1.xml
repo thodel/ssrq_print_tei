@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Udel. Urhab</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_6-54.2-1</idno>
+        <idno type="uuid">b43fbf00-61a7-43e4-9600-4c525f3595a9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Udel. Urhab</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1492-01-01" to-custom="1492-12-31" calendar="julian">1492</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 337–338), Nr. 54; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="337" facs="0363"/>
+      <div>
+        <p><lb/>Item in dem jar tusendt [vie]r^b hundert nůntzig vnd zwey jare
+<lb/>hond sich ein schultheiss rātt die zweintzig vnd ein gantze gemeindt
+<lb/>einhellentlich vereintt, also dz man hinfůro niemant frůmbden^c zů
+</p>
+        <p><pb n="338" facs="0364"/><lb/>burger uff nåmmen [noch in vnsser statt behussen soll]<hi rend="sup">a</hi> sol, er gäbe
+<lb/>dann also bar einen gulden oder dar für harnach oder gewër, dz
+<lb/>eines guldís wol werth sye, vnd dz angendt z in eines bumeisters ge-
+<lb/>walt zů der statt hawden. Er sol och dar zů schlachen ein ůdel
+<lb/>namlich acht pfundt uf ein huf in vnsser statt gelegen, ob er in vn-
+<lb/>gnaden von vnser statt zůchen wurd oder anders dann imm in dem
+<lb/>geschw[o]rnen]<hi rend="sup">b</hi> eid in gepunden wåre, dz dann ein schultheis vnd
+<lb/>rautt wyssend, wo sy die acht pfund haben[d]<hi rend="sup">c</hi> syend.
+<lb/>Anvang:
+<lb/>du lůgst,
+<lb/>ein kůsudt,
+<lb/>den<hi rend="sup">d</hi> ríten,
+<lb/>dz vallenst ūbell,
+<lb/>item müssen on recht,
+<lb/>item der tůssell gehůg oder nåm dich,
+<lb/>item welcher den andern schelmet vnd keibett.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^a fehlt im Doppel. ^b Loeh im Papier. ^c über der Zeile. </p>
+      </div>
+      <div>
+        <p>Rechtsquellen des Kts. Argau. I. 6. 2. 22 </p>
+      </div>
+      <div>
+        <p>Gleichzeitige Aufzeichnung auf Papier, das durch Feuchtigkeit litt und in Stücke ging, im Stadtarchiv Mellingen: Urk. 75. Die Schrift ist infolge Feuchtigkeit stellenweise verblaßt. </p>
+      </div>
+      <div>
+        <p>Über den Udel vgl. W. Merz Bürgerrecht und Hausbesitz in den arganischen Städten, Argovia XXXIII 1–14. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

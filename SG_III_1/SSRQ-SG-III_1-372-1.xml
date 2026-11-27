@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Huldigungseid</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-372-1</idno>
+        <idno type="uuid">9b2f5721-3b91-4648-ac8a-68884f9b2e46</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Huldigungseid</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1544-01-01" to-custom="1544-12-31" calendar="julian">1544</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 513), Nr. 372; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="513" facs="0546"/>
+      <div>
+        <p><lb/>Ir gotzhslütt söllend schweren minem gnedigen herren, herren Joachim<hi rend="sup">2</hi>
+<lb/>erwelten apte des würdigen gotzhus unser lieben frouwen zum <persName>Einsidlen</persName>, sinen
+<lb/>gnaden, und genanttem gotzhus, iren nutz und frommen ze fuderen [!], iren
+<lb/>schaden ze warnen und wenden, des gotzhus herlikeit und gerechtikeit alle<hi rend="sup">3</hi>
+<lb/>helfen behalten und beheben, sinen gerichten, gepotten und amptluten ge-
+<lb/>horsam und gewertig ze sinde, wie das von alterhar gebrucht und der rodel das
+<lb/>zugitt und wie das an üch harbracht und kommen ist; alles mit güten truwen,
+<lb/>on all böß geverde.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Stiftsarchiv Einsiedeln H·W 3, Papier. Aufschrift: Kaltprunner huldbrief, geschechen zinstag nach jubilante, anno im xliij. jar. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

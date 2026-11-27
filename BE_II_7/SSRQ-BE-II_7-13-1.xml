@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Triftalp. Lehenbrief</title>
+        <editor>
+          <persName>
+            <forename>Josef</forename>
+            <surname>Brülisauer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_7-13-1</idno>
+        <idno type="uuid">f18e842c-dc8a-44b2-b0c1-af46546bb0f7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Triftalp. Lehenbrief</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Johann von Ringgenberg, Ritter und Vogt zu Brienz, überträgt den Brüdern Laurenz und Werner Münzer, gegen die Zahlung von vierzig Pfund drei Teile der</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1320-02-24" calendar="julian">1320 Februar 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/7 (Das Recht des Amtes Oberhasli, S. 11–12), Nr. 13; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_7/BE_II_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="11" facs="0055"/>
+      <div>
+        <p><pb n="12" facs="0056"/><lb/>Alp Trift<hi rend="sup">1</hi>, sowie den vierten Teil, den <persName>Vinzenz</persName> Vries ihm aufgegeben hat, zu
+<lb/>Lehen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABern, Fach Oberhasle. Original. Pergament. Druck: F V. 159 N 105. </p>
+      </div>
+      <div>
+        <p>Bemerkungen: 1. 1320 Oktober 31. <persName>Heinrich Sattler</persName> und <persName>Dietrich Speni</persName> verkaufen den Brüdern Werner und Lau- renz Münzer alle ihre Rechte am vierten Teil der Alp Trift um 16 Pfund Denar (StABern, Fach Ober- hasle. Or. Perg. Druck: F V. 194 N 145). 2. 1383 Dezember 13. <persName>Petermann von Ringgenberg</persName> erneuert dem Ludwig von Seftingen die Belehn- ung mit verschiedenen Rechten unter anderem der Alp Trift (ebenda. Or. Perg. Druck: F X. 242 N 483). 3. 1392 Juni 21. <persName>Johans von Bubenberg</persName> überträgt dem Ludwig von Seftingen alle Güter, welche er von Petermann von Ringgenberg zu Lehen trug, darunter auch die Alp Trift (ebenda. Or. Perg.). 4. 1412 Oktober 2. <persName>Jenni im Dorf von Hasle</persName> erklärt, von <persName>Heimo Rich</persName> als Vogt des Anton von <persName>Seftingen</persName> die Alp Trift für fünfzehn Jahre gegen einen jährlichen Zins von vier Gulden zu Lehen erhal- ten zu haben (ebenda. Or. Perg.). 5. Später wird die Triftalp immer zusammen mit den Dörfern <placeName>Wiler</placeName> und <placeName>Grünlauenen</placeName> verliehen. Vergleiche die Urkunde vom 1. Juli 1408. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

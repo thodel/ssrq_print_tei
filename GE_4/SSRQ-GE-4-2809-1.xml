@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Cabarets de la banlieue</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2809-1</idno>
+        <idno type="uuid">2b124cd8-a5a2-4eb4-a938-c54991a06132</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Cabarets de la banlieue</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1695-05-08" calendar="unknown">8. et 11. V. 1695</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 599), Nr. 2809; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="599" facs="0639"/>
+      <div>
+        <p><lb/>A esté dit que l'on appelle ceans tous les particuliers de cette
+<lb/>ville auxquels appartiennent les maisons de <placeName>Carrouge</placeName> et de <placeName>Grange</placeName>
+<lb/>Canal où sont establis des logis et cabarets, pour leur deffendre très
+<lb/>expressément de tenir cabaret ny de les loer à aucune personne qui
+<lb/>y exerce le cabaretage<hi rend="sup">1</hi>.
+<lb/>Le Conseil ayant, en execution de cette resolution, fait appeller
+<lb/>les propriétaires des maisons situées à Carrouge, Grange Canal, <placeName>Pinchat</placeName>
+<lb/>et <placeName>Secheron</placeName>, dans lesquelles on tient cabaret, . . . et ladite resolution
+<lb/>leur ayant esté prononcée, leur ont esté de plus fort faites deffenses
+<lb/>tres expressés de plus continuer à tenir cabaret dans les dites maisons,
+<lb/>ny souffrir que leurs fermiers, amodiataires ou locataires y exercent
+<lb/>le cabaretage directement ny indirectement, à peine d'indignation de
+<lb/>la Seigneurie, cassation de leur bourgeoisie, et plus grande s'il y
+<lb/>échet. Deffendant en outre à tous citoyens, bourgeois, natifs et habi-
+<lb/>tans d'aller dans les dits logis, à peine d'amende.
+<lb/>R. C., vol. 195, p. 192 et 193.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

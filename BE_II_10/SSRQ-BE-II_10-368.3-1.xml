@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Freier Handel ohne Patent für Langenthaler Burger</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_10-368.3-1</idno>
+        <idno type="uuid">608b8ac1-b705-4be5-8571-124aff253f44</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A I 447, 338 f</idno>
+          </msIdentifier>
+          <head>Freier Handel ohne Patent für Langenthaler Burger</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1793-01-19" calendar="unknown">1793 Januar 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/10 (Das Recht im Oberaargau. Landvogteien Wangen, Aarwangen und Landshut, Landsvogtei
+    Bipp, S. 624), Nr. 368c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_10/BE_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="624" facs="0705"/>
+      <div>
+        <p><lb/><hi rend="italic">Gestützt auf ein Gesuch der Gemeinde Langenthal und auf das Gutachten des</hi>
+<lb/><hi rend="italic">Kommerzienrats entscheiden SchuR von Bern:</hi> Daß jeder burger von Langenthal
+<lb/>in zukunft befugt seyn solle, gleich den burgern übriger stätten hiesiger landen
+<lb/>seine waaren außert lands anzukauffen und in dem marktflecken ohne patent
+<lb/>freyen handel zu treiben [...] <hi rend="italic">Datum</hi>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABE, A I 447, 338 f. <hi rend="italic">Abschrift:</hi> BurgerA Langenthal, Papier fol. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

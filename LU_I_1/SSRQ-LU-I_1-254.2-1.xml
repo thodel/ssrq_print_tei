@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Spielen während der Herbstmesse</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-254.2-1</idno>
+        <idno type="uuid">d3c2c931-ca0f-4338-90bf-8d1222528ca1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 46v</idno>
+          </msIdentifier>
+          <head>Spielen während der Herbstmesse</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1423-09-23" to-custom="1423-10-08" calendar="julian">1423 September 23 – Oktober 8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 342–343), Nr. 254b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="342" facs="0419"/>
+      <div>
+        <p><lb/>Jtem ze nacht sol dis meß<note>Nach dem Leodegarstag (2. Oktober) während zweier Wochen. 2 Oktober 16. 3 Zitiert: von Segesser, Rechtsgeschichte 2,691 Anm. 2.</note> niemann spilen in keins wirtz hus noch nienant, in
+<lb/>keins wirtz huse noch sust nienannt, bi keim licht, by j lib. Dz sol man den wirten
+<lb/>verkünden.
+</p>
+        <p><pb n="343" facs="0420"/><lb/>–fol. 85r (alt 56r) mit dem Hinweis Consules, centenarii zu feria 2<note>Verschrieben für post? (davor Einträge zu feria sexta post Mathei = [1423] September 24). b a korr.</note> post Mathei = [1425] Septem-
+<lb/>ber 24: Wir haben erloubt ze spelen in der mess an offnem Vischmergt tags. Und anders sol man
+<lb/>nienant spelen, noch nachtz sol nieman spelen, bi v lb.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 46v (alt xviiij): <hi rend="italic">Eintrag</hi> des Heinrich Golz zu oder nach feria quinta ante<hi rend="sup">a</hi> Micha- helis = [1423] September 23, vor feria sexta ante Dyonisij = [1423] Oktober 8. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Vgl. Nrn. 99, 155 sowie folgende Einträge des Heinrich Golz in StALU RP 4: – fol. 71v (alt 43v) mit dem Hinweis Consules, centenarii zu feria 2<hi rend="sup">a</hi> ante<hi rend="sup">b</hi> Michahelis = [1424] September 25: Wir haben spilen verbotten, än bretspil, by v lib., alle spil, untz sant Gallen tag<hi rend="sup">2</hi>, äne tags. So sol man am <placeName>Vischmerkt</placeName> und an der <placeName>Egg</placeName> spilen tags und nit nahtz. Und ret und hundert sõnd dz leiden by ir eid. Und wer in sim hus spilen lat, der sol ouch v lb. gen. Und dz sõnt die wirt und weibell leiden by ir eiden<hi rend="sup">3</hi>. – Registereintag des Heinrich Golz, ebenda fol. 18v: Wie spil ver- botten ist. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

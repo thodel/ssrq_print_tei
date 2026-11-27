@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ernennung der Vögte</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-66.2-1</idno>
+        <idno type="uuid">e3bb38d1-3da0-4843-8ea0-139eb8f99f11</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 6, Nr. 4</idno>
+          </msIdentifier>
+          <head>Ernennung der Vögte</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1691-11-17" calendar="unknown">17. November 1691</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 153), Nr. 66; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="153" facs="0186"/>
+      <div>
+        <p><lb/>Erkenntnis von Schwyz: Umb daß ein gericht zue Schennis sich zuo praevalie-
+<lb/>ren und anzuomagen [!] beginnen wolte, von sich selbsten pflägvögt zu er-
+<lb/>namsen, besonders aber einem ieweiligen undervogt zue Schännis disfals halber
+<lb/>zuo bevehlen; habend unser gnädig herren und oberen, herr landamman und
+<lb/>geseßner landrat, sich hierinfals erleüttert und erkändt, daß in ernamsung der-
+<lb/>gleichen vögt- und vormündern ein ieweiliger regierender landvogt, in deßen
+<lb/>abwesen der undervogt, und nach dero belieben auch selbe mit einem gericht,
+<lb/>gewalt haben, dan sonsten für sich selbsten disfals halber dergleichen vogts-
+<lb/>pflichten niemand annehmen solte, inmaßen danne derentwegen es bei dem
+<lb/>articul des landbuochs<hi rend="sup">1</hi> in dem Gaster, volgendts bei der bishärigen üebung[!]
+<lb/>dessen sein unverenderlich verbleiben haben solle. (Datum.)
+<lb/>Johan Frantz Ab Egg, landschreiber zuo <placeName>Schweytz</placeName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St. Gallen, Gaster, Fasz. 6, Nr. 4; Papier (beschädigt). Rückseite: geseßne rats erleüterung. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

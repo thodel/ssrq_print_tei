@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weidfahrt</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1909-01-01" to-custom="1909-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_4-74.2-1</idno>
+        <idno type="uuid">2aafaefd-1b78-46f8-a15a-1f4a0116dedc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weidfahrt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1557-01-01" to-custom="1557-12-31" calendar="julian">1557</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg, S. 276), Nr. 74; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_4/AG_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="276" facs="0294"/>
+      <div>
+        <p><lb/>Verkommen zwischen der Stadt Lenzburg und den Gemeinden
+<lb/>Staufen und <placeName>Niederlenz</placeName> betr. Weidfahrt mit verschnittenen Rossen
+<lb/>oder Munchen und Hengsten: in Aufhebung des früheren Spruchbriefs
+<lb/>von Landvogt <persName>Sulpitius Haller</persName>, wonach der Stadt Lenzburg die Feld-
+<lb/>fahrt mit Munchen aberkannt und nur mit Hengsten gestattet worden,
+<lb/>wird, da «die vnuerschrotenen roß stetz ein ander jagend, bissend vnd
+<lb/>vnder wilen lam schlachend, auch meer weyd dan die münch pflagen
+<lb/>zerträtten vnd zerstampfen», vereinbart, dass künftig verschnittene
+<lb/>Pferde zur Feldfahrt zugelaffen werden sollen, aber ebenso junge
+<lb/>oder alte Hengste, die still giengen «vnd die münch nit jagen thetend»,
+<lb/>dagegen nicht die «fäldrosse als psarde vnd stuten».
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 35/35 cm im Stadtarchiv Lenzburg: Urk. 82. Das Siegel des den Vergleich beurkundenden Landvogts Castorius Wyermaun ist abgefallen. Abschriften: Handveste I Bl. 85r–87r, II fol. 188–194. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

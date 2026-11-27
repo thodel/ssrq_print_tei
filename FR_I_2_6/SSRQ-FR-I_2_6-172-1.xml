@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance sur les duels</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-172-1</idno>
+        <idno type="uuid">57397e15-ee59-46a4-895d-74549bd75423</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc001060" xml:lang="de">Fribourg</settlement>
+            <repository xml:lang="de">Staatsarchiv Freiburg</repository>
+            <idno xml:lang="de">StAFR Législation et variétés 5 a</idno>
+          </msIdentifier>
+          <head>Ordonnance sur les duels</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1410-05-04" calendar="julian">1410 mai 4</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 130–131), Nr. 172; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="130" facs="0143"/>
+      <div>
+        <p><lb/>Remembrance que lo III jour dou moys de may, l'an corent mil III<hi rend="sup">c</hi>X, et ordo-
+<lb/>ney per avoyé, consel, LX<hi rend="sup">ta</hi> et II<hi rend="sup">c</hi> de Fribor que quelque persone que ce soit qui
+<lb/>voudroit rapalley aulcone autre persone de champs de batallye por cas et causes
+<lb/>de que champs de batallye se dehust faire, celuy soit rapalley per ‘devant’ nostre
+<lb/>avoyé, present auxi la plus grant partye dou consel de nostre ville, per teil ma-
+<lb/>niere que se champs de batallye y<note>Suivi de estoit biffé.</note> est adjugié, ly apellent se doit armey et paiez
+<lb/>ses despens, per teil condicion auxi que si ly deffendent voloit jureir qu’il non
+<lb/>heust puissance de luy armey ne de payez ses despens, in celuy cas il doit paiez
+<lb/>les despens dou deffendent et de celours qui les garderans et auxi doit paiez
+<lb/>les armires dou deffendent et totes autres missions a celuy fait appartignyet a
+<lb/>l’ewar de nostron consel. Doneiz coment dessus.<note>Au-dessus de l’acte, d’une autre main: Umb kemphen. De la main de F. Gurnel: Ist gar ver- tilckt. – Dans la marge gauche, main de 1466: In communi. Vide. f. f.</note>
+<pb n="131" facs="0144"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>B<hi rend="sup">1</hi>: AEF, <hi rend="italic">Législation et variétés</hi> 5 a (dite 1<hi rend="sup">ère</hi> collection des lois), fol. 43v, n° 172. – B<hi rend="sup">2</hi>: AEF, <hi rend="italic">Législation et variétés</hi> 6 (dite 2<hi rend="sup">ème</hi> collection des lois), fol. 80. Ed.: R.D., n° 413. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

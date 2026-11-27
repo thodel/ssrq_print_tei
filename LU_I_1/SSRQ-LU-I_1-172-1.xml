@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der 20. Pfennig</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-172-1</idno>
+        <idno type="uuid">97f745c9-221c-4ba4-88e2-9d26178b84d8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 3 fol. 49v: Eintrag des Heinrich Golz zu feria sexta post Laurentii = [1418] August 12</idno>
+          </msIdentifier>
+          <head>Der 20. Pfennig</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1418-08-12" calendar="julian">1418 August 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 268–269), Nr. 172; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="268" facs="0344"/>
+      <div>
+        <p><lb/>Decretum: Wenn ein erb<note>Davor gestrichen böse.</note> falt und dz lůt erben uswendig der statt, die sont den
+<lb/>xx pfe. gen. Were auch dz erb<note>e korr.</note> ieman verschaffen ze lipding, da von sol man den
+<lb/>xx d. zestunt gen.
+<pb n="269" facs="0345"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 3 fol. 49v: <hi rend="italic">Eintrag</hi> des Heinrich Golz zu feria sexta post Laurentii = [1418] August 12 (Druck). – StALU COD 1245 von 1573, fol. 85v: <hi rend="italic">Abschrift</hi> Renward Cysats mit der Überschrift Von deß abzugs oder xx<hi rend="sup">ten</hi> pfennings wegen. Zitiert: von Segesser, Rechtsgeschichte 2,308 Anm. 1 (zu 1417). </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Gestrichener Eintrag des Heinrich Golz, StALU RP 3 fol. 65r, zu/nach feria 4<hi rend="sup">a</hi> (korr. aus 2<hi rend="sup">a</hi>) post Alt vasnacht = [1420] Februar 28: Scribe in dz büch von des xx d. wegen. – Mit dz büch meint Golz in der Regel RP 1B (vgl. Einleitung S. LVII). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

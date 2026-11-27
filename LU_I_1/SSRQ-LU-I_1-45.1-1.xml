@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Erbberechtigung</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-45.1-1</idno>
+        <idno type="uuid">2f5b32c2-b5cb-4e6e-abf7-8ae6ad684a41</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU COD 3655</idno>
+          </msIdentifier>
+          <head>Erbberechtigung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1383-06-27" calendar="julian">1383 Dezember 27 oder 1384 Juni 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 131–132), Nr. 45a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="131" facs="0206"/>
+      <div>
+        <p><lb/>[1] Anno<note>Über dem Text von der Hand des 15. Jh. Judicium umb erbe.</note> lxxx<hi rend="sup">o</hi> quarto in die Johannis et in cappella sancti Petri ist der rat und
+<lb/>die gemeinde überein kommen, das vatter mage erben süllent untz an das vierde
+<lb/>glit, das selbe vierde glit inbeslossen, das es ouch erben ist<note>Von jüngerer Hand gestrichen, über der Zeile sol. c–c Von Hand des Egloff Etterlin; am Schluss eine kleine Rasur (wohl von etc.).</note>. Und über das vierde
+<lb/>glit süllent vatter mage und müter mage glich erben, wele denne ie die nehsnten
+<lb/>glier sint. Das ist, das die fünften vor den sechsten, die sechsten vor den siben-
+<lb/>den süllent ze erbe gan, et sic de singulis.
+<lb/>[2] – Doch ist das ouch unser stattrecht: Wo ein brüder und ein Schwester sint,
+<lb/>die elich von einem vatter komen sint und einen vatter geerbt hant, dero beder
+<lb/>elichen kind süllent ouch glich ze erb gän<note>heranrückt. Im andern Fall wäre Weihnachtsjahres- wechsel vorauszusetzen (vgl. Nr. 71 Anm. 2). – Zur Sache vgl. die Nr. 283.</note>.
+<pb n="132" facs="0207"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU COD 3655 („Ältestes Bürgerbuch“) fol. 24r: <hi rend="italic">Eintrag</hi> Nikolaus Schulmeisters (Druck). – StALU COD 1245 von 1573, fol. 47v: <hi rend="italic">Abschrift</hi> Renward Cysats mit der Überschrift Wie vatter und müter mag, ouch brüder und schwösterkind erben süllent, 1384. Druck: P. X. Weber, <hi rend="italic">Bürgerbuch</hi> (Gfr. 75) 115 Nr. 46. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Die Datierung zum Tage Johannes des Täufers (und nicht des Evangelisten) ist insofern vorzuziehen, als sie den Text näher an die Nrn. 45b,</p>
+      </div>
+    </back>
+  </text>
+</TEI>

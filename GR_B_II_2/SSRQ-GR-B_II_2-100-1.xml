@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verkauf eines Zinses ab dem Gericht Schiers</title>
+        <editor>
+          <persName>
+            <forename>Elisabeth Meyer-Marthaler unter Mitarbeit von Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Evelyn</forename>
+            <surname>Ingold</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2008-01-01" to-custom="2008-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GR-B_II_2-100-1</idno>
+        <idno type="uuid">a2f8bc97-0134-431c-9b8b-d9893f1ebfff</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Verkauf eines Zinses ab dem Gericht Schiers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1481-08-10" calendar="julian">1481 August 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GR B II/2 (Landesherrschaft und Bundesrecht, S. 111), Nr. 100; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GR_B_II_2/GR_B_II_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="111" facs="0238"/>
+      <div>
+        <p><lb/>Gaudenz von Matsch verkauft den Brüdern Georg und <persName>Matthias</persName>, Freiherrn von
+<lb/><persName>Castelbarco</persName>, einen Zins von 80 rh. Gulden aus dem Gericht Schiers […] ab un-
+<lb/>serm aigen gericht zu Schiers in <placeName>Prëttigö</placeName>, genant das vorder gericht, und ab allen
+<lb/>luten und güten, ab aller herlichait, hohen und nidren gerichten zwingen ben-
+<lb/>nen renndten zinsen stüren fruchten und gülten, ab wiltpenen vischentzen ve-
+<lb/>derspil, ab wasser, wasserflussen und wasserlaitin, ab telern, gepirgen und
+<lb/>metallen, ab vällen und geläßen, ab wonn und waiden, ab holz und vëld, ab
+<lb/>stock und stain, ab gegen, stëgen und wegen […].
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Druck: Thommen, Urk. aus österr. Archiven V, Nr. 30 nach Original (A) TLA Innsbruck, Pestarchiv, Pg. urk. I, 341. – Ebd. Regest: Parteibrief zu 1481 August 10. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Mit der vorliegenden Pfandsetzung beginnt die bis 1495 dauernde gänzliche Verschuldung des Vogtes Gaudenz von Matsch, die vor allem auch die Gerichte Schiers und Castels betrifft sowie die beiden Ammänner <persName>Peter Truog von Jenaz</persName>, Ammann zu Castels und Hans Philipp von Grüsch, Am- mann zu Schiers als Mitgülden. Belege für Pfandsetzungen und Verleihungen Bibliothek von Spre- cher, Maienfeld, Fonds Fideris (Engel) Bd. IV, Nr. 158 ff., (Roffler) Nr. 35 ff. sowie TLA Innsbruck, Schatzarchiv VI, S. 244 ff. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

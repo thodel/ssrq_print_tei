@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Alpbuch von Selva 1589 ff</title>
+        <editor>
+          <persName>
+            <forename>Adrian</forename>
+            <surname>Collenberg</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2012-01-01" to-custom="2012-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GR-B_III_1_3_4-347-1</idno>
+        <idno type="uuid">f54e2b1a-17d9-466f-ad82-f26d8194987b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Alpbuch von Selva 1589 ff</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Dieses Buch enthält Aufzeichnungen zu den Alprechtsbesitzern in Selva. Die er- sten (stark verdorbenen) Einträge beginnen im Jahr 1589 und reichen bis ins 18. Jahrhundert. Sie drehen sich fast ausschliesslich um Transaktionen der pri- vaten Stossrechte.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GR B III/1.3–4 (Die Gerichtsgemeinden der Surselva (3. und 4. Hälfte)), Nr. 347; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GR_B_III_1_34/GR_B_III_1_34.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="781" facs="0061"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: GdeA Vals, Papierhandschrift, 196 Bl. Teildruck: BRUNOLD/SAULLE HIPPENMEYER (2004), S. 380–401. Literatur: Zu den individuellen Alpsennereien im Valsertal vgl. JÖRGER (1977), S. 67ff.; WEISS (1941), S. 90; MATHIEU (1992), S. 241. </p>
+      </div>
+      <div>
+        <p>1. 1740 Dezember 29. Pleif. Seckelmeister Johannes Vieli von Vals verkauft an Pfarrer und Pfrundvögte von Pleif zwei Alprechte in Selva um 42 fl. (Or.: PfarrA Vella Urk. A 61; Pap.bl. mit Hauszeichen des Verkäufers und Unterschrift von Johann Anton von Blumenthal als Pfrundvogt). 2. 1785 März 27. Ilanz. Abkommen zwischen den Alpgenossen von Vals und den auswärtsgen Inhabern der Alpen Leis und Selva (Eintrag: altes Alpbuch Leis (?) zit. Chronik Rüttimann, S. 237). – Die Genossenschaftsalp Selva zählte zu Beginn des 20. Jhs 125 Kuhstösse, Leis deren 240; darüber hinaus wurden Ziegen gesömmert. Vgl. STRÜBY (1909), S. 351. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

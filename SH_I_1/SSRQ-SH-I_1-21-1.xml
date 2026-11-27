@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verzeichnis von Abgaben aus Reichsgut in Franken und Schwaben</title>
+        <editor>
+          <persName>
+            <forename>Karl</forename>
+            <surname>Mommsen</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>abgeschlossen von Hans</forename>
+            <surname>Lieb</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Elisabeth</forename>
+            <surname>Schudel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1989-01-01" to-custom="1989-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SH-I_1-21-1</idno>
+        <idno type="uuid">518f0c02-742d-4a2e-b1fc-520db87154f9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Verzeichnis von Abgaben aus Reichsgut in Franken und Schwaben</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1241-01-01" to-custom="1241-12-31" calendar="julian">[1241]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SH I/1 (Das Stadtrecht von Schaffhausen I: Rechtsquellen 1045-1415., S. 28), Nr. 21; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SH_I_1/SH_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="28" facs="0040"/>
+      <div>
+        <p><lb/>[1241]
+<lb/>... item Scafhussen solvit pro expensis regis CCXXVII marcas.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Bayrisches Hauptstaatsarchiv München. Druck: MG Const. III Nr.1 S.5. – Zeumer, Quellensammlung 1913 Nr.64 S.84. – J.Schwalm, Neues Archiv XXIII, 1898 S.517f. bes. S.526 und 544, mit Faksimile. Regest: QW I, 1 Nr.444 S.208. – UB ZH XII Nr.563a S.61. – Q ZH Wirtsch. I Nr.30 S.15. </p>
+      </div>
+      <div>
+        <p>Bemerkung: Der Beitrag Schaffhausens ist außergewöhnlich hoch und dürfte weit mehr als die übliche Jahressteuer umfassen (Konstanz 60, Bern 40, Basel 200 Mark). Ferner ist zu bemerken, daß sonst die Bemerkung pro expensis regis fehlt. Man beachte außerdem, daß König Konrad sowohl 1240 IX 2 als auch 1241 X 11 in Schaffhausen urkundet, so daß es sehr wahrscheinlich ist, daß die Stadt bei einem dieser Aufenthalte königliche Ausgaben in größerem Maß übernahm. – Vgl. Schnite, ZGOR LII, 1898 S.434f. – Kirchner, ZRG Ger. Abt. LXX, 1953 S.85. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

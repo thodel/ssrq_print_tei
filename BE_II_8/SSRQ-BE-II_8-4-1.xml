@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Das Burgrecht Heinrichs von Signau mit der Stadt Bern</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-4-1</idno>
+        <idno type="uuid">61d986f6-c0d9-4678-810d-c418062d2980</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Das Burgrecht Heinrichs von Signau mit der Stadt Bern</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Mit der Aufnahme ins Burgrecht Berns spricht Heinrich von Signau die Stadt von dem ihm zugefügten Kriegsschaden frei, so wie das Bern auch ihm gegen- über getan hat.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1277-03-05" calendar="julian">1277 März 5</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 5), Nr. 4; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="5" facs="0065"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original (dt.): StABern F. Signau, Perg. 19,5 × 9 cm, Siegel Heinrichs von Signau abhängend. Druck: Fontes III 227 Nr. 238 (siehe Korrektur der irrigen Jahreszahl 1278). </p>
+      </div>
+      <div>
+        <p>Bemerkung 1335 März 4. Graf <persName>Hugo von Buchegg</persName> verspricht, der Stadt Bern u. a. auch mit seiner Burg alt Sig- nau, mit Leuten und Gut beizustehen (Druck: Fontes VI 181 Nr. 189). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

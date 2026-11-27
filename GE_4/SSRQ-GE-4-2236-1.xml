@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Forêt de Jussy</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2236-1</idno>
+        <idno type="uuid">6840dceb-3b49-4676-95e5-23124fdb0978</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Forêt de Jussy</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1668-08-07" calendar="unknown">7. et 15. VIII. 1668</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 356–357), Nr. 2236; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="356" facs="0396"/>
+      <div>
+        <p><lb/>A esté arresté que le soin et direction de la forest de Jussy soit
+<lb/>dès à present entierement remise aux s<hi rend="sup">rs</hi> procureurs de <orgName>l'Hospital</orgName>,
+<lb/>avec declaration qu'à l'advenir il n'y devra estre coupé aucun bois
+<lb/>par qui que ce soit ni sous aucun pretexte, sinon pour le service
+<lb/>public ou dud. Hospital tant seulement et en suite des ordres de la
+<lb/>Seigneurie. A quelles fins deffenses très expressés sont faites à toutes
+<lb/>personnes, mesmes aux pasteurs du lieu, chastelains, curiaux, fermiers,
+<lb/>maistres d'eschole, roys de l'harquebuse, <persName>officiers</persName> et forestiers, d'y
+<lb/>couper ni faire couper aucun chesne ni autre bois, nonobstant tous
+<lb/>arrests et permissions à ce contraires, privileges et concessions, aux-
+<lb/>quelles est derogé par le present, à peine de cinquante escus et de
+<lb/>tous despends, dommages et interets.
+<lb/>R. C., vol. 168, fol. 138 v<hi rend="sup">o</hi>.
+</p>
+        <p><lb/>C. O., 15 août 1668.
+</p>
+        <p><lb/>Arresté que l'on continue au ministre de Vandœuvre l'affuyage
+<lb/>de la forest de Jussy, à la charge qu'il n'y pourra faire couper le
+</p>
+        <p><pb n="357" facs="0397"/><lb/>bois, mais devra s'adresser à mess<hi rend="sup">rs</hi> les procureurs de <orgName>l'Hospital</orgName> pour
+<lb/>y donner ordre.
+<lb/>R. C., vol. 168, fol. 142.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

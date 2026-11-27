@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ungestümes Reiten, Unfall mit einem Pferd</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-260-1</idno>
+        <idno type="uuid">4f93548f-3092-4c65-a488-c44246e63c47</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 39v</idno>
+          </msIdentifier>
+          <head>Ungestümes Reiten, Unfall mit einem Pferd</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1423-07-02" calendar="julian">1423 Juli 2</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 347), Nr. 260; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="347" facs="0424"/>
+      <div>
+        <p><lb/>[1] Wir hant ufgesetzt und am kantzel verboten, das in dem geswornen gericht
+<lb/>nieman uf eim ros rennen sol, bi x ß, ân gnade, alz dik es geschieht. Und dz sond
+<lb/>bed ret leyden.
+<lb/>[2] Hensli <persName>Vasbind</persName> het sin ros an eim helsig über den brunnen gefürt. Da het
+<lb/>dz ros ein kind geslagen, dz man wand, es were tod. Doch sint im dry heft getan.
+<lb/>Dz ist beden teilen leid. Und klept ist <persName>Rüdis Rebers</persName> kind. Darauf hant wir erkent,
+<lb/>dz er dem kind<note>Davor gestrichen wi.</note> sol den artzet abtragen und anders nüt.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 39v (alt xj'): <hi rend="italic">Einträge des Heinrich Golz zu feria sexta post <persName>Petri</persName> et Pauli = [1423]</hi> <hi rend="italic">Juli 2.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. <hi rend="italic">Registereintrag des Heinrich Golz, StALU RP 4 fol. 16v: Das niemannt rennen sol. Und ßb</hi> <hi rend="italic">ein pfert eins slecht. Dort am Rande statutum.</hi> 2. <hi rend="italic">Der Art. 1 entspricht inhaltlich dem Nachtrag Diethelms zu Nr. 9 Art. 83.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

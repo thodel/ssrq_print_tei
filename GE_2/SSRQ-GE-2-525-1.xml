@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Recteur et bachelier de l'école</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-525-1</idno>
+        <idno type="uuid">c9c67e1d-e444-4259-a84c-0b51f8479fbd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Recteur et bachelier de l'école</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1513-05-03" calendar="julian">3. V. 1513</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 196–197), Nr. 525; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="196" facs="0220"/>
+      <div>
+        <p><lb/>L'ordonance des paches faictes entre magister <persName>Esertonis, recteur</persName> de
+<lb/>l'escole, et magister <persName>Mandrelionis</persName>, son bachillier, par mess^rs les syndiques.
+<lb/>Et premieremant:
+<lb/>Item que le dist magister Exertonis soit recteur insolidum.
+<lb/>Item que le dist magister <persName>Mandrelionis</persName> soit son subbaternel.
+</p>
+        <p><pb n="197" facs="0221"/><lb/>Item que ung chescung de eulx demore en son estre touchant
+<lb/>la habitacion de l'escole.
+<lb/>Item que le dist magister <persName>Mandrelionis</persName> soit tenu obeir oud. retour
+<lb/>comme subbatérne et led. retour le traicte comme recteur est tenu
+<lb/>tracté son subbatérne.
+<lb/>Item que le dit subbatérne doige prendre le tier des sallaires des
+<lb/>escolliers touchant la generalité et qu'il soit tenu de exiger et recouvré
+<lb/>lesd. sallaires à ses despens; et si le cas advenoit qu'il fist quelque
+<lb/>despence de la quelle il ne peust estre poié, qu'elle se doige poié sus
+<lb/>l'argiant receu de commung, et qu'il soit tenu de ce qu'il recepvrá
+<lb/>rendre bon et loyal compte.
+<lb/>Item que si le dist recteur vouloit donner le sallaire à quelcung,
+<lb/>qu'il le doige et puisse faire, pour vehcu qui soit povre ou famillier.
+<lb/>Item que se led. subbatérne volloit pareillliemant donné le sallaire
+<lb/>à quelcung quil feust povre, qu'il soit tenu le demander ou recteur,
+<lb/>et led. recteur si la demande e[s]t juste la luy accorde.
+<lb/>Item que de si en avant soyent tenu vivre en bonne paix et se
+<lb/>il survyent quelque question entre eulx, qu'il se doigent adresser à
+<lb/>mess^r les syndiques pour vuyder leurs differans sans fere bruyt ny
+<lb/>noyse entre eulx.
+<lb/>Fait le jour de Saincte Crois, le tier de may 1513, en la presence
+<lb/>de discret <persName>Henry du Nant</persName> et de Trenchant et de plusieurs autres gaix.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: perdu. Copie: B, du XVI^e siècle; Arch. de Genève, Ms. h, n° 55, fol. 86 v^r. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

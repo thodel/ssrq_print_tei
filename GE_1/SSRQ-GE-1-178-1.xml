@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance concernant le receveur</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-178-1</idno>
+        <idno type="uuid">7f03e876-80a6-4e4a-8872-0291e74b4e30</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordonnance concernant le receveur</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1442-02-20" calendar="julian">20. II.1442</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460, S. 344–345), Nr. 178; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="344" facs="0366"/>
+      <div>
+        <p><lb/>Item dicta die, in dicto consillio ordinario, pnominati syndici et
+<lb/>consiliarii ordinarunt, et statuerunt primo quod receptor presens et
+</p>
+        <p><pb n="345" facs="0367"/><lb/>futurus emolumentorum dicte communitatis teneatur et debeat cavere
+<lb/>sufficienter de reddendo bonum computum et reliqua restituendo dicte
+<lb/>communitati, cum clausulis opportunis, quolibetque anno ipsum com-
+<lb/>putum reddere in manibus novorum syndicorum cuiuslibet anni eligen-
+<lb/>dorum. Item ordinaverunt quod receptor predictus presens et futurus
+<lb/>non sint procuratores ad causas dicte communitatis nisi dumtaxat ad
+<lb/>illas que tangerent et concernerent factum dicte receptorie.
+<lb/>R. C., vol. 2 b, fol. 2 (t. I, p. 139).
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Le 8 février 1446, après avoir prêté serment, les syndics désignent, d'accord avec leurs prédécesseurs, ceux qui, avec ces derniers, composeront le Petit Conseil. Les formules du serment prêté par les conseillers au moment de leur élection présentent quelques variantes. Ainsi, le 9 février 1457: «Quidem juraverunt ut in forma, videlicet bene, sancte et probe ac legaliter prefatos syndicos et communitatem consulere et consulta ac dicenda in consilio secreta tenere donec fuerint pandenda; et semper ac diligenter venire ad consilium dum locus affuerit; et alia facere que boni consules et consiliarii dicte civitatis erga dominos syndicos et communitatem facere tenentur etc.» (t. I, p. 163.) — Le 6 février 1459: . . . qui propterea manibus in dictis sindicis super canone juraverunt dictos syndicos fideliter atque probe consulere, commodaque ipsius civitatis procurare et inutilia evictare, consiliumque inter eos initum seu in eo facta et gesta secreta tenere et nemini pandere nec revelare, cunctaque alia facere que fideles consules facere tenentur et debent. (t. I, p. 265). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Frauenvögte</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-298-1</idno>
+        <idno type="uuid">1a7e670c-447f-4335-bc9c-377d3cf7f659</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 72v</idno>
+          </msIdentifier>
+          <head>Frauenvögte</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1424-10-20" calendar="julian">1424 Oktober 20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 380), Nr. 298; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="380" facs="0457"/>
+      <div>
+        <p><lb/>Unser herren schultheis und bed ret hant sich geeninbert, als von frowen wegen,
+<lb/>waz frowen am gericht ze schaffen hant, dorumb sōnd si vōgt han und mit ir vōg-
+<lb/>ten antwūrten, usgenon umb gewand, umb tūchli und stūl, dorumb sōnt sy ant-
+<lb/>wūrten ān vogt. Welse frow ein offne mergt frow ist und kouft und verkouft, die
+<lb/>sol ān vogt antwūrten, usgenon eigen und erbe.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 72v (alt 44v): <hi rend="italic">Eintrag des Heinrich Golz zu feria sexta post Galli = [1424] Okto-</hi> <hi rend="italic">ber 20.</hi> <hi rend="italic">Zitiert: von Segesser, Rechtsgeschichte 2,432 Anm. 3.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Am linken Rande statutum. – Registereintrag des Heinrich Golz, StALU RP 4 fol. 18v: Von frowen wegen, wie die vōgt han sond. Dort am Rande ebenfalls statutum. 2. <hi rend="italic">Gestrichener Eintrag des Heinrich Golz, StALU RP 4 fol. 41r (alt xij) zu feria 2^{a} post</hi> <hi rend="italic">Divisionis apostolorum = [1423] Juli 19: Für ret und hundert: Sol man lūtren, was ein frowe ān</hi> <hi rend="italic">vogt und mit vogt tūn mōg.</hi> 3. <hi rend="italic">Die Ausnahmeregelung für Marktfrauen begegnet bereits in Nr. 9 Art. 33.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

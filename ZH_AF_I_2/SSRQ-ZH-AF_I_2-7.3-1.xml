@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzug</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-7.3-1</idno>
+        <idno type="uuid">f122c7e4-ab2f-4625-92d8-4dccb034b921</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH A. 99. 1</idno>
+          </msIdentifier>
+          <head>Einzug</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1558-11-30" calendar="julian">1558 November 30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 120), Nr. 7; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="119" facs="0137"/>
+      <div>
+        <p><lb/>Item ein gmein ze Bonstetten hat sich vereinbart durch mer
+<lb/>ruwen, doch uf unsrer gnedigen herren gunst, willen, anfechen und
+<lb/>nachlassung:
+<lb/>So einer gen Bonstetten ziehen und da wun, weid, holtz und
+<lb/>feld nutzen und niellen wolte, der folte geben zwenzig pfundt unserer
+<lb/>herren werschafft ze inzug.
+<lb/>So aber einer ein dorffkind haette oder namme zů der ee, der
+<lb/>folte geben zechen pfundt ze inzug.
+<lb/>Witer hand fy sich vereinbart, das sy gar keinen wellent lassen
+<lb/>inhin züchen, er habe dan da erb und eigen koufft, darzů gar kein
+<lb/>usslendischen, <placeName>Thurgôwer</placeName> nach Welfchen inlassen etc.
+<lb/>Inen ist bewilliget zů intzug zů nemmen von einem, der in miner herren
+<lb/>gericht und gepiet erporen, zechen pfund und von einem frömbden 20 ℔.
+<lb/>Doch mogen fy den einen annemen oder nit, weders fy wellen. Und fo fy
+<lb/>aber einen annemen, foll er züvor sin manrecht volgen, sonst mit dem vor-
+<lb/>behalt und in anderweg nach der gemeinen form. Actum mitwuchs den
+<lb/>30. novembris anno etc. LVIII, presentibus her Müller, statthalter und
+<lb/>beyd reth.
+<pb n="120" facs="0138"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Papierhandschrift, St. A. Z., A. 99. 1. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

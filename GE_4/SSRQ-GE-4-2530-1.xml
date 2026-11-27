@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hôpital et Bourses</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2530-1</idno>
+        <idno type="uuid">672b69f3-050a-4f73-b163-2dd2ed4b8d93</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Hôpital et Bourses</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1682-01-27" calendar="unknown">27. I. 1682</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 477), Nr. 2530; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="477" facs="0517"/>
+      <div>
+        <p><lb/>Règlemens par rapport à l'Hospital et aux Bourses, approuvés
+<lb/>en Conseil le 27 janvier 1682.
+<lb/>Premierement l'Hospital devra assister tous les pauvres de la
+<lb/>Ville, de la souveraineté et territoire d'icelle.
+<lb/>La Bourse Françoisé devra assister tous les pauvres françois, y
+<lb/>compris ceux des petites souverainetés qui sont enclavées dans la
+<lb/>France, savoir: <placeName>Avignon</placeName>, Oranges et <placeName>Dombes</placeName>, et autres si aucunes y a.
+<lb/>La Bourse Italienne devra assister tous les pauvres italiens, comme
+<lb/>aussi ceux des petites souverainetés possédées par le roy de France
+<lb/>de l'Italie, comme <placeName>Pignerol</placeName>, vallées de <placeName>Piémont</placeName> et toutes autres places
+<lb/>et lieux de l'Italie, nonobstant qu'elles soyent possédées par quels
+<lb/>princes que ce soit. — Item devra assister tous les <placeName>Espagnols</placeName> et
+<lb/>tout ce qui depend de l'Espagne, y compris la comté de <placeName>Bourgogne</placeName>.
+<lb/>La Bourse Allemande devra assister tous les pauvres allemands
+<lb/>et tous ceux qui dependent de l'Empire, y compris <placeName>l'Alsace</placeName>, <placeName>Lorraine</placeName>,
+<lb/>la Suisse du pays allemand, <placeName>Hollande</placeName> et tout le Pays Flamand,
+<lb/>Angleterre, Suede et <placeName>Pologne</placeName>, <placeName>Dannemarc</placeName>, <placeName>Norvege</placeName>, <placeName>Hongrie</placeName>, <placeName>Tran</placeName>-
+<lb/>silvanie.
+<lb/>Recueil de J. De Lacorbierre, p. 15.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

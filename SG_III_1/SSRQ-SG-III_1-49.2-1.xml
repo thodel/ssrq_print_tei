@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Feiertagsarbeit</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-49.2-1</idno>
+        <idno type="uuid">733da7e4-beb2-478c-b0b7-a4d4b6d7dc5c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Feiertagsarbeit</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1668-07-23" calendar="unknown">23. Juli 1668</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 140–141), Nr. 49; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="140" facs="0173"/>
+      <div>
+        <p><lb/>Wir landtamman und rat zue Schwytz urkunden und bekennen öffentlich
+<lb/>hiermit, demnach wir mit sonderem befrömbden vernemen müossen, was
+<lb/>massen die geistlichen in der vogtey Gaster sich unterfangen, an feyrtägen zue
+<lb/>heuwen oder andere verbotene arbeit zetuene, allein und ohne wüssen und be-
+<lb/>willigung des regierenden landtvogts, zu verlauben, wessentwegen wir unserem
+<lb/>... mitrat, der zeit regierender landtvogt im bemelten Gaster, hauptman Jo-
+<lb/>han Gilg <persName>Imling</persName>, alt landtvogt zue Sargans, dahin bevelcht, das er wider disere
+<lb/>novitet und neüwerung, auch antrauwendte costen, nit allein bestermassen
+<lb/>protestieren, sondernen auch diejenigen, welche ohne sein, landtvogts, mit-
+<lb/>bewilligung an feyrtägen verbotne werk getan, mit gebührender straf ansehen
+<lb/>solle, damit unser recht in salvo erhalten und fürterhin, wie jederzeit, geüebt
+</p>
+        <p><pb n="141" facs="0174"/><lb/>und practiciert worden, der landtvogt sowol als die pfarherren umb derglichen
+<lb/>conceßionen und bewilligung befragt werden tüegen. Urkundtlich ist dieser be-
+<lb/>velchsschein mit unsers gemeinen landts secret insigel verwahrt übergeben
+<lb/>worden, den 23. Juli anni 1668.
+<lb/>Landschreiber <persName>Carl Betschert</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Abschrift im Staatsarchiv Einsiedeln, H.F.2, Papier. Das Summarium von Kaltbrunn bemerkt zu diesem Aktenstück, der Bischof von <placeName>Chur</placeName> habe sich dieser Forderung der Schirmorte widersetzt, und <placeName>Glarus</placeName> blieb neutral. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

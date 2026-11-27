@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Durchfuhr nach Zürich</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.4.70-1</idno>
+        <idno type="uuid">8795578c-d586-4c8e-8303-7f988d115bdf</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Durchfuhr nach Zürich</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1568-01-01" to-custom="1568-12-31" calendar="julian">1568</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 141A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="988" facs="0480"/>
+      <div>
+        <p><lb/>Als unser eidtgnossen von Zürich angsucht, inen zevergunnen holtz durch
+<lb/>unser landt zefertigen usw., ist inen vergundt, doch mit dem anhang wie si sich
+<lb/>dann selbs erboten, das si allen schaden, so dardurch an eignen unnd gmeinen
+<lb/>gütern, brucken und strassen, an werinen und in allweg widerfahren möcht,
+<lb/>wellend abtragen. Dz sol in also zügschrieben unnd darbi gmeldett werden, dz si
+<lb/>zuvor alle gstaltsame der gelegenheit erwegen und erkundigen lassen, ee si sich
+<lb/>in costen werffen. Darbi hand min herren ouch vorbhaltten, ob dermassen
+<lb/>unlydenlich schaden bscheche, das si das werch wol wider zů jeder zit mögen
+<lb/>abschlachen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>GRP 10 S. 149 </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Eine diesbezügliche Anfrage von Pannerherrn Lochmann war vom GgRat am 19. Juli 1567 an die Landsgemeinde verwiesen worden mit der Bemerkung, daz man denen von Zürich frünlich schriebe, daz man sölchen flotz zethun nach zlassen one wittre gwalt und erion einer gantzen landtszmeind nit befugt (GRP 10 S. 16). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

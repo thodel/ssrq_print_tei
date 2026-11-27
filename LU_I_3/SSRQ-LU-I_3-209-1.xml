@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der von den Weibeln geschenkte Wein, Abgaben der Wirte vom Wein</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-209-1</idno>
+        <idno type="uuid">3e942828-f161-4b5e-b781-468c21f9ed13</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 549v: Einträge Melchior Russ d. Ä. nach 6^{a} ante Hilarij anno etc. lxxxij^{o</idno>
+          </msIdentifier>
+          <head>Der von den Weibeln geschenkte Wein, Abgaben der Wirte vom Wein</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1482-01-11" calendar="julian">1482 nach Januar 11<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 229–230), Nr. 209; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="229" facs="0277"/>
+      <div>
+        <p><lb/>[1] Schenck win.
+<lb/>Båd rât hant sich bekent, dz die weibel kein schenck win me von den wirtten,
+<lb/>da die lütt ze herberg sint, nemen, sunder von andren, der win sig, wie er wel,
+<lb/>doch sollen sy an andren enden auch den besten win nemen, wie dz jr ordnung<note>modifiziert in Nr. 338 Art. 39.4 Nachtrag e–e. Vgl. auch oben Nr. 17, Nr. 74b Art. 5. 2. Zu Art. 2 vgl. oben Nr. 199b, unten Nr. 214.</note>
+<lb/>wist.
+</p>
+        <p><pb n="230" facs="0278"/><lb/>[2] Wirtt.
+<lb/>Bed rātt hant sich bekent, dz die wirtt von allem win geben sol vom<note>So RP 5A. 1 Gemeint ist vielleicht Nr. 338 Art. 39.4.</note> eim lagel
+<lb/>ein pla. Doch ob sy den burgeren win bringen, so sy jn jr hūsser trincken, da sol
+<lb/>man kein pla. geben noch nemenn.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StALU RP 5A fol. 549v: Einträge Melchior Russ d. Ä. nach 6^{a} ante <persName>Hilarij</persName> anno etc. lxxxij^{o} = 1482</hi> <hi rend="italic">Januar 11.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Der Art.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

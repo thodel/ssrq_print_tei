@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Reiskostenbezug</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1926-01-01" to-custom="1926-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_2-47-1</idno>
+        <idno type="uuid">8ee896bd-4fcc-4de9-aa63-cbf97aa105e8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Biberstein 122</idno>
+          </msIdentifier>
+          <head>Reiskostenbezug</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Am Gericht zu Biberstein wird in einem Einzelfalle festgestellt, dass solches iren alten pruch gewälen, den reiscosten mit eidspflichtsamme ze geben ze gebiotten, vnd wöllend auch nun fürer hin, wie bißhar geprucht, dorby beliben vnd also erhalten, dan es sunst vngelägen vnd vnmüglich, in vnserer gnedigen herren nödtten inne, den reis- costen, inzebringen.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1536-03-17" calendar="julian">1536 III. 17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/2 (Die Oberämter Königsfelden, Biberstein und Kasteln, S. 71), Nr. 47; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_2/AG_II_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="71" facs="0083"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original</hi>: Pap. mit aufgedrucktem Siegel des Stadtschreibers <persName>Gabriel Meyer</persName> von Aarau, der auch die Urkunde schrieb, im StAArgau: Biberstein 122. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

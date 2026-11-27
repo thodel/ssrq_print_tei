@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Geißweg durch den Wald</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-201-1</idno>
+        <idno type="uuid">d3eb47e5-1c31-4552-bf55-442e3a42ec3f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Geißweg durch den Wald</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1736-01-01" to-custom="1736-12-31" calendar="unknown">26. Jänner 1736</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 303), Nr. 201; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="303" facs="0336"/>
+      <div>
+        <p><lb/>Die Grundbesitzer in der Reutenen zu Schänis begehren von der hochfürstlichen
+<lb/>freystüft das Recht, mit ihren Geißen wie bis anhin durch den Stiftswald Bauholz
+<lb/>in den oberhalb liegenden Hochwald des Tagwen Schänis fahren zu dürfen; die
+</p>
+        <p><pb facs="0337"/><lb/>Partien vergleichen sich vor dem Syndikat wie folgt: daß die Besitzer der drei
+<lb/>vordern Reutenen mit ihren salva venia geissen . . . durch den stüftswald, so
+<lb/>ohngefähr ein gemeiner steinwurf weit ist, allzeit dem ihrigen nach . . . in des
+<lb/>tagmans <placeName>Lediwald</placeName>, ohne stillhalten oder weiden, zuo jederzeiten fahren mögen.
+<lb/>Auch den übrigen Klägern soll dieses Recht zustehen, wobei der Weg genau be-
+<lb/>stimmt wird, doch allzeit einem wäg nach . . ., auch ohne weiden und still-
+<lb/>halten . . .; allein vorbehalten: daß sie von anfangs april bis den 10ten may,
+<lb/>wan der wald überlaubet ist, wo nit, bis mitten meyen, obgesagten wäg nit
+<lb/>brauchen, sonder ihre geiss auf dem ihrigen oder anderwerts haben sollen;
+<lb/>damit, weil in diser zeit dem wald der grösste schaden widerfahren könnte,
+<lb/>selbem geschonet werde. . . . Und solle der wald dan in allem übrigen und zue
+<lb/>allen zeiten wegen wägen und weiden ohn berührt und ohne angefochtenen ver-
+<lb/>bleiben. (Schlußformel.)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Archiv der Ortsgemeinde Schänis. Siegel des Landvogts <persName>Zacharias Luchsinger</persName> von Glarus, aufgedrückt, unter Papierdecke. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

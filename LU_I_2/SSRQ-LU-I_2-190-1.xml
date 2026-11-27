@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Freitrunk der Weinzieher</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-190-1</idno>
+        <idno type="uuid">e63e79cc-881f-4c85-86bd-f02b6605f749</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 179v</idno>
+          </msIdentifier>
+          <head>Freitrunk der Weinzieher</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1432-01-01" to-custom="1433-01-23" calendar="julian">1432 nach Weihnachten – 1433 vor Januar 23<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 160–161), Nr. 190; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="160" facs="0210"/>
+      <div>
+        <p><lb/>Jtem den win ziehern ist allen gebotten by jren eiden, das si nieman kein win uß
+<lb/>keinem vaß ziehind, einer heisse es si oder heisse es nit. Welher aber jnen win
+<lb/>geben wil, der sol jnn selber ziehen und nit die winzieher.
+<pb n="161" facs="0211"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 179v (alt 150v): <hi rend="italic">Eintrag</hi> Johannes Dietrichs nach der Überschrift Anno domini mcccxxx tercio post Nativitatem domini<hi rend="sup">1</hi> = nach Weihnachten 1432, vor sexta post <persName>Anthony</persName> = [1433] Januar 23. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Hans Kiel, RP 4 fol. 24v: Das die winziecher nieman keinen win us den fässern ziehen sond. 2. Vgl. unten Nr. 338a Nachträge b–b, c–c. – Zu ähnlichen Phänomenen: Brülisauer, Der Freitrunck. 1 Weihnachtsjahreswechsel. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

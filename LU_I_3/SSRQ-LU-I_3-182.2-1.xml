@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zweiter Eintrag</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-182.2-1</idno>
+        <idno type="uuid">d9f8dc6f-9078-4ca9-bb71-d306efabde85</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 334v: Eintrag Melchior Russ d. Ä. zu post angarya ze Pfingsten anno domini etc</idno>
+          </msIdentifier>
+          <head>Zweiter Eintrag</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1479-06-02" calendar="julian">1479 nach Juni 2<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 203–204), Nr. 182b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="203" facs="0251"/>
+      <div>
+        <p><lb/>Vonn metzgen und fleisch wegen.
+<lb/>Rât und hundert hant den metzgeren gonnen, gůt ochssen fleischs ze geben
+<lb/>zwey lib. umb ein pla. und gůt scheffin fleisch, das best, ein lib. umb viij hlr.,
+<lb/>nach sag der ordnung<note>Nr. 169a?</note>, und dz ander, nach dem dz ist und geschetzt wird. Und
+<lb/>dz sol bestan untz sant Jacobs tag<note>Juli 25.</note> und nit lenger, jnen werd dann witter gonnen.
+<pb n="204" facs="0252"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 334v: <hi rend="italic">Eintrag Melchior Russ d. Ä. zu post angarya ze Pfingsten anno domini</hi> <hi rend="italic">etc. lxxviiij jar = 1479 nach Juni 2.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

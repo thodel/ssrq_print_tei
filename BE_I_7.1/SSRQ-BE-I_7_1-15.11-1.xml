@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Landzug</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1963-01-01" to-custom="1963-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_7_1-15.11-1</idno>
+        <idno type="uuid">2fe94189-d286-4eef-8296-7cf8d9d1e52d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Landzug</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1526-01-01" to-custom="1526-12-31" calendar="julian">1526</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/7.1 (Das Stadtrecht von Bern VII: Zivil-, Straf- und Prozessrecht, S. 15), Nr. 15k; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_7.1/BE_I_7.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="15" facs="0271"/>
+      <div>
+        <p><lb/>Sch und R beschließen für statt und land …, das allenthalben in iren
+<lb/>landen und gebietten, wann ein underthan sin gütt einem frömbden ussert-
+<lb/>halb ir herschafft verkouft, das der, so söllichs kouft, dasselbig gütt in eygner
+<lb/>person besitzen; wo er aber je das nit thün, alldann das ein landman m. h.
+<lb/>den kouff züchen moge.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>RM 210. 2. </p>
+      </div>
+      <div>
+        <p>Bemerkung: In dem 1623 den Saanern erteilten commercii brieff erklärten R und B, der Landzug sol den blutzug keines wegs verhindern, sonder derselbig dem gemeinen landzug in allweg vorgahn, also und dergestalt, daß aller völkeren und gemeinen rechten gemäß die nächsten blutsfründ … den zug voruß haben sollend … (RQ Saanen 241 N 110 Ziffer 4). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

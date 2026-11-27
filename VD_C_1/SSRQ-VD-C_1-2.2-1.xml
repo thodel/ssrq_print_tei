@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lettre aux baillis romands (extrait)</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-2.2-1</idno>
+        <idno type="uuid">3ed4ad00-6fd0-41c8-8725-619e43cd79b8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Lettre aux baillis romands (extrait)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1536-08-07" calendar="julian">1536 août 7</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 10), Nr. 2b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="10" facs="0056"/>
+      <div>
+        <p><lb/>Den landvögten im gwunnenen land, von der disputatz wegen zu <placeName ref="loc006086">Lausanne</placeName>
+<lb/><note>p. 329, al. 1</note>
+<lb/><hi rend="italic">[Lettre accompagnant les placards …] mit ußruckenlichem gepott, in jedes</hi>
+<lb/><hi rend="italic">kilchspell diner verwaltung ein mandat und ein zedell, daran die conclusiones</hi>
+<lb/><hi rend="italic">stand, ze sänden und fürderlich verkünden ze lassen, mencklich sich darnach</hi>
+<lb/><hi rend="italic">haben ze richten.</hi>
+<lb/><hi rend="italic">Wiblisburg, Lausanne, Vivis, <placeName>Yverden</placeName>, <placeName>Thonon</placeName>, <placeName>Gex</placeName>, Milden.</hi>
+<lb/><hi rend="italic">AEB DMissB W, p. 329.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">REMARQUE</hi> <hi rend="italic">Du au retard des délégués bernois, la Dispute ne commença pas comme prévu dans la convocation,</hi> <hi rend="italic">dimanche le 1er, mais seulement un jour plus tard, lundi le 2 octobre 1536</hi> <hi rend="sup">3</hi> <hi rend="italic">.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

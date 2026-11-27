@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lehenserneuerung</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-380-1</idno>
+        <idno type="uuid">2efbeb5b-f43f-4120-a846-00de0a6ec33c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Lehenserneuerung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1460-03-26" calendar="julian">1460 März 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 336–337), Nr. 380; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="336" facs="0386"/>
+      <div>
+        <p><lb/><hi rend="italic">Quarta post Annunciationem Marie</hi><note>[1460] März 26.</note>
+<lb/>hand sich min herren beid rât bekent, das si jr lehen jn allen jren empren und
+<lb/>gepietten ernüwren und lichen wellend. Und sol man dz verkünden und gepietten
+<lb/>allenhalben, dz jederman, wer lehen von jnen hât, er habe joch enpfangen oder
+<lb/>nüt, vor langem oder kurzem, – doch das ein schulth[ei]s und schriber die, so
+<lb/>nüwlich und kurzlich enpfangen hand, bescheidenlich halten sond. Aber die, so
+<lb/>lehen für eigen ald sust verkouft und nüt enpfangen hand, als zü <placeName>Entlibüch</placeName> und
+<lb/>villicht an andren enden beschechen ist, die sol man für ein gesêssnen rât beschi-
+<lb/>ken und ze rât werden, wie man die halten und schetzznen welle, das minen herren
+<lb/>da von öch werden sölle.
+<lb/><hi rend="italic">StALU RP 5B fol. 145r: Eintrag Johannes Dietrichs.</hi>
+<pb n="337" facs="0387"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>BEMERKUNGEN 1. Ebenda fol. 145r, <hi rend="italic">Eintrag Johannes Dietrichs zu 2^{a} post Reminiscere anno etc. lx^{mo} =</hi> <hi rend="italic">1460 März 10: An beid rât: Ob man die lehen ernüwren well.</hi> 2. <hi rend="italic">Anders als 1434 (vgl. Nr. 207 Anm. 1) verteilte sich die Neuverleihungsaktion diesmal auf</hi> <hi rend="italic">einen Zeitraum von rund acht Monaten. Die im Mannlehenbuch (StALU COD 5005) überlieferten</hi> <hi rend="italic">Daten der Lehenserneuerungen reichen vom Samstag nach dem Maitag = 3. Mai 1460 bis uff der</hi> <hi rend="italic">Kindlinen tag anno domini etc. m cccclxj = 28. Dezember 1460 (Weihnachtsjahreswechsel).</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zwingherrschaft Reußegg-Sins</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_10-68.2-1</idno>
+        <idno type="uuid">3b9318a3-ecb0-4dbb-8fc9-a2c258487647</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 48, fol. 351r</idno>
+          </msIdentifier>
+          <head>Zwingherrschaft Reußegg-Sins</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1603-09-23" calendar="unknown">1603 September 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/10 (Die Freien Ämter III: Die Ämter Meienberg und Meerenschwand, S. 127–128), Nr. 68b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_10/AG_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="127" facs="0227"/>
+      <div>
+        <p><lb/>Ratsentscheid: Alls dann mgh rhät und hundert vor etlichen jaren die vogty
+<lb/>Rüseck der landtvogty Entlibüch wegen daß ein landtvogt daselbst vil arbeit und
+<lb/>unmuß haben muß, aber dargegen ein gering ynkommen, yngelybt, und aber
+<lb/>syderhar die landtlütt ze Entlibuch verwiliget, einem landtvogt järlichen 50 gl.
+<lb/>gegeben, habent mgh rhät und hundert uff hütt dieselbig vogty Rüseck widerumb
+<lb/>besetzt und dahin geordnet iren mittthat herr hauptman <persName ref="per003521">Beaten am Rhyn</persName>, ritter.
+<pb n="128" facs="0228"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU, RP 48, fol. 351r. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Es folgen mit Namen weitere Landvögte von <placeName>Habsburg</placeName> als Zwingherren von Dietwil: Jost <persName>Bircher</persName> 1613, <persName>Fridlin</persName> Ulrich 1620, <persName>Georg Balthasar</persName> 1634, <persName>Christoph</persName> Sonnenberg 1636, <persName>Alexander Pfyffer</persName> 1645, xy [Name radiert] 1647/48, Johann Walther <persName>Pfyffer</persName> 1659. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

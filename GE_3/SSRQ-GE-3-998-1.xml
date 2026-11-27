@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Nouvelles colportées</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-998-1</idno>
+        <idno type="uuid">ab336010-6529-4b60-85ba-7df2f28023c7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Nouvelles colportées</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Cries decretees en Conseil le xxe de decembre 1560.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1560-12-20" calendar="julian">20. XII. 1560</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 123–124), Nr. 998; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="123" facs="0147"/>
+      <div>
+        <p><lb/>L'on vous faict asçavoir, de la part de noz tres redoutez seigneurs
+<lb/>syndiques et Conseil de ceste cité, que pource que beaucoup de choses
+<lb/>se demenent aujourdhy par le monde et que les changemens causent
+<lb/>et engendrent plusieurs bruytz, et anssy qu'il y a plusieurs gens trop
+<lb/>legiers à parler, et que ceux qui se meslent de porter et semer nou-
+<lb/>velles pourroient esmouvoir beaucoup de troubles par leur indiscretion,
+<lb/>mesmes que plusieurs gens malins se pourroient ingerer par subtil
+<lb/>moien de faire quelques emotions: pour obvier à tous inconveniens,
+<lb/>nul ne soit osé ne sy hardy de parler en facon que ce soit de ce que
+<lb/>concerne l'estat de ceste ville; mayz que si quelquung scait ou aye
+</p>
+        <p><pb n="124" facs="0148"/><lb/>ouy dire chose que doype venir à notice, ou puisse tourner à profit
+<lb/>ou dommage du bien public, ou que merite avertissement pour y
+<lb/>pourveoir, que cestuy là s'adresse à nosd. magnifiques seigneurs les
+<lb/>quatre syndiques ou l'ung d'eux; et en general que nul n'ayt à in-
+<lb/>venter ou forger nouvelles que soient pour troubler le repos public,
+<lb/>mays que chacun se tienne coy et paisible, et s'occupe à ses affaires,
+<lb/>pour eviter la confusion que pourroit venir de beaucoup de langues
+<lb/>volages, sus peine d'estre chastiez selon que l'exigence du cas requerra.
+<lb/>R. Publ. 2, fol. 190.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Voir R. C., vol. 56, fol. 120. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Die Pflichten des Mühlemeisters</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-217.1-1</idno>
+        <idno type="uuid">72320a10-0dbb-410d-b3e7-ed38428a1ffc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 1 fol. 278r</idno>
+          </msIdentifier>
+          <head>Die Pflichten des Mühlemeisters</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1421-04-14" calendar="julian">1421 April 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 308–309), Nr. 217a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="308" facs="0384"/>
+      <div>
+        <p><lb/>Mülimeister ist <persName>Volk an der Matt</persName> gesetzt an mentag uff den xiiij tag abrellen anno
+<lb/>mcccxxj<hi rend="sup">0</hi>.
+</p>
+        <p><pb n="309" facs="0385"/><lb/>Der und weler fürdishin mülimeister wirt, sol all nütz in zien, verschriben und
+<lb/>ouch buwen, wz über die mülünen gät, und ierlich darumb rechnung gen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 1 fol. 278r (alt 1B fol. cxv): <hi rend="italic">Eintrag</hi> des Heinrich Golz (Druck). – StALU COD 1245 von 1573, fol. 95r: Verkürzte <hi rend="italic">Abschrift</hi> Renward Cysats mit der Überschrift Müljmeisters ordnung. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Die beiden Sätze scheinen gleichzeitig aufgezeichnet worden zu sein. – Wie einem Eintrag des Heinrich Golz auf S. 162 des COD 6855 („Rechnungsbuch Vogteien und Ämter, 1408–1479“) zu entnehmen ist, ersetzte Volk an der Matt den Mühlemeister <persName>Hans Utenberg</persName>, der kurz vor dem 14. April (x wüchen vor sant Johans tag ze süngicht) verstorben war. – Auf den Ämterlisten sind die Mühlemeister seit 1396 bezeugt (RP 1 fol. 122v, alt 1A fol. cxiiij, und passim; vgl. Körner, Staats- finanzen 25 mit Anm. 64). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

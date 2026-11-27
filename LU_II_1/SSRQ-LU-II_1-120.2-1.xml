@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Marktrecht</title>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_1-120.2-1</idno>
+        <idno type="uuid">3409cff5-973b-453f-96eb-eac4c52ed303</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 103, fol. 43r</idno>
+          </msIdentifier>
+          <head>Marktrecht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1748-01-27" calendar="unknown">1748 Januar 27</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 302–303), Nr. 120b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="302" facs="0371"/>
+      <div>
+        <p><lb/>Als an hütt amman <persName>Hans Jacob</persName> <placeName>Waldis</placeName> und <persName>Hans</persName> Marti Hofmann, beyde ausgeschosne
+<lb/>von Weggis, in aller ehrenbietigkeit anhalten, das ugghh. und oberen dem ampt Weggis in
+<lb/>dem jahr 2 den eint auf heilig Georgy [April 23], den anderen aber auf heiligen Caroli
+<lb/>[Januar 28] gestellte marckt grosünstig erlauben möchten, auch weiln sie von dem lob-
+<lb/>lichen standt Underwalden kein weiteren genuss haben, die von Weggis das gegenrecht
+<lb/>brauchen und kein heü zuo befürderung der jhrigen nutzen aus dem lant verkauft werden
+<lb/>möchte etc.
+<lb/>Worüber ugghh. und oberen erkendt, das einem ampt Weggis die verlangte zwey obige
+<lb/>marckt auf besagte täg auf eine 2-jährige prob hin mit vorbehalt der oberkeitlichen rech-
+<lb/>ten sollen zugesagt sein. Wan danne die 2 jahr verflossen, ein ampt Weggis sich vor rath
+<lb/>stellen und umb die hohe gnad neiwier dingen anhalten.
+<lb/>Was danne das heü betrifft, haben ugghh. in disem zimlich bedenklichen puncten ein
+<lb/>ampt Weggis zue ruoh gewisen und bey der alten übung disfahls bliben lassen.
+<pb n="303" facs="0372"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StA LU RP 103, fol. 43r Kopie/Ausfertigung für Weggis: KoA Weggis, Mappe 1, Papier </p>
+      </div>
+      <div>
+        <p>Bemerkung: 1750 Januar 3 Schultheiss und Rat zu Luzern erlauben dem Amt Weggis, die 1748 Januar 27 lediglich für die Dauer einer zweijährigen Probezeit bewilligten Jahrmärkte auf St. Georg und St. <persName>Karl</persName> beizubehalten. Der auf </p>
+      </div>
+      <div>
+        <p>St. Georg fallende Markt soll im Oberdorf, der andere im Unterdorf abgehalten werden. Die Obrigkeit behält sich ihre Regalien an diesen Märkten auch fernerhin vor (StA LU RP 104, fol. 2v; Markterlaubnis auch in: KoA Weggis, Mappe I, Papier). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weidgang</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_6-33.2-1</idno>
+        <idno type="uuid">7a606eae-2a87-45fd-a02f-a214f5ca015e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weidgang</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1435-01-01" to-custom="1435-12-31" calendar="julian">1435-06-16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 305), Nr. 33; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="305" facs="0331"/>
+      <div>
+        <p><lb/>Die Boten der Eidgenossen entscheiden den Streit der Stadt Mellingen
+<lb/>mit den Klöstern <placeName>Wettingen</placeName>, <orgName>Königsfelden</orgName> und <placeName>Ötenbach</placeName>, dem Spital zu
+<lb/>Baden und Bremgarten und den Dörfern <placeName>Birmenstorf</placeName>, Fislisbach, <placeName>Stetten</placeName>
+<lb/>und Nieder-<placeName>Rohrdorf</placeName>, die klagen, das die von Mellingen fy mit ir vich
+<lb/>in ir holz vnd feld, in ir wunne vnd weid übertriben, nach Anhörung
+<lb/>der beidseitigen Kundschaft dahin, das der Dörfer und ir mitthaften
+<lb/>kuntschaft die besser fye vnd^a dz die von Mellingen noch ir nach-
+<lb/>kommen vff fi noch ir nachkommen mit deheinem irem vich nit mer
+<lb/>triben füllen, fi mugen es^a dann mit gütem willen an inen haben.
+<lb/>Baden vff vnsers herren fronlichamen tag 1435.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 46,5/37,5 cm (inbegr. 6 cm Falz) im Stadtarchiv Mellingen: Urk. 33. Von den Siegeln ist das erste (Rüdolf Stüff) beschädigt eingehängt, die andern fehlen. Rückaufschrift (15./16. Jhdt.): weidgang vor dem <placeName>großen</placeName> thor. Doppel: Perg. im Stadtarchiv Baden: Urk. 517. Druck: Die Urkunden des Stadtarchivs Baden hgg. v. F. E. Wetti I 482 n° 517. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Police des tavernes</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-88-1</idno>
+        <idno type="uuid">29aca135-747a-4be2-9a04-c73772822ab5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Police des tavernes</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>89. La Tour-de-Trême et Neirivue s'étant séparés de la paroisse de Gruyères, les paroissiens décident que les frais d'entretien de l'église de Gruyères devront être supportés pour une moitié, par la commune de Gruyères, et l'autre moitié par Le Pâquier, Enney et Villars-sous-Mont; de cette moitié Villars-sous-Mont en paiera un cinquième, et Enney et Le Pâquier chacun deux cinquièmes. Les châtelains de St Théodule devront être élus en observant les mêmes proportions. — 1611 II 25.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1611-01-01" to-custom="1611-12-31" calendar="unknown">1611 I 20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 132), Nr. 88; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="132" facs="0158"/>
+      <div>
+        <p><lb/>Le 20 de janvier 1611, par devant la Commune.
+<lb/>Est permis à Théodore <persName>Pasquier</persName> de vendre et tenir train de
+<lb/>taverne an et jour, et n'y permettre des insolences, débauches, ny
+<lb/>aucun mauvais train, à peine de incourir chattiement et emende
+<lb/>scelon le démérite, et pour son inobéissance et faute d'avoir vendu
+<lb/>sans licence de la commune, il a esté condamné à 5 fl. pp. qu'est
+<lb/>moitié office. Et advenant il seroit trouvé défaillant en quelque en-
+<lb/>droit de tenir mauvais train, on deffendra de vendre.
+<lb/>Arch. de Gruyères, M. C. vol. B fol. 16 r<hi rend="sup">o</hi>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Originals: A, parch. 31/28 cm.; Arch. de Gruyères n<hi rend="sup">o</hi> 155 a. B, parch. 32,5/30 cm.; Arch. de Gruyères n<hi rend="sup">o</hi> 155 b. <hi rend="italic">Non scellés.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">En marge Communiens.</hi> <hi rend="sup">2</hi> <hi rend="italic">Ce registre des bourgeois ne se trouve pas aux Arch. de Gruyères.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

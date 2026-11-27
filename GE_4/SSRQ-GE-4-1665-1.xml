@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mendicité</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-1665-1</idno>
+        <idno type="uuid">07a3876b-f551-4db8-91f0-4d05f33b5641</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Mendicité</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1628-02-13" calendar="unknown">13. II. 1628</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 59–60), Nr. 1665; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="59" facs="0099"/>
+      <div>
+        <p><lb/>Arresté de publier ce jourd'huy par ville, à son de trompe, que
+<lb/>defenses sont faites de loger aucun qui que ce soit sans permission
+</p>
+        <p><pb n="60" facs="0100"/><lb/>du Conseil ou du commis sur la dixaine, à peine de vingt-cinq escus
+<lb/>d'amende. Item aux pauvres d'aller mendiant par les rues ou portes
+<lb/>des maisons, à peine d'estre chassez de la ville; mais que ceux qui
+<lb/>seront en necessité ayent à s'adresser à <orgName>l'Hospital</orgName> et aux bourses,
+<lb/>où leur sera faite l'assistance nécessaire. Item qu'il est defendu de
+<lb/>donner aux pauvres par les rues ni aux portes des maisons; mais
+<lb/>que ceux qui voudront exercer charité le facent en donnant à
+<lb/>l'Hospital et aux bourses, ou bien aux maisons où ils scauront y
+<lb/>avoir necessité.
+<lb/>R. C., vol. 127, fol. 35.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eide</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-186-1</idno>
+        <idno type="uuid">8c9b39f1-709c-41a0-bbc1-d42efada45cb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Eide</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1431-01-01" to-custom="1431-12-31" calendar="julian">1431 VI 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 200–201), Nr. 186; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="200" facs="0224"/>
+      <div>
+        <p><lb/>Die decima mensis junii anno domini millesimo CCC<hi rend="sup">mo</hi> trice-
+<lb/>simo primo statutum est et ordinatum in magna stupa domus ante-
+<lb/>rioris ville Mureti per honorabilem virum Richardum de Pounye,
+</p>
+        <p><pb n="201" facs="0225"/><lb/>domicellum, locumtenentem prouidi viri <persName>Petri</persName> de Pounye, domicelli,
+<lb/>aduoꝕati de Mureto, consulesque et communitatem de Mureto ad eni-
+<lb/>tanda quam plura iuramenta, que fortalfe eciam et periuria, que
+<lb/>sieri possent siue in justicia siue in capella de Mureto, quicunque in
+<lb/>futurum sumere et habere uoluerit in dicta justicia Mureti iuramen-
+<lb/>tum alterius cuiuscunque infra centum solidos bone monete cursualis,
+<lb/>soluere et dare teneatur et debeat duos solidos bone monete aut tres
+<lb/>solidos parue monete loco dictorum duorum solidorum, prinsquam
+<lb/>alter iurare tenetur, a quo iuramentum sumit. Eciam sumes<note>dominium über dem gestrichenen villam. 2 sic.</note> iura-
+<lb/>mentum alicuius uel cuiuscunque vltra centum solidos dicte cursualis
+<lb/>monete, soluat et soluere debeat, prinsquam alter, a quo iuramentum
+<lb/>sumit, iurare debeat, sex solidos dicte monete cursualis aut nouem
+<lb/>solidos parue monete loco dictorum sex solidorum monete cursualis.
+<lb/>Quorum statutorum aduocatus terciam partem et consules tunc in iu-
+<lb/>sticia sedentes duas partes statutorum predictorum habere et expensare
+<lb/>debeant. Et cum hoc soluat iuranti et sacerdoti reliquias ministranti,
+<lb/>prout alias est consuetum. Et nulla iuramenta siant in capella annu-
+<lb/>atim a festo pasche donec post recollectionem bonorum terréorum
+<lb/>factam; et nulla iuramenta in dicta capella siant, sed ante portam capelle.
+<lb/>Satzungen VII S. 10.
+<lb/>20
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

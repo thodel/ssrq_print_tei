@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Les cautions sont invitées à payer la somme garantie</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-0.1.9-1</idno>
+        <idno type="uuid">8300a80f-93a6-4827-aecb-58a4e231e634</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C IV 131</idno>
+          </msIdentifier>
+          <head>Les cautions sont invitées à payer la somme garantie</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>La trêve est prévue jusqu'au 13 octobre 1297 ; en cas de violation par l'une ou l'autre des parties, le cas sera soumis à l'arbitrage de Richard de Duins, sire de Vufflens, et de Guillaume de Compey, sénéchal de Lausanne. Louis de Savoie est condamné à payer 1300 livres à l'évêque de Lau- sanne ; il lui fournit des cautions, choisies parmi ses alliés, Rolin de Neu- châtel, Pierre de Blonay, Jean de Mont, Rodolphe de Montricher, Guillaume Chastonay, Jean, vidomme de Moudon, Pierre de Pont, Guillaume de Cor- bières, Pierre le Ros de Vuillens et Thorens de Gruyères. Les otages et gages pris seront restitués et il est interdit à chaque par- tie d'accueillir sur ses terres les ennemis de l'autre. Fragment de sceau pendant du comte de Savoie.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1298-01-01" to-custom="1298-12-31" calendar="julian">26 XI 1298</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 64 b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="72" facs="0104"/>
+      <div>
+        <p><lb/>ordinationem prefatas... In quorum omnium testimonium sigilla nostra
+<lb/>duximus litteris presentibus apponenda. Datum et actum apud Villam novam
+<lb/>Chillionis die iovis post conceptionem beate Marie Virginis anno Domini
+<lb/>millesimo ducentesimo septuagesimo primo.
+</p>
+        <p><lb/>64. a/Suspension d'armes ménagée par le <persName>comte Amédée de Savoie</persName> entre
+<lb/>l'évêque de Lausanne, <persName>Guillaume de Champvent</persName>, Humbert de <persName>Thoire</persName>
+<lb/>et Villars, <persName>Jean de Cossonay</persName> d'une part et Louis de Savoie et ses alliés
+<lb/>d'autre part.
+<lb/>1297 juin 29
+</p>
+        <p><lb/>b/ les cautions sont invitées à payer la somme garantie.
+<lb/>1298 novembre 26
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C IV 131 (Parchemin original altéré) (Publié in ZEERLEDER, t. II, p. 448, no 902 et Fontes rerum bernensium, t. III, p. 675) </p>
+      </div>
+      <div>
+        <p>ACV C I d 36 (Parchemin original) </p>
+      </div>
+    </back>
+  </text>
+</TEI>

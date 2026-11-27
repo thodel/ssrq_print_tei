@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Payerne</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-0.1.15-1</idno>
+        <idno type="uuid">36ebfcb2-0210-46a7-92ca-4c4b703260de</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV IB 56/155</idno>
+          </msIdentifier>
+          <head>Payerne</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 202), Nr. Chapitre 13; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="202" facs="0238"/>
+      <div>
+        <p><lb/>In cuius rei testimonium nos Anthonius <persName>Cornuti</persName> de <placeName>Vuilliens</placeName> miles, ballivus
+<lb/>Vuaudi, ad preces et requisitionem predicti domini <persName>Humberti de Billens</persName>, domini
+<lb/>de Palesseuz, militis, et omnium aliorum prenominatorum quorum interest nobis
+<lb/>oblatas per <persName>Iohannem Palliere</persName>, clericum de Melduno, iuratum dicte ballivie, cui
+<lb/>super hoc fidem adhibemus, sigillum dicte ballivie presentibus duximus appo-
+<lb/>nendum.
+<lb/>Triplcatum est hoc presens intrumentum, ita quod predicti burgenses habent
+<lb/>duo sigillata sigillo ballivie Vuaudi et sigillo nostro dicti Humberti, et nos dictus
+<lb/>Humbertus habemus istud sigillatum sigillo ballivie Vuaudi tantum.
+<lb/>Datum apud Palesseuz nona die mensis maii, anno domini millesimo tercen-
+<lb/>tesimo quadragesimo quarto.
+<lb/>Et ego iuratus predictus predicta recepi, hanc litteram scripsi et signo meo
+<lb/>signavi rogatus.
+</p>
+        <p><lb/><hi rend="italic">Chapitre 13: Payerne</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV IB 56/155, <hi rend="italic">parchemin double original, taché, bord droit partiellement rongé, 51 x 67,5 cm,</hi> <hi rend="italic">sceau manquant du bailliage de Vaud.</hi> <hi rend="italic">Ed. MDR XXVII, p. 77–89; DE MELLET, E., Le Bailliage de Vevey et de Chillon du XIV au XVII</hi> <hi rend="italic">siècle, Vevey 1861, II</hi>^e<hi rend="italic"> appendice, p. 51–60.</hi> </p>
+      </div>
+      <div>
+        <p>a <hi rend="italic">sauf pour le jour qui logiquement devient die mercurii sequente.</hi> b <hi rend="italic">sauf pour le lieu qui logiquement devient in burgo seu villa de Pallessuez.</hi> c <hi rend="italic">sauf pour le lieu qui logiquement devient infra burgum seu villam de Pallessuez.</hi> d <hi rend="italic">sauf pour la date qui va usque ad festum beati Martini hyemalis.</hi> e <hi rend="italic">Moudon art. 74 = De universis clamis factis domino debet dominus facere fieri rationem primo</hi> <hi rend="italic">conquerenti quam suum recuperet bannum.</hi> f <hi rend="italic">et si solvere non poterit, debet currere nudus per villam omis.</hi> g <hi rend="italic">sous-entendez et.</hi> h <hi rend="italic">lisez agere.</hi> i <hi rend="italic">Le ms. porte habitantibus.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Les franchises furent confirmées par le comte Rodolphe IV de Gruyère, avant qu'il ne cède ses</hi> <hi rend="italic">seigneuries d'Oron et de Palézieux à Percival Royer en 1399 (MDR XXII p. 265 et 268).</hi> 2 <hi rend="italic">De nombreux articles sont tirés des franchises de Moudon auxquelles nous ferons s'il y a lieu</hi> <hi rend="italic">une simple référence numérique, par rapport au texte de 1285 (chap. IX, no. 117).</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Payerne fut d'abord soumise à l'autorité exclusive du prieur de l'établissement</hi> <hi rend="italic">clunisien créé au X</hi>^e<hi rend="italic"> siècle par l'impératrice Adélaïde. Contraint d'accepter la</hi> <hi rend="italic">protection d'un avoué en la personne du sire de Montagny, le prieur parvint à se</hi> <hi rend="italic">débarrasser de cette tutelle en 1220, mais fut obligé d'agréer bon gré mal gré</hi> <hi rend="italic">comme avoué Pierre de Savoie. C'était bien évidemment pour ce prince une éta-</hi> <hi rend="italic">pe dans sa volonté de mettre la main sur tout le pays de Vaud. Alors que ses</hi> <hi rend="italic">droits étaient viagers, le comte Philippe succéda à son frère dans l'avouerie de</hi> <hi rend="italic">Payerne. Pendant la guerre contre l'empereur, les prérogatives comtales se</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

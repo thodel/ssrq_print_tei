@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einvernahme von Zeugen</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-97.1-1</idno>
+        <idno type="uuid">30b49c7c-d3aa-4f95-a0b9-446a901a3822</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH A 135.1 Nr. 91</idno>
+          </msIdentifier>
+          <head>Einvernahme von Zeugen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1507-01-01" to-custom="1507-12-31" calendar="julian">s. d. [1507]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 231), Nr. 97a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="231" facs="0259"/>
+      <div>
+        <p><lb/>Kuntschaft deren jm Núwen Amt der jrrung wegen, so da ist zwüschent minen
+<lb/>herren BmuR, ouch minen herren probst und capittel der büssen halb.
+<lb/><persName>Hanns Engel</persName>, <persName>Úly</persName> Fogler, <persName>Heini Kofel</persName>, Klein Kúny Keller, Hans Oßwald,
+<lb/><persName>Hans Lang</persName>, <persName>Rúdi</persName> Vogler, Cúnrat Mag, undervogt<hi rend="sup">2</hi>, all ussem Núwen Amt, ha-
+<lb/>ben all ein mundtlich gesagt, das jnen kund und wüssendt syge, wánn mine her-
+<lb/>ren, die chorherren, jr meyen ting oder sunst zú Nöschickon und Niderglatt über
+<lb/>büssen richtind und hielind, das allwég ein under vogt uwer miner herren jm
+<lb/>Núwen Amt an denselben grichten wáre, der da zú loseti. Und wen ein under
+<lb/>vogt nit da gesin möchte, so schickti er den weibel an siner statt dar, der da loseti.
+<lb/>Und wen ein sach jn der chorherren ofnung uber viij pfund geoffnet [wird]<hi rend="sup">3</hi>, so
+<lb/>wurd die selb sach verpoten und versprochen zú handen úwer miner herren. Und
+<lb/>sólchs syg also under jnen erhandelt worden by 15 jar vor her <persName>Waldmans</persName> seligen
+<lb/>ziten und sydhár. Deßlich haben sy nie anders g hört, dann das sölchs also von
+<lb/>jr altfordern och gebrucht sige worden.
+<lb/>Deß glich, so sigen jr etlich zú Hochfelden und Adlikon angricht gegangen,
+<lb/>und so herr apt zú Wettingen sin sachen ofnenn liess, wenn denn ein sach über
+<lb/>achtzechen schilling kême, so wurde der sach zú handen úwer miner herren ouch
+<lb/>versprochen. Das sy je und je also geprucht worden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: StAZH A 135.1 Nr. 91. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

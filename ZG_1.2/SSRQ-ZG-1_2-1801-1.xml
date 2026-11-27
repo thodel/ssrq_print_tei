@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Güterschatzung</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1972-01-01" to-custom="1972-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_2-1801-1</idno>
+        <idno type="uuid">db1d0873-5727-4f1f-8773-43d55e62b9d1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Güterschatzung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1633-01-01" to-custom="1633-12-31" calendar="unknown">1633</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt), Nr. 1801; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1040" facs="0490"/>
+      <div>
+        <p><lb/>Lauth steür rodell von a. 1633 seind alle in unser gmeindt liegende
+<lb/>güether geschätzt und für jedes 100 Gd. 5 s. hat müessen bezalt
+<lb/>werden.
+<lb/>ein dorffgmeindt Baar 60 000 g. geschätzt 75. g. steür
+<lb/>ein gerechtigkeit Bligistorff 31 000 – – 37.20 –
+<lb/>die Walterschwand in <placeName>Deinikon</placeName> 7500 – – 9.15 –
+<lb/>der gnossen von Ywihl waldt 1800 – – 2.10 –
+<lb/>der Grütter allmend, was in
+<lb/>unser gmeindt ligt 12 000 – – 15. –
+<lb/>Steinhauser Mos und <placeName>Zimbel</placeName> Holz 3 000 – – 3.30 –
+<lb/>Bescheint Baar, den 30. November 1798
+<lb/><persName>Victor</persName> Andermatt
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Korp. A. Inwil, Pap. Kop. vom 30. November 1798. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

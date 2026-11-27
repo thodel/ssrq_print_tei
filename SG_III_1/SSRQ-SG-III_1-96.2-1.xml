@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sonntagsheiligung und Gerichtsverhältnisse des Stiftes Schänis</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-96.2-1</idno>
+        <idno type="uuid">310a960b-c8f2-43f0-9101-ba7c81c7a0ec</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 1a, Nr. 25</idno>
+          </msIdentifier>
+          <head>Sonntagsheiligung und Gerichtsverhältnisse des Stiftes Schänis</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1729-08-20" calendar="unknown">20. August 1729</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 173), Nr. 96; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="173" facs="0206"/>
+      <div>
+        <p><lb/>Landammann und geseßner <placeName>Landrat zu Schwyz</placeName> erkennen:
+<lb/>2do. – Wegen errichtung der sätz und ordnungen lassen wir es lediglichen
+<lb/>bei ihren alten übungen und gewohnheiten verbleiben, dergestalten, daß hier-
+<lb/>infahls ohngehindert und ohne eintrag in den selben vorfahren [!] mögen.
+<lb/>Jedoch weilen in unserm land das tanzen an den sontägen genzlich verboten,
+<lb/>säche man gern, das wegen des sontags, als ein gott geheiligeten tags, in der
+<lb/>bewilligung ein billiche consideration gemachet werden möchte<hi rend="sup">1</hi>.
+<lb/>3tio. – Weilen die bestrafung der in dem gstift zu Schönis inert den muren
+<lb/>sich ereignenden criminalfäleren den herren gsanten und landvögten der lob-
+<lb/>lichen schirmorten <placeName>Schweitz</placeName> und Glarus als diser enden kastenvögten alein
+<lb/>zuständig, volglicb niemand anderst an der buos participieren solle; so aber
+<lb/>von den gotthaus bedienten ussert dem gstift criminalfäler begangen wurden,
+<lb/>die bestrafung und buosen vor landvogt und gericht gehören, und beide teil
+<lb/>von der buos participieren sollen.
+<lb/>4to. – Umb die zu der verhör us dem gstift <placeName>Schönis</placeName> verlangende kundschaft-
+<lb/>ten old so jemand von den bedienten sonst zu berufen notwändig vorfallet,
+<lb/>haben wir von anständiger höflichkeits wegen, das die begrüössung beschechen
+<lb/>solle, wohl zugeben mögen, in dem ohgezweifleten vorsehen aber, das eine
+<lb/>gleiche höfliche und ohnverzoegentliche endsprächung ervolgen und keineswegs
+<lb/>werde undersaget werden, da sonsten widerigenfahls das fernere abzufassen
+<lb/>uns allzeit reserviert haben wollen. (Schlußformel.)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 1a, Nr. 25. Kopie im Ortsarchiv Wesen und im Staatsarchiv Schwyz, Fasz. 116. Konzepts im Staatsarchiv Schwyz, Fasz. 116. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tisserands</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1529-1</idno>
+        <idno type="uuid">1c081249-f78c-4649-887d-1ca66c2e7299</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Tisserands</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1620-03-20" calendar="unknown">20. III. 1620</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 620), Nr. 1529; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="620" facs="0644"/>
+      <div>
+        <p><lb/>Sur la requeste des maistres tisserans a esté arresté que nul
+<lb/>maistre dudit art n'ayt à retirer en sa maison et à son service aucun
+<lb/>compagnon qui sortira de chez un autre maistre, qu'il ne se soit
+<lb/>premierement enquis si le precedent maistre a contentement de luy,
+<lb/>à peyne de l'amande.
+<lb/>Item que les compagnons travaillans chez un maistre n'ayent à
+<lb/>quitter une piece l'ayant commencée, qu'elle ne soit parachevée, ou
+<lb/>bien qu'il y ayt legitime cause de ce faire, à peine de perdre la
+<lb/>façon de ce qu'ils auront commencé de lad. piece.
+<lb/>Et finalement que nul ne sera receu à l'estat de m<hi rend="sup">e</hi> juré audit
+<lb/>art qu'il ne soit citoyen ou bourgeois.
+<lb/><hi rend="italic">Édits</hi> 6, fol. 90 v°.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

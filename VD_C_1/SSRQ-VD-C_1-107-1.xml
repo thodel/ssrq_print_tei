@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>L'impression des publications de l'Académie et des livres d'école</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-107-1</idno>
+        <idno type="uuid">fd726f7e-cb64-465c-a664-be1c76e8c0f9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 14, I, fol. 80 s</idno>
+          </msIdentifier>
+          <head>L'impression des publications de l'Académie et des livres d'école</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Lettre du Conseil au bailli de Lausanne rappelant l'interdiction d'utiliser dans les écoles du Pays romand d'autres livres que ceux réalisés par l'imprimerie de LL.EE. à Berne. Ordre de faire envoyer les manuscrits des thèses et des disputa- tions de l'Académie de Lausanne au directeur de l'imprimerie de Berne où ces ouvrages seront imprimés aux frais de LL.EE.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1640-12-08" calendar="unknown">1640 décembre 8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 358–359), Nr. 107; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="358" facs="0404"/>
+      <div>
+        <p><lb/>Die druckerey betreffendt.
+<lb/>Schultheiß und rhat der statt Bernn etc.,
+<lb/>us der dir neuwlich uberschickten schullordnung<note>Il s'agit du règlement du 18.9.1640, cf. ci-dessus, No 87 b, p. 286.</note>, wie auch an dich darüber ab-
+<lb/>gangnen schreiben, wirst im mehreren verstanden und ersehen haben, daz alle
+<lb/>und jede schulbücher in unserm weltischen landt gebrüchig, an keinem andern
+<lb/>ort, dan alhie getruckt, desgleichen die in unserem kosten ze trucken gehörige
+<lb/><note>fol. 80, al. 25</note>
+<lb/><note>p. 120, al. 3</note>
+</p>
+        <p><pb n="359" facs="0405"/><lb/>disputationes und theses den furgesetzten hiesiger truckerey überschickt werden
+<lb/>sollindt. Wöllendt dir fleisige obhalt- und verschaffung demselben nachkommen
+<lb/>und gehalten werde, deinersytts in gar keinen zweiffell setzen, allein, dieweyll
+<lb/>wyr unseren bestelten mit gleichmesigen und eben dahin abgehenden freyheitts-
+<lb/>puncten uf sein nachwerben ietz de nous versechen und begabet, dich vhorgen-
+<lb/>den unsers bevelchs umb so viell mher erinneret haben, uf daz solchem unserem
+<lb/>willen volg und statt bescheche, wie wyr ohne daz uns zu deinem anwhonenden
+<lb/>fleiss versechend und dich darbey gott wolbevelchend.
+<lb/>Datum 8. decembris 1640.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 14, I, fol. 80 s. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Supplique des habitants de la Tour-de-Peilz au comte de Savoie</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-236-1</idno>
+        <idno type="uuid">77f0a368-9fcd-4de1-8aec-6c51e771c239</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Supplique des habitants de la Tour-de-Peilz au comte de Savoie</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1343-02-27" calendar="julian">s. d. [Antérieur au 27 février 1343, puisque l'acte suivant e réponse comtale]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 264), Nr. 236; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="264" facs="0300"/>
+      <div>
+        <p><lb/>Vobis illustri ac magnifico viro domino <persName>Aymoni</persName> comiti Sabaudie domino suo li-
+<lb/>berissimo supplicant probi homines, burgenses et habitantes Turris vestre prope
+<lb/>Viviaccum quod nonnulli de Viviaco predictis de Turre plures varias et diversas
+<lb/>injurias graves et enormes indebite et iniuste intulerint, in bonis et rebus ipsorum
+<lb/>et in personas<note>sic.</note> ipsorum, quod est notorium apud omnes; dicti quibus nullam
+<lb/>emendam consequi potuerunt licet per curiam vestram super hiis fuerint con-
+<lb/>dempnati quatenus super predictis ordinietis quod vobis videbitur ordinandum.
+<lb/>Item supplicant quod cum inclite recordacionis dominus Amedeus comes Sa-
+<lb/>baudie, pater vester et dominus liberissimus, ordinasset forum in villa vestra Tur-
+<lb/>ris predicte singulis septimanis in die iovis, quod quidem forum illi de Viviaco
+<lb/>impediant et cum dictum forum per vestram graciam apud dictam Turrim fuerit
+<lb/>ordinatum vos sicut eisdem supplicantibus utilitatem obtinebitis et predicti
+<lb/>supplicantes quoquidem benignitati vestre placeat ordinare quod vobis videbitur
+<lb/>ordinandum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC La Tour-de-Peilz, Série Parchemins, P30, annexe de la décision du comte de Savoie, <hi rend="italic">parche-</hi> <hi rend="italic">min original</hi>, 39 x 10 cm, pas de sceau. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

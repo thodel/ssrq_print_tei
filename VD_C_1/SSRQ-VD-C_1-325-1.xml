@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Modification de la procédure de naturalisation</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-325-1</idno>
+        <idno type="uuid">d9573e9f-cc18-4c14-9da5-d6746b48600f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 16, 11, fol. 188vo–189</idno>
+          </msIdentifier>
+          <head>Modification de la procédure de naturalisation</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1794-05-13" calendar="unknown">1794 mai 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 800), Nr. 325; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="800" facs="0847"/>
+      <div>
+        <p><lb/>Le pouvoir d'approver les demandes de naturalisation est transféré du Conseil<note>Cf. l'ordonnance du 3.7.1737, ci-dessus, No 225, p. 640. 2 ACV Ba 16, 11, fol. 189.</note>
+<lb/>au Conseil des deux cents. La première démarche à entreprendre est la présen-
+<lb/>tation d'une demande de naturalisation à ce dernier. En cas de réponse affirma-
+<lb/>tive, le candidat a six mois pour obtenir une lettre de bourgeoisie de la part de
+<lb/>la commune qui se déclare prête à l'accueillir au sein de sa bourgeoisie. Muni
+<lb/>de cette attestation, il se présente une seconde fois devant le Conseil des deux
+<lb/>cents qui décide alors de l'approbation d'une manière définitive. L'ordonnance
+<lb/>est accompagnée du modèle d'une lettre de bourgeoisie.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 16, 11, fol. 188vo–189. Autres références: ACV Ba 11, 12, p. 105–110; Ba 11, 13, p. 84–86; Ba 16, 11, fol. 188vo–190; Ba 23, 11, p. 178–180; Ba 24, 7, p. 324–330 et Ba 28, 12, p. 286–287. Version all. publ. dans SDS BE V, p. 598. </p>
+      </div>
+      <div>
+        <p>REMARQUE Lorsque, en date du 21 juin 1794, le bailli de Lausanne fait parvenir le modèle d'une lettre de bourgeoisie aux communes de son bailliage, il demande par la même occasion aux municipaux de joindre à ces déclarations un état de votre bien commun et de celui de vos pauvres, comme aussi de l'étendu de votre territoire et de votre population2.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

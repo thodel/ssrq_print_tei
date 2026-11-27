@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bern, Hasle u.a. Ausgleich mit Wallis</title>
+        <editor>
+          <persName>
+            <forename>Josef</forename>
+            <surname>Brülisauer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_7-31-1</idno>
+        <idno type="uuid">d38f51b9-cfaf-451c-9b8a-cc46d358fe97</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bern, Hasle u.a. Ausgleich mit Wallis</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Schiedleute der Orte Uri, Schwyz und Unterwalden schlichten den Streit zwi- schen der Stadt Bern, Hasle, Frutigen sowie Simmental und den Landleuten von Wallis.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1391-05-18" calendar="julian">1391 Mai 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/7 (Das Recht des Amtes Oberhasli, S. 34), Nr. 31; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_7/BE_II_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="34" facs="0078"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABern, Fach Wallis. Original. Pergament. Druck: RQ Bern Stadt III. 286 N 103 bis; Regest: EA I. 81 N 193. </p>
+      </div>
+      <div>
+        <p>Bemerkungen: 1. 1391 Mai 18. Verschiedene Oberwalliser bekennen sich namens der Landleute von Wallis schuldig, den Bernern gemäß dem Spruch der <placeName>Waldstätte</placeName> 3000 Gulden zu zahlen (GA Ernen. Or. Perg. Druck: Mémoires et documents 37 [1893], Documents relatif à l'histoire du Valais, hrsg. J. Grénaud, 377 N 2418). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

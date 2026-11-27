@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der psalmen und gassenliedern halb</title>
+        <editor>
+          <persName>
+            <forename>Charles</forename>
+            <surname>Studer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1987-01-01" to-custom="1987-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SO-I_2-114-1</idno>
+        <idno type="uuid">508cdb00-cdfd-45b9-bdd6-2c3f20820d95</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Der psalmen und gassenliedern halb</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1527-01-01" to-custom="1527-12-31" calendar="julian">1527-01-04</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SO I/2 (Mandate, Verordnungen, Satzungen des Standes Solothurn von 1435 bis 1604, S. 166–167), Nr. 114; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SO_I_2/SO_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="166" facs="0174"/>
+      <div>
+        <p><lb/>Sch. &amp; R. habenn uf allerley ursachen si dartzů bewegenn, geratten
+<lb/>und angesächen.
+<lb/>[1] psalmen singen auf den gassen verboten das hinfür die psalmen, so
+<lb/>uf Gott dem heiligenn geist harfliessen und in den kilchen dem All-
+<lb/>mächtigen zů lob und eren gesungen söllen werdenn, niemand uff der
+<lb/>gassen tags oder nachts sölle singen. Aber ob jemand
+<lb/>[2] dieselben in sinen hüsern wolte singen, dem sol damit nützit ab-
+<lb/>geschlagen sin.
+<lb/>[3] lieder singen Defgelichen alls byßhar vil schampperen unzüchtì-
+</p>
+        <p><pb n="167" facs="0175"/><lb/>genn vnnd schmächlchen lieder uff der gassen gesungen, dieselbenn
+<lb/>sollenn damitt ouch abgestellt heissenn vnnd sin.
+<lb/>[4] Und ob jemand in einem oder dem andren ubertretten wurde,
+<lb/>sollenn dieselbenn ubertätter vnnd übersächer dis verbottes umb fünff
+<lb/>pfund so dick das beschehe, gestrafft werden. Darnach mag sich ein jeder
+<lb/>wüssen zūhalten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>MB 1 S. 113. Druck: WFVG 1845 S. 191 Nr. 49. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

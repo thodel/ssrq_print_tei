@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Dénomination du gouverneur et de l'hospitalier</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-135-1</idno>
+        <idno type="uuid">082bab30-5d14-4934-bb4b-f5785f1b1d08</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Dénomination du gouverneur et de l'hospitalier</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1634-01-01" to-custom="1634-12-31" calendar="unknown">1634 XI 5</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 168), Nr. 135; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="168" facs="0194"/>
+      <div>
+        <p><lb/>En Conseil spécial, le 5^e de 9bre 1634.
+<lb/>…
+<lb/>Le gouverneur <persName>François</persName> Bussard a dénommé pour son successeur
+<lb/>en dit office noble <persName>Jean</persName> Castellaz, châtelain de <placeName>Montsalvens</placeName>, lequel
+<lb/>seroit esté trouver capable pour estre présenté par devant la généralité.
+<lb/>…
+<lb/>L'hospittalier a dénommé pour son successeur en dit office
+<lb/><persName>Claude Verdant</persName>, lequel seroit esté trouvé capable pour présenter par
+<lb/>devant la Commune.
+<lb/>Arch. de Gruyères, M. C. vol. E.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Annonces de mariage</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2614-1</idno>
+        <idno type="uuid">0026f517-c203-4ce2-808d-debd6775ff5d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Annonces de mariage</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1685-08-24" calendar="unknown">24. VIII. 1685</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 517–518), Nr. 2614; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="517" facs="0557"/>
+      <div>
+        <p><lb/>Le Conseil, pour eviter divers abus qui se sont glissés au pre-
+<lb/>judice de <orgName>l'Hospital</orgName> et des bourges, a ordonné que deffences sont
+</p>
+        <p><pb n="518" facs="0558"/><lb/>faites aux s^es chasteleins de signer aucunes annonces [de mariage],
+<lb/>sinon des sujets de leur ressort qui leur seront connus; et quand
+<lb/>d'autres personnes, de quelle qualité et lieu qu'ils soient, leur pre-
+<lb/>senteront des annonces à signer, il leur est defendu de le faire qu'elles
+<lb/>n'ayent esté signées par le seig^r premier syndic par un prealable.
+<lb/>R. C., vol. 185, fol. 105 v^o.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Le R. C. dudit jour (vol. 185, fol. 69) mentionne l'approbation de ce projet sans en donner le texte; celui que nous publions est suivi de cette note: „Le present reglem- ment a desja esté en l'an 1679 approuvé en Petit et Grand Conseil, et par mes les 35 ministres". </p>
+      </div>
+    </back>
+  </text>
+</TEI>

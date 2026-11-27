@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Niederösch. Austeilung von Bünden an die Tauner</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-343-1</idno>
+        <idno type="uuid">b7fb4f5a-35d8-4ba1-bfc4-d2e7ecae7d09</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Niederösch. Austeilung von Bünden an die Tauner</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1636-01-01" to-custom="1636-12-31" calendar="unknown">1636 Frühling</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 490), Nr. 343; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="490" facs="0599"/>
+      <div>
+        <p><lb/><hi rend="italic">Vor Venner, BuR von Burgdorf trägt der Amtmann der Gemeinde Niederösch,</hi>
+<lb/><hi rend="italic"><persName>Samuel</persName> Äschlimann, vor, daß diese ihren dauwneren^{1} ab ihren gmeinen acheren</hi>
+<lb/><hi rend="italic"> uff dem nideren veld bim <placeName>Öschfurt</placeName> dürli jedem ein bünden im früling 1634 jahrs</hi>
+<lb/><hi rend="italic">vergnüstiget, wover sy solches und das sy die ynzeschlachen an uns erhalten</hi>
+<lb/><hi rend="italic">mögin dt. Habend wir darüber obangedütem unserem mitrath und amptman be-</hi>
+<lb/><hi rend="italic">volchen, den augenschyn des orts ynzunemen und uns synes befindens zeberich-</hi>
+<lb/><hi rend="italic">ten, worus wir dan verstanden, das disere an uns begeerte pit jetztangedüter bünden</hi>
+<lb/><hi rend="italic"> halber beschechen zu sunderem nutz den dauwneren zu erhaltung ir wyb und kin-</hi>
+<lb/><hi rend="italic">den gereiche und diene.</hi>
+<lb/><hi rend="italic">Venner, BuR erteilen die Bewilligung, jedoch unseren grechtigkeiten und an-</hi>
+<lb/><hi rend="italic">derem gmeinen ärterich, so die pursamme und dorffgnoßen zu Niderösch under</hi>
+<lb/><hi rend="italic">inen anderen besitzend und nutzend, ohne schaden. Bezüglich des Zinses um die-</hi>
+<lb/><hi rend="italic"> ses Land sollen sie sich unter sich vergleichen. Urkundsvermerk. Datum.</hi>
+<lb/>BAB, E 2, 453.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Hans und <persName>Bendicht Hurst</persName>, Brüder, <persName>Zacharias Studer</persName>, <persName>Durs</persName> <persName>Hurst</persName>, Bendicht <persName>Studer</persName>, Durs Stauf-</hi> <hi rend="italic">finger.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

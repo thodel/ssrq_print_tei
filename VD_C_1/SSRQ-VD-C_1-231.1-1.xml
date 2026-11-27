@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Décision de prélever la dîme sur les pommes de terre</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-231.1-1</idno>
+        <idno type="uuid">07182c3a-8911-4ea1-9c29-822d42bf359b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 16, 6, fol. 98vo–99</idno>
+          </msIdentifier>
+          <head>Décision de prélever la dîme sur les pommes de terre</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Introduction d'une dîme sur les pommes de terre, à prélever dès l'année en cours sur les fonds soumis à la dîme.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1741-06-30" calendar="unknown">1741 juin 30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 651), Nr. 231a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="651" facs="0698"/>
+      <div>
+        <p><lb/>⟦m:fol. 98vo,
+<lb/>al. 12⟧ Arrêt concernant la dîme des pommes de terre
+<lb/>Nous, l'avoyer et conseil de la ville et republique de Berne, notre salutation
+<lb/>premise, cher et feal baillif, sur l'information qui nous a été faite, qu'on negli-
+<lb/>geoit en plusieurs endroits de notre païs de semer du bled et qu'en echange on
+<lb/>plantoit dans des champs des pommes de terre, nous ordonnons et statuons par
+<lb/>les presentes pour le maintien de nos droits et revenus, de faire lever dès à present
+<lb/>la dîme de ces pommes de terre, comme de tous autres fruits et bleds dont la
+<lb/>dîme nous appartient et de le continuer tous les années sur les fonds où nous
+<lb/><note>fol. 99, al. 1</note>avons droits de dîme. / Ce qui devra se commencer cette année et à cet effet les
+<lb/>presentes seront lues en chaire.
+<lb/>Donné ce 30 juin 1741.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 16, 6, fol. 98vo–99. Autres références: ACV Ba 6 bis, p. 135; Ba 10 bis, 3, fol. 189vo–190; Ba 11, 8, p. 134–139; Ba 14, 7, p. 10–11; Ba 21, 5, p. 486–487; Ba 23, 5, p. 11–13; Ba 25, 9, p. 185; Ba 28, 7, p. 148–149; Ba 28, 8, p. 367–369; Ba 30, 3, p. 133–134. Vers. all. publ. dans SDS BE IX, p. 852. Cité: Patrick-Ronald MONBARON, Les droits de dîme de „Messeurs de Berne“, thèse de doctorat, Lausanne, à paraître. </p>
+      </div>
+      <div>
+        <p>REMARQUE La nouvelle imposition suscite des malentendus ainsi que des protestations mettant en relief la situation difficile des pauvres, réactions que les baillis communiquent à Berne. Trois mois plus tard, au mois de septembre de la même année, le Conseil des deux cents estime qu'il est nécessaire d'éclairer les sujets à propos de la portée de la nouvelle imposition. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

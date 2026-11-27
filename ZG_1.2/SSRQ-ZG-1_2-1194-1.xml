@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Siechenhaus</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1972-01-01" to-custom="1972-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_2-1194-1</idno>
+        <idno type="uuid">f8aa8a21-b6b7-4ccd-86f3-26f2032e7081</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Siechenhaus</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1435-01-26" calendar="julian">1435 Januar 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt, S. 631), Nr. 1194; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="630" facs="0080"/>
+      <div>
+        <p><lb/><persName>Anna Singerin</persName>, Witwe des Zuger Burgers Hans Treyer, vermachet
+<lb/>Haus und Gut in die Hand des Ammanns und der geschworenen Räte
+<lb/>zugunsten eines Siechenhauses, [1] ira hus und hofstatt, gelegen Zug,
+<lb/>vor der stätt, am Stätt, zwüschend Heinis Stäler und Henslis Luben
+<lb/>hüser und hofstetten, allen armen lütten, daz die nu und hienach da
+<lb/>sölten haben ein herbring. [2] Ouch sölten die armen lütt haben
+<lb/>alles ir gült, waz sy inn dem selben hus nach ir hinwart lassed, nüt
+<lb/>vorbehept, denn ir verschrotten gewand und ir düchlin und zwo
+</p>
+        <p><pb n="631" facs="0081"/><lb/>kannen und vier elnn tüchs. [3] Sy hat och alles, daz sy hatt, an daz
+<lb/>obgenant hus geben, waz sy von ires libes nottdurft wegen ersparen
+<lb/>mag, nüt vorbehept, denn uff der <placeName>Egg</placeName> vier pfunt pfennig geltz und
+<lb/>den zächenden ze <placeName>Walchwil</placeName>; daz alles hat sy ir sälber vorbehept,
+<lb/>durch Gott und durch ery ze geben, wem sy lustett.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Or. BAZug Nr. 217. – Druck: ZK 1933, 36; Stadlin, Zuger Hypothekarrecht 67. – Reg.: UBZG Nr. 794. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sanction contre les complices de Girard de Bière, maire rebelle</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-244-1</idno>
+        <idno type="uuid">e35d46dd-333e-49a7-a383-9039075fdcde</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C IV 158</idno>
+          </msIdentifier>
+          <head>Sanction contre les complices de Girard de Bière, maire rebelle</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>244. Sanction prise contre les complices de Girard de Bière, maire de Lausanne en rébellion contre l'évêque. 1313 août</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1313-01-01" to-custom="1313-12-31" calendar="julian">VIII 1313</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales, S. 451), Nr. 244; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="451" facs="0483"/>
+      <div>
+        <p><lb/>Notandum est quod inferius scribuntur nomina illorum qui debent
+<lb/>solvere domino episcopo lausannensi quolibet anno in festo Assumptionis
+</p>
+        <p><pb facs="0484"/><lb/>beate Marie Virginis ceram consulem ac eciam scribuntur possessiones
+<lb/>super quibus assignata est dicta cera solvenda racione maleficij perpetrati
+<lb/>per ipsos una cum Girardo de Bieria quondam <persName>maiore Lausanne</persName>, videlicet
+<lb/>anno currente domini millesimo tercentesimo tercio decimo in festo Sancti
+<lb/>Laurencii.
+<lb/>Et est sciendum quod sunt omnes homines legie ecclesie Lausanne
+<lb/>pro commissione delicti supradicti et sunt inde lictere bene facte, bene dac-
+<lb/>tate et bene sigillate.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C IV 158 (Rouleau de parchemin non scellé) </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Sur le problème de la disparition de la mairie, cf. BLASER, pp. 59 et s. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

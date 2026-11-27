@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weisung an Vogt Walker</title>
+        <editor>
+          <persName>
+            <forename>August</forename>
+            <surname>Bickel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2002-01-01" to-custom="2002-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_2_1-34.2-1</idno>
+        <idno type="uuid">b0a01193-ac5d-48a4-891a-ca8b31d2465d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU COD 1240, 25r</idno>
+          </msIdentifier>
+          <head>Weisung an Vogt Walker</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1427-11-03" calendar="julian">[Zu 1427 November 3.]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.1 (Vogtei Willisau 1407-1798. Erster Halbband: Freiamt, Grafschaft, Landvogtei
+    Willisau, S. 122), Nr. 34b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.1/LU_II_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="122" facs="0141"/>
+      <div>
+        <p><lb/>&lt;Statutum<note>Als Marginalie neben der ersten Zeile des Textes.</note> / Gib gewalt Walker, vogt ze Entlibüch, dz er ze Ruswil jn dem ampt
+<lb/>verkünd und gebiet, wer der sy, der mit dem vogt ütz zeschaffen hab, das der lûg,
+<lb/>dz er um zechni vor gericht sij. Wer aber denn nit da wer, so sol der vogt ein für-
+<lb/>sprechen nemen und den selben oder die selben, die denn nit da werend, verfallen
+<lb/>etc. Bed ret; jn allen emptern; und sol man nach keim me schicken jn des wirtz
+<lb/>hus, und söllend si eins vogtz also wol warten, als er jra wartet. Gib Walker des
+<lb/>ij zedilli.&gt;<note>Gestrichen wie alle Texte auf Blatt 25r/25v. Vgl. auch Anm. 1.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Protokollnotiz: StALU, COD 1240, 25r. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Der undatierte Text steht auf einem Blatt, das durchwegs auf Geschäfte Bezug nimmt, welche laut Ratsbuch an den Sitzungen vom 3. und 7. November 1427 behandelt wur- den. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

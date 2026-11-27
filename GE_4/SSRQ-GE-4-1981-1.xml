@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Monnaies</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-1981-1</idno>
+        <idno type="uuid">9e730fad-bee1-4b53-8db7-c050bad699ff</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Monnaies</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1652-02-06" calendar="unknown">6. II. 1652</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 215–216), Nr. 1981; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="215" facs="0255"/>
+      <div>
+        <p><lb/>Arresté que la pistole soit mise à trentesix florins; celle d'Italie
+<lb/>et <placeName>Geneve</placeName> à trenteinq; celle de Gennes à trenteinq florins six sols;
+<lb/>l'escu d'or à dixhuit florins six sols; le ducat à vingt florins; le
+<lb/>ducaton à douze florins; le quart d'escu à trois florins et demi; le
+</p>
+        <p><pb n="216" facs="0256"/><lb/>croisat à quatorze florins. Avec defense à toutes personnes de les
+<lb/>mettre et recevoir à plus haut prix, à peine de <note>Voir Édits de la République de Genève, 1707, p. 79 et 112. 2 Cette publication ne se retrouve pas.</note> escus d'amende
+<lb/>et confiscation des especes.
+<lb/>R. C., vol. 151, p. 47.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

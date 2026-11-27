@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pfändung abwesender Reisläufer</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-367-1</idno>
+        <idno type="uuid">a9317a3c-c8e5-46fc-bcbc-129848ffd5ed</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 131r: Eintrag Johannes Dietrichs zu 2^{a} post Petri et Pauli = [1458] Juli 3</idno>
+          </msIdentifier>
+          <head>Pfändung abwesender Reisläufer</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1458-07-03" calendar="julian">1458 Juli 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 328), Nr. 367; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="328" facs="0378"/>
+      <div>
+        <p><lb/>Als etlich knecht jn die reiß louffend und aber den lütten gelten sond, die dar umb
+<lb/>uff dz jr fallen, si pfenden und jr gütt angriffen und verkouffen wellend, ouch ett-
+<lb/>licher dem andren versprochen hätt, jnn ze verstån an sinen gelten, etc., habend
+<lb/>sich min herren bekent, welicher siner schuld jn sorgen ald zwifelhaftig ist, dz
+<lb/>der dar umb wol pfenden und verbietten mag uff recht, doch dz der die pfen-
+<lb/>der nüt vertün, sunder ligen lassen sol, bis der schuldner ze land kumpt. Und ob
+<lb/>einer einem versprochen hette, jnn ze verstån, dar umb sol beschechen, was recht
+<lb/>ist.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 131r: <hi rend="italic">Eintrag Johannes Dietrichs zu 2^{a} post Petri et Pauli = [1458] Juli 3.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. Nr. 347 Art. 4; Engler, Vermögensvollstreckung 283. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

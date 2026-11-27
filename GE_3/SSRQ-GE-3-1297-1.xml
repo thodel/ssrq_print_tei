@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tisserands</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1297-1</idno>
+        <idno type="uuid">4d542cea-afa2-4a84-964b-46e5f03d582d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Tisserands</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1597-07-29" calendar="unknown">29. VII. 1597</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 464–465), Nr. 1297; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="464" facs="0488"/>
+      <div>
+        <p><lb/>Arresté qu'on adjouste aux ordonnances dud. estat [des tisserands
+<lb/>de toile] les articles suyvans:
+<lb/>Premierement que les venyes qui tiennent boutique n'ayent à
+<lb/>tenir compagnons, ains des filles seulement; et les maistres n'ayent
+<lb/>à prendre aucunes filles pour apprentisses pour faire travailler sur
+<lb/>le mestier, à peyne de l'amende contenue aux ordonnances.
+<lb/>Item que nul n'ayt à dresser boutique par cy après; et s'il veut
+<lb/>faire toutes sortes de besognes, tant ouvrage que thoile, faut qu'il
+<lb/>face son chef d'œuvre en un 1200 de servietes; et s'il ne veut faire
+<lb/>que de thoile, le fera en un vingt cens de thoile d'une aulne de
+<lb/>largeur, et bailleira cinq florins avant que lever boutique, la moitié
+<lb/>à la Seigneurie, l'autre moitié au commis; et auront deux mois de
+<lb/>terme pour faire leur chef d'œuvre.
+<lb/>Item que nul maistre n'ayt à prendre aucune piece qu'un autre
+<lb/>maistre de la ville aura ourdy, sans le consentement du maistre qui
+<lb/>l'aura ourdye, à peine de dix florins applicables comme dessus. Et
+<lb/>que la besogne qui leur sera baillee soit ourdye dans deux mois au
+<lb/>plus tard.
+<lb/>Finallement que les maistres qui ont levé boutique au <placeName>Petit</placeName>
+<lb/>Saconay et autres villages près de la ville soient visités par les
+<lb/>maistres jurés s'ils sont capables pour tenir boutique.
+<lb/>R. C., vol. 92, fol. 108.
+<pb n="465" facs="0489"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Le R. C. ne fait pas mention de cet arrêté à la date indiquée ici. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

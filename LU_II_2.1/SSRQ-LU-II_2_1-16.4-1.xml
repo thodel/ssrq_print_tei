@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Streit mit dem Amt Willisau</title>
+        <editor>
+          <persName>
+            <forename>August</forename>
+            <surname>Bickel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2002-01-01" to-custom="2002-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_2_1-16.4-1</idno>
+        <idno type="uuid">ea6a4e63-e52e-421b-b122-11833c8a666a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A, 358r</idno>
+          </msIdentifier>
+          <head>Streit mit dem Amt Willisau</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1473-01-01" to-custom="1473-01-31" calendar="julian">1473 [Januar]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.1 (Vogtei Willisau 1407-1798. Erster Halbband: Freiamt, Grafschaft, Landvogtei
+    Willisau, S. 72–73), Nr. 16d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.1/LU_II_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="72" facs="0091"/>
+      <div>
+        <p><lb/><hi rend="italic">Lufern. Ratsrakandum: Uff mendag nach unser Frûwen tag zur Liechtmeß</hi> <note>1473 Februar 8.</note>
+<lb/><hi rend="italic">hant offen tag die herren vonn Münster und die von Willisow und sond by jnen</hi>
+<lb/><hi rend="italic">han, wes jm rechtten getrûwen zû geniessen, dann mann uff dann richtten wil.</hi>
+<pb n="73" facs="0092"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Protokolleintrag: StALU, RP 5A, 358r.</hi> </p>
+      </div>
+      <div>
+        <p>a So im Protokoll. b–b Einschub bzw. Nachtrag vom Fuss des Textes (gleiche Hand). c Korrigiert zuerst geschriebenes sôlich. </p>
+      </div>
+      <div>
+        <p>1 Sursee besass seit 1415 die Pfandschaft über das Michelsamt (Amt Münster), verkaufte seine Rechte aber schon 1420 an Luzern, das seinerseits seit 1415 die Reichsvogtei über das Stift Münster (und damit indirekt auch über das Michelsamt) ausübte. Vgl. F. Glauser, Frühe Landeshoheit und Landvogteigrenzen, S. 27. 2 Bei der Datumsangabe muss dem Schreiber ein Irrtum unterlaufen sein. Der Margretentag fällt 1426 selber auf einen Montag. Aufgrund der Reihenfolge der Protokolleinträge kommen die vier Tage vom 13. bis 16. Juli als Datum für diesen Text in Frage. 3 erren: pflügen, ackern. 4 Undatierter Eintrag, der jedenfalls noch im Januar erfolgte, möglicherweise zwischen 11. und 20. Januar (= benachbarte Datumsangaben).</p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ablaßhandel; St.Radowa-Kapelle</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1952-01-01" to-custom="1952-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_5-88.1-1</idno>
+        <idno type="uuid">56ff1fec-cd19-4a81-8b83-bfc45b21e35b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ablaßhandel; St.Radowa-Kapelle</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1512-01-01" to-custom="1512-12-31" calendar="julian">1512</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/5 (Das Recht des Amtsbezirks Laupen, S. 142), Nr. 88a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_5/BE_II_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="141" facs="0209"/>
+      <div>
+        <p><lb/>Herr <persName>Hanß Häfflin</persName>, kilchherr zů Nider Balm klagt vor dem Chorherren-
+<lb/>kapitel des Stifts St. Vinzenzen zu Bern<hi rend="sup">1</hi>), wie dz etlich bullen von <placeName>Röm</placeName>
+<lb/>gebracht sygent worden von einem Bernharder münch in die capeln zů
+</p>
+        <p><pb n="142" facs="0210"/><lb/>sant Radowa<hi rend="sup">1</hi>) in der kilchheri Balm, hinderucks und on wissen des kilch-
+<lb/>herrn und siner undertonen, dar umb der selbig münch fordert 6 ducaten;
+<lb/>des halb der kilchherr und sin undertonen vermeiment, in ungebürlchen
+<lb/>kosten ze kummen. Habent min herren<hi rend="sup">2</hi>) gerätten, sölliches applasen (!)
+<lb/>bull, in die vorbemelten capell' zù <placeName>Rom</placeName> impetriert, dem münch widerumb
+<lb/>zù sinen handen stellen; hab aber im etlicher - - - bevolhen oder geheisen,
+<lb/>söllich indulgentias zù Rom uͦzeziehen, den selbigen mag er anlangen
+<lb/>mit recht oder sust, wie er mag, da mit und im söllicher 6 ducaten kost
+<lb/>abgelegt werd. Wyter wölln min herrn niemants dar zù zwingen, söllichen
+<lb/>aplaß anzunemmen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1) Die Kirche von Ferrenbalm war schon durch die Bulle Papst Martin's V. vom 29. Mai 1418 der Fabrik der neu zu bauen begonnenen St. Vinzenzenkirche zu Bern inkorporiert worden und war mit dem übrigen Kirchengut von St. Vinzenzen an das 1484 gegründete Stift übergegangen. 40 </p>
+      </div>
+      <div>
+        <p>St. Manual des Stiftskapitels zu Bern IV (1509–1513) 98. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

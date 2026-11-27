@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Affranchissement des taillables de Saint-Saphorin</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-373-1</idno>
+        <idno type="uuid">cbb323a7-9f6c-4d17-8a7d-9ae07be0469d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C IV 535 bis</idno>
+          </msIdentifier>
+          <head>Affranchissement des taillables de Saint-Saphorin</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>1. Les taillables sont affranchis de la taille et de la mainmorte. 2. Les affranchis demeurent les homines liberi de l'évêque auquel ils doivent un cens annuel équivalent à la taille qu'ils payaient avant leur affranchissement. 3. Toutes les autres charges (redevances, corvées, bans, etc.) sub- sistent.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1455-01-01" to-custom="1455-12-31" calendar="julian">23 IV 1455</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 373; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="615" facs="0647"/>
+      <div>
+        <p><pb facs="0648"/><lb/>4. Les affranchis doivent payer le laud s'ils aliènent un immeuble ou
+<lb/>en cas de succession qui ne soit pas au bénéfice d'un successible ab intestat.
+<lb/>5. Il est interdit aux affranchis de contracter bourgeoisie ou serment
+<lb/>d'une quelconque communauté urbaine ou villageoise, qui ne soit sise dans
+<lb/>les terres épiscopales.
+<lb/>6. Les affranchis ont payé la somme de 1100 livres en contrepartie
+<lb/>de leur manumission.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C IV 535 bis (Parchemin original) (Publié in Danielle ANEX, <hi rend="italic">Le servage au pays de Vaud</hi>, thèse Droit, Lausanne, 1973 ou BHV 46, pp. 385 et s.) </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Cf. également affranchissement des habitants d'Albeuve (AEF Ext. Bulle 39- 1481, analysé par Nicolas MORARD, « Servage et manumissions dans le canton de Fri- bourg à la fin du moyen âge », in MHDB XXVIII, pp. 89 et s. </p>
+      </div>
+      <div>
+        <p>615 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

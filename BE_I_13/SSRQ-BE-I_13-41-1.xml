@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bestätigungsbrief Bischof Johanns von Vienne</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-41-1</idno>
+        <idno type="uuid">5193aef0-d318-4481-a25b-a140393ccece</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bestätigungsbrief Bischof Johanns von Vienne</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Regest: FRB VIII, 644 Nr. 1613.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1365-11-16" calendar="julian">1365 November 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 59), Nr. 41; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="59" facs="0098"/>
+      <div>
+        <p><lb/>Johannes dei et apostolice sedis gracia .. episcopus Basiliensis universis et singu-
+<lb/>lis presentibus et futuris, ad quorum noticiam presentes littere pervenerint, salu-
+<lb/>tem in domino sempiternam. Libertates, privilegia et franchisias antiquitus
+<lb/>concessas dilectis nostris burgensibus et habitatoribus opidi nostri de Byello ab
+<lb/>imperatoribus, regibus, principibus ac predecessoribus nostris Basiliensibus
+<lb/>episcopis, necnon usus et consuetudines laudabiles et rationabiles, quantum de
+<lb/>jure possumus et debemus, tenore presencium ratificamus, approbamus et con-
+<lb/>firmamus, promittentes bona fide, quantum de jure possumus, ea inviolabiliter
+<lb/>observare. In cuius rei testimonium et robur sigillum nostrum presentibus litteris
+<lb/>duximus apponendum. Datum et actum in castro nostro de Burnendrut die domi-
+<lb/>nica infra octabas festi beati Martini hyemalis anno domini m° ccc° sexagesimo
+<lb/>quinto.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>VORBEMERKUNG 1365 November 2 hatte die Stadt Biel, möglicherweise im Hinblick auf die Erlangung des Bestätigungsbrieffs vom neuen Bischof, denjenigen <persName>Johann</persName> Senns von Münsingen vidimieren lassen (Nr. 26, Bem.). </p>
+      </div>
+      <div>
+        <p>StdtA Biel, CIX 62. Original. Pergament. 26 x 11.5, Bug 4. Siegel des Bischofs (besch., zerbrochen) hängt. Dorsualvermerke: mit Tinte überdeckt bis auf das Datum 1365. – Abschrift: StdtA Biel, CCXLVIII 1 (DokB <persName>Blösch</persName>), 73–76 (18. Jh.). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

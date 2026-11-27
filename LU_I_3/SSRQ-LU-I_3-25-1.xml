@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bussen abarbeiten (in den Ämtern)</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-25-1</idno>
+        <idno type="uuid">cecdc4f8-1e7b-4309-b5fc-3e1c2c8d9098</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 215v: Eintrag Melchior Russ d. Ä., nach fritag post Leodegary anno lx3 = 1463</idno>
+          </msIdentifier>
+          <head>Bussen abarbeiten (in den Ämtern)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1463-10-07" calendar="julian">1463 Oktober 7—31</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 40), Nr. 25; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="40" facs="0088"/>
+      <div>
+        <p><lb/>Jtem rā und hundert hand sich bekent, das kein vogt sol dehein buß jn unsern
+<lb/>emppttren enweg schencken, weder lützel noch vill. Bedücht aber ein vogt, das
+<lb/>die būs torlich oder liederlich verschult wer^a oder das einer als arm wer, das
+<lb/>er es nūt ze bezallen hett, bedunkt dz ein vogt, mag es an min herren die rātt
+<lb/>bringen, die sollen dann gewalt haben, eim dz ze erlouben ab ze werchen und nūt
+<lb/>ze schencken.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StALU RP 5B fol. 215v: Eintrag Melchior Russ d. Ä., nach fritag post <persName>Leodegary</persName> anno lx3 = 1463</hi> <hi rend="italic">Oktober 7, vor Aller helgen abent = [1463] Oktober 31.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="font_change">BEMERKUNGEN</hi> <hi rend="italic">Der 1458 gefasste Beschluss, künftig keine Bussen mehr abarbeiten zu lassen (RQ LU 1/2</hi> <hi rend="italic">Nr. 371), konnte offenbar auf die Dauer nicht aufrecht erhalten werden. – Auf fol. 189v von RP 5B</hi> <hi rend="italic">finden sich zwei Bussurteile aus der ersten Hälfte oder Mitte 1462, zu denen Melchior Russ d. Ä.</hi> <hi rend="italic">nachgetragen hatte: Ist jm gönen ab ze werchen. Möglicherweise wurden diese Nachträge noch</hi> <hi rend="italic">vor der Zeit der hier vorliegenden Entscheidung eingefügt.</hi> </p>
+      </div>
+      <div>
+        <p>a <hi rend="italic">Davor gestrichen hett.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

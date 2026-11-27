@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Metzger: Ausschindlinge, Spreuerbrücke</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-58-1</idno>
+        <idno type="uuid">6d22deb3-fed6-4ff3-8774-7a5d60b54cc4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 121r</idno>
+          </msIdentifier>
+          <head>Metzger: Ausschindlinge, Spreuerbrücke</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1428-01-23" calendar="julian">1428 Januar 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 45–46), Nr. 58; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="45" facs="0095"/>
+      <div>
+        <p><lb/>Wir sint überein komen, das man den metzgern gebieten sol by eim lib., als och
+<lb/>beschehen ist, das sy ob der Sprüwer brugg keinen usschindling jn das wasser
+<lb/>werfent und das si och usser keinem kalb die adern nement und sy verköffent.
+<lb/>Welher aber diser stuken deweders überfür, der ist ieklicher<note>Davor gestrichen v. b Korr.</note> umb j lib. komen,
+<lb/>als dick das beschiht.
+<pb n="46" facs="0096"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 121r (alt 92r): <hi rend="italic">Eintrag Egloff Etterlins mit der Überschrift Bed râte zu 6^{a} post</hi> <hi rend="italic">Angnetis virginis = [1428] Januar 23.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. <hi rend="italic">Am linken Rande von der Hand Egloff Etterlins stat[utum]. – Registereintrag des Hans</hi> <hi rend="italic">Kiel, RP 4 fol. 21r: Von der metzger wegen, dz^{b} sy ob der Sprüwerbrugg keinen usschindling hin-</hi> <hi rend="italic">jn werffen söllent.</hi> 2. „Ratsprotokollfragment I“ in COD 1240 fol. 28r, gestrichener Eintrag Egloff Etterlins, vor 2<hi rend="sup">a</hi> ante <persName>Martini</persName> = [1427] November 10 (linke Spalte); RP 4 fol. 115r (alt 86r), Eintrag desselben nach feria sexta post Omnium sanctorum = [1427] November 7, vor secunda feria ante Martini = [1427] November 10 (rechte Spalte): Für bed ret von der metzger wegen, umb us- schindling und dz blût ze enpfahen. – Und och von der schmiden wegen, dz die nit nachtz für bettentz hin schmidten. Für bed rete von der metzger wegen, von usschindlingen wegen und das blût ze enpfahen. – Und och von der schmiden wegen, wie die nacthes zu unziten schmidten, etc. Dazu Registereintrag des Hans Kiel, RP 4 fol. 20v: Von der metzger wegen, der usschindlin- gen halb. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Aussagen von Leuten des Klosters St. Blasien aus Raat, Weiach und Schüpfheim</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-0.3-1</idno>
+        <idno type="uuid">49490275-6c54-4e71-ad35-b1c9f0341f9c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH Stück 2 zu C I Nr. 2983</idno>
+          </msIdentifier>
+          <head>Aussagen von Leuten des Klosters St. Blasien aus Raat, Weiach und Schüpfheim</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1429-01-01" to-custom="1429-12-31" calendar="julian">[um 1429]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 4–5), Nr. 2acc; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="4" facs="0032"/>
+      <div>
+        <p><lb/>Jtem diß ist die kuntschaft von Blesier lüt wegen, als die von Nerrach meind,
+<lb/>dz sy sturen söllend gen Kiburg.
+<lb/>Jtem Hans Valdey von Rät ist über lxx jar alt und ist Blesier, und hät er und
+<lb/>sin vordern allweg gestürt gen Kiburg und sitzt jn den hohen und kleinen gerich-
+<lb/>ten, dz hät er geseit by sinem eyd.
+</p>
+        <p><pb n="5" facs="0033"/><lb/>Jtem U̇lj Meyger von Wyach ist by viertzig jar alt, ist och Blesier und sitzt jn den
+<lb/>hohen gerichten und seit, dz er und sin vordern allweg gestürt habend gen Kiburg
+<lb/>und och sin vordern Blesier siend gesin.
+<lb/>Jtem <persName>Hans Koch</persName> von Schüppffen ist by lx jar alt und seit, dz er wol gehört
+<lb/>hab, dz Blesier lüt zů jnen gehörind und mit jnen dienen söllend und stüren gen
+<lb/>Nerrach, welich jn den hohen gerichten sitzend.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: StAZH Stück 2 zu C I Nr. 2983. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG In den Stücken 3 und 4 zu StAZH C I Nr. 2983 verneinen rund 70 Zeugen aus den Herrschaften Altund Neu-Regensberg übereinstimmend eine Steuerpflicht. Johens Cristin, der Schultheiss von Regensberg, führte aus (in Stück 4), dz er nie hört heig, dz der keiner, die der heiligen lüt sint in Regensperger ampt, sint<hi rend="sup">a</hi> gen Kiburg ie gestüret heigen, usgenomen der meyer von Dielsdorf, und sin brüder, und Cūni <persName>Koch</persName>, und der meyer von Adlikon. Eine Steuerpflicht nach Kyburg bzw. in den Zwinghof zu Neerach wird auch von Leuten des Klosters St. Blasien zu Rümikon (heute Kanton Aargau) in Abrede gestellt (Stück 5). Über die Aussagen der Leute des Klosters St. Blasien zu Sta- del siehe unten Nr. 158. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

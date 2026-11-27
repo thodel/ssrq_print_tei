@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment de l'évêque Guillaume de Champvent</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-20-1</idno>
+        <idno type="uuid">3dd46963-37d6-45dd-b6aa-2a57b623e215</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C 1 b 22</idno>
+          </msIdentifier>
+          <head>Serment de l'évêque Guillaume de Champvent</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>20. Serment de l'évêque Guillaume de Champvent à l'évêque de Verdun mandaté pour le recevoir au nom de l'empereur. 1275 août 11</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1275-01-01" to-custom="1275-12-31" calendar="julian">11 VIII 1275</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 20; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="15" facs="0047"/>
+      <div>
+        <p><lb/>Divina permissione Virduensis electus universis... salutem eternam
+<lb/>in Domino. Cum serenissimus ac magnificus [Rodulfus] Romanorum rex
+<lb/>dedisset nobis [potes]tatem recipiendi... a venerabili in Christo patre
+<lb/>W[illermo] Dei gracia episcopo lausannensi fidelitatis et homagii debiti
+<lb/>[iuramentum], [regalia et] feoda sua nomine eiusdem domini regis eidem
+<lb/>concedendi ac investiendi eundem ea sollemnitate qua decet de eisdem,
+<lb/>nos a prefato venerabili patre fidelitatis et homagii deb[iti iuramentum...]
+<lb/>auctoritate prefati domini regis recipimus, eidem venerabili patri regalia,
+<lb/>feoda sua concedentes ac investientes eiusdem domini regis nomine eum-
+<lb/>dem [...], interposita pactione quod quamcito commodior sibi facultas
+<lb/>adfuerit regiam debeat visitare presentiam, feoda prenotata de manu sua
+<lb/>et ceptro regio suscepturo et [fidelitatis et homagii] debiti regie magnitudini
+<lb/>iuramentum.
+<lb/>In cuius rei...
+<lb/>Datum... die dominica post festum [sancti Laurentii] anno Domini
+<lb/>millesimo ducentesimo septuagesimo quinto...
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C 1 b 22 (Vidimus de l'official de Lausanne de novembre 1286) </p>
+      </div>
+    </back>
+  </text>
+</TEI>

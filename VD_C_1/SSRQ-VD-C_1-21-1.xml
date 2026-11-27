@@ -1,0 +1,352 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Première version française de l'ordonnance contre l'usure (wucherordnung)</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-21-1</idno>
+        <idno type="uuid">bf23d85c-57cd-43e9-8495-00a1337fe55e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 1, fol. 67vo–74vo</idno>
+          </msIdentifier>
+          <head>Première version française de l'ordonnance contre l'usure (wucherordnung)</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>1. Limitation de l'intérêt pour toute sorte de crédit à 5 %. 2. Limitation du crédit à des prêts à effectuer en argent comptant ou par acte de revers. 3. Limitation du crédit foncier aux hypothèques, interdisant l'antichrèse. 4. Principe de la perpétuité des prêts; exceptions. 5. Principe de la limitation des hypothèques à une par fonds (interdiction du stel- lionat). 6. Interdiction de fixer les intérêts en denrées. 7. Les cens dus aux seigneurs directs ne sont pas rachetables. 8. Pouvoir des seigneurs directs d'exiger une reconnaissance de la part des tenanciers. 9. Interdiction des conventions de renève (ventes-prêts de denrées alimentaires dont les prix sont fixés à une date ultérieure). 10. Cautionnement. 11. Notaires.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1545-02-20" calendar="julian">1545 février 20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 87–93), Nr. 21; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="86" facs="0132"/>
+      <div>
+        <p><pb n="87" facs="0133"/><lb/>⟦m:fol. 67vo,
+<lb/>al. 18⟧ Mitigation et correction aux faycts des censés, ahepts, venditions et prests illici-
+<lb/>tes, par l'advoyer, petit et grand conseil de la louable ville de Berne, au profits et
+<lb/>liberation des charges deraysonnables de leurs subjects, premierement establis
+<lb/>et sus le 24 de febvrier l'an 1530 imprimés et publiés, et en febvrier de l'an 43
+<lb/>derechefz confirmés, declairés et en aulcungs articles changés consequemment
+<lb/>sambmedy 20 de febvrier l'an present 45, d'aulcungs articles touchés les prest et
+<lb/><note>fol. 68, al. 1</note>empronts d'argent comptant / et abolition de renesve illicite entre chrestiens et
+<lb/>aultres deceptions corrigé et augmenté comme s'ensuyt.
+<lb/>Nous, l'advoyer, petyt et grand conseil, dicts les deux cents de la ville de Ber-
+<lb/>ne, sçavoyr faysons à tous comme ainsi que par la pure grâce de Dieu immeritée
+<lb/>et de sa saincte parolle, nous soyons parvenus à aulcune cognoyssance de nous-
+<lb/>mesmes et sur ce ayons aboly tant aulcungs abus au service de Dieu sans funde-
+<lb/>ment que aussi plusieurs inutilles et importables desordres contrevenens à
+<lb/>chrestienne fraternelle charité et honesté au plus ample contenu de nous status
+<lb/>de reformations publiées, nous pourouffrans d'avec le temps d'abolir tout ce
+<lb/>qu'est contre Dieu et chrestienne charité, considerant donc les fraulx et charges
+<lb/>par lesquelles par nous villes et terres en plusieurs sortes d'acquis de venditions
+<lb/>et censés illicites les pouvres sont oppressés et destructs, à quoy comme
+<lb/>seigneurs chrestiens desirons bien obvier, avons advisé aulcungs moyens porta-
+<lb/>bles au mode et sorte que s'ensuyt.
+<lb/>[1.] Comme l'on peult mettre son argent à cinq pour cent
+<lb/>Premierement combien selon evangelique perfection et telle vie que Dieu
+<lb/>de nous requierd, à laquelle toutesfoys sans singuliere grâce ne pouavons par-
+<lb/><note>fol. 68vo, al. 1</note>venyr, il seroyt de besoing qu'en charité / chrestienne nous faissions tous
+<lb/>biens-faicts l'ungs à l'aultre, cordialités et amitiés, sans espoir d'aulcung guer-
+<lb/>dons ou recompence, ce neantmoins nostre imbecillité, le profyt particulier et
+<lb/>desloyautés d'aulcungs se sont tellement avancés que sans dissolutions de
+</p>
+        <p><pb n="88" facs="0134"/><lb/>l'estat et union chrestienne l'on ne peult lesdictes charges du tout lever et abolir,
+<lb/>donc, pour à plus grand mal prevenir, permettons que les acquis des censes
+<lb/>reacheptables à cinq pour cent se puisse fayre au mode jusques à present ac-
+<lb/>coutumé, asçavoir au moyen de vingts livres capitales une, et de cent cinq livres
+<lb/>de cense annuelle redimable, et non plus; tous barats, dols, fraulx entierement
+<lb/>forclos.
+<lb/>[2.] Comme lesdicts acquys se doyvent fayre en argent comptent sans
+<lb/>aultres pratiques
+<lb/>Et mesmement ordonnons que ceulx qui voudront acquerir censes de cinq
+<lb/>pour cent, le doybgent fayre argent comptent tellement que n'employent audict
+<lb/>acquis ny debtes, ny retenues de censes ny aultres choses argent vaillantes
+<lb/>pour en fayre le capital, et que ny eulx, leurs enfans, femmes et domestiques ne
+<lb/>pregnent aulcungs dons, guerdons, ne presents, ains qu'il se contentent de la cen-
+<lb/>se raysonnable; reservé poyssons, venaysons, victuailles et aultres semblables
+<lb/>choses non suspectes au serment que faysons le lundy de Pasques, permises de
+<lb/>prendre. / Et si aulcung recepvoyt en cest endroyt aultres et plus grands presens
+<lb/><note>fol. 69, al. 1</note>
+<lb/>que dict est, il sera entenus de le restituer sur pied, tout incontinent, s'attendent
+<lb/>de nostre pugnition; les acquis aussi que aux moyens des depes retenues et
+<lb/>d'aultres choses qu'en argent comptent se feront, seront de nulle vertu efficace
+<lb/>ny tenue.
+<lb/>Et quant à ce que aulcungs pour cautheleusement au bruicts et nom d'avoyr
+<lb/>faict tel acquis aultrement qu'en argent comptent ont trouver la finesse de
+<lb/>compter et nombrer aux enprompteurs l'argent content duquel toutesfoys aupa-
+<lb/>ravant ou en après font arrest et reservent que l'emprompteur doybbe achepter et
+<lb/>prendre quelques biens meubles ou immeubles à la taxe et estime du presteur-
+<lb/>mesme, lequel incontinent ou après retient de la somme prestée le payement des-
+<lb/>dictes choses ou soyt que l'emprompteur de tel ou aultre argent s'astreigne à sa-
+<lb/>tisfaction des choses que soub l'ombre susdict il auroyt acceptés, ordonnons que
+<lb/>chacung de ce s'en garde et abstiengne, car nullement ne l'endurerions, ains
+<lb/>pugnirions les transgresseurs selon la qualité du fortfaict, ainsi que nostre bon
+<lb/>vouloir sera.
+<lb/>Toutesfoys n'entendons deffendre, ains reservons expressément que en ven-
+<lb/>dant les ungs ès aultres biens immeubles, maysons, champs, prés, terres, seigneu-
+<lb/>ries, les / directes, dismes etc., l'on puisse constituer, mettre et laysser les
+<lb/><note>fol. 69vo, al. 1</note>
+<lb/>sommes des prix à cinq pour cent redevables au contenu du precedent article,
+<lb/>c'est-à-dire, en prengnant de vingt livres capitales une de cense, de cent cinq, et
+<lb/>non plus.
+<lb/>[3.] Le presteur ne doybt jouyr des prises du bien à luy hypothéqué
+<lb/>Secondement que chacung se contente des censes pecunielles sans aulcune-
+<lb/>ment prester à cense ou aultrement sur pieces fructueuses comme champs, prés,
+<lb/>vignes etc., pour en avoyr et fayre les prises des fruits, car combien que les
+<lb/>pieces fructueuses seroyent hypothéqués et sur icelles le capital ensemble la
+<lb/>cense assignée, ce nonobstant doybt le presteur soy contenter de la prelibée cense
+<lb/>pecunielle et des fruits croyssant ès assignaulx entierement deporter.
+</p>
+        <p><pb n="89" facs="0135"/><lb/>[4.] Comme et quand l'on peult compellir les censiers à satisfaction du capital ou
+<lb/>non
+<lb/>Tiercement ne doyt le presteur determiner au debteur aulcung terme praefix
+<lb/>ne l'astraindre à reachepter la cense, ains jouyra le debteur du capital empronté
+<lb/>tandys que au contentus des obligatoyes il payera la cense annuelle, sinon que le
+<lb/><note>fol. 70, al. 1</note>debteur fist allienation de l'hypothèque ou que par sinistre gouvernemenent il don-
+<lb/>nat occasion au creancier de doubter que à l'advenyr n'auroyt asseurance de son
+<lb/>capital et cense; ce cas avenant, peult le creancier / invadir ses assignaulx, les
+<lb/>subaster et vendre par ou sans procedure de justice, au contenu des obligatoyes
+<lb/>adjoints, touttesfoys que la mieuxvaillance que resterat desdicts assignaulx
+<lb/>subastés oultre le capital, coustes et missions legitimes, soyent restituables à
+<lb/>celuy à qui les pieces vendues estoyent.
+<lb/>Semblablement si par troys ans continues le crediteur n'a esté satisfait, ne
+<lb/>poye d'aulcune cense, lors peult-il pour icelles retenues et capital invadir ses
+<lb/>assignaulx.
+<lb/>[5.] La forme et maniere de hypothequer et assigner aulcungs biens pour
+<lb/>cense
+<lb/>Il a esté clairement advisé et resolu que les emprompteurs à cense soyent
+<lb/>tenus de ballier aux creanciers bons, seurs, suffisans, libres, franc, paciffiques
+<lb/>assignaulx et hypotheques, sinon que le creancier se voulust contenter d'aultres.
+<lb/>Et quand bien le voudroyt, ce neantmoings doibt l'emprompteur signamment
+<lb/>declayerer de quoy et pour combien les assignaulx d'aultre part sont au paravant
+<lb/>qui disent <note>qui disent: à remplacer par: embringuées.</note>. Il a esté ordonné, pourveu et estably que à l'advenyr personne quel-
+<lb/>conque ne doybge hypothequer aulcung bien à deux ou plusieurs creancier pour
+<lb/>franc et debrigés sans le sceau et consentement de celuy qui premier aura prester
+<lb/>dessus, car qui se fera et en sera convaincu, s'il est de la ville, il sera causant telle
+<lb/><note>fol. 70vo, al. 1</note>deception d'icelle banny pour ung an, en outre payeront chacung desdicts trans-
+<lb/>gresseurs à nostre / fisque dix florins d'or. Il ne retourneront aussi au but ni en
+<lb/>ville ni en parroche qu'il n'ayent premyerement le domagé et deceu creancier
+<lb/>contenter; l'embrigué, vendu ou hypothequé assignal entierement liberé et
+<lb/>debrigué et le bamp susdict payer. Il se porroyt aussi adonner en ce endroyt si
+<lb/>haulte, pesante et domageables deception que nous semblera digne d'aultre
+<lb/>pugniton laquelle à nous reservons pour icelle augmenter, maintenir, en user à
+<lb/>nostre bon playisir.
+<lb/>[6.] Nul ne doibt achepter cense redimable de fruits ou victuailles
+<lb/>Concernant aussi les censes redimables de blé, froment, seigle, espette, avey-
+<lb/>ne, vin et aultres semblables nourrisaiges de l'homme, desquels par argent on
+<lb/>faict rente nonobstant la diversite des saysons sterilles ou fructueuses selon les-
+<lb/>quelles les biens de terre avillient ou richirissent, à quoy les crediteurs n'ont voulu
+<lb/>avoyr regard, ains estre payés en tous temps egallement au deniers de leurs lettres
+<lb/>et sceaulx, les vives feussent chiers ou à bon marché, ce que nous semble, com-
+<lb/>me aussi il est, desraysonnable; pourquoy en vertu de ceste nostre ordonnance,
+<lb/>constitutions et recès abolissons et deffendons, mandans et commandans que nul
+<lb/>de nous subjects, de quelque nom ou qualité qu'il soy, ne doybvent desormais
+</p>
+        <p><pb n="90" facs="0136"/><lb/>ce fayre, constituer ny acquerir aulcunes censes de vin, blé et aultres victuailles,
+<lb/>ny aux acquis de telle cense mettre leur argent.
+<lb/>Et quand à telles rentes par cy-devant faictes et constituées, voulons et or-
+<lb/>donnons que desormays tels fruits, blé, aveyne, vin, fromage, burre et aultres
+<lb/>dont l'homme vit, ne se doybgent plus ainsi poyer, ains les credeurs soy con-
+<lb/>tentent de la cense pecunielle à rayson du capital contenus ès obligatoÿres com-
+<lb/>me sus est dict et declayré, jusques à rehemption competente.
+<lb/>Affin aussi de fayre en cest endroÿt rayson de bonne equité entre nous sub-
+<lb/>jects et estrangers, avons ordonné que les contract, constitutions, lettres et
+<lb/>sceaulx de telles rentes de victuailles faycte avant ceste ordonnance estre sub-
+<lb/>jects et estrangers<note>estre subjects et estrangers: à remplacer par: entre subjects et estrangiers. c vouloyent: à remplacer par: valaient. d et: à remplacer par: de.</note>, et subjects l'ung à l'aultre, doybgent demourer en leur en-
+<lb/>tier, pourveu que à l'advenyr les semblables ne soyent faictes, ains au contraire
+<lb/>cette ordonnance egallement observer tellement que les estrangers ne useront
+<lb/>envers les nostres comme iceulx nous subjects sont contraincts d'en user, et la-
+<lb/>dicte ordonnance directement observer tant entre eulx-mesmes que envers les-
+<lb/>dicts estrangers, affin que icelle soyt equivalent pour ungchacung tant domestic-
+<lb/>ques que estrangers.
+<lb/>Et à telle fin que causant les anciennes lettres et constitutions de telles rentes
+<lb/>redimables des fruits entre les subjects faictes, que different, erreur et diversité
+<lb/>n'advienne, permettons que au lieu / desdictes censes et lettres contenus fruits,
+<lb/>lesquels deshormais seront censes pecunielles comme susdict, l'on puisse fayre
+<lb/>aultres nouvelles obligatoÿres ès despend des credeurs, pour et affin de lesdictes
+<lb/>censes de victuailles reacheptables entierement canceller et abolir; et en ce cas
+<lb/>sera le censier tenus pourvoir et requeste[r] le sceaulx.
+<lb/>Et si d'adventure le credeur et depteur demeurent d'accord de laysser les an-
+<lb/>ciennes obligatoÿres en leurs entiers neantmoins; ce permettans, ordonnons que
+<lb/>sur lesdictes lettres ancienne l'on escriptve et note que pour l'advenir la cense en
+<lb/>icelles contenue est poyable et recepvable en argent à rayson du capital.
+<lb/>Concernant les retenues ou arraiges desdictes rentes redimables de fruits,
+<lb/>bleds, vin et aultres, ordonnons qu'en la recouvre d'iceulx, l'on use de modera-
+<lb/>tion selon les sasons èsquelles ledictes retenues sont escheus.
+<lb/>[7.] Les censes seignoriaulx, appelées directes ne sont redimables
+<lb/>Il est d'aultre part assavoyr que nous n'entendons de comprendre en cecy,
+<lb/>ains reservons censes seignoriales et directes procedans et poyables de deniers
+<lb/>abbergement et accensement des biens appartegnans aux susdicts seigneurs /
+<lb/>directs, lesquelles directes doybvnt estre poyée à l'advenyr comme par le passé
+<lb/>sans contradiction et empeschements quelconque, tellement que nul censier les
+<lb/>puisse reachepter et rembre sans le bon vouloyr, playssir et consentement dudict
+<lb/>seigneur directs.
+<lb/>[8.] Comme les recognissances ou rentiers soy doibvent renover
+<lb/>Et pour meilleur assurance des seigneurs directs et de leurs censes perpe-
+<lb/>tuelles si ne soy veullent contenter des lettres anciennes recognoyssantes, ren-
+<lb/>tiers et prescription de possessoÿres lesquels toutesfoÿs demoureront en leur
+<lb/>efficace; nous ordonnons que lesdicts seigneurs directs puissent solliciter et com-
+</p>
+        <p><pb n="91" facs="0137"/><lb/>pellyr leurs censiers à devoyr recognoystre par leurs serments et soub peine d'ad-
+<lb/>mission, soyt perdition de bien à eux abbergés toutes les pieces et possessions
+<lb/>desquelles lesdictes censes directes sont deheus et que de ce les seigneurs directs
+<lb/>en leurs despens en puissent fayre novelles recognoyssance et rentiers.
+<lb/>[9.] [Interdiction des conventions de reneve]
+<lb/>Attendu aussi que plusieurs dols, deceptions, tromperies et pasches illicites
+<lb/>journellement se font contre tout droict divin et humain, tant en vendant que en
+<lb/>acheptant dont le commung peuple est melé à irreparable ruyne, desertion, soyt
+<lb/>que l'on baille, preste et vend à l'aultre creance pour certains jours et terme aul-
+<lb/><note>fol. 72vo, al. 1</note>cune chose avecques charge de renesve, / asçavoir que le vendeur et presteur se
+<lb/>reserve et astraincts l'acheteur ou depteur à poyer les choses ordonnées à tel
+<lb/>jour et à tel prix qui peult-estre sera le plus hault de la chierté, nous ordonnons
+<lb/>que cella plus ne se fasse, ains que les ungs payent aux aultres les choses
+<lb/>empromptées, vendues et prestées à tel pris qu'elles vouloyent^c au temps des-
+<lb/>dicts enprompts ou ventes et pour du tout prevenyr à tels renesves, ordonnons
+<lb/>que les sommes et prix des pasches que l'on fera doybgent estre incontinent pro-
+<lb/>noncées et narrées.
+<lb/>Que si l'ung prestra à l'aultre froment, aveyennes, orges à rendre au terme con-
+<lb/>venu, blé pour blé, aveyne pour aveyne, lors sera l'enprompteur entenu de ce
+<lb/>fayre, asçavoir de restribuer au presteur sa grainne sans contradiction ou vraye-
+<lb/>ment d'en accorder avec luy à son contentement.
+<lb/>Quand à ce que à l'aultre maniere que dict est et^d prest et enprompt d'argent
+<lb/>content avec vendition adjoinctes d'aultres marchandises, se font ordinayrement
+<lb/>excessifs renesve et extorsions contre charité chrestienne, tellement que aul-
+<lb/>cungs en prestant leur argent vendent quant aux enprompteurs necessiteux
+<lb/>chevaulx, vaches, boeufs, vin, blé, pugnardz argentés, vesselle d'argent ou aultre
+<lb/><note>fol. 73, al. 1</note>meubles et immeubles pour s'en defayre à plus hault prys que lesdictes / choses
+<lb/>commumenent en ce temps ne valloyent, donnant terme de payement sans cense,
+<lb/>et fayssant toutesfoys très etroyctement obliger leurs debteurs, lesquelles choses
+<lb/>entyrement par ses presentes deffendons, tellement que nul ne doybbe en ceste
+<lb/>maniere prester son argent ne desduyra sa marchandise soub le bamp que s'en-
+<lb/>suyt, c'est asçavoir que le presteur ou vendeur payera à nostre fiske de tant de
+<lb/>cent livres que seront en pasches dix livres pour cent et le debteur ou obligé la
+<lb/>moytié aultant sans aulcune grâce.
+<lb/>Et si seront les obligatoyes, conventions et pasches nulles et frivolles et in-
+<lb/>utiles. Aulcung porroyt aussi en ceste façon user de telles et plus grandes dece-
+<lb/>tions, dol et vantage que serions occasionnés d'en fayre plus griefve, ce que de
+<lb/>pouvoir fayre avons reservés entre nous mains.
+<lb/>Et en outre estans advertis que aulcungs usent de grands advantages et usures
+<lb/>contre charité, prestans or et argent pour ung terme et espace de temps rendables
+<lb/>au but d'iceluy sans cense, pregnant desdicts prests grands presents; iceulx nom-
+<lb/>meement reservans à la discretion et volonté des enprompteurs remettans; nous
+<lb/>avons sur ce ordonné et pourveu que plus on en use, ains que ceulx qui voudront
+<lb/>prester ce fassent sans en demander, exiger ou reservé, ny eulx, leurs femmes,
+</p>
+        <p><pb n="92" facs="0138"/><lb/>ny domestiques, aulcung don et guerdon, ny present, ains que de la restitution
+<lb/>de la somme / prestée au jour et terme convenu soy contentent sans aulcung
+<lb/><note>fol. 73vo, al. 1</note>
+<lb/>present, car qui se fera presents excessifs prendre non demourera de nous im-
+<lb/>pugny.
+<lb/>[10.] [Reglementation du cautionnement]
+<lb/>Item quant à ce que aulcungs des nostres se layssent esmouvoyr par dons
+<lb/>et presents à fiancer ceulx qui levent argent cinq pour cent, fiançant ceulx
+<lb/>emprompteurs envers les creanciers, soy mettans pleiges et principaulx, moyen-
+<lb/>nens cheaulx et aultres marchandises qui font prendre et achepter à ceulx qui les
+<lb/>requestent d’estre leurs fiances, ordonnons que ceulx qui ainsi se obligeront en
+<lb/>fia[n]cement et pleigeries ne doyvent prendre aulcune chose que ce soyt, soubs
+<lb/>peine d’estre chastié selon la qualité du cas.
+<lb/>Touchant aussi que aulcungs tels pleiges et fiances après la revolution de
+<lb/>temps et terme en leur lettre de gardance de dampns contenus en vullent estre de-
+<lb/>hors et desjectés, toutesfoys aux requestes des principaulx debteurs consentent
+<lb/>de demourer davantage leurs fiances moyenmens promissions de tels ou plus
+<lb/>grands dons et presents; ordonnons que telle façon de fayre ne se doyvent plus
+<lb/>fayre, soubs penne que dessus et si aulcung veult plus demourer plus long temps
+<lb/>fiance pour rien que ne se puisse fayre.
+<lb/>[11.] Contre renesviers et revendeurs
+<lb/><note>fol. 74, al. 1</note>
+<lb/>Nous voulons et ordonnons aussi que les status contre le dampnable renesve
+<lb/>de revente de victuailles par cy-devant publiées <note>Reneve ou renesve: ventes-prêts dont les prix sont fixés à une date ultérieure, cf. chif. 9, ci-des- sous, p. 91, al. 5 ss. 5 Cf. le coutumier de la réformation du 27.2.1613, ci-dessous, No 82, p. 249. 6 Cf. les ordonnances chrétiennes du 27.2.1628, ci-dessous, No 98, p. 325.</note> demeurent en leurs vertus et que
+<lb/>iceulx soyent mys en execution.
+<lb/>[12.] Qui peult estre notayre
+<lb/>Quant aux notayres est conclus que à nul ne soyt licite de recepvoyr aulcune
+<lb/>obligatoyre, contract, instrument, transact, ny aultres lettres sinon à celluy et à
+<lb/>ceux qui par nous seront approuvé de leur savoyr, non suffisante assermenté de
+<lb/>observé ceste ordonnance après estre a[d]mys de se mesler de l’art de notayre,
+<lb/>deffendans à tous predicans de ne soy mesler de notayre, sinon que feusset à def-
+<lb/>faulte de <persName>curial</persName> en d’aulcunes parroches requis de recepvoyr et noter actes judi-
+<lb/>ciaux dictés par les jurés et par iceulx à revoyr sans que ledict predicans personne
+<lb/>soyent assis avec lesdicts jurés à la court.
+<lb/>De la signature de lettres
+<lb/>Les notayres doyvent ordinayrement register tous instruments et iceulx signés
+<lb/>de leur nom et signet manuels devant ou après la segillature et si n’auront lesdicts
+<lb/>instruments plus grands vertus ny estimation à cause de dict signet / les qui seu-
+<lb/><note>fol. 74vo, al. 1</note>
+<lb/>lement deuctent le scribe pour sçavoyr qui les ha receues.
+<lb/>Le sallyayre des notayres et scelleurs
+<lb/>Finablement affin que les notayres recepvant instrument de cense redîmable et
+<lb/>aussi les scelleurs soy contentent de sallyayre raysonnable, avons estably que
+<lb/>d’une obligatoyre contenent vingt livres capitales et d’icelles jusques à cent liv-
+<lb/>res principales, le notayre doybbe demander ne prendre sinon dix sols de nostre
+<lb/>monnaie, de cent livres jusques à cinq cents une livre, et de cinq cent jusques à
+</p>
+        <p><pb n="93" facs="0139"/><lb/>mille deux livres et non plus, et de plus grand somme quatres livres et non plus.
+<lb/>Et pour le sceaulx, ordonnons la moitié aultant que aura le notayre, touchant les
+<lb/>instruments d’acquis perpetuels et aultres transact nous en raportons à la discre-
+<lb/>tion du notayre et scelleur.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>REMARQUE PRÉLIMINAIRE Par la grosse wucherordnung du 24.2.1530, Berne cherche à combattre des pratiques usuraires<hi rend="sup">1</hi>, notamment en introduisant l'institution de la lettre de rente (en all. gült). La wucherordnung est confirmée et imprimée le 20.2.1543<hi rend="sup">2</hi>. Au Pays de Vaud, l'essentiel de cette législation est introduit par les ordonnances du 5.1.1538 et du 3.1.1539<hi rend="sup">3</hi>. Une traduction française proprement dite de la wucherordnung suit en 1545. </p>
+      </div>
+      <div>
+        <p>fol. 71, al. 1 fol. 71vo, al. 1 fol. 72, al. 1 </p>
+      </div>
+      <div>
+        <p>ACV Ba 1, fol. 67vo–74vo. Autre référence: ACV Ba 33 d, fol. 65 ss. Vers. all. publiée dans SDS BE VII, 1, p. 273 ss. Cité: Hermann RENNEFAHRT, Grundzüge II, p. 353 s; Jean-Georges FAVEY, Le Coutumier de Moudon de 1577, p. 54; Maurice SCHMIDT, La Réformation des notaires, p. 22, n. 4 et n. 8; Christophe REYMOND, Le Régime hypothécaire vaudois, p. 43 et 166 s. </p>
+      </div>
+      <div>
+        <p>REMARQUE Des nouvelles versions de la wucherordnung seront publiées le 27.2.1613 (reformationssordnung, en fr. coutumier de réformation)<hi rend="sup">5</hi> et le 27.2.1628 (wucherordnung, en fr. ordonnances chrétiennes)<hi rend="sup">6</hi>. </p>
+      </div>
+      <div>
+        <p>1 Sur la diversité des pratiques d’usure sous le régime bernois, cf. Christophe REYMOND, Le régime hypothécaire vaudois sous LL.EE. de Berne et selon le droit cantonal (XVIe–XIXe siècle), p. 166–168; et Maurice SCHMIDT, La Réformation des notaires dans le Pays de Vaud (1718–1723), p. 87–90. Sur les peines frappant l’usurier, cf. ci-dessous, No 64, p. 197 (L’ordonnance du 3.11.1591). 2 Cf. la publication des versions allemandes de la wucherordnung dans SDS BE VII, 1, p. 273 ss. 3 Cf. l’ordonnance du 5.1.1538 et l’ordonnance du 3.1.1539, ci-dessus, No 6, p. 45.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

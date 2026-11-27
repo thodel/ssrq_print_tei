@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zehnt</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1972-01-01" to-custom="1972-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_2-1631-1</idno>
+        <idno type="uuid">9805e39e-9427-4253-9ec5-31ccffa46e4a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zehnt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1483-05-26" calendar="julian">1483 Mai 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt), Nr. 1631; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="906" facs="0356"/>
+      <div>
+        <p><lb/><persName>Hans Goldschmid</persName>, Burger von Luzern, verkauft zugunsten der Kapelle
+<lb/>St. <placeName>Wolfgang</placeName> zu Hünenberg, welche der Stadt Zug zusteht, den ihm ge-
+<lb/>hörenden vierten Teil am Zehnten in Zwing und Gericht zu Steinhau-
+<lb/>sen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Or. BAZug Nr. 333. – Reg.: ZK 1932, 19; M. Kuhn, St. Wolfgang 170 und 175; UBZG Nr. 1357. – Kop. Zurlauben, MHT VII, 468. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zollverschlagnis</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1926-01-01" to-custom="1926-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_2-43-1</idno>
+        <idno type="uuid">496c3a3b-2570-40cb-b33c-2dac17d557bd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Biberstein 6</idno>
+          </msIdentifier>
+          <head>Zollverschlagnis</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1335-08-12" calendar="julian">1335 VIII. 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/2 (Die Oberämter Königsfelden, Biberstein und Kasteln, S. 66–67), Nr. 43; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_2/AG_II_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="66" facs="0078"/>
+      <div>
+        <p><lb/>Wir grave <persName>Johans</persName> von Habsburg tū kvnt allen den, die disen
+<lb/>brief sehent oder hörent lesen, vnd ver-|gehen offenlich vmbe den
+<lb/>zol ze Biberstein, den wir dem erwidigen manne brüder Rüdolf von
+<lb/>Bütinkon, comen-|dūr des hufes ze Klingenose, vnd den brüdern
+<lb/>des selben hufes vnd ordens wegen mit Biberstein der bürge vnd|
+<lb/>der stat ze kössen haben geben fvnderlich mit dem rechte vnd ge-
+<lb/>dinge, were das ieman den selben zol ze Biberstein | fürfürte oder
+<lb/>überselle, das wir dar vmbe gelobt haben mit gvten trūwen vnd
+<lb/>binden vnser erben vnd nachkomen | her zū, swanne vns das gegen
+<lb/>Lössenberg von in ald von ir gewissen botteschaft wirt kvnt getan,
+<lb/>das wir vnd | vnser erben vnd vnser amptlüte danne gebvnden sin,
+<lb/>das schif oder die kösmanschaft vf ze habenne | vnd ze hestenne,
+<lb/>vntz das dem vorgenannden comendūr vnd den vorgeseiten herren
+<lb/>von sant Johanne ir zol werde | abgeleit mit aller der rechtvnge, so
+<lb/>vntz her beschehen ist vnd man vns vnd allen vnsern vordern tūn
+</p>
+        <p><pb n="67" facs="0079"/><lb/>müste, die | wile der vorgelöste zol ze Biberstein in vnsern handen
+<lb/>vnd gewalte was, ane widerrede vnd fürzvg. Vnd | des ze einer ewigen
+<lb/>vesten sicherheit so han wir disen gegenwürtigen brief mit vnserm
+<lb/>insigel offenlich besigelt. | Dis geschach <placeName>Zürich</placeName> an sant Claren tag in
+<lb/>dem jare, do man von gottes gebürte zalte drüehen hundert | jar
+<lb/>vnd darnach in dem fünften vnd driffigsten jare.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 26,1/20 cm (inbegr. 2,1 cm Falz) im StAArgau: Biberstein 6; an Pergamentstreifen ist das Siegel des Grafen sehr schön erhalten eingehängt. Regest: Argovia X 184 n° 345. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

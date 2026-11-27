@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gerber und Schuhmacher</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-164-1</idno>
+        <idno type="uuid">6f9b0939-24e9-4ff3-a1cd-7c707e073b63</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 319r: Eintrag Melchior Russ d. Ä. zu oder nach mendag post Oculy anno dominj e</idno>
+          </msIdentifier>
+          <head>Gerber und Schuhmacher</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1478-02-23" calendar="julian">1478 Februar 23 — März 4</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 186–187), Nr. 164; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="186" facs="0234"/>
+      <div>
+        <p><lb/>Gerwer und der schūmacher bekanntise.
+<lb/>Zwūschen den gerweren und den schūmacheren haben sich rātt und hundert
+<lb/>bekent, dewil min herenn bis har dehein ordnung gemacht noch niemant ver-
+<lb/>bennett, dz es dann bliben sol zwūschen jren antwerchen als bis har, dann us
+<lb/>genann, dz die gerwer by jren eiden under jnen selben kein verkommnis tūn noch
+<lb/>under jnen selbs verkomen, den schūmacheren nit ze wercken, dann wil jr einer
+<lb/>den schū macheren wercken, dar umb solen die selben nit gehassett werden, und
+<lb/>mogen dz wol thūn.
+<pb n="187" facs="0235"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 319r: <hi rend="italic">Eintrag Melchior Russ d. Ä. zu oder nach mendag post Oculy anno dominj</hi> <hi rend="italic">etc. lxxvijj^{o} = 1478 Februar 23, vor mitwochen nach Letare anno lxxvijj^{o} = 1478 März 4.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. oben Nr. 16c Art. 1. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

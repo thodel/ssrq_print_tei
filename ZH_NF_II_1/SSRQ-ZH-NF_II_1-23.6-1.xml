@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Versicherungsbrief</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-23.6-1</idno>
+        <idno type="uuid">4385e773-b3f8-4e14-b78a-3e8d468cd9b2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH B XI Niederglatt 199 S. 33, Grundprotokoll</idno>
+          </msIdentifier>
+          <head>Versicherungsbrief</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1768-05-01" to-custom="1768-05-31" calendar="unknown">1768 Mai</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 84–85), Nr. 23f; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="84" facs="0112"/>
+      <div>
+        <p><lb/><persName>Heinrich Schättj</persName>, Hansen sohn von Naßenweil, versichert seine l[iebe] hausßfrau
+<lb/><persName>Dorothea Togweiler</persName>, Jacoben sel. tochter von Oberhausen, um die ihm in die
+<lb/>haushaltung zugesetzte 170 fl. auf hernach folgende unterpfand, jedoch mit dem
+<lb/>beding, daß wann sein bruder <persName>Felix Schättj</persName>, welche[r] darzu die einwilligung er-
+<lb/>theilt, das nachbeschriebenes höfli mit ihme theilen wolte, er, Felix, nichts von
+<lb/>diesen 170 fl. auf seinem 1/2 theil höfli annehmen müse.
+<lb/>Underpfand: Alle meine von meinem vatter übergebene, dermal annoch besit-
+<lb/>zende güter, was nahmens solche immer seyn und heißen mögen, da es dann
+</p>
+        <p><pb n="85" facs="0113"/><lb/>eben so viel seyn und gelten sollen, als wann alles von stuk zu stuk hierin speci-
+<lb/>ficirt wäre, jedoch allen älteren darauf haftenden schulden und beschwerden
+<lb/>wie auch der cantzley ohne schaden.
+<lb/>Datirt im meyen 1768. Siglet junker rathsherr Escher.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAZH B XI Niederglatt 199 S. 33, <hi rend="italic">Grundprotokoll</hi>. Randnotiz: Gelöscht lt. Beschluß des Ober- gerichts vom 30. November 1854 und des Bezirksgerichts Regensberg vom 13. Dezember 1854, da dessen Anmeldung in Folge der erlassenen öffentlichen Aufforderung wegen der Grund- und Schuldenbereinigung der Gemeinde Hasle unterblieb. Niederhasle, am 2. Juni 1855. Notariat Neu- amt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

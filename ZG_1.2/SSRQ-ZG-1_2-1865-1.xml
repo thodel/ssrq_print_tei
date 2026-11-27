@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Holzfrevel</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1972-01-01" to-custom="1972-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_2-1865-1</idno>
+        <idno type="uuid">5c450d5e-9593-4c4e-8fe1-b69c85a03a4e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Holzfrevel</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>1865. Holzfrevel</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1709-08-26" calendar="unknown">1709 August 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt), Nr. 1865; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1124" facs="0574"/>
+      <div>
+        <p><lb/>Ammann und Rat von Stadt und Amt Zug berichten, daß auf die
+<lb/>zürcherische Klage hin die angeschuldigten Menzinger Leute, die
+<lb/>Trinkler im <placeName>Blachen</placeName>, Carl <persName>Zürcher</persName> im Hinderberg, <persName>Baptist</persName> Meyen-
+<lb/>berg im Hof, <persName>Quintin Schön</persName> in der Sennweid, <persName>Hans Peter Hafner</persName> aus
+<lb/>den Stücken und Osli <persName>Stocker</persName> im Tal zur Rechenschaft gezogen wurden.
+<lb/>Die Menzinger beteuerten jedoch, daß sie kein bezeichnetes Holz aus der
+<lb/>Sihl gezogen haben. Was sie gefangen, sei unbezeichnetes Holz gewesen,
+<lb/>und dazu hätten sie gemäß dem Menzinger Traktat ein Recht. Übrigens
+<lb/>liege das Holz noch ungespalten am Ufer. Es wird ein Tag zum Augen-
+<lb/>schein und zur Erledigung der Angelegenheit angeordnet.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAZürich A 259. 3. – Schon am 27. August 1696 reichte die Stadt Zürich in Zug Klage ein, daß etwa 20 Personen von Menzingen und Umgebung den Holztransport in der Sihl stören. Zurlauben, AH 16, 202. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

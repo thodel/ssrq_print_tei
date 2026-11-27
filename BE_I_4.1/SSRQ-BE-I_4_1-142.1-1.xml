@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Des alten von Falkenstein Burgrechtbrief</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1955-01-01" to-custom="1955-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_4_1-142.1-1</idno>
+        <idno type="uuid">5b9290af-01ad-4e73-9e33-7e29c4948f06</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Des alten von Falkenstein Burgrechtbrief</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Der Freie und Ritter Hans von Falkenstein, Landgraf im Sisgau, ver- spricht den Städten Bern und Solothurn mit minem hus Farisberg (Farns- burg) gewertig und nach iren notturften gehorsam zesein, nachdem er mit ihrer Erlaubnis die Feste alt Falkenstein, genannt die Klus, an Solothurn verkauft hat. Er bleibt ihnen außerdem mit der Feste Gösgen verpflichtet.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1420-01-01" to-custom="1420-12-31" calendar="julian">1420</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/4.1 (Das Stadtrecht von Bern IV, S. 81–82), Nr. 142a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_4.1/BE_I_4.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="81" facs="0105"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="82" facs="0106"/>
+    </body>
+    <back>
+      <div>
+        <p>6 </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Originale: 1. St. Fach Solothurn Pergament 40 × 13,5 cm. Siegel hängt. – 2. St. Solothurn,</hi> <hi rend="italic">wonach</hi> <hi rend="italic">Druck: RQ Solothurn I 379 Nr. 142 d.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Bemerkung: Hans von Falkenstein, edelknecht, war am 11. September 1405 mit seinen</hi> <hi rend="italic">Festen <placeName>Klus</placeName> und <placeName>Göschen</placeName> in das Burgrecht Berns getreten (RQ Bern III 364 Nr. 124). Die</hi> <hi rend="italic">Verkäufe an Solothurn, vom 29. November 1420, in RQ Solothurn I 368 Nr. 142 a, b und c; in</hi> <hi rend="italic">den Bemerkungen dazu weitere Urkunden über die Herren von Falkenstein.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

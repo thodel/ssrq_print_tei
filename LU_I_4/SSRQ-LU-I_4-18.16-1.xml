@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid dessen, der die Salzmasse aufsetzt</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2012-01-01" to-custom="2012-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_4-18.16-1</idno>
+        <idno type="uuid">03ad6994-9a81-4ad9-95d8-9abe05a1c678</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU Akten 12/187: Entwurf von der Hand Ludwig Hartmanns auf einem Einzelblatt</idno>
+          </msIdentifier>
+          <head>Eid dessen, der die Salzmasse aufsetzt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1626-01-01" to-custom="1626-12-31" calendar="unknown">[1626 — 1673]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/4 (Stadt und Territorialstaat Luzern. Geschworener Brief, Eidbücher (16.–18. Jh.)), Nr. 18p; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_4/LU_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="514" facs="0560"/>
+      <div>
+        <p><lb/>Eydt des verordneten zum uffsetzen der saltzmässen.
+</p>
+        <p><pb facs="0561"/><lb/>Wöllicher mit vorwüßen und willen unser g. h. eines eersammen wysen
+<lb/>rhaats der statt Lucern zum uffsetzen der saltzmäsen angenomen und ge-
+<lb/>bracht wirdt, der soll schwören, der statt Lucern lob, nutz und ehr ze vorderst
+<lb/>gethrüwlich zefürderen und der selben schaden bestes synes vermögens ze war-
+<lb/>nen und ze wendnen und alles dz saltz, so man us den faßen inn maß zerichten
+<lb/>und uffgesetzten begeerte, von eigner handt oder uffs wenigst in synem bywäsen
+<lb/>ze verferrgen und deßelben  fünff halbe viertel und [–] <note>Platzausparung.</note> bächer und nit <note>Auf dem Rande und über der Zeile für gestrichen: so vill der stumm von metall inhalt und begriff, weder mehr noch.</note> minder
+<lb/>in thrüwen und mit allem flyss in einen jeden sack ze verordnen – deßglychen,
+<lb/>so ihme etwas begegnete, dz der stat Lucern ze nachteil gelangen oder dero sonst
+<lb/>etwas dran glägen syn möchte, dz nit zeverhalten, sonder den nechsten an ge-
+<lb/>bürnden orthen an ze melden und ze offenbaren. Alleß gethrüwlich und unge-
+<lb/>fährlich.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>514 </p>
+      </div>
+      <div>
+        <p>StALU Akten 12/187: <hi rend="italic">Entwurf von der Hand <persName>Ludwig Hartmanns</persName> auf einem Einzelblatt.</hi> </p>
+      </div>
+      <div>
+        <p>Vgl. Nr. 12 Kap. 40 und Nr. 18m Kap. 9. – Der einzige Anhaltspunkt für die Datierung ist die Zeitspanne, in der <persName>Ludwig Hartmann</persName> in der Kanzlei tätig war. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

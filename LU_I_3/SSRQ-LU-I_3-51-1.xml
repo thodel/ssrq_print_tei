@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einkünfte des Schultheissen und seines Stellvertreters für das Besiegeln von Urkunden</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-51-1</idno>
+        <idno type="uuid">025da1fc-92c4-4836-9d80-328574e9e9a4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 176r: Eintrag Melchior Russ d. Ä</idno>
+          </msIdentifier>
+          <head>Einkünfte des Schultheissen und seines Stellvertreters für das Besiegeln von Urkunden</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1469-05-26" calendar="julian">1469 Mai 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 59), Nr. 51; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="59" facs="0107"/>
+      <div>
+        <p><lb/>Jtem uff fritag nach dem helgen Pfingsttag anno domini lxi x jar hant sich bed rãtt
+<lb/>bekent, als von des jnsigels wegen, wz da von vallet under einem schulth[eis-
+<lb/>se]n, dewil er jn der stat und jm rãtt und by der sach ist, dz sol ouch ein schult-
+<lb/>h[ei]s nemenn und haben, ob joch die brief nit angentz gemacht und besigelt
+<lb/>würden. Des glich was under eim stathalfter vallet, das sol ouch eim stathalfter
+<lb/>werdenn von eim schulth[eisse]n unbekümbert, wie ob vom schulth[ei]s stãd, die
+<lb/>brief sigen, dewil er stathalfter ist, besigelt old nüt.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 176r: <hi rend="italic">Eintrag Melchior Russ d. Ä.</hi> Zitiert: von Segesser, Rechtsgeschichte 2, 198 Anm. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Vgl. RQ LU 1/1 Nr. 258, unten Nrn. 68, 303. 2. Offenbar fielen die Siegelgebühren nur teilweise an den Schultheissen oder dessen Stellvertreter. StALU COD 6855 („Rechnungsbuch Vogteien und Ämter, 1408–1479“) überliefert auf pag. 297 f. Abrechnungen über städtische Siegeleinkünfte (1470 bis 1477, 1484). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ein Ruderhaus zwischen den Hoftoren</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-122-1</idno>
+        <idno type="uuid">b3059f2e-d995-4656-8b1b-d37a31a4671f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU „Ratsprotokollfragment I“ in COD 1240 fol. 29v</idno>
+          </msIdentifier>
+          <head>Ein Ruderhaus zwischen den Hoftoren</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1430-04-19" calendar="julian">1430 April 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 90–91), Nr. 122; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="90" facs="0140"/>
+      <div>
+        <p><lb/><persName>Berchtold Schatz</persName>.
+<lb/>Wir hant Berchtolt Schatzen gegōn-
+<lb/>Berchtolt ist gōnnen<note>nn mit überzähligem Schaft.</note>, ein hüsli ze net ein hüsli ze machen an der Kappel-
+<lb/>buwen zwischent den Hof toren, darjnn gassen zwischent beiden <placeName>Hoftoren</placeName>, dar-
+<lb/>er die rüder zen schiffen u[nd]<note>nd in Bindung verschwunden.</note> zen jnn er die rüder stell und behalte. Und
+<lb/>nåwen brucht<note>Gestrichenes Zeichen über u.</note>, untz uff miner herren haben jm dz gōnnen uff unser wi-
+<lb/>widerrüffen. derrüffen. Actum quarta post Resur-
+<lb/>–Diss han ich geschrieben jn das alt rexcionem domini anno domini
+<lb/>rätbüh<note>Möglicherweise Nachtrag (aber sicher von der Hand Fründs).</note>. mcccxxx<hi rend="sup">o</hi>.
+<pb n="91" facs="0141"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU „Ratsprotokollfragment I“ in COD 1240 fol. 29v (alt ii<hi rend="sup">ij</hi> = 23r): <hi rend="italic">Gestrichener Eintrag</hi> Jo- hannes Fründs zu quarta post Resurrexionem = [1430] April 19 (Druck, linke Spalte). – StALU RP 1 fol. 392r (alt 1B fol. clxxxvij): <hi rend="italic">Eintrag</hi> Johannes Fründs mit dem Hinweis Bed ret (Druck, rechte Spalte). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

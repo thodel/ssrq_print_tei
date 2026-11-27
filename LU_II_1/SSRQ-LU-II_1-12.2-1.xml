@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bündniserneuerung von Luzern, Uri, Schwyz und Unterwalden mit Weggis</title>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_1-12.2-1</idno>
+        <idno type="uuid">22799902-acea-4529-8a55-3747efcc01eb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU Urk. 113/1714</idno>
+          </msIdentifier>
+          <head>Bündniserneuerung von Luzern, Uri, Schwyz und Unterwalden mit Weggis</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1359-08-31" calendar="julian">1359 August 31/1491 August 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 29–30), Nr. 12b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="29" facs="0098"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="30" facs="0099"/>
+    </body>
+    <back>
+      <div>
+        <p>Ausfertigung: StA LU Urk. 113/1714, Perg. 41 x 20 cm + 7 cm Falz, die vier gut erhaltenen Siegel der vier Orte an Perg.-Streifen eingehängt; Dorsualnotizen: bunts brieff mitt den 4 ortten Lutzern, <placeName>Uri</placeName>, <placeName>Schwitz</placeName>, Underwalden (um 1500), G. 1359 (von der Hand R. Cysats) Schrifttum: Segesser RG LU I, S. 383, Anm. 1 </p>
+      </div>
+      <div>
+        <p>Bemerkungen: 1. Bei dieser Urkunde handelt es sich um eine wesentlich spätere, besiegelte Ausfertigung mit dem beibehaltenen, ursprünglichen Datum. Die Schrift weist auf das Ende des 15. Jhs. hin. Das Ausstellungsdatum geht aus dem Ratsbuch unter dem Datum 1491 August 19 (fritag vor Bartholomei) hervor (StA LU RP 7, S. 221), wonach denen von Weggis der Bund besiegelt werden soll mit Datum und Inhalt wie der alte. Allerdings ist der Inhalt nicht mehr genau der selbe: Gersau ist gestrichen. Der entscheidende Passus lautet nun: ... als die erbern lütte unnsrer güten nachpuren die kilchgnossern gemeinlich von Weggis mit uns unnsrer puntliß swüren ... 2. Drei Jahre früher fiel der Ratsbeschluss auf ein Begehren der Gersauer nach einem Bundesbrief anders aus. 1488 Februar 8 (uff fritag nach Lichtmeß): Als die von Gersow anbracht hand, jra bünden halb, da sy begerend, jnen allein einen bund brieff zü geben, darjn die von Gersow die von Weggis nit lassen wöllen, jst jnen geantwürt, man wöille jnen rhein brieff geben, oder die von Weggis standent dan auch darjn. Wan die darjn gestelt, so wöllen wir jn siglen, und sust nit. Und sy mögen die wall han, den alten oder den nüwen brieff uffzenämen, doch daz der nüw glich stande als der alt (StA LU RP 6, fol. 220r). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

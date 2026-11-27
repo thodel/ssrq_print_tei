@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Habermelber</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1917-01-01" to-custom="1917-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_7-278-1</idno>
+        <idno type="uuid">4936af78-503c-458b-9044-65bb26e2bee7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Habermelber</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1564-01-01" to-custom="1564-12-31" calendar="julian">1564</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/7 (Das Stadtrecht von Rheinfelden, S. 308–309), Nr. 278; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_7/AG_I_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="308" facs="0324"/>
+      <div>
+        <p><lb/>Vff heut dato zintag nach Catharine anno etc. LXIII ist durch
+<lb/>meine herren ein ersamen rat einhelliglich erkant, das nun hinsiuro
+</p>
+        <p><pb n="309" facs="0325"/><lb/>kein habermelber bey iren geschwornen eyden kein habermel, auch
+<lb/>anderst nit dann alhie vnd in der statt Basel im muoßhuß allein bey
+<lb/>dem becher vnd nit bey dem fôster hingegeben noch verkauffen fôllen.
+<lb/>Actum vt supra.
+<lb/>StARheinselden: loses Blatt im Stadtbuch.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

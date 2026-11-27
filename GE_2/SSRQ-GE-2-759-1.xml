@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Largeur des chemins</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-759-1</idno>
+        <idno type="uuid">76a787c7-4155-44ef-8da8-4ff1bce431cb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Largeur des chemins</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1539-05-02" calendar="julian">2. V. 1539</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 351–352), Nr. 759; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="351" facs="0375"/>
+      <div>
+        <p><lb/>Az esté arresté que le sr syndique Hudriod du <persName>Mollard</persName> allez fere
+<lb/>la visitation dé chemyns et que les chemyns lesqueulx vont de ville
+<lb/>en ville prochaennes ayent de largeur 24 piés, de village en village
+<lb/>16 piés, et de servy 8 piés. Et que cietlx lesqueulx ont pryns le
+<lb/>commung, qu'il poyent lx sols pour le bant et troys sols pour termine.
+<lb/>R. C., vol. 33, fol. 105 v<hi rend="sup">o</hi>.
+<pb n="352" facs="0376"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

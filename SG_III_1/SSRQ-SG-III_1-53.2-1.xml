@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ungelt</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-53.2-1</idno>
+        <idno type="uuid">57cce367-0cc3-45e4-ba5b-396988730a74</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ungelt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1669-01-01" to-custom="1669-12-31" calendar="unknown">20. Christmonat 1669</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 142–143), Nr. 53; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="142" facs="0175"/>
+      <div>
+        <p><lb/>Landammann und geseßner Landrat zu Schwyz verfügen auf die Vorstellungen
+<lb/>der Gasterländer, daß seye [die Gasterländer] jederzeit des umbgelts befreyet ge-
+<lb/>wesen, bis anno 1646, were ihnen solches auferlegt, darbei aber vertroostung
+<lb/>geben worden, seye dessen mit der zeit widerumben zue entburden; und weilen
+<lb/>wir anno 1656, gleich nach vollendetem Zürich krieg, die von Utznach uf 12
+<lb/>jahr des fahls befreyet und <placeName>nach</placeName> dero zueendtlaußung, an statt des fahls, des
+<lb/>umbgelts entlediget, fürs einte, fürs andere heten seye eben auch so wol als
+<lb/>andere bei erstgemelt ereigneten kriegsleufen mit darsetzung leib und guets
+<lb/>ihre schuldige gehorsambe praestiert und erstattet; dritens dan das umbgelt
+</p>
+        <p><pb n="143" facs="0176"/><lb/>nach abschlack der cösten ein geringes sich erlaufen tuege, . . . was folgt: . . .
+<lb/>haben wir, in betrachtung dessen alleßen, mehrbesagten unsern lieben ge-
+<lb/>treuwen der landschaft Gaster in ihrem begehren gnedig willfahrt und erkendt,
+<lb/>daß seye des umbgelts, gleich wie <placeName>Utznacht</placeName>, hiermit frei und ledig sein sollen,
+<lb/>damit seye ires wegen gedachten kriegsleuten erlitenen schadens etwelcher-
+<lb/>maßen wider einkommen und bei allen vorfallenheiten ihre obligende pflicht,
+<lb/>treue und gehorsambe zue erstatten desto mehr anlaß und ursach haben
+<lb/>mögen. (Schlußformel.)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Untervogt zu Wesen; vgl. Archiv Schwyz, Fasz. 115, 1670, März 15. <hi rend="sup">2</hi> Zu Schwyz. </p>
+      </div>
+      <div>
+        <p>Original im Staatsarchiv St. Gallen, Papier. Siegel aufgedrückt, unter Papierdecke. Schreiber: <persName>Carl Betschert</persName>, landtschr. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

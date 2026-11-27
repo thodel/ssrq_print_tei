@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Brotaufseher</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-131-1</idno>
+        <idno type="uuid">4b0df3fb-909e-4055-8dbf-622e5a89c5c7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Brotaufseher</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1411-01-01" to-custom="1411-12-31" calendar="julian">1411 VIII 29</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 166–167), Nr. 131; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="166" facs="0190"/>
+      <div>
+        <p><lb/>Die, anno et presentibus quibus supra statutum est et ordinatum,
+<lb/>quod ordinati super pane possunt examinare et sumere panem in
+<lb/>domibus sicut extra. Et quicumque renuerit aperire domum, ceturnum,
+</p>
+        <p><pb n="167" facs="0191"/><lb/>stupam, cameram seu ceturum<note>trium solidorum über dem gestrichenen duodecim denariorum; dazu am Schlusse der Satzung von anderer Hand Constat „trium solidorum lauf.“ interlineatura appositum die XI jan. anno domini MCCCC mo XXXII o et habentem dicta animalia venalia vendere eadem non debet, quandocunque fuerit, nisi de scitū et licentia aduocati et consulum de Mureto. Von anderer Hand folgt Indultum est, quod vnusquique potest vendere suos castrones et oues extra dominium, sive habuerit per yemem sive non. Datum octaua mensis aprilis anno etc. LXX. 2 sic. 3 sic; per fehlt.</note>, totiens quociens contigerit, com-
+<lb/>mittit bannum quinque solidorum lauf.; super quo credendum est
+<lb/>ordinatis super dicto pane.
+<lb/>Satungen IV S. 79.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

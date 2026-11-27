@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bickigen. Korn-, Junge- und Heuzehnt</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-243-1</idno>
+        <idno type="uuid">4b245b11-eb32-4b6c-aba9-5ce916758ddc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bickigen. Korn-, Junge- und Heuzehnt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1412-07-08" calendar="julian">1412 Juli 8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 352–244), Nr. 243; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="352" facs="0461"/>
+      <div>
+        <p><lb/>Hans Fry, BvBurgdorf, und seine Frau Beli urkunden, daß sie von Abt und Kon-
+<lb/>vent des Stiftes <placeName>Selz</placeName> den Kornzehnten zu Bickigen ze rechtem lipdinge und unser
+<lb/>beider leben und nit fůrer erhalten haben und dafür dem Stift folgende Güter und
+<lb/>Rechte überlassen: eine halbe Schupose zu Bickigen, den halben Jungezehnten
+<lb/>über al ze der dorfmark ze Bikingen sowie den Heuzehnten auf drei namentlich
+<lb/>aufgeführten Wiesen desselben Orts. Nach der beiden Tod fällt alles ans Stift.
+<lb/>Zeugen: <persName>Hans Willin</persName>, <persName>Heman Scherer</persName>, burger ze Burgdorff und ander gnüg. Er-
+<lb/>betene Siegler: Berchtold von Ersigen, Edelknecht (1), <persName ref="per014033">Peter</persName> Schwab, Schultheiß
+<lb/>von Burgdorf (2). Datum.
+<pb n="244" facs="0462"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: StABE, F. Burgdorf, Perg. 37 x 17 cm, beide Siegel eingehängt. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG 1529 April 8. Bastian Fehr, BvBurgdorf, verkauft an den Schultheißen von Burgdorf zu Handen Berns einen jährlichen Zins von 2 Pfund Pfennigen vom dritten Teil des Heuzehntens zu Bickigen, dessen andere zwei Drittel durch des Verkäufers Base <persName>Elsy Dittlinger</persName>, Witwe Petermanns von <persName>Grissach</persName>, bereits jahrzeitsweise an Bern gefallen waren, um 57 Pfund. Zeugen (Original: StABE, F. Burgdorf, Perg. 40 x 21 cm, Falz 3,5 cm, Siegel <persName>Berchtold Michels</persName>, Venner in Burg- dorf). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

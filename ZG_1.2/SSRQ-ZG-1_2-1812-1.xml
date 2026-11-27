@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verkauf des Gotteshausgerichts</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1972-01-01" to-custom="1972-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_2-1812-1</idno>
+        <idno type="uuid">d4be090c-9f29-4c5d-b67d-886039ed2f30</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Verkauf des Gotteshausgerichts</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Die Abtei Einsiedeln verkauft mit Wissen und Gunst der eidgenössi- schen Ratsboten von Zürich, Luzern und Schwyz in Form eines im- merwährenden und unwiderruflichen Handels an die Burger der Stadt Zug sowie die Talleute von Aegeri und die Bergleute im äußern Amt ihre Herrschaft, nämlich alle unser und des obgenanten unsers gotz- hus lütt und gütt, zins, gericht, zwing, benn, vëll, geleß, erschetz, herlikeitten und gewaltsami, so das obgenant unser gotzhus, wir</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1464-02-24" calendar="julian">1464 Februar 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt, S. 1055), Nr. 1812; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1054" facs="0504"/>
+      <div>
+        <p><pb n="1055" facs="0505"/><lb/>und unser vorfaren an den obgenanten enden und stetten geheptt
+<lb/>hand, nütztitt usgenomen, denn den kilchensatz ze Egre, wie den
+<lb/>wir, obgenanter abttt <persName>Gerold</persName>, unser vorfaren und unser capitel da
+<lb/>geheptt und genossen habend. Kaufpreis: 300 rh. Gd. Die Verkäu-
+<lb/>fer verzichten ausdrücklich auf alle Ansprüche und geloben die Über-
+<lb/>gabe der Urbare, Rödel und Rechtsbriefe an die Käufer. Der geistige
+<lb/>Anteil am großen Gottesdienst im Kloster soll den Berg- und Talteuten
+<lb/>erhalten bleiben.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Or. BAZug Nr. 262. – Kop. Pap. im Stiftsarch. Einsiedeln W A 18 (alt Z Nr. 15). – Reg.: Morel 913; EA II, 339, Nr. 529; UBZG Nr. 1057. – Vgl. dazu die Zahlungsbedingungen, Or. BAZug Nr. 263 und Reg. UBZG Nr. 1058. – Kop. Zurlauben, MHT II, 44, 46. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

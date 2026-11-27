@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid der [fremden] Dienstknechte, Dienstknechte als Reisläufer</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-325.2-1</idno>
+        <idno type="uuid">4dfb4889-99a1-480b-a47a-3f0fc68f6969</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 7 pag. 16: Eintrag Petermann Etterlins, zu fritag, wz sant Peoleyen tag = [1489] Augus</idno>
+          </msIdentifier>
+          <head>Eid der [fremden] Dienstknechte, Dienstknechte als Reisläufer</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1489-08-28" calendar="julian">1489 August 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 365), Nr. 325b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="365" facs="0413"/>
+      <div>
+        <p><lb/>Von der dienst knechten wegen.
+<lb/>Jtem rātt und hundertt hand sich geeinbartt von der dienstknechten wegen,
+<lb/>dz <persName>Hanß Hug</persName> und der schriber – die söllen beschicken und lässen den eyd
+<lb/>schwern, wie der dann hie vor jnn der ordnung<note>Wohl eher die als Ersatz für Nr. 253 erlassene Ordnung (vgl. Nr. 295a Bemerkung 2) als Nr. 340 Art. 55.</note> miner heren gesetzet jst. Und von
+<lb/>dera wegen, so jnn krieg us dem järe gelöfffen sind, òb dera deheiner hie jst, den
+<lb/>sol man erfordern und dar umb vor minen heren beschen, wz recht jst – und näch
+<lb/>jrem verdienen gesträfft werden, etc.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 7 pag. 16: <hi rend="italic">Eintrag Petermann Etterlins, zu fritag, wz sant Peoleyen tag = [1489] August</hi> <hi rend="italic">28.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. oben Nr. 253 Art. 7 und Bemerkung 3. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

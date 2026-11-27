@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kuppelei</title>
+        <editor>
+          <persName>
+            <forename>Pascale</forename>
+            <surname>Sutter</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2007-01-01" to-custom="2007-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-II_2_1-140.1-1</idno>
+        <idno type="uuid">9e82582a-768b-44f4-a984-0f02207efd37</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kuppelei</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1544-05-06" calendar="julian">1544 Mai 6–13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG II/2/1 (Rechtsquellen der Stadt und Herrschaft Rapperswil (mit den Höfen Busskirch/Jona, Kempraten
+    und Wagen), S. 402–403), Nr. 140a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_II_2_1/SG_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="402" facs="0476"/>
+      <div>
+        <p><lb/><note>fol. 57v</note>1544 Mai 6. (uff zinstag nach Jubilate): Zwüschent dem <persName>Claus</persName> Müller und dem
+<lb/>Custer von Eschenbach ist erkent, dz Custer ij liber buß gen und umb dz so der
+<lb/>bus so fräffel gsin unnd biderben lüßen jn dz huß gangen und die jre^a kind^b wider
+<lb/>jren willen verkuplen und gelt dem meitli jn bußen^c gleit. Deßglichen nach friden
+<lb/>gerett zum Custer, er hab als gwuß j kü angangen. Jst jn thurn kent, darnach
+<lb/>witter mit jm reden lan etc.
+<lb/><note>fol. 58r</note>1544 Mai 13. (statthalter unnd ratt, zinstags nach Pancratij): Uff den tag ist
+<lb/>Klaus Müller von Jonen wider ußß vengknus gelan uff ein gmeine urfechdt, ist
+</p>
+        <p><pb n="403" facs="0477"/><lb/>gestrafft umb v liber on gnad <hi rend="sup">d</hi>monatzs frist vf<hi rend="sup">e,</hi> <hi rend="sup">d</hi> wie wol er ein grosen straff
+<lb/>und bus verdient, aber angesechenn sin jugent hat man jm gesagt, er sol abstan
+<lb/>und nit mer also handlen und redenn, dann wo er mer überfüre, man jn witter
+<lb/>straffen, mit jm handlen, so jm ze schwär. Hat die urfecht geschworn, ist gnedig
+<lb/>gegrafft, het wol ein groserer straff verdient.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Rats-, Gerichtsprotokolle: StadtARap, Bd. B 1, Pap. 21,5/22 x 32 cm.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Vgl. den Artikel 1 des Stadtrechts von 1582 (Nr. 168), in dem Kuppelei mit 50 lb gebüsst wird (vgl. auch Stadtrecht von 1736, I., Art. 2–3 (Nr. 283)). 2. Weitere Fälle von Kuppelei vgl. z.B. StadtARap, Bd. B 1, fol. 97r–v; B 4, fol. 51r. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

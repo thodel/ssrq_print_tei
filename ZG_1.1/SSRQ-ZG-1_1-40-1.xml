@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einsiedler Traditionsnotizen 10.-14.Jh</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_1-40-1</idno>
+        <idno type="uuid">36a76b3f-47d3-4380-ab42-ee29f61cffa9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Einsiedler Traditionsnotizen 10.-14.Jh</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>40. Einsiedler Traditionsnotizen des 10. bis 14. Jh Darin werden genannt: [1] Amazo (Nachfahre des Aargaugrafen, vor 1040) dedit piscatio- nem bonam in Aquareia1, occisus in expeditione Longobardica. [2] Luitgardis comitissa uxor comitis Chûnonis occisi dedit praedium in Aquaregia et in Wangen2 quartam partem. [3] Comes Cûnradus (Konrad, Graf im Aargau) dedit villam Wan- gen et in Aquaregia piscationem. Huius uxor fuit Luitgarda. [4] Amazo adolescens eorumdem stirpis dedit quicquid in marcha praefatae villae Aquaregiae id est Aegri habuit. [5] Immo de Rûdaun (wohl Ruoda) coenobita noster dedit hûbam ad Finstersee3. [6] Comes Uoldalricus, frater predicti Eberhardi (de Nellenburg) dedit hûbas in Mentzenheim (Menzingen). [7] Joannes de Adelenswile (vielleicht Adelmetzwil) dedit pomerium in Barro et praedium in Bosinkon (Büssikon B).</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1332-01-01" to-custom="1332-12-31" calendar="julian">(um 1332)<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt), Nr. 40; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="57" facs="0095"/>
+      <div>
+        <p><lb/>(Um 1150)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kop. Stiftsarch. Einsiedeln CB 2 (sog. Liber Heremi). – Druck: Gfd 1, 420 ff (nur Nekrolog); Jahrbuch f. Schweiz. Gesch. 10, 344 ff. – QW II, 3, 363 ff, besonders S. 365, 369, 371, 372, 374, 376, 378. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Aegeri. <hi rend="sup">2</hi> SZ. <hi rend="sup">3</hi> Mz. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

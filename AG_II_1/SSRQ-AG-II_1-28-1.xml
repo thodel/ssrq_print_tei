@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Holzhau im Bonwald</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-28-1</idno>
+        <idno type="uuid">6867a5e6-f834-4f83-9bb1-c2646d572640</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Holzhau im Bonwald</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1578-07-18" calendar="julian">1578 VII. 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 49–50), Nr. 28; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="49" facs="0069"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="50" facs="0070"/>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 63,3/36,8 cm im Stadtarchiv Zofingen: Urk. 515. Das Berner Sekretsiegel (mit verkehrtem S) ist eingehängt. Doppel: Perg. 62,7/36,5 cm im Gemeindearchiv Arburg: Urk. 40. Abschrift: Amtbuch (Urbar) von 1680 Bl. 49<hi rend="sup">v</hi>–52 daselbst. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> B burgrecht. <hi rend="sup">b</hi> B doch. <hi rend="sup">c</hi> B vns. <hi rend="sup">d</hi> B Korn! <hi rend="sup">e</hi> B Wachtli. <hi rend="sup">f</hi> B Jurd. <hi rend="sup">g</hi> B benempte. <hi rend="sup">h</hi> sic! </p>
+      </div>
+      <div>
+        <p>Rechtsquellen des Kts. Argau. II. 1. 4 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

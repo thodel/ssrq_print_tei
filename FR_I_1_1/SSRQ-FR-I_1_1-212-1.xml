@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Biberen</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-212-1</idno>
+        <idno type="uuid">26e9846c-ce20-47cd-b073-d32fee66f48b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Biberen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1442-01-01" to-custom="1442-12-31" calendar="julian">1442 VI 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 213–214), Nr. 212; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="213" facs="0237"/>
+      <div>
+        <p><lb/>Die tercia mensis junii anno domini millesimo CCC<hi rend="sup">mo</hi> XLII<hi rend="sup">do</hi>.
+<lb/>statutum fuit et ordinatum in magna stupa domus ville Mureto per Ru-
+<lb/>dinum <persName>Polyet</persName>, pro nunc locumtenentem prouidi viri Johannis dicti
+<lb/><persName>Dyen</persName>, aduocati de Mureto, consules et communitatem de Mureto, quod
+<lb/>quelibet persona, quecunque sit, nunc habens et que in futurum habe-
+<lb/>bit et habere poterit prata affrontantia supra aquam dictam Beurena
+<lb/>decurrrens<note>sic.</note> per caretum et cursus pertinentes ville Mureti, siue sit ab
+<lb/>vna parte feu ex altera parte, siue citra feu vltra dictam Beurena,
+<lb/>teneatur et debeat annuatim suis propriis costis [et] missionibus
+</p>
+        <p><pb n="214" facs="0238"/><lb/>vacuare [et] difcumbrae cursum dictae aque erga prata sua ante festum
+<lb/>beati Michaelis archangeli per modum et formam, quod nullo modo
+<lb/>dicta aqua turbari valeat neque impedirtur, quin ipsa aqua suum
+<lb/>cursum largiter et habundanter habeat. Et hoc prefens statutum vul-
+<lb/>gatum est et publicatum per <persName>Johannem Cupilliar, preconem Mureti</persName>,
+<lb/>sub statuto et pena viginti solidorum lauf., pro qualibet persona sol-
+<lb/>uendorum, que fecus secerit feu non complenerit statutum predictum.<note>Vorhergehendes Datum 1439 V 1.</note>
+<lb/>Satungen VII S. 28.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

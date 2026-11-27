@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid der Juden</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1898-01-01" to-custom="1898-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_1-30-1</idno>
+        <idno type="uuid">ea4a3899-cc1f-44fc-840e-be1ef63d77a9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Eid der Juden</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1415-01-01" to-custom="1415-12-31" calendar="julian">1415--1420</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/1 (Das Stadtrecht von Aarau, S. 71–72), Nr. 30; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_1/AG_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="71" facs="0099"/>
+      <div>
+        <p><lb/>Dis nachgeschr[iben] ist der eid, so ein Jud sweren sol vmb ein
+<lb/>fach durch der gerechtikeit vnd warheit willen, nach dem alz vnser
+<lb/>herren von <placeName>Zürich</placeName> vnd <placeName>Bremgarten</placeName> haltend: <note>Dis — haltend fehlt in B.</note> Daz das etc. <note>fehlt in B.</note> ein war-
+<lb/>heit sie, alzo helf dir der Gott, der hymel vnd erd, löb vnd graf,
+</p>
+        <p><pb n="72" facs="0100"/><lb/>berg vnd tal vnd alle ding geschaffen hât; vnd<hi rend="sup">5</hi> also fo<hi rend="sup">4</hi> helf dir
+<lb/>die E, die Gott der herr gab herr <persName>Moyses</persName> vf dem <placeName>berg Synay</placeName>; vnd
+<lb/>also helf dir der hochwirdig herr Adonay — vnd füllen difen eid
+<lb/>tân mit ir vsgelegten vingern in Moyses büch, das ir zehen gebott
+<lb/>geschrieben stând.
+<lb/><hi rend="sup">5</hi><persName>Alberhtus älber</persName> Schülmeister ze <placeName>Bremgarten</placeName>
+<lb/>schreib difen eid har. vnd bracht in <persName>ysayas</persName>
+<lb/>der Jud von <placeName>Lentzburg</placeName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Stadtarchiv Aarau: Ratsmanual 23 fol. 72 und Ratsmanual 24 pag. 63. Die erstere 10 Stelle A ist vollständiger als die letztere B. Druck: RQ Aarau I 65 f n. 50. Vgl. dazu Mone, Zeitschrift für Geschichte des Ober-Rheins I 43. Wackernagel, Die altdeutschen Handschriften zu Basel 38 f. Kl. Kaiserrecht ed. Endemann 248 f. Schwsp L 263 W 215. Schnell, Rechtsquellen von Basel I 828 ff (Gerichtsordnung v. 15 1719 Art. 221). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

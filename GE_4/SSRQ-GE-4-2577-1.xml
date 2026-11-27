@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Orfèvres</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2577-1</idno>
+        <idno type="uuid">5e9afb53-b863-4920-81aa-96dc95b8a013</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Orfèvres</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1683-08-29" calendar="unknown">29. VIII. 1683</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 499), Nr. 2577; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="499" facs="0539"/>
+      <div>
+        <p><lb/>Reiglement sur l'estat des orpheves dressé par les seig^rs commis
+<lb/>a esté approuvé:
+<lb/>1. Que les jurés sortans de charge seront tenus de rendre compte
+<lb/>des deniers de la boëtte en presence desdits seig^rs commis et jurés,
+<lb/>et de deux qui seront sortis l'année precedente et celle au paravant,
+<lb/>qui signeront lesdits comptes.
+<lb/>2. Qu'on tienne un livre pour enregister tous les maistres qui
+<lb/>seront reçeus, avec les resolutions, ordonnances et assistances, et en
+<lb/>general tout ce qui regarde ledit estat.
+<lb/>3. Qu'on adjouste au serment que les jurés prestent au Conseil
+<lb/>la promesse de travailler et faire travailler au titre.
+<lb/>R. C., vol. 183, p. 266.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einkünfte der Kirche Oberkirch - Kirchenzucht</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-389-1</idno>
+        <idno type="uuid">f2bab69d-6aed-4353-90a3-6d8eb43c2c2a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Einkünfte der Kirche Oberkirch - Kirchenzucht</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Abt Placidus von Einsiedeln verordnet:</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1648-04-29" calendar="unknown">29. April 1648</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 536–537), Nr. 389; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="536" facs="0569"/>
+      <div>
+        <p><lb/>[1] Primo, ut ovorum, quae ex devotione fidelium pro avertenda febri in
+<lb/>dicta ecclesia parochiali ad altare s[ancti] Georgii offerri contigerit, media
+<lb/>pars vicario et altera media pars aedituo cedat, iuxta declarationem iam ante-
+<lb/>hac a predecessoribus nostris factam.
+<lb/>[2] Secundo, ut possessor praedii Bonart in posterum rationes de capellae
+<lb/>s[anctae] Annae in eo sitae reditibus [!] vicario et aliis ad ratiocinia bonorum
+<lb/>ecclesiasticorum recipienda deputatis reddat cureturque prima occasione possi-
+<lb/>bili fieri pro eadem capella violacei coloris casula.
+<lb/>[5] Quinto, ut Henricus Kessler, quoniam occasione frequentium ebriet-
+<lb/>tatum saepe diebus festis missam et alia divina officia non sine magno populi
+<lb/>scandalo neglexit et a suo curato saepius admonitus se non emendavit, posthac
+<lb/>toties quoties die festo missam occasione ebrietatis neglexerit, unum corona-
+<lb/>tum persolvat ita, ut duo testones ecclesiae parochialis, unus capellae s[ancti]
+<lb/>Jodoci et unus capellae s[anctae] <placeName>Annae</placeName> fabricis applicentur. Honorabilibus
+</p>
+        <p><pb n="537" facs="0570"/><lb/>nostris dilectis et fidelibus vicario Oberkirchensi, capellano Caltbrunnensi et
+<lb/>officiali districtus nostri Caltbrunnensis districte et sub poena nobis arbitraria
+<lb/>mandantes, ut mulctam huiusmodi, quoties dictum <persName>Heinricum Kessler</persName> eam
+<lb/>incurrere contigerit, ab eo cum effectu exigant et dictis locis piis applicent.
+<lb/>In quorum fidem etc. (<hi rend="italic">Datum.</hi>)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Stiftsarchiv <placeName>Einsiedeln</placeName>, H·M 9. Siegel des Abtes Placidus aufgedrückt, unter Papierdecke. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

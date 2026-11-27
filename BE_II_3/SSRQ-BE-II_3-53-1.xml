@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schneidertarif, («der schnider schatzung»)</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1942-01-01" to-custom="1942-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_3-53-1</idno>
+        <idno type="uuid">0b09cc6f-3567-4d9b-bafc-90443b838299</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schneidertarif, («der schnider schatzung»)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1481-02-25" calendar="julian">25. Februar 1481</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/3 (Das Statuarrecht der Landschaft Saanen bis 1798, S. 134–135), Nr. 53; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_3/BE_II_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="134" facs="0214"/>
+      <div>
+        <p><lb/>Die „lantlütt gemeinlich von Sanen“ <hi rend="italic">tun kund</hi>, „als denne mengerley
+<lb/>klagt in der gemeind des überzellens und rechnens beschechen von
+<lb/>den schnidern, üns not bedunckt, ein bestimpten lon umb alle kleyder
+<lb/>zemachen und hand daruff erber lüt geordnet sampt etlichen schnideren“
+<lb/><hi rend="italic">haben sie nachstehende Preise festgesetzt</hi> „und wer ünser gebot und
+<lb/>ordnung nit hielt und dar über rechnetti oder zalti, ist ünsren gnedigen
+<lb/>herren von Gryers, als dick dz beschg, umb driij pfund hüß vervallen,
+<lb/>und sönlich gemechniß gehalten und bestand haben sol untz uff ünser
+<lb/>der gemeind abschlahen“: - - -
+<lb/>Die Landleute lassen „mit dem handzeichen <persName>Jacob Wolffs</persName>, ünners
+<lb/>tschachtlands und geschwornen schribers, ünser nüw land ingesigelt“ <hi rend="italic">an</hi>
+<lb/><hi rend="italic">die Urkunde hängen.</hi>
+<pb n="135" facs="0215"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: 48,5 × 19,5 cm, Pergament, mit beschädigtem hängendem Siegel. Gemeindearchiv Saanen. Druck vollständig (mit den hievor weggelassenen Einzelausätzen) in Blätter für bern. Geschichte, Kunst und Altertumskunde X (1914) 115 (hsg. Rob. Marti-Wehren); es ist jedoch dort zu lesen S. 116 Zeile 29 „kintzröck“ (statt kurzröck), Z. 30 „vorgenanten“ (statt vorigenen), Z. 32 „lon“ (statt loy). Vgl. Margret Graf-Fuchs. Das Gewerbe und sein Recht in der Landschaft Bern bis 1798 (1940) S. 33. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

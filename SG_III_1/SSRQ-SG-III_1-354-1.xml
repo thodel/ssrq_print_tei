@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Befreiung von der Appellation an die Schirmorte</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-354-1</idno>
+        <idno type="uuid">4b188cdf-3718-47bc-a7e2-27e0523cdd58</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Befreiung von der Appellation an die Schirmorte</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>b) 1780, Mai 13./24., Bestätigung durch Landammann und Rat zu Glarus, mit dem Beifügen: … als haben meine gnädige herren und obere … kein bedenken gemacht, … den vogt und das gericht der … burgerschaft in Weesen bei die- ser appellationsbefreiung gnädig zu schützen und zu schirmen, unter unge- zweifleter anhoffnung, sie werden sotane befreiung niemals mißbrauchen, im widrigen fahl danne meine gnädige herren und obere ihre disposition vorbe- halten. (Siegelvermerk und Datum.) Pelagi Bauhofer, landschreiber.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1779-06-15" calendar="unknown">15. Brachmonat 1779 usf</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 489), Nr. 354; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="489" facs="0522"/>
+      <div>
+        <p><lb/>a) <placeName>Schwyz</placeName> bestätigt der Burgerschaft zu Wesen die Briefe von 1564, 1570, 1572
+<lb/>1605, 1666 und 1709 und erklärt, die Burgerschaft bei der appellationsbefreiung
+<lb/>für ihr ort fürbaas zu schützen und bestens zu schirmen. (Datum.)
+<lb/>Joseph Ant. <persName>Strüby</persName>, landschreiber zu Schweitz, mppria.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Archiv der Ortsgemeinde Wesen, ohne Siegel. Ebendort Kopie. </p>
+      </div>
+      <div>
+        <p>Original im Archiv der Ortsgemeinde Wesen. Landessiegel aufgedrückt, unter Papierdecke. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Beinwil. Jagdmandat für den Zwing</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_10-157-1</idno>
+        <idno type="uuid">f8df1d32-4738-468f-81c3-0ac7f64afc67</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG AA/5991, Fasz. 8</idno>
+          </msIdentifier>
+          <head>Beinwil. Jagdmandat für den Zwing</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1719-09-23" calendar="unknown">1719 September 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/10 (Die Freien Ämter III: Die Ämter Meienberg und Meerenschwand, S. 279–280), Nr. 157; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_10/AG_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="279" facs="0379"/>
+      <div>
+        <p><lb/>Dieweyllen luth neüwgemachter hoch oberkeitlicher verordnung daß iagen in
+<lb/>Freyenämpteren bey angesetzter straff verboten und kein gwilt zuefangen noch
+<lb/>schießen erlaubt, allß wirdt hiemit jedermänigklich im zwing Beinwyll, allwo
+</p>
+        <p><pb n="280" facs="0380"/><lb/>daß fürstl. gottshauß Mure gleich wie im zwing und ambt Mure, Boßwyll und
+<lb/><placeName>Bünzzen</placeName> die jagbarkheit hat, khunt und zueweißen gemacht, daß diese ordnung
+<lb/>auch im zwing Beinwyll solle in allwäg statt gethan werden und keiner sich
+<lb/>erfrechen, einiges gewilt, groß noch klein, mit hunden in hölltzern zuoiagen, fan-
+<lb/>gen noch schießen, ausgenommen die vom gottshauß hierzue bestellte jäger.
+<lb/>Und solle alles gwilt, groß und klein, ohne ausnamb, so in deß gottshauses jag-
+<lb/>barkheiten gefangen und geschossen wird, demselbigen flyßig zue handen
+<lb/>gestelt und eingelifferet werden. Wer dann solches übersehen und nit halten
+<lb/>wurde, solle dem gottshauß die gewohnliche buoß verfallen sein und von selbi-
+<lb/>gen ohn alle gnadt einzogen werden. Weiß sich hiemit jedermännigklich vor
+<lb/>schaden und unglückh zehüotten. Gäben im fürstlichen gottshauß Mure, <hi rend="italic">Datum</hi>.
+<lb/>Bescheint Cantzley daselbsten.
+<lb/><hi rend="italic">Dorsal:</hi> Jägermandat im zwing Beinwyll durch des fürstl. gottshauses Mure
+<lb/>daselbst bestellten amman <persName>Hans Melckher Villiger</persName> in der pfarkirchen öffentlich
+<lb/>zue verläsen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StAAG, AA/5991, Fasz. 8, Papier fol.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

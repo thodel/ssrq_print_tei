@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Crie: Bouchers</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-750-1</idno>
+        <idno type="uuid">e69a18af-f5fd-43f0-a808-eabdb8bd4cf8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Crie: Bouchers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1538-05-11" calendar="julian">11. V. 1538</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 346), Nr. 750; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="346" facs="0370"/>
+      <div>
+        <p><lb/>Cryes fayctes et proclamés le 11 de may 1538.
+<lb/>L’on vous fayct assavoyr que tous bochiers ne soyent si ozé ne
+<lb/>si ardys de vendre laz chayer du bneuf plus de sept deniers laz lyvre,
+<lb/>et de dix deniers laz lyvre du mouton, reservé laz cher taxé par
+<lb/>mess<hi rend="sup">rs</hi>, et ce sus laz poiene pour laz premiere foyz de cinq solz, pour
+<lb/>laz secunde cinq solz et perdre laz cher, et pour laz tierce lx solz et
+<lb/>perdre laz marchiandys.
+<lb/>Item que nul ne soyt si ozé ne si ardys de thuere cher ny fere
+<lb/>bocherie allieurs que en les troyz bocheries deputés par mess<hi rend="sup">rs</hi>, et ce
+<lb/>sus laz poiene de cinq solz et perdre laz cher.
+<lb/>Item que tous bochiers soyent tenus de poyé l’ympos mys sus
+<lb/>les bestes qu’il tuent, az laz forme accustumé, et ce sus laz poiene
+<lb/>de laz perdiciou de laz marchiandys et de cinq solz mon[noie] pour
+<lb/>une chesune foyz faytant du contrayre.
+<lb/>Arch. de Genève, <hi rend="italic">R. publ.</hi>, vol. 1, p. 41.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

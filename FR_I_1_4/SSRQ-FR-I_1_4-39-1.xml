@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Paillardise</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-39-1</idno>
+        <idno type="uuid">e560a8a8-ca45-4eaf-9300-a60b58d6de54</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Paillardise</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1514-01-01" to-custom="1514-12-31" calendar="julian">1514—1539</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 56), Nr. 39; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="56" facs="0082"/>
+      <div>
+        <p><lb/>Messeigneurs, pour aultant que j'ay ordonné en mon pais que
+<lb/>les gens | mariés ne doibjnt tenir des pailliardes et que ung de mes
+<lb/>subjets | nommé <persName>Jacquet Verdam</persName> est par moy compelly à laisser son
+<lb/>péché en tel | endroit, je vous prie vollir fere commander a sa fame,
+<lb/>laquelle | est une de vous subjectes <placeName>d'Arbevuiz</placeName>, qu'elle retourne avec
+<lb/>sondit | mary, et d'ores en avant que ilz vivent ensemble en gens
+<lb/>de | bien, ce que ledit Jacquet m'a promis fere, et si fait aultrement, |
+<lb/>je le chastierey comme aultres mal vivans.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: papier 21,5/9,5 cm.; Arch. d'Etat, Fribourg, lettre du comte <persName>Jean</persName> II de Gruyère, sans date, titre de Gruyères n° 727. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

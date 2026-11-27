@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kriegserklärung der Stadt Burgdorf an Bern</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-29-1</idno>
+        <idno type="uuid">21166a72-31cd-4046-a4e5-08718a268360</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kriegserklärung der Stadt Burgdorf an Bern</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1382-10-01" to-custom="1382-10-31" calendar="julian">[1382 Oktober]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 125), Nr. 29; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="125" facs="0234"/>
+      <div>
+        <p><lb/>Schultheis, rat und burgere gemeinlich ze Berne. Wissent, als von des grossen
+<lb/>unrechtz wegen, so ir únser herschaft von Kyburg dicke und vil getan hant, daz
+<lb/>úns doch billich leid ist, dar umbe wider sagen wir úch offenlich mit disem brieve
+<lb/>und wellen in únsers herschaft von <placeName>Kyburg</placeName> fryd und unfryd sin. Und wellen da
+<lb/>mit únsers aller ere wol versorgot han. Mit urkúnd dis briefs, den wir besigelt ha-
+<lb/>ben mit unser stat gemein insigel, gedrukt ze ende dirre schrift von úns, dem
+<lb/>schultheisen, rat und den burgeren gemeinlich ze Burgdorf.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: StABE, F. Burgdorf, Papier 21 x 16,5 cm, aufgedrücktes Papiersiegel der Stadt Burgdorf. Druck: Fontes X 200 Nr. 394. Teildruck: RQ Bern III 228 Nr. 95, Bem. 2. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Die Kriegserklärung Burgdorfs steht in Zusammenhang mit dem Überfall der Grafen von Kiburg auf die Stadt <placeName>Solothurn</placeName> und der damals von ihnen auch an das mit Solothurn verbündete Bern ab- gesandten Kriegserklärung, die im Original nicht erhalten ist. Zur Datierung: Nach wie vor dürfte F. E. Weltis Argumentation (in: Die Stadtrechnungen von Bern 1375–1384, S. XI) zutreffen, daß die Burgdorfer Kriegserklärung nach jener der Grafen von Kiburg, jedoch vor dem Waffenstillstand zwischen Bern und den Kiburgern abgegeben wurde, so- mit zwischen dem 17. September und dem 16. November liegen muß, wahrscheinlich ist Oktober. Siehe auch RQ Bern III 228 Nr. 95, Bem. 2; Fontes X 200 Nr. 394, dat. „im Oktober“. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

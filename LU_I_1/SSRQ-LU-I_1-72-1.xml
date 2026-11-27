@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ratsboten</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-72-1</idno>
+        <idno type="uuid">63c98e27-9e23-4889-accd-42761dea2a5d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU COD 3655</idno>
+          </msIdentifier>
+          <head>Ratsboten</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1402-03-04" calendar="julian">1402 März 4</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 163–164), Nr. 72; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="163" facs="0238"/>
+      <div>
+        <p><lb/>Es sind rath und hundert überein komen, das sy für diß hin von niemandts wegen
+<lb/>kein kosten wellent haben, jr botten jendert hin ze senden, dann jn deßen kosten,
+<lb/>der jr bedarff, es wäre dann, das einer gefangen läge oder einem schwärlichen
+<lb/>an syn eere gieng old umb einen todschlag und an sinen lyb gieng. Beschehen<note>angesehen COD 1245. b–b Vielleicht nachträglich auf Platzaussparung eingefügt COD 3655.</note>
+<lb/>uff sampstag vor Letare anno<hi rend="sup">b–m</hi> cccc<hi rend="sup">o</hi> ij<hi rend="sup">–b</hi>. 1402.
+<pb n="164" facs="0239"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU COD 3655 („Ältestes Bürgerbuch“) fol. 47v: Abschrift oder Paraphrase Renward Cysats (Druck). – StALU COD 1245 von 1573, fol. 52r: Abschrift Renward Cysats mit der Überschrift Wie man einem burger bottschafft vom rhat geben soll, 1402. Druck: P. X. Weber, Bürgerbuch (Gfr. 75) 122 f. Nr. 53. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Cysat dürfte die Satzung einer heute verlorenen Vorlage entnommen haben. Da er bei seinen Abschriften häufig kürzte, paraphrasierte und unrichtige Datierungen anfügte, besteht für die Korrektheit seiner Überlieferung keine Gewähr. In der Sache scheinen Nr. 9 Art. 236 und die Nr. 177 (Version des RP 1) seine Angaben zu bestätigen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

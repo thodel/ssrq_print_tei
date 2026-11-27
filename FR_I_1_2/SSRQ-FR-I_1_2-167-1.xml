@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment des guets</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1932-01-01" to-custom="1932-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_2-167-1</idno>
+        <idno type="uuid">0caf2484-1d65-46a0-b51a-1381bf5e7da8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment des guets</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1650-01-01" to-custom="1650-12-31" calendar="unknown">1650</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 252–253), Nr. 167; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="252" facs="0274"/>
+      <div>
+        <p><lb/>Il leur est dit et expressément commandé d'estre vigilant et
+<lb/>avoir soing de rabattre toutes les heures de la nuict et du jour¹, et
+<lb/>bien prendre garde du feu, et aussitost ayant apperceu quelque danger
+<lb/>(de quoy Dieu nous préserve) de subitement advertir et faire en sorte
+<lb/>que l'on y puisse apporter un prompt remède au lieu où la chose
+<lb/>arrive, n'estant petite chose que la charge de guette, sur laquelle
+<lb/>toute la ville se repose de leurs circonvoisins. En outre seront tenus
+<lb/>netoyer de glace tous les degréz d'alentour de l'église de monsieur
+<lb/>saint Laurent, de mesme descharger le clocher des eaux et des neiges,
+<lb/>et vuider les lavoirs et advertir s'il y avoit quelque défaut au clochez
+<lb/>et au toydt de l'église, et doivent² l'un ou autre, ou gens capable
+<lb/>à leurs noms, demeurer jour et nuict sur le clocher, rabatre et re-
+</p>
+        <p><pb n="253" facs="0275"/><lb/>gardé à toutes heures par les fenestres pour crainte du feu, et à
+<lb/>l'égard des anterrements feront les fosses de quatre pieds de pro-
+<lb/>fondeur dans l'église, si la place le permet, et hors de l'église dans
+<lb/>le semetière, le tout sur l'inspection de monsieur le fabricien, qu'ils
+<lb/>seront obligés d'avertir dans ce temps-là pour voir s'ils acquittent
+<lb/>leurs devoirs.
+<lb/>NB. Ne tinteront qu'après avoir avertis le capitaine du feu<hi rend="sup">1</hi>.
+<lb/>Arch. d'Eslavayer, R n° 5, fol. 12 v°.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>¹ Ces deux mots sont en marge, d'une autre écriture. ² Dès ce mot, l'écriture est changée. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

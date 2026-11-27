@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Berns Gesuch</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-90.1-1</idno>
+        <idno type="uuid">d00a6452-45c1-42ed-8e06-375e8c486f97</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Berns Gesuch</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1450-06-30" calendar="julian">30. VI. 1450</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 140–141), Nr. 90a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="140" facs="0160"/>
+      <div>
+        <p><lb/>Wir der schultheiß vnd der rät der statt <placeName>Bern</placeName> verjehent offen-
+<lb/>lich vnd bekennent mit difem brief: | als denn Henflin <persName>Witnöver</persName>
+<lb/>von <placeName>Oftringen</placeName>, in vñser herschaft Arburg geseffen, Zofingen | vff der
+<lb/>zillstatt nit fins mûtwillen zornes noch in vyentschaft, denn von vn-
+<lb/>behütsami | eines kindlis louff, daz im in sinem schutz fürschielt, ein
+<lb/>mißual zu geuallen ist, dapon | daffelbe kindli vom leben zem tod
+<lb/>bracht ist worden, darumb nu vñser lieben getrûwen | schultheis rête
+<lb/>vnd burgere von Zofingen meinten, wie der selbe <persName>Witnöver</persName> von
+<lb/>semlicher | geschichte wegen ir statt ewigklichen verlorin fôlte haben,
+<lb/>sol menglich wüssen, daz | die benempten von Zofingen von durch-
+<lb/>lüchtenden fürsten vnd fürstinen, auch ander | fromer wiser vnd er-
+<lb/>berer lüten bitte wegen dem selben <persName>Witnöver</persName> mit vñserm gehellen |
+<lb/>gunst vnd vrloub ir statt Zofingen wider erloubet vnd gönnen hant,
+<lb/>doch ir statt | fryheiten rechten güten gewonheiten vnd alten har-
+<lb/>komenheiten vnschädlichen, wel-|lent auch, daz den selben von Zo-
+<lb/>fingen vnd iren nachkomen semliche früntlichkeit, so si | dem ege-
+<lb/>nanten <persName>Witnöver</persName> also mit vñser gunst vnd wüssent getan vnd er-
+<lb/>zöiget hant, an iren | fryheiten vnd gnaden, als si denn gefryet vnd
+<lb/>von alter barkomen sint, vnschädlich | vnd vnuergrifflich fye, in kraft
+<lb/>dis briefs. Vnd des zu warem vrkünd so hant wir | difen brief mit
+<lb/>vñser statt secrett insigel geben verligelt vff dem lesten tag | brachodes
+<lb/>in dem jar, do man von der gepürt Crifti zalt tusent vierhundert |
+<lb/>vnd fünffzig jar.
+<pb n="141" facs="0161"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 27/18,6 cm im Stadtarchiv Zofingen: Urk. 274. An Pergamentstreifen ist in grünem Wachs das Sekretsiegel (Bermer Festschrift für 1891 Taf. I no 9) eingehängt. Abschrift: Freiheitenbuch I 37 v f im Stadtarchiv Zofingen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

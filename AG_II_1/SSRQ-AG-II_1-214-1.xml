@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gerichtsbarkeit</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-214-1</idno>
+        <idno type="uuid">2ad3dc70-459e-4fbe-a75f-cba97c58c198</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Gerichtsbarkeit</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Schultheiß Räte und Burger der Stadt Bern erkennen wegen prae- tendirender jurisdiction auff Bottenstein: daß der statt Zoffingen der Rechtsquellen des Kts. Argau II. 1. 84</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1711-01-30" calendar="unknown">1711 I. 30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 529–530), Nr. 214; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="529" facs="0549"/>
+      <div>
+        <p><pb n="530" facs="0550"/><lb/>theil Bottenstein, so in den twings-marchen deren von <placeName>Zoffingen</placeName> be-
+<lb/>stehet, und auch der, so sich in das ambt Lenzburg erstrecket und
+<lb/>fametlich außgemarchet ist, mit der underen und mitleren jurisdiction
+<lb/>auff dem fuß, wie andere twings-herren im Ergoͤw nach mit ihnen
+<lb/>gemachtem vertrag felbige besitzen, überlassen seyn solle, worbey es
+<lb/>annoch den verstandt hat, daß die <placeName>gemeinsamme</placeName> deren von Botten-
+<lb/>stein mit denen von <placeName>Bottenweil</placeName> in ansehen deß reisgelts und der
+<lb/>kriegssachen fuͤrters währen solle; hingegen aber soll auch eine statt
+<lb/>Zoffingen ihren anspruch auff die holz-büßen im <persName>Bowald</persName>, <placeName>Bünenberg</placeName>
+<lb/>und <placeName>Ramos</placeName> für alle zeit fallen lassen und derselben halb keine weitere
+<lb/>anfuͤchung thun.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. im Stadtarchiv Zoffingen: Urk. 612, das Siegel haͤngt. Abschrift: Kleines Urbar von 1539 Bl. 182^r im StAArgau. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

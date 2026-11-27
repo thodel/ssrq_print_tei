@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weinausschank eines Bernburgers</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_11-353.1-1</idno>
+        <idno type="uuid">35eee113-9c49-420d-95f7-10e17c85d9c8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A II 639, 266</idno>
+          </msIdentifier>
+          <head>Weinausschank eines Bernburgers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1712-10-03" calendar="unknown">1712 Oktober 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 655), Nr. 353a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="655" facs="0758"/>
+      <div>
+        <p><lb/>Im Streit zwischen der Landschaft Steffisburg und Herrn <persName>Abraham Steiger</persName> um
+<lb/>dessen Weinausschank entscheiden SchuR von Bern, daß ihme herrn Steiger in
+<lb/>seinem säßhauß allein zugelauben seyn solle, wein, so sein eigen gewechs seye,
+<lb/>außzeschenken, jedoch also, daß er darzue weder käß noch brodt oder sonst
+<lb/>andere speiß verkauffen möge, deßen er hierdurch verständiget, zugleich be-
+<lb/>felchnet werde, diessers den interessierten zu eröffnen und so lang darob zehalten,
+<lb/>biß mgh, so dieser sach nochmahlen überlegen laßen, ein anders erkennen und
+<lb/>ihme überschreiben werden.
+<lb/>An die Umgeldkammer mit der Bitte, die bezüglich des Weinausschanks der
+<lb/>Burger auf dem Land ergangene mandat zuerschawwen und was für eine erleütte-
+<lb/>rung, in ansehen des weinaußschenkens der burgern eigen gwechs zu erteilen
+<lb/>[...], mngh vorzutragen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABE, A II 639, 266. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

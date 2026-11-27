@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ausstand</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-1.302-1</idno>
+        <idno type="uuid">33c87e65-ce0e-4894-b236-f2b7ffcd6460</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ausstand</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1630-01-01" to-custom="1630-12-31" calendar="unknown">1630</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679, S. 706), Nr. 1.302; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="706" facs="0198"/>
+      <div>
+        <p><lb/>Widerumb uff obgemelten tag <note>Titel und Text gleicher Schreiber wie Nr. 301 und 303. Vgl. auch Nr. 298 Anm. a.</note> ist witer ermeßret worden, eß sollend ouch
+<lb/>fürhin in allen rechten, eß thräffe ehr oder gut an, die einanderen zu dritten
+<lb/>und necher verwandt sind vom bluohtar, die sollend nit kundtschafft zu sagen
+<lb/>gstelt werden, vil wäniger ouch nit im gericht sitzen. Waß aber zu dritten und
+<lb/>vierten die fründtschafft bethriffs, mögend diesälben wol kundtschafft reden
+</p>
+        <p><pb facs="0199"/><lb/>unnd im gericht sitzen. Waß zil unnd marchen, erbtheilungen, erbschafften,
+<lb/>ehedädigen anbelangt, blipt eß bym artickell im landtsbuoch etc.<note>Am Rand Bleistiftnotiz gilt.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Blatt 66 B und 67 A, Bl Nr. 296 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

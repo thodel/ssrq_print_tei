@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mulino</title>
+        <editor>
+          <persName>
+            <forename>Mario Fransioli con Luisa</forename>
+            <surname>Cassina</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Andrea a</forename>
+            <surname>Marca</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2006-01-01" to-custom="2006-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-TI-A_1-201-1</idno>
+        <idno type="uuid">692d1cbb-7d64-4937-9456-52f3a517980d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Mulino</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="it"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1669-08-16" calendar="unknown">1669 agosto 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ TI A 1 (I. Ordini di Dalpe e Prato (1286—1798), S. 64–65), Nr. 201; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/TI_A_1/TI_A_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="64" facs="0141"/>
+      <div>
+        <p><lb/><note>li. 1, f. 26v</note>1669 a’ dì 16 agosto essendo console Francescho Ginella il nisdar<note>Così nel testo, si intenda snidar.</note> si è ordinato
+<lb/>che per l’avenir se qualonque delli vicini che darà via il ciavo del molino a altri
+</p>
+        <p><pb n="65" facs="0142"/><lb/>che non hano a che far in deto molino che li sia tolto per ogni volta di condagna
+<lb/>lire 6 et poi se lo discomodano che siano obbligati a farlo comodar a sue spese.
+<lb/><note>Aggiunte datate di altre mani. c Ordine cassato.</note> – A’ di 31 december 1708 li vicini ànno ordinato che nesuna persona non
+<lb/>masni più poli sopra il molino deli vicini soto la pena di lire sei et sia dato la mità
+<lb/>al achusatore et chi lo romperà chon deti poli siano obligati a farlo chomodar a
+<lb/>sue spese.
+<lb/>1718 li 31 decembar li vicini àno rafermato li sopranominati ordani et che la
+<lb/>condana sia data un terzo al cusatore. –<hi rend="sup">b c</hi>
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

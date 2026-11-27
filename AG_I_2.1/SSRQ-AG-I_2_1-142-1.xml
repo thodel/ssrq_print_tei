@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der gant halb</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1899-01-01" to-custom="1899-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_2_1-142-1</idno>
+        <idno type="uuid">75fb9730-daca-482b-8296-5133a67bfe5d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Der gant halb</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1520-01-01" to-custom="1520-12-31" calendar="julian">Um 1520</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/2.1 (Das Stadtrecht von Baden, S. 203–204), Nr. 142; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_2.1/AG_I_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="203" facs="0227"/>
+      <div>
+        <p><lb/>Item der gant halb habent min rät vnd vierzig angefechen vnd
+<lb/>geordnet: wenn nu hinfür ein huß oder ander ligend gůt vff die
+<lb/>gant kunt vnd ein tag veil wird gehept, vnd demnach ab der
+<lb/>gant kompt vnd verkouft wirt, so foll den stattknechten der drit-
+<lb/>theil, wie es vff die gant komen ist, werden, vnd ob es zwen tag
+<lb/>viel<note>sie!</note> gehäpt vnd doch nit vsgerüfft wirt, vnd also ab der gant kompt,
+<lb/>so foll den stattknechten die zwen teyl ions werden, vnd wa es aber
+<lb/>den dritten tag veil gehept vnd vsgerüfft wirt, so foll den statt-
+<lb/>knechten der gantz lon vernolgen vnd werden, doch so füllent fy die
+</p>
+        <p><pb n="204" facs="0228"/><lb/>zins, so vff den hůsern oder gütern stand, nit rechnen, sonder den
+<lb/>lon, wie es vff die gant komen, vffgerüft vnd vergantet worden ist,
+<lb/>nemen, von einem guldin an gold ein güten crůtzer, vnd von zwey
+<lb/>pfunt haller acht haller, vnd nit me nemen dann wie es vff die
+<lb/>gant komen ist.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>27 si fehlt.</p>
+      </div>
+      <div>
+        <p>StABaden: Ordnungen und Satzungen fol. 12. Vgl. Ratsmanual II. (1520, montag n. Verena), das die Ordnung teilweise wiedergibt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

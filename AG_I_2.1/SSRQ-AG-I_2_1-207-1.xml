@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordnung im ysen hus</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1899-01-01" to-custom="1899-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_2_1-207-1</idno>
+        <idno type="uuid">5f7eb028-e119-4b51-b55f-979980e2d5fb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordnung im ysen hus</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1550-01-01" to-custom="1550-12-31" calendar="julian">1550</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/2.1 (Das Stadtrecht von Baden, S. 239–240), Nr. 207; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_2.1/AG_I_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="239" facs="0263"/>
+      <div>
+        <p><lb/>Item alles ysen, so har gen Baden gfürt vnd geschickt würt,
+<lb/>soll ein husmeister von den fürlüten empfachen vnd inzellen was sy
+<lb/>im bringen, vnd danne widerumb vffhin zellen, vnd so er im vff-
+<lb/>zellen etwas minder findt, so soll er sölichen verlurst abtragen.
+<lb/>Item sin belonung ist von zwentzig schilling ysen zwen batzen
+<lb/>vnd minen herren auch zwen batzen vnd fünf schilling zoil vnd
+<lb/>zechen schilling gleyt. Sölich gelt sol er alle jar einmal zů <placeName>Zürich</placeName>
+<lb/>abrechnen vnd inzüchen.
+</p>
+        <p><pb n="240" facs="0264"/><lb/>Actum durch min herren die räth im 1550 jar.
+<lb/>Es foll ouch ein ieder husmeister für ii C guldin bürgschaft
+<lb/>geben, damit die kouslütt dester habender syend inen das ir zů über-
+<lb/>schicken.<hi rend="sup">1</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>¹ vnd von einem — nemen von Stadtschreiber Ulrich Bodmer hinzugefügt. </p>
+      </div>
+      <div>
+        <p>StABaden: Ordnungen und Satzungen fol. 134. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

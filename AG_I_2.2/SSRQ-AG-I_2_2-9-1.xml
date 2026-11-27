@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Abzug zwischen Brugg und Baden</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1899-01-01" to-custom="1899-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_2_2-9-1</idno>
+        <idno type="uuid">ea435949-bc84-4c82-b768-5c0f5982ee06</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Abzug zwischen Brugg und Baden</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1386-01-01" to-custom="1386-12-31" calendar="julian">1386, 27. X</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/2.2 (Das Stadtrecht von Brugg, S. 23–24), Nr. 9; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_2.2/AG_I_2.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="23" facs="0037"/>
+      <div>
+        <p><lb/>Wir Leupolt von gots gnaden <persName>hertzog</persName> ze Österrich ze Steyr ze
+<lb/>Kernden vnd | ze Krain, graf ze Tyrol etc. tun kunt vmb die stôzz
+<lb/>vnd missel-|lung, so find zwifchen vnsrer statt ze Baden ainhalden
+<lb/>vnd vnsrer | statt ze Brugg anderthalben von der abzug wegen, so
+<lb/>si von ainander ne-|ment, wenn ainr von Baden ze Prugg ain weib
+<lb/>nimpt oder ainr von | Prugg zu Baden auch ain hauffrown nimet;
+</p>
+        <p><pb n="24" facs="0038"/><lb/>also mainen vnd wellen | wir ernstlich, daz dieselben stôzz von fôlher
+<lb/>abczüg wegen zwifchen in nv | fürbazz gentzlich abfein vnd daz si
+<lb/>mit ainander darumb baidenthalb | nichts mer zeschaffen haben vnd
+<lb/>von ainander vmb die fach vmbefwert | vnd vmbechümbert beliben.
+<lb/>Vnd emphehlen vnserm lantuoͤgt in Ergow, wer | der ye dann ist,
+<lb/>vnd wellen auch ernstlich, daz er die egenant vnser baid stett | dabey
+<lb/>schirm vnd halte von vnsern wegen. Mit vrchund ditz brifs, geben
+<lb/>ze | <placeName>Baden</placeName> an land Symons vnd land Judas abend apoftolorum anno
+<lb/>domini | millesimo trecentesimo octuagesimo sexto.
+<lb/>(Unter dem Falz:)
+<lb/>H. Gessler
+<lb/>R. <persName>Wehinger</persName>
+<lb/>et consilium.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> hier ist biß ausgestrichen. <hi rend="sup">2</hi> hier ist gnad ausgestrichen. 35 </p>
+      </div>
+      <div>
+        <p>Original: Perg. 21,2 : 16 cm (incl. 2,6 cm Falz) im StABr.: Urk. a 4. Siegel eingehängt, stark beschädigt, rotes Wachs; von der Umschrift erhalten: . . . § DEI GRAC . . . , in Dreipaß die drei Wappenschilder. Druck nach einer Abschrift im Stadtarchiv Baden im UBBaden ed. Welti I 139 n. 176 und Argovia I 65. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

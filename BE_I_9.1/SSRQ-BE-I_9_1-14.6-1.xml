@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der kärlislüten belonung und ordnung</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1967-01-01" to-custom="1967-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_9_1-14.6-1</idno>
+        <idno type="uuid">d22bd8fb-ad0d-4fad-bf7a-e4f4cf5de7a5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Der kärlislüten belonung und ordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1538-01-01" to-custom="1538-12-31" calendar="julian">1538/1558(?)</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/9.1 (Das Stadtrecht von Bern IX: Gebiet, Haushalt, Regalien, S. 43–44), Nr. 14ζ; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_9.1/BE_I_9.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="43" facs="0071"/>
+      <div>
+        <p><lb/>1. Die kärlißlüt oder herdfürer mögen die buwherren annemmen und
+<lb/>bestellen, ouch widerumb urlouben, wie inen gevalen und der stat nutz
+<lb/>und nodturft sin wil; die ouch den herd und allen wüst allenthalben in den
+<lb/>gassen ufrumen und an die ort, dahin sy gewyst werden, füren sölent. Sy
+<lb/>sollent ouch ander arbeit, dero sy von den buwherren geheissen werden, oder
+<lb/>je von den wärchmeisteren, --- ane widersprechen vollbringen.
+</p>
+        <p><pb n="44" facs="0072"/><lb/>2. Sy sollent --- einem buwherren, wenn sy angenomen werden, ge-
+<lb/>loben, abents und morgens an- und abfaren, wie das --- bishar allweg der
+<lb/>bruch und gwonheit gsin ist.
+<lb/>3. Darumb git man einem kärlisman, der mit einem roß fart, von Sant-
+<lb/>Peterstag zu ufstagen bis uf Sant-Gallentag für sin belonung für roß und
+<lb/>man 7 ß; --- von Sant-<placeName>Gallentag</placeName> an bis uf Sant-Peterstag soll er im tag
+<lb/>nit mer dann einmal ufsetzen um einen Taglohn von 6 ß.
+<lb/>4. Wann aber deß herds und wüsts allenthalben in der stat so vil ligt,
+<lb/>das man etlich darzu muß anstellen, herdt ze füren, so git man einem, der
+<lb/>zwey roß füret, alltag summer und wynter --- 10 ß.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Von anderer Hand, nach den Einträgen <persName>Cosmas Alders</persName>, beigefügt. </p>
+      </div>
+      <div>
+        <p>Stadtarchiv Bern. Bauamts alter urbar I 44. </p>
+      </div>
+      <div>
+        <p>Bemerkung 1559 Januar 24: SchuR beschließen auf Antrag der Bauherren, das man den karlislüten von jeder bennten herd oder gmüder 6 ß durch den banc hinwäg gäben --- und darzu einem jeden zur wuchen einen halben müt haber umb 8 ß gewürdiget, wie von alter har laßen ---; die bännen oder das gschirr (sind mrg) gend sy inen darzu; bickel und schuflen auch<hi rend="sup">1</hi> (aaO 46. - Vgl. RM 347.99). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

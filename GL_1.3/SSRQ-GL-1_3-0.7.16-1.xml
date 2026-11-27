@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schaffung eines eigenen ev. Archivs</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_3-0.7.16-1</idno>
+        <idno type="uuid">a0ae6cf2-23d3-450b-b2d8-9e51b8db46ce</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schaffung eines eigenen ev. Archivs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1755-01-01" to-custom="1755-12-31" calendar="unknown">1755</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate), Nr. 39B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1111" facs="0137"/>
+      <div>
+        <p><lb/>Finden mgh und samtlische herren landtleuth ganz angemessen und höchst
+<lb/>nöhig, dass evangel. standts wegen an einem archiv solle gearbeited und zu
+<lb/>dessen in stand stellung, welches ohne kosten des landts beschehen solle,
+<lb/>direktoren und copisten zubesstellen sein werden, mithin die oberkeitlichen
+<lb/>schriften aller ohren, wo sie in particular henden ligen, bim eydt sollen
+<lb/>erforderet und fürderlich eingeholt werden.
+<pb facs="0138"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ELGP 11 </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Der Rat setzte dann am 13. Mai eine Kommission ein, welche die alten Schriften und Dokumente bei Privaten zusammensuchen sollte, und am 22. Juni berichtete diese Kommission bereits über ihre ersten Massnahmen (ERP 29). Als am 29. Mai 1779 die ev. Kanzlei mitteilte, dass sowohl die gemeinen als auch die ev. Protokolle in verschiedenen Häusern zerstreut seien und bald vor denen mäusem nicht sicher seien, wurde beschlossen, dass man evangelischerseits ein anständigen kasten in der evangel. archivstuben auf der evang. schul zu Glarus gegen der </p>
+      </div>
+      <div>
+        <p>spittahl seiten hinauf mit guter beschlüsig deswegen machen lassen solle. Beinebst sollen auch über alle gemeine und evangel. protocolle inventaria gezogen und alle in einer richtigen ordnung dem kasten beigelegt werden, welches in standt zu bringen schreiber dieses befehlen worden (ERP 43). Am 4. Februar 1798 beschloss der ev. Rat: Die auf dem schul archiv befindlichen bundsbriefe und andere schriften sollen in den kasten des evang. schatz gewölbs in eine trucken zur verwahrung gelegt werden, so wie die zwey copien des sogenannten 4 orten pundts und Stantzer briefs, worbei anzumercken, das in bemelt trucken nur die originale bemelter zwey punden gelegt werden und die zwey copie sind auf das schulhusarchiv in eine schachtel bim eingang der thür zu linker seiten gelegt und verwahrt werden (ERP 51). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

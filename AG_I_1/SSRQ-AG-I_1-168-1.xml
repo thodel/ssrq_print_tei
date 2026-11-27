@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzug</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1898-01-01" to-custom="1898-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_1-168-1</idno>
+        <idno type="uuid">cb79c8f4-01b9-43bf-8b8c-f43a67e545f3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Einzug</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1579-01-01" to-custom="1579-12-31" calendar="julian">1579-09-23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/1 (Das Stadtrecht von Aarau, S. 282), Nr. 168; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_1/AG_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="282" facs="0310"/>
+      <div>
+        <p><lb/>Item wan ein burgers son eine zur eh nimpt, die vßerthalb vnser
+<lb/>gnd. herren von Bern bieten gfeßen, vnd hie hußheblich sitzen wölte,
+<lb/>die sol zů inzug geben x ℔.
+<lb/>Mer ist geordnet, daß nun mer zwey ehmöntchen, die zů burger
+<lb/>angnomen vnd in vnser gn. herren land gfeßen weren, da sol der
+<lb/>man zů inzug geben xx ℔ vnd die frouw x ℔.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Stadtarchiv Aarau: Ratsmanual 29 fol. 133. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

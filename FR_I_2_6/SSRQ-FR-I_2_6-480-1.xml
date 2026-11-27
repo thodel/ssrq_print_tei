@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance pour les bouchers</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-480-1</idno>
+        <idno type="uuid">0adb8fc6-1347-49f0-b4b5-65ef9abf1ed2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordonnance pour les bouchers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1438-10-03" calendar="julian">1438 octobre 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 374–375), Nr. 480; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="374" facs="0387"/>
+      <div>
+        <p><lb/>Contre les masaleir
+<lb/>fol. 135
+<lb/>Le tier jour d'octobre, l'an mil III<hi rend="sup">c</hi> et XXXVIII, est ordonné per messeignieurs
+<lb/>conseil et LX que nul masaley ne mette chastron ni faya ou masel didant la pel
+</p>
+        <p><pb n="375" facs="0388"/><lb/>excepta agniel qui aleitont. Et ly quel qui feraz le contraire soit <hi rend="italic">condampney</hi> pour
+<lb/>chasconne foyz ou ban de C s. a <hi rend="italic">recovreir</hi> per le <hi rend="italic">burgermeister</hi> per clamme ou
+<lb/>per notesce ou per les maistres dou masel. <note>Acte cancellé. – Dans le coin droit du folio: Augustin recipit. Il s’agit probablement d’Augustin Vogt, notaire et bourgeois de Fribourg, voir AEF, Affaires de la ville, A 139, p. 45–74. Ce clerc tint le livre noir de 1429 jusqu’à sa mort (ca. 1463) et fut clerc de la justice.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Reg.: R.D., 8, p. 232.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

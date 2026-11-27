@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Freie Arzt- und Schärerwahl auf Druck von Bern</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_11-184-1</idno>
+        <idno type="uuid">e7fc685f-614a-4216-b951-de8bb9db4c37</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A II 601, 166</idno>
+          </msIdentifier>
+          <head>Freie Arzt- und Schärerwahl auf Druck von Bern</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1704-04-08" calendar="unknown">1704 April 8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 353–354), Nr. 184; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="353" facs="0456"/>
+      <div>
+        <p><lb/>SchuR von Bern senden an den Schultheißen von Thun einen Bericht, daraus er
+<lb/>ersehen werde, welcher maßen geklagt werde, daß die doctor und schärer zu
+<lb/>Thun sich einer superioritet und vorrechtens von anderen ärzten annaßgen
+<lb/>wollind. Nun verwunderen ir gnaden sich hierüber nit wenig, als die da gefun-
+<lb/>den, daß mänigklich in der freyheit stehe, sich der ienigen ärzten und mitlen zu
+<lb/>bedienen, worzu ein ieder lust hat.
+</p>
+        <p><pb n="354" facs="0457"/><lb/>Maßen ihme hiemit befohlen werde, solches seinen amtsangehörigen zu Thun
+<lb/>zu insinuiren dahin, daß sie sich nit weiters underfangind, jemand deßhalb
+<lb/>einichen yntrag oder hinderinus zethun. Fahls aber dieselben einiche erhebliche
+<lb/>und berichtwürdige gründ harwider anzubringen hetten, solle er deren ir gnaden
+<lb/>berichten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABE, A II 601, 166. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

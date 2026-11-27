@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Armuriers</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2232-1</idno>
+        <idno type="uuid">39e1e133-c086-41b3-a111-483124b0a372</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Armuriers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1668-06-13" calendar="unknown">13. VI. 1668</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 355), Nr. 2232; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="355" facs="0395"/>
+      <div>
+        <p><lb/>Sur ce qui a esté representé que de tous les maistres armuriers
+<lb/>il n'y en a qu'un qui soit citoyen, lequel pretend d'estre toujours
+<lb/>maistre juré avec un autre, suivant un arrest qui porte que des deux
+<lb/>jurés il y en aura toujours un citoyen, ce que les autres maistres ne
+<lb/>peuvent souffrir, et disent que, lad. charge estant annuelle, led. arrest
+<lb/>ne peut avoir lieu que lorsqu'il y a plusieurs maistres citoyens qui
+<lb/>peuvent estre changés alternativement; — arresté que led. citoyen
+<lb/>sera continué conformément aud. arrest, à la charge toutesfois qu'il
+<lb/>ne pourra aller seul en visite, à peine de dix florins d'amende<hi rend="sup">1</hi>.
+<lb/>R. C., vol. 168, fol. 113.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

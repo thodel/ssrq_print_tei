@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Blutbann</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-82-1</idno>
+        <idno type="uuid">8bf6a6ca-3ab5-4b1c-b6f0-705ded318c11</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Blutbann</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1442-01-01" to-custom="1442-12-31" calendar="julian">1442</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 125–126), Nr. 82; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="125" facs="0145"/>
+      <div>
+        <p><lb/>Wir Fridreich von gotes gnaden römifcher künig, zu allen zeiten
+<lb/>merer des reichs, herczog ze Österreich | ze Steir ze <placeName>Kärnden</placeName> vnd
+<lb/>ze <placeName>Krain</placeName>, graue ze <placeName>Tirol</placeName> etc., bekennen vnd tū kund offenbar mit
+<lb/>disem brief | allen den, die in sehen oder hören lesen, daz wir den
+<lb/>erbern weysen den rêten gemainklich vnsern lieben | vnd getrewen
+<lb/>der stat Zofingen im Ergew gewalt gegeben haben vnd geben auch
+<lb/>von römifcher kuniglicher | macht in kraft des briefs, daz si zehen
+<lb/>jar nachst nacheinander von datum des briefs ze raitten ainem |
+<lb/>yeglichem irem schulthaiffen den ban über das pluet ze richten
+<lb/>leihen mugen, alsofft das in der obberurten | zeit not ist vnd sich
+<lb/>gephrn wirdet vnguerlich. Mit vrkund des briefs, geben zu
+<lb/>Frankfurt an sand | Mariemagdalen tag nach Crifts gepurde tawfent
+<lb/>vierhundert vnd darnach in dem zwayvndvierzigsten | jar, vnsers
+<lb/>reichs im dritten jar.
+<lb/>Commissio propria domini regis.
+<pb n="126" facs="0146"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 29,5/21,8 cm im Stadtarchiv Zofingen: Urk. 241. Das rückseitig aufgedrückte kleinere Siegel ist stark beschädigt. Abschrift: Freiheitsbuch I 23 im Stadtarchiv Zofingen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

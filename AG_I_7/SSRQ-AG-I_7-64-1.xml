@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>König Sigmund bestätigt die Freiheiten Rheinfeldens</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1917-01-01" to-custom="1917-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_7-64-1</idno>
+        <idno type="uuid">7be852c5-d090-4998-9f7f-7976df583985</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>König Sigmund bestätigt die Freiheiten Rheinfeldens</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>64. König Sigmund bestätigt der wieder an das Reich genommenen Stadt Rheinfelden alle ihre Freiheiten vnd sunderlich alle briene, die sy oder ire pfantschafte der jerlichen stewer daselbs zu Rinselden</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1415-01-01" to-custom="1415-12-31" calendar="julian">1415</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/7 (Das Stadtrecht von Rheinfelden, S. 51–52), Nr. 64; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_7/AG_I_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="51" facs="0067"/>
+      <div>
+        <p><pb n="52" facs="0068"/><lb/>von dem ryche vnd den [<persName>herzogen] von Osterrich</persName> haben . . . doch
+<lb/>also, das wir vnd vnser vorgeanten nachkomen vnd niemands anders
+<lb/>foliche pfaͤntschafte wider losen mogen vmb solich summe als dann
+<lb/>die vorgesecz ist, welch tzste im jare das ist. <hi rend="italic">Er bestaͤtigt der Stadt</hi>
+<lb/><hi rend="italic">ferner</hi> den czoll vff der bruck vber Rin daselbs, also das sy den fur-
+<lb/>baß mer innemen sollen vnd mogen, als sy den bisher ingenomen
+<lb/>haben, die ytzgenant brucke daran in redlichem buwe tzu behalden,
+<lb/>doch biß vff vnser oder vnser nachkomen an dem ryche widerruffen.
+<lb/>Ouch haben wir in die besunder gnad vnd fryheit getan vnd gegeben,
+<lb/>tun vnd geben in die von romischer kuniglicher macht mit difem
+<lb/>brieff, das sy offenbare stroffenrowber, diebe vnd ander schedlich vnd
+<lb/>vbeltetig lute in derselben stat Rynfelden bannile, als lang vnd breite
+<lb/>die vnguerlich ist, angriffen, vohen vnd in dieselbe stat fuͤren vnd
+<lb/>von in richten mogen als recht ist, doch vnschedlich andern land-
+<lb/>gerichten vnd gerichten an iren rechten. — 1415 VI. 17. <placeName ref="loc013505">Konstanz</placeName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Drucke: Hugo, die Mediatsierung der deutschen Reichsstaͤdte, S. 363; Urk. n° 90. Burkart S. 764 ff. (mit unrichtigem Datum). Reg. imp. XI. I. n° 1761. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Friedensschluß der Stadt Bern und ihrer Eidgenossen von Burgund mit den Luzernern</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1945-01-01" to-custom="1945-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_3-7-1</idno>
+        <idno type="uuid">655d14c0-1375-4251-91ac-6090070384ce</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Friedensschluß der Stadt Bern und ihrer Eidgenossen von Burgund mit den Luzernern</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Schultheiß und Burger von Bern „und alle unser eitgnoze von Buorgendon kommen „einre sune uberein --- mit unsern vriunden von Luzzerron“: beide Teile verzichten auf Ersatz des Schadens, den sie sich gegenseitig in ihrem Krieg angetan haben. Sie geloben „mit eiden [1.] dz wir unz ze phingesten, danne uber viunf jar wider in nicht sin, wan dur unsern rechten herren, ane var. [2.] Swer in in der- selben jarzale kein gewalt tät, so sun wir vuonzech man han ein</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1251-05-15" calendar="julian">15. Mai 1251</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 29–30), Nr. 7; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="29" facs="0047"/>
+      <div>
+        <p><pb n="30" facs="0048"/><lb/>manot in ir stat an ir schaden, ir lib und ir güt ze schirmenne.
+<lb/>[3.] Wil aber jeman von Berne ald unser eitgnoze von Buorgendon
+<lb/>dirre süne niht han, daz sun wir in sagen siben tage vor; der selbe
+<lb/>sol in kein schaden tün, ee er siben tage von unser stat gewesen ist.
+<lb/>Swaz gütes er in unserm gerichte het, des sol sich der rat und die
+<lb/>rihterre underwinden, also dz ez in sin gewalt mit nuzze noh mit
+<lb/>gewer niemer chome, ee er den schaden geb[e]zzere. [4.] Wir sun
+<lb/>nieman von <placeName>Luzzerron</placeName> phenden, er si bürge ald gelte. [5.] Swer jeman
+<lb/>von Luzzerron ansprichtet umb totgevehte, des sol er in ze rede stozzen;
+<lb/>und wil er sich des entreden selb dritte ze den heiligon, dz sol er
+<lb/>von im nemen“.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: St. Luzern. Pergament 11.5×13.5 cm. Siegel fehlt. Druck: F. II. 339 Nr. 313. Corpus der altdeutschen Originalurk. I (1932) 77 Nr. 18. Kopp. Urk.buch I. 1. Eidg. Absch. I. 2. Nr. 1. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

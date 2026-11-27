@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Accord de Saint-Jean entre Humbert de Grammont, évêque de Genève, et Aimon, comte de Genève</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-5-1</idno>
+        <idno type="uuid">6009d234-7d1a-49da-ba51-6e2f29f244d1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Accord de Saint-Jean entre Humbert de Grammont, évêque de Genève, et Aimon, comte de Genève</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1124-01-01" to-custom="1124-12-31" calendar="julian">S. d. [1124—1128]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460, S. 6–7), Nr. 5; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="6" facs="0028"/>
+      <div>
+        <p><lb/>In nomine Domini. Notum sit cunctis fidelibus quod domnus
+<lb/>Umbertus, Gebennensis episcopus, et Aymo, comes, apud S. Johannem
+<lb/>Gebennis inter se unanimiter concordantes, tale placitum fecerunt.
+<lb/>Domnus Aymo comes laudavit ut clocarium unde discordia erat fieret.
+<lb/>Stacio comitis in civitate in cognitione episcopi sit, ita tamen ut
+<lb/>comes et familia ejus ecclesie ……<note>Voir ci-dessus, p. 4, l. 34.</note> et ecclesiasticis rebus non
+<lb/>noceat, et vadimonia sua per vim alicui non ponat et cum recesserit
+<lb/>non dimittat. Moneta in manu episcopi sit, sed si monetarii falsam,
+<lb/>quod absit, aliquando monetam fecerint, jussu episcopi comes justitiam
+<lb/>faciat. Omnes sacerdotes et diacones totius episcopatus in manu sua,
+</p>
+        <p><pb n="7" facs="0029"/><lb/>sicuti canonicum est, episcopus habeat. Et quicquid in placito apud
+<lb/>Sasellium<note>Lisez: dimiserunt.</note> determinatum fuit ex utraque parte firmiter maneat. Et,
+<lb/>sicut juratum fuit ab Ugone de Terniaco, Dalmacio de Gayo, <persName>Ricardo</persName>
+<lb/>vicedomino, <persName>Sybodo de Civitate</persName>, et de omnibus de quibus lis erat,
+<lb/>sic teneatur; ea que isti post sacramentum manifestaverunt et que
+<lb/>adhuc manifestaturi sunt, comes Aymo in sacrata manu episcopi sicut
+<lb/>homo suus laudavit et osculo se tenere confirmavit. Signum Hai-
+<lb/>meradi prioris Habundancie. Signum <persName>Petri</persName> prioris <persName>Sancti Johannis</persName>, Al-
+<lb/>berici decani, Aymonis prepositi de Pell[oniacо], Ricardi vicedomini,
+<lb/><persName>Willelmi dapiferi</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: perdu. Impr.: Cibrario et Promis: <hi rend="italic">Documenti, sigilli e monete appartenenti alla storia della</hi> <hi rend="italic">monarchia di Savoia</hi> (Turin, 1833, in-8), p. 40, d'après l'original que les éditeurs auraient tiré des Archives de Genève. Régeste: R.G., n° 268. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Traduction française abrégée</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-0.2.3-1</idno>
+        <idno type="uuid">88c301ce-4262-4b1d-a3ae-cbc95a8acbe3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 21, 1, fol. 193</idno>
+          </msIdentifier>
+          <head>Traduction française abrégée</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1542-08-03" calendar="julian">1542 août 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 82), Nr. II; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="82" facs="0128"/>
+      <div>
+        <p><lb/>Du 3e d'août 1542
+<lb/><note>fol. 193, al. 1</note>
+<lb/>Est commandé que les femmes condampnées à mort ne deussent estre mises
+<lb/>au gibet, ains estre noyées et gettées en la riviere aux lieux là où l'on trouve des
+<lb/>rivieres. Mais là où il n'y a point de rivieres, que l'on leur doibge copper la teste
+<lb/>et après les ensepvelir, excepté les heriges, lesquelles seront executées par le feu.
+<lb/>Et touchant celles qui gastent leurs propres enfans seront ensepvllies toutes
+<lb/>vives.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 21, 1, fol. 193. Autres références: AEB D MissB Y, p. 164. </p>
+      </div>
+      <div>
+        <p><hi rend="italic">REMARQUE</hi> <hi rend="italic">Le Conseil rappelle l'ordonnance du 3.8.1542 à propos d'un cas particulier le 27.1.1545</hi><hi rend="sup">4</hi>. </p>
+      </div>
+      <div>
+        <p>1 Cf. Maurice v. d. MÜHLL, Maléfices et Cour impériale, p. 115. 2 Cf. Hermann RENNEFAHRT, Grundzüge, III, p. 59. 3 Cf. RENNEFAHRT, ibid., III, p. 40. 4 Cf. AEB W MissB C, fol. 57vo. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

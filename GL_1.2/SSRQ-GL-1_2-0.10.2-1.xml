@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Protokollierung</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.10.2-1</idno>
+        <idno type="uuid">1b875cda-8548-48c2-a98d-7faf062ab08e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Protokollierung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1602-01-01" to-custom="1602-12-31" calendar="unknown">1602</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 20D; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="767" facs="0259"/>
+      <div>
+        <p><lb/>Min herren hand erkendt und verordnet, das fürhin die landtschreiber in nüner
+<lb/>und fünffer grichten söllend die kundtschafften uffschreiben, so der selbig
+<lb/>handell, darumb die kundtschafft gstelt, nüt usgmacht sonder witer ingstelt
+</p>
+        <p><pb facs="0260"/><lb/>und uffzogen wurde, jedoch umb ein billichen lon nach dem die kundtschafft
+<lb/>lang und die landtschreiber erfordernd.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>GRP 18 Bemerkungen: Am 4. Juni 1683 bestimmte der 3fRat, dass die Landschreiber in den Neunerund Fünfergerichten der patheyn klag und andtworth, so kurz alss auch möglich syn wird, wie von aldem härö gebraucht, neben den urtlen anzuesetzen schuldig syn (LGP I S. 25), und 1737 ermehrte die Landsgemeinde, dass füröhin zu allen augenscheins urtlen und rechtbottn eigne protocola geführt und selben fleissig inverleibt werden sollen (LGP I S. 335). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

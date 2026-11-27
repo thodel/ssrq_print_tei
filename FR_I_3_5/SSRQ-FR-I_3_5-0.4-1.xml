@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Item epistola ad beguinas in Friburgo</title>
+        <editor>
+          <persName>
+            <forename>Albert</forename>
+            <surname>Bruckner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1958-01-01" to-custom="1958-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_5-0.4-1</idno>
+        <idno type="uuid">bb007de1-5172-4cc8-b1dc-bc53dd3f11d4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Item epistola ad beguinas in Friburgo</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1410-01-01" to-custom="1437-12-31" calendar="julian">1410-1437</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/5 (Das Notariatsformularbuch des Ulrich Manot, S. 688–689), Nr. CCLXXII; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_3_5/FR_I_3_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="688" facs="0704"/>
+      <div>
+        <p><lb/><note>fol. 202 v</note>// Frater Franciscus, sacre theologie professor, prior provincialis
+<lb/>provincie Reni et Swevie ordinis fratrum heremitarum sancti Augustini,
+<lb/>dilectis sororibus nostris beguinabus morantibus in Friburgo Ochtlandie
+<lb/>in … in <placeName>Augia</placeName> presentibus et futuris salutem in domino sempiternam.
+<lb/>Intellexi reverendum in Christo patrem … de Arg. olim nostri ordinis
+<lb/>priorem generalem, vobis quasdam ordinaciones tradidisse, quas quidem
+</p>
+        <p><pb n="689" facs="0705"/><lb/>ordinaciones tamquam laudabiles et honestias tenore presencium, attenta
+<lb/>tanta patris reverencia, sufficiencia et honestate humiliter cum devotione
+<lb/>sincera amplector ut decet, accepto et mando priori ceterisque fratribus
+<lb/>conventus Friburgi antedicti, quatenus dictis ordinacionibus prefati
+<lb/>reverendissimi patris minime presumant contradicere vel quovis modo
+<lb/>obviare per obedientiam salutarem. Datum in dicto Friburgo anno
+<lb/>domini etc. sub sigillo nostri provincialatus.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^a iura, Original ^b Folgt halb ausgelöschtes Wort </p>
+      </div>
+      <div>
+        <p>^1 Amedeus de Villare war Kastellan der Grasburg 1392–1398 (Burri a. a. O., 18, 1907, 182 ff.). </p>
+      </div>
+      <div>
+        <p>30 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

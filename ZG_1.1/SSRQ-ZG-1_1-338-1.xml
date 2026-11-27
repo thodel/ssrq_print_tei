@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zuger Bund</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_1-338-1</idno>
+        <idno type="uuid">9c497f01-dc20-4141-82d3-e005a50be9bd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zuger Bund</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>338. Die Stadt Zürich, die Stadt Luzern, Stadt und Amt Zug und die drei Länder Uri, Schwyz und Unterwalden schließen den ewigen Bund und geloben sich Waffenhilfe.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1352-06-27" calendar="julian">1352 Juni 27</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt, S. 195), Nr. 338; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="195" facs="0233"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>a) Or. verloren. – Kopien: StASchwyz Nr. 150, Vidimus 1366 (siehe unten); StAZürich, Stadt und Land 361, Vidimus; StAZürich, Stadt und Land 364, Vidimus; StAWien, Abt. Haus-, Hofund Staatsarch., HS Böhm 412, Sign. W. 212. </p>
+      </div>
+      <div>
+        <p>b) Neuausfertigung von 1454 (siehe unten): StAObwalden Nr. 22; StAZürich, Stadt und Land 372; BAZug Nr. 17; <placeName>StALuzern</placeName>, Zug. Urk., Fasz. 34; StASchwyz Nr. 150. – Kopien: StAObwalden, Weißes Buch v. Sarnen, S. 57; StALuzern, Fasz. 113; ebd., Silbernes Buch, fol. 5 b ff.; Bürgerbibl. Luzern, Ms 114 S Cysat, Collectaneen, fol. 15 b; StABern, Schloßarch. Hallwil, Papierrödel. – Druck: Chmel, Sitzungsber. der Wiener Akademie, histor. Klasse, Bd. 2, S. 459; UBZG Nr. 1 (beide Fassungen); Gfd 6, S. 12; EA I, 2, S. 275; v. Ah, Die Bundesbriefe, S. 59; Durrer-Ehrbar, Die Bundesbriefe, S. 23; Tschudi, Chronik I, S. 412 b; Stadlin, Topogr. 3, S. 357; QW I, 3, 995. – Facsimile: v. Castelmur, Der alte Schweizerbund, bei S. 64; ZK 1927. – Reg.: Gfd 20, S. 223; Nabholz-Kläui, Quellenbuch, S. 19; QW III, 1, S. 80. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

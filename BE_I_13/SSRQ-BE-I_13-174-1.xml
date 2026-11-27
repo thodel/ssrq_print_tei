@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ehebrechergefängnis</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-174-1</idno>
+        <idno type="uuid">0a06c457-a5eb-42a8-b769-aa08fc04e0e2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ehebrechergefängnis</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1532-11-01" calendar="julian">1532 November 1</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 222), Nr. 174; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="222" facs="0261"/>
+      <div>
+        <p><lb/>Min herren [der Rat] haben geordnet, das der thurn, den man nempt das thub
+<lb/>huß, soll von disem tag hin der eebrechern thurn und gefängknüss sin und bely-
+<lb/>ben, und soll ouch <persName>Bendicht Blüm</persName> uff hütt zùm ersten dorinn geleyt werden etc.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StdtA Biel, RP 7, 391. </p>
+      </div>
+      <div>
+        <p>^a Randtitel in der Vorlage: Der eebrechern thurn unnd gefängenschafft. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

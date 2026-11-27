@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gnadengesuch um Aufhebung der Verbannung</title>
+        <editor>
+          <persName>
+            <forename>Pascale</forename>
+            <surname>Sutter</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2007-01-01" to-custom="2007-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-II_2_1-105-1</idno>
+        <idno type="uuid">78ec78a8-0dc0-4b21-a721-d6a5a35c2fa8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH A 341.1.14</idno>
+          </msIdentifier>
+          <head>Gnadengesuch um Aufhebung der Verbannung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1496-10-19" calendar="julian">1496 Oktober 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG II/2/1 (Rechtsquellen der Stadt und Herrschaft Rapperswil (mit den Höfen Busskirch/Jona, Kempraten
+    und Wagen), S. 310–311), Nr. 105; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_II_2_1/SG_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="310" facs="0384"/>
+      <div>
+        <p><lb/>Unnser willige dienst und alles das wir eren und güttes vermögen etc. bevor
+<lb/>strenngen, vesten, fürsichtigen, ersamen und wysen wir sind bericht jr Agnesen
+<lb/><persName>Nègerin</persName>, unser hindersässen, vor ettwas verrückten tagen uwer statt, gericht und
+<lb/>gebiett verboten, ursachh jr wol andenck sindt etc. Här umb jst unnser bitt und
+<lb/>begeren gedachtem frowlin uwer statt gericht und gebiett uffthün, sy jrs eids
+<lb/>darumb gethan ledigen, uch also guttwillig harjnn bewisen bemele frow befinde
+<lb/>disser bitt und furdürngen genossen, wellend wir jn solchem verglichen und
+<lb/>mererm dienstlich beschulden. Datum mittwüchh nach Galli anno salutis etc.
+<lb/>Lxxxxvj.
+<lb/>Schultheiss und raütt ze Rappreswyll.
+<pb n="311" facs="0385"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="font_change">Originaler Brief:</hi> StAZH, A 341.1.14, Pap. 21,5 x 21,5 cm; <hi rend="font_change">Rückseite:</hi> An strenngen, vesten, er- samen, fursichtigen und wysen burgermeyster und raütt der <placeName>statt Zürich</placeName>, unsern sonndern günstigen herren und frunden. </p>
+      </div>
+      <div>
+        <p><hi rend="italic">BEmerkung</hi> Weitere Gesuche um Aufhebung der Verbannung (16.–17. Jh.) vgl. Rats-, Gerichtsprotokolle: StadtARap, Bd. B 1, fol. 5r; B 15b, S. 376; StadtARap, A XXXIIb 2 69c. – Ein Gnadengesuch an Zürich für einen Rapperswiler Bürger, der den Priester zu Egg getötet hatte, vgl. Gagliardi, Dokumente I, 197 n). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

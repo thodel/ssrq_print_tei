@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Nächtliche Angriffe auf die Wächter unter dem Krienbachtor</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-263-1</idno>
+        <idno type="uuid">59607efe-b27c-4349-bce8-16a3af78dcc4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 106r: Eintrag Egloff Etterlins mit der Überschrift Consules et c zu 2^{a} post</idno>
+          </msIdentifier>
+          <head>Nächtliche Angriffe auf die Wächter unter dem Krienbachtor</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1437-06-10" calendar="julian">1437 Juni 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 241), Nr. 263; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="241" facs="0291"/>
+      <div>
+        <p><lb/>Wir hant <hi rend="sup">1</hi> uns erkent, als von der wechtern wegen under dem Kriempach tor, wer
+<lb/>jnen ze nacht dehein leid tüt und dz vintlich wirt, dz dero iegklicher <hi rend="sup">a–j</hi> lib. sol
+<lb/>verfallen sin <note>Möglicherweise auf Platzaussparung nachgetragen (von Egloff Etterlin), davor gestrichen e.</note> än gnad, als dik es beschiht. Einer möcht <note>Davor gestrichen mög.</note> sy ouch jn semlicher
+<lb/>mass halten, min herren wöltent einen fürer straffen nach gelegenheit der sach.
+<lb/>Diss ist offenlich am kantzeln jn der kilchen verkündet, etc.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StALU RP 5A fol. 106r: Eintrag Egloff Etterlins mit der Überschrift Consules et c zu 2^{a} post octa-</hi> <hi rend="italic">vas Corporis Christi = [1437] Juni 10.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. <hi rend="italic">StALU RP 5A fol. 104v, gestrichener Eintrag Egloff Etterlins zu 2^{a} post Corporis Christi =</hi> <hi rend="italic">[1437] Juni 3: Für die c: Wie man versorg, dz man die wechter underm Krienpach tor ze nacht ge-</hi> <hi rend="italic">schirme vor den lüten, die da ze nacht us und jn gand und jnen vil ze leid tünd, etc.</hi> 2. <hi rend="italic">Vgl. oben Nrn. 137, 163a.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

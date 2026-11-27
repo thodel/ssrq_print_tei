@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lehen zu Rumentikon Cham</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_1-98-1</idno>
+        <idno type="uuid">bfe3d0d7-fe1f-4771-bdfa-e21e6e4f62ae</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Muri M. II. G. 2</idno>
+          </msIdentifier>
+          <head>Lehen zu Rumentikon Cham</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>98. Graf Rudolf (IV.) von Habsburg bezeugt, daß seine Bürger (von Bremgarten), die Brüder Hartmann und Heinrich von Mos, ihre Be- sitzungen in Rumentikon Ch (in villa Rumoltincon), die sie als Lehen Kappels innehatten, tauschweise dem Kloster aufgegeben und dafür Besitzungen in Beinwil AG erhalten haben.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1254-11-01" calendar="julian">1254 Dezember 1. (oder 1250 November 28.)</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt), Nr. 98; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="82" facs="0120"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb facs="0121"/>
+    </body>
+    <back>
+      <div>
+        <p>Or. StAAarau, Muri M. II. G. 2. – Druck: UZ II, Nr. 914. – Reg.: Steinacker 272; QW I, 1, Nr. 725. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

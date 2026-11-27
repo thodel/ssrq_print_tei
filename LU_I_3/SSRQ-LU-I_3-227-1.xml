@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tuchverkauf auf Kredit</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-227-1</idno>
+        <idno type="uuid">01985035-6074-46ee-b6ac-19d3afd24a53</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 396r: Eintrag Melchior Russ d. Ä</idno>
+          </msIdentifier>
+          <head>Tuchverkauf auf Kredit</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1483-08-14" calendar="julian">1483 August 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 243–244), Nr. 227; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="243" facs="0291"/>
+      <div>
+        <p><lb/>Von tůch kouffens wegen.
+<lb/>Uff unser lieben Fröwen abent jm ougsten jm lxxxij jar hant rãtt und hundert
+<lb/>sich bekent und geordnet, dz niemann me jn unser statt und gebietten und jn
+<lb/>allen unseren empttrenn dehein tůch me dings geben sōllen dann ein elen umb
+<lb/>x ß und nůtt türer. Die unseren sōllen ouch dehein tůch hin für me dings kouffen,
+<lb/>weder von frõmden noch heimschen, dann ein elen umb x ß.
+<pb n="244" facs="0292"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 396r: <hi rend="italic">Eintrag Melchior Russ d. Ä.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Den Erlass einer derartigen Verordnung hatte die Tagsatzung am 9. Juli 1483 den Orten vorgeschlagen (EA 3/1 S. 159 Nr. 188s; Schnyder, Quellen zur Zürcher Wirtschaftsgeschichte 2,800 Nr. 1399). – Wohl zu der gleichen Angelegenheit: unten Nr. 340 Art. 80. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

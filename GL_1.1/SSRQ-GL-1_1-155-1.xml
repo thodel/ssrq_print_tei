@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eigener bischöflicher Kommissar</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1983-01-01" to-custom="1983-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_1-155-1</idno>
+        <idno type="uuid">7e919c8d-63d0-4926-9dd9-c962f1bd44e0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Eigener bischöflicher Kommissar</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Vorbemerkungen: Glarus gehörte bis zur Reformation zum bischöflichen Kommissariat Zürich, später zu Rapperswil. Diese Abhängigkeit passte Glarus nicht, und als in den 70er Jahren eine Vakanz eintrat, stellte es ab 16. April 1676 verschiedene Gesuche für die Errichtung eines eigenen Kommissariats (vgl. z. B. AGA 6 Kopierbuch Freuler-Hauser S. 59). Diesen Gesuchen wurde dann Ende 1678 entsprochen.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1678-11-03" calendar="unknown">1678 November 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.1 (Urkunden, Vereinbarungen und Gerichtsordnungen, S. 426), Nr. 155; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.1/GL_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="426" facs="0478"/>
+      <div>
+        <p><lb/>1678 November 3 Der Bischof von Konstanz an kath. Glarus
+<lb/>Wir haben auf euwer den 18. negst verschinen monaths octobris vet[eris]
+<lb/>widerholts instanz resolviret, euwere landtleuth in denn vorfallenden ehe-
+<lb/>händlen nit ahe [!] den decanum zue Rapperschweyl verweisen zuelassen,
+<lb/>sonder einen pfarren euwers landts benantlich Dr. <persName>Johann Heinrich Gallatin</persName>
+<lb/>pfarrer undt kammerern zuo Glarus für unseren bischöflichen commissarium
+<lb/>in denn matrimonialsachen zue ernennen undt zuebestellen, in massen demsel-
+<lb/>ben die hirinnfahls benöthigte commission aus unser geistlichen canzley zue
+<lb/>Costanz mit ehistem zuekhommen würdt. Aus welcher willfährigkeit ihr
+<lb/>unsere zue euch undt euweren standt tragende guete affection abnemen
+<lb/>khündet, undt wür verbleiben euch zuemahlen mit nachbahrlichem willen zue
+<lb/>allem gueten fereres all zeit wohl beygethan. Geben in unserer residenz
+<lb/><placeName>Mörspurg</placeName>, den 3. Novembris 1679. <persName>Franciscus Johann</persName> app.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AKA III F. Orig. mit Siegel. </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Der kath. Rat gratulierte Gallati, der Ende 1680 starb, am 12. November 1678 (KRP 2). Sein Nachfolger war Dr. theol. Ulrich Tschudi, Sextar und Pfarrer in Glarus, der bis 1687 wirkte (KRP 2 4. Januar 1681). Das Glarner Kommissariat blieb bis 1823, wobei der kath. Rat jeweilen einen Vorschlag unterbreitete (vgl. Gfd. 34 S. 38). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ehrverletzungen in den Ämtern, besonders in Kriens und Horw</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-117-1</idno>
+        <idno type="uuid">221f1d5e-30b6-434c-8a10-22df6bb001cb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 149r</idno>
+          </msIdentifier>
+          <head>Ehrverletzungen in den Ämtern, besonders in Kriens und Horw</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1430-02-24" calendar="julian">1430 Februar 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 86–87), Nr. 117; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="86" facs="0136"/>
+      <div>
+        <p><lb/>Wir sint einhelliglich jn ein komen und wellen es ouch vestenklichen halten: Wer
+<lb/>der ist, der jn dem ampt ze <placeName>Kriens</placeName> und ze <placeName>Horw</placeName> dem andern zû redet jn der måss,
+<lb/>dz er jme sin er offenlich mûs mit sim eid wider geben, der sol x lib. ze bûs geben,
+<lb/>als ouch dz jn andern unsern emptern recht ist.
+<pb n="87" facs="0137"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 149r (alt 120r): <hi rend="font_change">Eintrag</hi> Johannes Fründs mit dem Hinweis Bed ret zu ipsa die Mathie = [1430] Februar 24. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Hans Kiel, RP 4 fol. 23r: Der bûs<hi rend="sup">a</hi> halb, so einer jn unserm ampt ze <placeName>Kriengs</placeName> und <placeName>Horw</placeName> dem andern sin ere abschmidt. 2. Vgl. RQ LU 1/1 Nr. 57. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> Korr. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

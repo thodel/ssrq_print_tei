@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verfügung über die Morgengabe</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1963-01-01" to-custom="1963-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_7_1-6.3-1</idno>
+        <idno type="uuid">f49f35b5-d795-4b0e-8ed9-757214aff94a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Verfügung über die Morgengabe</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1325-01-01" to-custom="1325-12-31" calendar="julian">1325</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/7.1 (Das Stadtrecht von Bern VII: Zivil-, Straf- und Prozessrecht, S. 110–6), Nr. 6c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_7.1/BE_I_7.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="110" facs="0134"/>
+      <div>
+        <p><lb/>Petrus de Endlisberg domicellus, burgensis in Berno, und seine Ehefrau
+<lb/>Anna de Lindnach verkaufen aus Not dem Deutschordenshaus Köniz bonum
+<lb/>nostrum in Mettental --- in parochia de Könitz --- Et quia dictum bonum
+<lb/>miehi, dicte Anne, a dicto Petro ---, meo marito, in dotalicium propter
+<lb/>nuptias, dictum in vulgari «morgentgabe» datum fuerat, juravi sponte et
+<lb/>publice manu erecta ad deum et super sancta eius ewangelia, ut juris est
+<lb/>et moris in villa Bernensi, dictum meum dotalicium non impetere nec
+<pb n="6" facs="0135"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Vgl. Handfeste Art. 48. </p>
+      </div>
+      <div>
+        <p>St. Fach Köniz. Hier nach dem Druck in F V 467 N 423. </p>
+      </div>
+      <div>
+        <p>repetere per me vel aliam personam facto vel verbo in futurum ---, sed dictam venditionem ratam --- tenere ---. Sechs genante burgenses in Bernò, et alii fide digni als Zeugen. Erbetene Siegel des Schultheißen, Johannes von Bubenbergs des Jüngern, und des Notars <persName>Ulrich von Gisenstein</persName>, zu dem Siegel des Peter von Endlisberg hinzu. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

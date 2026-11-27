@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rappel annuel du ban de chasse</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-320-1</idno>
+        <idno type="uuid">403aa8db-060a-4767-9225-e108a8106289</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 16, 11, fol. 23–24</idno>
+          </msIdentifier>
+          <head>Rappel annuel du ban de chasse</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>fol. 23, al. 1Lettre souveraine portant defense de la chasse.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1790-12-10" calendar="unknown">1790 décembre 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 793–794), Nr. 320; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="793" facs="0840"/>
+      <div>
+        <p><lb/>Nous, l'advoyer et conseil de la ville et republique de Berne, très noble, cher
+<lb/>et feal baillif, salut, vu le retour de la saison où le gibier doit être épargné, nous
+</p>
+        <p><pb n="794" facs="0841"/><lb/>enjoignons à nos bourgeois que dès la Chandleur<note>La Chandleur: le</note> à la St. Barthelemi<note>février. 2 La Saint-Barthélemy: le 24 août.</note>, et à nos
+<lb/>sujets que durant toute l’année, ils ayent à s’abstenir absolument de toute pour-
+<lb/>suite et chasse de gibier et d’oiseaux, soit avec lacets, filets, fuzils ou autrement,
+<lb/>sous peine de l’amende dictée par la loi<note>Cf. Loix et Statuts de 1616, partie I, XXI, loi 28, fol. 141 et Jean-François BOYVE, Remarques, p. 137.</note>. Nous ordonnons à tous et un chacun de
+<lb/>se conformer au prescrit des presentes dans tous les points. Ce qui devra être lu
+<lb/>dès la chaire, afin que l’on ne puisse en pretexter ignorance.
+<lb/>Donné ce 10 decembre 1790.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 16, 11, fol. 23–24. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

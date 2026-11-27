@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Die Stadt Murten verpflichtet sich, für den ihr durch Freiburg während der vergangenen 48 Jahre zugefügten Schaden keine Ansprüche geltend zu machen</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-17-1</idno>
+        <idno type="uuid">e49e868b-4910-4075-b9b7-8925dbf52ced</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc001060" xml:lang="de">Fribourg</settlement>
+            <repository xml:lang="de">Staatsarchiv Freiburg</repository>
+            <idno xml:lang="de">StAFR Morat C 25</idno>
+          </msIdentifier>
+          <head>Die Stadt Murten verpflichtet sich, für den ihr durch Freiburg während der vergangenen 48 Jahre zugefügten Schaden keine Ansprüche geltend zu machen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1294-01-01" to-custom="1294-12-31" calendar="julian">1294 I 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 21), Nr. 17; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="21" facs="0045"/>
+      <div>
+        <p><lb/>Nos sculetus, consules et communitas de Mureto notum facimus
+<lb/>vniuersis, quod nos promisimus, et promittimus iuramento a nobis |
+<lb/>ad sancta dei euangelia prestito corporali, pro nobis nostrisque suc-
+<lb/>cessoribus, quod nos dampna et iniurias nobis et nostris irro- | gatas
+<lb/>per illos de Friburgo uel per suos a quadraginta octo annis citrá
+<lb/>usque in diem confectionis presentium, non repetemus, | nec aliquis
+<lb/>de nostris ab eis uel ab aliquo de suis. In cuius rei testimonium si-
+<lb/>gillum communitatis nostre presentibus | est appensum. Datum anno
+<lb/>domini M° CC° nonagesimo tercio, die lune post festum beati Ylarii.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg., 19,2:5,7 cm (incl. 1,1 cm Falz), im Staatsarchiv <placeName>Freiburg</placeName>, Morat C 25 Siegel: Das angehängte Siegel der Stadt <placeName>Murten</placeName> ist beschädigt. Drucke: RD I 146 (mit unrichtigem Datum); FRB III 573. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verkauf eines ewigen Zinses</title>
+        <editor>
+          <persName>
+            <forename>Elisabeth Meyer-Marthaler unter Mitarbeit von Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Evelyn</forename>
+            <surname>Ingold</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2008-01-01" to-custom="2008-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GR-B_II_2-67-1</idno>
+        <idno type="uuid">485a2585-42d6-47fd-84d2-f6545b112957</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000007" xml:lang="de">Chur</settlement>
+            <repository xml:lang="de">Staatsarchiv Graubünden</repository>
+            <idno xml:lang="de">StAGR A II3b, Nr. 20</idno>
+          </msIdentifier>
+          <head>Verkauf eines ewigen Zinses</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Wernier Ambrûsch von Grûsch verkauft an Rûdi Dietrich von Flums einen ewi- gen Zins aus Âckern in Gurnal, Rutêll und Valerenen unter Vorbehalt der aus diesen Gütern an die Herrschaft Toggenburg zu leistenden Steuern, Rechten und Diensten (usgenomen einer gnedigen herschafft von Toggenburg ald jren nachkomen an jren stüren, rechten und diensten von der güter wegen ze tûnd gantzlich unschädlich). – Siegelbitte an Eberharten Caschetschen, yetz amman ze Schiers.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1432-10-14" calendar="julian">1432 Oktober 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GR B II/2 (Landesherrschaft und Bundesrecht, S. 70–71), Nr. 67; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GR_B_II_2/GR_B_II_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="70" facs="0197"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="71" facs="0198"/>
+    </body>
+    <back>
+      <div>
+        <p>Original: (A) StAGR, A II3b, Nr. 20. – Auszug: (B) StAGR, DSM 15. Jh. (AB IV 6/10) Nr. 659. A Pg. 36 / 14,8 cm. – Siegel (Eberhart Casetsch, Ammann) eingehängt. </p>
+      </div>
+      <div>
+        <p>Regest: Jecklin, Chorherrengericht Schiers, S. 83; Urk. Slg. StAGR I, Nr. 71; II, S. 163. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Signatur und Aufschrift zeigen, dass das Stück einst im BAC lag. – Weitere Verkäufe des Adam Caltzerank von <placeName>Schiers</placeName>, Hans Gerold von Grüsch und Hemmi Vitzentz von Grüsch an <persName>Rüdi Dietrich</persName> von <placeName>Flums</placeName> unter gleichlautendem Vorbehalt der toggenburgischen Herrschaftsrechte und besiegelt durch den Schirser Ammann <persName>Eberhart Casetsch</persName> vgl. StAGR, A II3b, Nr. 21, 19, 22 zum 7. Novem- ber 1432, 11. November 1432, 15. Dezember 1432; Auszug: StAGR, DSM 15. Jh. (AB IV 6/10) Nr. 660–662. – Regest: Jecklin, Chorherrengericht Schiers, S. 82, 83; Urk. Slg. StAGR I, Nr. 72, 73, 76; II, S. 163, 164. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

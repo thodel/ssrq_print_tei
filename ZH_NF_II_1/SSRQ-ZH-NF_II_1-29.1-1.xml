@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bestimmung eines Dreiervorschlages zuhanden von BmuR</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-29.1-1</idno>
+        <idno type="uuid">3f5936e6-4bb9-420d-8753-5729537c49ea</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH A 135.4 Nr. 195</idno>
+          </msIdentifier>
+          <head>Bestimmung eines Dreiervorschlages zuhanden von BmuR</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1749-08-26" calendar="unknown">1749 August 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 105), Nr. 29a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="105" facs="0133"/>
+      <div>
+        <p><lb/>Auff hohe bewilligung mrg h obervögten deß Neüen Amts haben sich samtlch
+<lb/>dasige herrschaftsangehörige dinstags, den 26. Augustj, zu <placeName>Niderglat</placeName> versamlet
+<lb/>und sind von jhnen zu der durch den todesfahl des ehren- und mannhafften
+<lb/>amtsundervogt <persName>Heinrich Vögelj von Metmenhasle</persName> ledig gewordenen amtsunder-
+<lb/>vogt stell nachfolgende drey männer als dreier durch das geheimbde mehr vor-
+<lb/>geschlaghn worden:
+<lb/>Hauptmann und schlüsselmeister Maag von Niderglat ernammsete amts-
+<lb/>hauptmann Maag, den weibel, von da; hatte 363 stimmen.
+<lb/><persName>Amtsrichter Huser</persName>, wihrt von Stadel, namsete dortigen weibel <persName>Schmid</persName>. Diser
+<lb/>hatte 378 stimmen.
+<lb/><persName>Amtsrichter Huser von Windlach</persName> namsete schlüsselmeister <persName>Heinrich Surber</persName>
+<lb/>von Oberhörj; hatte 101 stimmen.
+<lb/>Auß welichen nun ugh einen zu erwehlen gnädigest belieben wird.
+<lb/>Actum den 26. Augustj 1749. Neüamtscanzley.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: StAZH A 135.4 Nr. 195. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

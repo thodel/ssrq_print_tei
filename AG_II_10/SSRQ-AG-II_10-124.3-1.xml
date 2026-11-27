@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zwing Dietwil</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_10-124.3-1</idno>
+        <idno type="uuid">79c59cc6-a3a1-4a43-803c-a206f78ab488</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zwing Dietwil</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1783-12-17" calendar="unknown">1783 Dezember 17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/10 (Die Freien Ämter III: Die Ämter Meienberg und Meerenschwand, S. 229), Nr. 124c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_10/AG_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="229" facs="0329"/>
+      <div>
+        <p><lb/>Ratsentscheid: Auff gezimmend-bittliches anwerben dere ausgeschoßenen des
+<lb/>zwings Kleinen Dietwyl haben ugh dem amann Heinrich Meyerhans aus sondern
+<lb/>gnaden vor künftige zehen jahre einen blau und weißen mantel mitzuteilen ver-
+<lb/>ordnet mit dem heitern befehl, das dieser mantel jederweilen von dem amann, so
+<lb/>dem zwings-gericht vorgesetzt, getragen werden solle.
+<lb/>StALU, RP 157, fol. 187v.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

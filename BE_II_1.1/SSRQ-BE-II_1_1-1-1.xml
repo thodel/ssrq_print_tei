@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ladung an geistliche Gerichte</title>
+        <editor>
+          <persName>
+            <forename>Ludwig Samuel</forename>
+            <surname>von Tscharner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1912-01-01" to-custom="1912-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_1_1-1-1</idno>
+        <idno type="uuid">71906863-b6f2-4961-9eae-70bc67a49d3c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ladung an geistliche Gerichte</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1340-06-08" calendar="julian">1340, Juni 8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/1.1 (Das Statuarrecht des Simmentales (bis 1798). Erster Halbband: Das Obersimmental), Nr. 1; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_1.1/BE_II_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1" facs="0046"/>
+      <div>
+        <p><lb/>Im Frieden, den „die landlüthe gemeinlich, die gessen sindt von der march uff
+<lb/>von <placeName>Wisenoya</placeName> untz an das gebirge von <placeName>Wallis</placeName>“ mit den Leuten von <placeName>Frutigen</placeName> schliessen,
+<lb/>wird u. a. vereinbart:
+<lb/>„das nieman den andern laden sülle an geistlich gerichte, im
+<lb/>werde dan verzigen rechten vor dem herren old vor dem amptman,
+<lb/>wo er denn zum ersten syn recht süchen und vordren soll. Und wa
+<lb/>imme denne rechtes verzogen wird, da soll er danne suchen da er
+<lb/>recht vinde.“
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>F. VI. Nr. 547, nach einer Abschrift aus dem Landbuche von Frutigen, im Frutiger Dokumentenbuche p. 255 ff. (Staatsarchiv Bern). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

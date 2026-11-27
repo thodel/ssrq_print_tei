@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lange Messer</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-203-1</idno>
+        <idno type="uuid">1284d574-5a52-4254-aa19-6a21ff5d0acb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 3 fol. 66r: Eintrag des Heinrich Golz zu oder nach Consulesa, feria 4a</idno>
+          </msIdentifier>
+          <head>Lange Messer</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1420-04-17" calendar="julian">1420 April 17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 293), Nr. 203; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="293" facs="0369"/>
+      <div>
+        <p><lb/>Decretum: Dz den schmiden ist verbotten bi v lb., kein spitz messer ze machen.
+<lb/>– Und ouch: Wer spitze messer treit, sōlich spitz, damit einr dur ein pantzer
+<lb/>sticht, sol man abbrechen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 3 fol. 66r: <hi rend="italic">Eintrag</hi> des Heinrich Golz zu oder nach Consules<hi rend="sup">a</hi>, feria 4<hi rend="sup">a</hi> (korr. aus 2<hi rend="sup">a</hi>) post usgender osterwūchen = [1420] April 17 (Druck). – StALU COD 1245 von 1573, fol. 93r: <hi rend="italic">Paraphrase</hi> Renward Cysats mit der Überschrift Messer schmiden ordnung. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. die Nr. 128 und den Eintrag des Heinrich Golz, StALU RP 4 fol. 68v (alt 40v) zu feria sexta<hi rend="sup">b</hi> post Iacobi = [1424] Juli 28: Den weiblen ist gebotten, das si die ret und hundert, welhe lange messer tragend, warnent, das si<hi rend="sup">b</hi> nit me die tragend. Und darnach sōnt sy ieklichen jn dz bůch leiden umb x ß. – Registereintrag desselben, ebenda fol. 18r: Von langer messern wegen. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> Es folgt gestrichen centenarii. <hi rend="sup">b</hi> s korr. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

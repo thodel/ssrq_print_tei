@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zoll</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1909-01-01" to-custom="1909-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_4-107.2-1</idno>
+        <idno type="uuid">c9b237fd-a5ec-4e9f-8be2-f58f58c4a9d6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zoll</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1734-01-01" to-custom="1734-12-31" calendar="unknown">1734</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg, S. 362), Nr. 107; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_4/AG_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="362" facs="0380"/>
+      <div>
+        <p><lb/>Wir schultheiß und raht der statt Bern thuend kund hiemith,
+<lb/>daß auf beschehenes nachwerben an seiten der ehrsammen unser
+<lb/>lieben und getreüwen schultheiß und raht der statt Lenzburg wie
+<lb/>die zwischen ihnen und denen mülleren und hodleren des amhts
+<lb/>Lenzburg unterem 15. Junii leßthin von uns ausgefolte erkantnuß
+<lb/>dahin hiermit erlëuteret, daß alles auf g'win und quëst von denen
+<lb/>mülleren und hodleren durchführendes g'wächss, die den district der
+<lb/>ehpehde<hi rend="sup">2</hi> der statt Lenzburg berühren, den zoll schuldig, wie auch so fy
+<lb/>die stras von Rubischwil nit sich oder ob sich von Ottmasingingen<hi rend="sup">3</hi>
+<lb/>über <placeName>Möriken</placeName> und Wildek gebrauchen. Deßen zu zeügnuß gegen-
+<lb/>wertig unser erlëuterung mit unser statt secret insigel verwahrt wor-
+<lb/>den. So beschehen den 31. Aug. 1734.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Papier mit Wasserzeichen im Stadtarchiv Lenzburg: Urk. 143. Das Siegel ist aufgedrückt. Abschrift: Handveste I<hi rend="sup">2</hi> 51r. v. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

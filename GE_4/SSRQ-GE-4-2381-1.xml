@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Chamoiseurs</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2381-1</idno>
+        <idno type="uuid">08f72ac3-15e1-4d04-936c-a1d8448450d2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Chamoiseurs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1674-06-09" calendar="unknown">9. VI. 1674</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 412–413), Nr. 2381; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="412" facs="0452"/>
+      <div>
+        <p><lb/>Arresté qu'on defend à tous maistres chamoiseurs, blanchiers et
+<lb/>maroquiniers, de prendre à accoustrer chacun plus de cinquante
+<lb/>douzaines de peaux à la fois, jusques à ce que ladite quantité soit
+<lb/>hors de la foule, ny d'acheter aucunes peaux des revendeurs, afin
+</p>
+        <p><pb n="413" facs="0453"/><lb/>que lesdits chamoiseurs les puissent avoir de la premiere main; à
+<lb/>peine de dix escus d'amende pour la premiere fois et chaque fois,
+<lb/>applicables la moitié à la boette des pauvres et l'autre au fiscq, et
+<lb/>en cas de recidive à peine d'interdiction de la maistrise.
+<lb/>R. C., vol. 174, p. 190.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

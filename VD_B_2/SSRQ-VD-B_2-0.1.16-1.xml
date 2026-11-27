@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rolle</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-0.1.16-1</idno>
+        <idno type="uuid">3fe8e6c4-02df-47a4-9ced-050797c7779e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Rolle</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 239), Nr. Chapitre 14; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="239" facs="0275"/>
+      <div>
+        <p><lb/>Dès 1291, le comte Amédée V de Savoie possède un château à Rolle. À la suite
+<lb/>d'un échange entre le comte et son frère Louis Ier de Savoie, sire de Vaud, la ré-
+<lb/>gion de Rolle revint à ce dernier, le comte se réservant toutefois le fief du château
+<lb/>et mandement de Rolle. C'est en 1330 que Louis II de Savoie, sire de Vaud, déci-
+<lb/>de d'élever une ville à Rolle, ce qui n'allait pas sans inconvénient pour les droits
+<lb/>des sires de Mont. Un accord intervint assurant une large maîtrise au sire de
+<lb/>Vaud, qui s'empressa de mettre à exécution ses projets bâtisseurs. Tenue un
+<lb/>temps par le comte de Foix, la seigneurie de Rolle revint en mains romandes
+<lb/>lorsque le comte Gaston de Foix la vendit à Amédée de Viry en 1455. Michel de
+<lb/>Viry, le dernier descendant de cette famille, vendit Rolle et Mont-le-Vieux au duc
+<lb/>Charles de Savoie en 1528.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bibliographie: Louis de CHARRIERE, «La baronnie de Rolle et Mont-le-Vieux», Lausanne, 1877, MDR XXXIV, p. 36–122. – Olivier DUBUIS, «Le bourg et le Château de Mont-le-Vieux», RHV 1950, p. 49 et s. et 161 et s. – Charles GILLIARD, «La fondation de Rolle», RHV 1920, p. 47 et s. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

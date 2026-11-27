@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Meßmerlehen zu Risch</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_1-269-1</idno>
+        <idno type="uuid">5bff0d25-c20b-48c8-98cc-70d4f31ef050</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Meßmerlehen zu Risch</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1357-01-01" to-custom="1357-12-31" calendar="julian">1357</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt, S. 1357), Nr. 269; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1357" facs="0174"/>
+      <div>
+        <p><lb/>269. <hi rend="italic"><persName>Johann von Hertenstein</persName> verleihet dem <persName>Bürgi Müller</persName> von seinen Gütern,</hi>
+<lb/><hi rend="italic">die zwischen dem Kilchberg und Wald einerseits und dem Bach zu</hi>
+<lb/><hi rend="italic"><placeName>Risch</placeName> anderseits liegen. Der Lehensmann muß in der Kirche das</hi>
+<lb/><hi rend="italic"> Meßneramt versehen und dem Lehnsherrn einen jährlichen Zins</hi>
+<lb/><hi rend="italic">von 18 Schilling entrichten. Er darf im Walde das Brenn- und das</hi>
+<lb/><hi rend="italic">Bauholz für das im Lehen ihm gegebene Haus beschaffen.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">KAZug, Lib. Notat. A fol. 39; B fol. 73 v. – Druck: UBZG Nr. 24.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

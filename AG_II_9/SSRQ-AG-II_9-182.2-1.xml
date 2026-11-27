@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Festlegung auf das Jahr 1797</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2006-01-01" to-custom="2006-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_9-182.2-1</idno>
+        <idno type="uuid">43fe6d7e-6f4a-416c-b9d4-dd843274845d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG AA/2530, S. 283, Art. 27</idno>
+          </msIdentifier>
+          <head>Festlegung auf das Jahr 1797</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1782-07-29" calendar="unknown">1782 Juli 29–August 5</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/9 (Die Freien Ämter II: Die Landvogteiverwaltung 1712 bis 1798. Die Reuß bis 1798, S. 376), Nr. 182b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_9/AG_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="376" facs="0468"/>
+      <div>
+        <p><lb/>Aus dem Jahrrechnungs-Tagssatzungs-Abschied: [...] § 27. In den verbindlich-
+<lb/>sten ausdrücken und mit bekannt anwohnender höflichkeit verdankten die herren
+<lb/>ehrengesandte des löbl. stands Glarus instructions-mäßig die auf dem letztjährig
+<lb/>löbl. syndicat gemacht wordene verordnung, daß nämlich, wann die bedienung
+<lb/>des dießmalen von löbl. stand Bern in den Untern Freyen Ämtern bestellten land-
+<lb/>schreibers ihre endschafft erreicht haben wird, dem löbl. stand Glarus überlassen
+<lb/>seyn solle, einen landschreiber für 16 jahre zu bestellen, und baten, daß das jahr,
+<lb/>in welchem dieser bedienung den anfang nehmen wird, genamset werde.
+<lb/>Ohne einiges bedenken wurde hierin gewilliget. Und wird allso der von löbl.
+<lb/>stand Glarus seiner zeit zu erwehlende landschreiber in a° 1797 vorgestellt und
+<lb/>installirt werden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAAG, AA/2530, S. 283, Art. 27. </p>
+      </div>
+      <div>
+        <p>Regest: EA 8, 486, Art. 43. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

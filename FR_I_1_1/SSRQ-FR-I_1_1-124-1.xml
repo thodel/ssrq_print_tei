@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zugrecht</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-124-1</idno>
+        <idno type="uuid">cf5bede4-fc97-4029-bd68-3a066718d010</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zugrecht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1410-01-01" to-custom="1410-12-31" calendar="julian">1410 II 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 164), Nr. 124; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="164" facs="0188"/>
+      <div>
+        <p><lb/>Die decima octana mensis febrarii anno quo supra statutum est
+<lb/>et ordinatum per aduocatum, consules et communitatem ville Mureti,
+<lb/>quod nullus dominus, a quo aliquo res seu possessiones mouerentur,
+<lb/>que venderentur, etiam nullus proximus in consanguineitate<hi rend="sup">2</hi> linea
+<lb/>alicuius vendentis, aliquas res seu possessiones non teneantur seu non
+<lb/>teneatur nec debeant seu non debeat soluere nisi solummodo sex
+<lb/>denarios lauf. pro qualibet libra precii fori vendicionis earundem
+<lb/>possessionum seu rerum; quod forum vendicionis ipse dominus vel
+<lb/>proximus accipere et habere potest, si voluerit, secundum consuetu-
+<lb/>dinem ville Mureti.
+<lb/>Ordnungenbuch V S. 100.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

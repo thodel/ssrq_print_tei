@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Twing und Gericht Langnau</title>
+        <editor>
+          <persName>
+            <forename>August</forename>
+            <surname>Bickel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2002-01-01" to-custom="2002-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_2_1-16.2-1</idno>
+        <idno type="uuid">bc3b271a-c30d-420d-931e-e806f6bb8f28</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4, 93r</idno>
+          </msIdentifier>
+          <head>Twing und Gericht Langnau</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1426-07-15" calendar="julian">1426 [Juli 15.]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.1 (Vogtei Willisau 1407-1798. Erster Halbband: Freiamt, Grafschaft, Landvogtei
+    Willisau, S. 71–72), Nr. 16b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.1/LU_II_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="71" facs="0090"/>
+      <div>
+        <p><lb/>Ratsurteil: Wir haben verhört die spenn zwischent den herren von Münster umb
+<lb/>dz gericht ze Langnow, dz si da habent twing und allgericht untz an die hohen-
+<lb/>gericht und umb eigen und erb ze richten; aber umb dzs <hi rend="sup">a</hi> gotzhus güter ze verti-
+<lb/>gen, sol man ze Münster tûn. Dawider die von Willisow redent, wie si har kon
+<lb/>sint in der grafschaft, dz all frevel gen Willisow gehörent, und umb erbe ze rich-
+<lb/>ten; aber umb die erb güter, so da ligent, dorumb underwindent si sich nüt, da
+<lb/>lassent sy si richten. Nach bederteil red, kuntschaft und widerrede haben wir
+<lb/>gesprochenn und dem gotzhus ze Münster gegönnet, dz si ze Langnow sölleñt
+<lb/>den twing und twings recht han, ze richten umb faden, umb zünen, erren <hi rend="sup">3</hi> und
+<lb/>wz twings recht ist, do man ix ß erteilt dem twingherren und dem secher iij ß.
+<lb/>Aber waz frevels da geschieht und genempt wirt, damit sölleñt sy nüt ze schaffen
+<lb/>han. Und wer da den andern slât, stost, wirfft, sticht, <hi rend="sup">b</hi> oder frene wort redet <hi rend="sup">b</hi>,
+<lb/>und des glich sachen tût frevenlich, dz sol ouch ein frevel sin, dorin sônd si nüt
+</p>
+        <p><pb n="72" facs="0091"/><lb/>stossen, <hi rend="sup">b</hi>wann die <hi rend="sup">c</hi> frevel gen Willisow hört <hi rend="sup">b</hi>. Und ouch sôllent die herren von
+<lb/>Münster und ir amptlüt und unser vogt sant Michels ampt richten umb eigen und
+<lb/>umb erbe in dem twing, und ouch gemecht und vertigung sol mann da tûn umb
+<lb/>frye güter, und umb gotzhus güter ze Münster vor der Tür, <hi rend="sup">b</hi>alz dz von alter her
+<lb/>kon ist von erbgütern wegen <hi rend="sup">b</hi>. Und in sôlicher maß sôllen wir hinnanthin einan-
+<lb/>der halten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Protokolleintrag: StALU, RP 4, 93r.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

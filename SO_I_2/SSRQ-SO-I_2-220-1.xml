@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fischpreise</title>
+        <editor>
+          <persName>
+            <forename>Charles</forename>
+            <surname>Studer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1987-01-01" to-custom="1987-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SO-I_2-220-1</idno>
+        <idno type="uuid">9a74a6db-414b-4b5b-bd19-16416d9314ca</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Fischpreise</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1544-01-01" to-custom="1544-12-31" calendar="julian">1544-03-08</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SO I/2 (Mandate, Verordnungen, Satzungen des Standes Solothurn von 1435 bis 1604, S. 306–307), Nr. 220; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SO_I_2/SO_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="306" facs="0314"/>
+      <div>
+        <p><lb/>ein maß groppen 2 batzen Alls dan vornacher der fischen, sonderlich
+<lb/>der grundelen unnd groppen halb ein ordnunge, wie dieselben geben
+<lb/>unnd verkoufft söllen werden, gehalten und gebrucht, die jetz aber-
+<lb/>malen gebrochen, dieselben annders dan von alterhare gewürdigott unnd
+<lb/>feyl gebotten, defshalb min gnädig herrn schulthes und rätte solliche
+<lb/>ordnunge wider ernüwrott und namlich angesächen, das man die groppen
+<lb/>nitt thurer sölle bieten, geben, noch nämmen, dann die masse umb
+<lb/>zwen bätzen, und bloß grundelen umb sechs schilling, und ein fierling
+<lb/>kräps nit thurer dan umb ein schilling oder ein plaphartt, je nach dem
+<lb/>die kräps groß oder klein sin, <hi rend="font_change">by verlurste der fischen und der kräpsen, </hi>*
+<lb/>unnd darzuo kouffer und verkouffer miner herrn straff erwarten. Dar-
+</p>
+        <p><pb n="307" facs="0315"/><lb/>nach mogen sich die, so gemellten fische zu mârkte bringen unnd kouffen
+<lb/>würden, wüssen zehalten.
+<lb/>MB 1 S. 329.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic"> wohl Verschrieb; es sollte achten heissen.</hi> *<hi rend="font_change"> und ein fierling … klein sind an den Rand geschrieben.</hi>* ****** und der kräpsen übergeschrieben. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

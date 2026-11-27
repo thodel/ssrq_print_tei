@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ämter Richensee, Meienberg und Villmergen</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1976-01-01" to-custom="1976-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_8-8.3-1</idno>
+        <idno type="uuid">b4e0f60e-5b23-4305-8e3a-f1e9973df000</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ämter Richensee, Meienberg und Villmergen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1422-01-01" to-custom="1422-12-31" calendar="julian">1422, B 1416</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/8 (Die Freien Ämter I: die Landvogteiverwaltung bis 1712, S. 70), Nr. 8c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_8/AG_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="70" facs="0078"/>
+      <div>
+        <p><lb/>Eintrag im Rechnungsbuch der Vogteien und Ämter der Stadt <placeName>Luzern</placeName> (1408–1477):
+<lb/>Unser herren ret und hundert hant sich erkent und allen iren vögten
+<lb/>und amptlüten lôn geschöpft: ---
+<lb/>Dem vogt von Richense, Meyenberg, Vilmeringen 30 ℔. ---
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StLU Cod. 6855. 119. </p>
+      </div>
+      <div>
+        <p>Bemerkung Im Unterschied zu den sechsörtigen verfügten die luzernischen Vögte nicht über den Futterhaber. Am 4. Juli 1416 erkannten SchuR zu Luzern: Item aller füterhaber, so in unsern emptern vallet, söllent die vögt inzien in empfern und da samlen. Won dz beschiht, so sont die vögt denn den haber in unser statt bringen (StLU Ratsprot. III 8). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

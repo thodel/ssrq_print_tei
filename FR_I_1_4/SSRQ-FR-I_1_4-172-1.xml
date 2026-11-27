@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Naissance illégitime</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-172-1</idno>
+        <idno type="uuid">2136f7a4-1e6f-4220-bae4-f95c76ee96ec</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Naissance illégitime</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1657-01-01" to-custom="1657-12-31" calendar="unknown">1657 XII 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 195), Nr. 172; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="195" facs="0221"/>
+      <div>
+        <p><lb/>Le 19 de X^bre 1657, en Conseil général.
+<lb/>Se proposant comme une fille <placeName>d’Estavayer-le-Lac</placeName> s’est accouchée
+<lb/>dans l’hospital d’un filz illégitime, a esté ordonné de la traicter honnes-
+<lb/>tement et charitablement du bien de l’hospital, et on priera de luy inti-
+<lb/>mer le serment à qui il est et s’il at des moyens, par après on les
+<lb/>faira payer.
+<lb/>Arch. de Gruyères, M. C. vol. G.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

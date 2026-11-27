@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Nomination du curé</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1932-01-01" to-custom="1932-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_2-201-1</idno>
+        <idno type="uuid">6a4ffb74-edd1-4081-8e93-8a5486e2ad25</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Nomination du curé</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1696-01-01" to-custom="1696-12-31" calendar="unknown">1696 XII 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 390), Nr. 201; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="390" facs="0412"/>
+      <div>
+        <p><lb/>Monseigneur l'illustrissime | et révérendissime évêque et comte
+<lb/>de | Lausanne, etc. n'entend pas | préjudicier au droit que les nobles |
+<lb/>et bourgeois de Stavayé peuvent | avoir à la nomination du curé | de
+<lb/>dite ville, en leur présentant | que deux prestres du vénérable |
+<lb/>clergé. Fait à Frybourg ce | 21ᵉ Xᵇᵉ 1696.
+<lb/>Par commandement de mon | dit illustrissime
+<lb/>et révérendissime Seigneur
+<lb/><persName>Mürer</persName> sec. gral.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: papier, double feuillet 17/24 cm.; Arch. d'Estavayer XVII n° 351 (actuellement, secrétariat communal d'Estavayer, dossier n° 168). Sceau: de l'évêque Pierre de Montenach, plaqué en papier, ovale 26/30 mm. Copie: Arch. d'Estavayer, T n° 2, fol. 336. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

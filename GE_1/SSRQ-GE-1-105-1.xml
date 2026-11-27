@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lettres reversales d'Amé VII, comte de Savoie, en faveur de l'évêque, concernant l'exercice de la juridiction</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-105-1</idno>
+        <idno type="uuid">57fd80e9-89ff-47b2-bc71-0594c0f7b5a8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Lettres reversales d'Amé VII, comte de Savoie, en faveur de l'évêque, concernant l'exercice de la juridiction</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1391-04-26" calendar="julian">26. IV.1391</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460, S. 244–245), Nr. 105; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="244" facs="0266"/>
+      <div>
+        <p><lb/>Nos <persName>Amedeus comes Sabaudie</persName> notum facimus universis quod per
+<lb/>exercicium juriditionis quod fecerunt et faciunt dilectus fidelis con-
+<lb/>sanguineus dominus Ludovicus dominus de <persName>Cossonay</persName>, locumtenens
+<lb/>noster citra montes, necnon consilium nostrum residens nunc in civi-
+</p>
+        <p><pb n="245" facs="0267"/><lb/>tate Gebenn., usque ad primam diem proximi mensis septembris, de
+<lb/>speciali concessione reverendi in Christo patris domini G., moderni
+<lb/>episcopi Gebenn., non intendimus nee volumus derogari alicui juri-
+<lb/>ditioni ipsius domini episcopi et ecclesie Gebenn., nec per ipsum exer-
+<lb/>cicium nobis acquiri quidquam juris. Datum Gebennis, die vicesima
+<lb/>sexta mensis aprilis, anno Domini millesimo tercentesimo nonagesimo
+<lb/>primo. Per dominum presentibus dominis...^1
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: A, parch. 23 × 27.3 cm.; Arch. de Genève, P. H., n° 339. Sceau: petit sceau du comte de Savoie, cire rouge, pendant sur repli avec cordonnet de soie verte. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

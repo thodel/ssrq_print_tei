@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Messager</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-249-1</idno>
+        <idno type="uuid">8700b26b-324a-4af8-a636-c7c9be454337</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Messager</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1764-01-01" to-custom="1764-12-31" calendar="unknown">1764 IV 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 239–240), Nr. 249; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="239" facs="0265"/>
+      <div>
+        <p><pb n="240" facs="0266"/><lb/>2° Il partira de Fribourg le samedi pendant toute l'année à onze
+<lb/>heures du matin.
+<lb/>3° Il devrat, le même samedi soir, distribuer les lettres et autres
+<lb/>choses dans la ville, et ailleur si tôt possible.
+<lb/>4° Il devrat avoir devant la maison fixée en la ville pour le dé-
+<lb/>pôt des lettres ou autres choses qu'on luy confierat, un tariff contenant
+<lb/>le montant des ports et affranchissages d'icelles.
+<lb/>5° Pour qu'il ne soit pas tardif soit en allant ou en revenant, et
+<lb/>afin que le public en soit tant mieux servis, on luy enjoins de ne
+<lb/>pas s'arrêter trop long temps en chemin.
+<lb/>6° On priera messieurs les directeurs de la poste de ne livrer
+<lb/>les lettres qu'au dit messager, hormis que les propres à qui elles seront
+<lb/>adressées ne les allant chercher eux-mêmes.
+<lb/>7° Et finalement, en cas qu'il ne s'acquittat pas bien de son de-
+<lb/>voir, la bourgeoisie luy pourrat ôter l'habit et autres avantages à la
+<lb/>première volonté.
+<lb/>Arch. de Gruyères, M. C. vol. L.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> La suite de cet alinéa est écrite après l'alinéa suivant. <hi rend="sup">2</hi> Sic. <hi rend="sup">3</hi> Cette date est erronée: il doit s'agir de l'année 1606 et non 1706. Le vol. A du 35 Manual est perdu; le vol. K (1703–1734) ne contient pas ce serment. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

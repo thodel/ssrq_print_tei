@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Feuerverhütung</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-310-1</idno>
+        <idno type="uuid">4e498a32-18d4-4ea3-b5a9-caedf5842e3a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 35/2v: Eintrag Johannes Etterlins mit der Überschrift Consules et c zu feria s</idno>
+          </msIdentifier>
+          <head>Feuerverhütung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1442-12-17" calendar="julian">1442 vermutlich Dezember 17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 275–276), Nr. 310; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="275" facs="0325"/>
+      <div>
+        <p><lb/>Jtem ret und hundert hand sich erknnt, dz man von hus ze hus mengklichem ge-
+<lb/>bieten<hi rend="sup">a b</hi>–by lib und güt<note>Am Rande nachgetragen (Hand Johannes Etterlins).</note> sol, wol ze hüten des füres, won jn welchem hus für an-
+<lb/>gieng, da wölt man den, jn des hus es angangen were, straffen an lib und an
+<lb/>güt. – Und wer die sint, die <placeName>Walliser</placeName> jn jrm hüsern hand, dz die sollent mit jnen
+<lb/>reden und schaffen, das si ouch wol hütend, oder aber si heissent uss den husern
+</p>
+        <p><pb n="276" facs="0326"/><lb/>gän. Wont gienge dar über für jn denselben husern uß, so wölt man den selben
+<lb/>straffen, des das hus were, an lib und an güͦt.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 35/2v: <hi rend="italic">Eintrag Johannes Etterlins mit der Überschrift Consules et c zu feria</hi> <hi rend="italic">secunda</hi><hi rend="sup">1</hi> = wohl [1442] Dezember 17. </p>
+      </div>
+      <div>
+        <p><hi rend="italic">BEMERKUNGEN</hi> 1. <hi rend="italic">Registereintrag des Hans Kiel, RP 5B fol. 1r: Dz man yederman gebietten sol, des füres</hi> <hi rend="italic">wol zehüͦten.</hi> 2. <hi rend="italic">Zum Inhalt vgl. oben Nr. 303 Art. 2.</hi> </p>
+      </div>
+      <div>
+        <p>a Davor gestrichen v.</p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Nach sexta post Lucie = [1442] Dezember 14, vor Weihnachten.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

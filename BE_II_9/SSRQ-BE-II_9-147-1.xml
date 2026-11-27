@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Visitation der Prädikanten mit Befragung vor Rat</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-147-1</idno>
+        <idno type="uuid">f8adf123-3b32-4830-83f3-9382ffdadb1c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A II 452, 183</idno>
+          </msIdentifier>
+          <head>Visitation der Prädikanten mit Befragung vor Rat</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1661-05-06" calendar="unknown">1661 Mai 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 257), Nr. 147; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="257" facs="0366"/>
+      <div>
+        <p><lb/>SchuR von Bern an die Räte in Burgdorf: Es habind mgh beglaubten bericht
+<lb/>empfangen, daß die herren <persName>decanj</persName> daselbst auch visitiert worden, namlichen also
+<lb/>daß der visitor nach der predig ins rahthuß gangen und die räht befragt. Daß
+<lb/>sölle nun inskünfftig auch also beschechen, darzù dan ihr gnaden sy gewissen ha-
+<lb/>ben wellind, diserien alten bruch den weiteren gang zelaßen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABE, A II 452, 183. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG 1674 März 10. Auf die Frage des Schultheißen in Burgdorf, wie er sich anläßlich der Visitation zu verhalten habe, antworten SchuR von Bern: So viel den herrn predikanten betrifft, wol geschechen laßen, daß der selbe der eine zeit dahar gebrauchten manier nach vor raht visitiert werde. So vil aber die examination der gmeind betrifft, ist ihr gnaden bekant, daß hievor [...] an derselben gearbeitet und damit vil gutes usgerichtet worden, welches ihr gnaden desto meherer uhrsach gebe, die gebürend nachforschung zeverschaffen, damit man wißen möge, waß auch der dißmahlige predigkant gefruchtet, in maßen ihr gnaden hiemit auch geordnet haben wellend, daß durch den herrn predigkanten jârlich in gegenwart des herrn visitatoren und der fürgesetzten der statt allein das gemeine volk der ihme bereits überschribnen ordnung nach mit fründlichkeit und erforderlicher sanfftmuht examiniert und wie es sich befunden, aller nohtwendige bericht den capitelis acten einverleibet werde, damit volgends das erforderliche einsehen darüber verschaffet werden möge (StABE, A II 481, 412). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

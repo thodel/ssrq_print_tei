@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Imprimeurs</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1228-1</idno>
+        <idno type="uuid">2926fb52-6a9a-48c7-82ea-ad1906bf6c29</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Imprimeurs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1583-12-04" calendar="unknown">4. XII. 1583</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 393–394), Nr. 1228; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="393" facs="0417"/>
+      <div>
+        <p><lb/>... Que les imprimeurs soient aussy advertis des defaultz qu'ilz
+<lb/>commettent tant dans l'imprimerie que hors icelle, principalement
+<lb/>de ce qu'ilz n'assistant au sermon le jour des prières, qui est le jeudy,
+<lb/>et font la mercürille le lundy, au lieu qu'ilz la doyvent faire le
+<lb/>jeudy. — Plus, qu'on mette pris sus les livres qui se vendent exces-
+</p>
+        <p><pb n="394" facs="0418"/><lb/>sivement. — Item qu'avant que presenter requeste à mess^rs pour im-
+<lb/>pression de quelque copie, elle soit presentée aux s^rs commis qui en
+<lb/>pourront faire raport à nos s^rs; et par ce moyen sera evité la sur-
+<lb/>prise qui peult escheoir et les concurrences les ungs des aultres. — Et
+<lb/>tiendra on rolle des copies imprimées, dont la Bibliothèque ne sera
+<lb/>fraudée.
+<lb/>R. C., vol. 78, fol. 174 v^o—175.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

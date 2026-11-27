@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment du métral</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-248-1</idno>
+        <idno type="uuid">eef75cb1-de1a-4a7c-90d1-167513aed903</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment du métral</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1472-01-01" to-custom="1472-12-31" calendar="julian">3 X 1472</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 248; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="452" facs="0484"/>
+      <div>
+        <p><pb facs="0485"/><lb/>Providus vir Guillelmus <persName>Charon</persName> burgensis Lausanne noviter effectus
+<lb/>mistralis Lausanne confitetur habuisse et recepisse... et nomine dicte com-
+<lb/>munitatis custodire ea que sequuntur: et primo sestarium dicte ville cupri
+<lb/>cum carterono cupri, potò et dimidio potò stangui sigillatis ad mensuran-
+<lb/>dum vinum Lausanne. Item tria sigilla dicte ville, videlicet unum ponczanum
+<lb/>ad sigillandum pondera, item unum sigillum ad sigillandum mensuras, vide-
+<lb/>licet ad sigillandum sestarium, carteronum, potum et dimidium potum. Et
+<lb/>alias mensuras ad mensuranda blada. Item unum ad sigillandum ulnas. Item
+<lb/>eciam confitetur habere et custodire eminetam cupri sigillatam necessariam
+<lb/>ad justificandum eminetas molendinorum. Item preterea confitetur habere
+<lb/>unum bichetum cupri ad mensurandum blada.
+<lb/>Que premissa promisit... reddere et remittere eisdem rectoribus vel
+<lb/>suis successoribus tociens quotiens fuerit requisitus.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AVL D 2, p. 115 </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Des trois formules de serment du métral (1458, 1462 et 1472), seule la plus récente est complète, ce qui nous a conduit à la publier de préférence aux deux autres, bien que celles-ci soient plus anciennes. </p>
+      </div>
+      <div>
+        <p>452 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

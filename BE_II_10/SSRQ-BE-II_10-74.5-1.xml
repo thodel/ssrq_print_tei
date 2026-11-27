@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verweigerung der Ehrtagwen</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_10-74.5-1</idno>
+        <idno type="uuid">6fa8430f-049a-4efb-83d4-f170810dd284</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A I 326, 571</idno>
+          </msIdentifier>
+          <head>Verweigerung der Ehrtagwen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1514-12-07" calendar="julian">1514 Dezember 7</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/10 (Das Recht im Oberaargau. Landvogteien Wangen, Aarwangen und Landshut, Landsvogtei
+    Bipp, S. 141–142), Nr. 74e; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_10/BE_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="141" facs="0222"/>
+      <div>
+        <p><lb/>SchuR von Bern urkunden: <hi rend="italic">In den Kommenden <orgName ref="org006158">Biberstein</orgName> und Thunstetten wer-</hi>
+<lb/><hi rend="italic">den die Ehrtagwen verweigert unter Vorgabe, das er [Statthalter oder Komtur]</hi>
+</p>
+        <p><pb n="142" facs="0223"/><lb/>nützit zu errenn und si in söllichem nitt habe zů bruchenn. <hi rend="italic">SchuR ordnen darauf</hi>
+<lb/><hi rend="italic">an, das alle die, so dem berürtenn gotshuß ertagwann schuldig sindt, dieselben</hi>
+<lb/><hi rend="italic">thûn oder für dieselben das gelittt sollenn gëbenn, wie das gemeiner landtzbrüch</hi>
+<lb/><hi rend="italic">vordrett, unangesâchen, ob dasselb gotshus nützzt zů erren hatt. Urkundsver-</hi>
+<lb/><hi rend="italic">merk. Datum.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StABE, A I 326, 571.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">1474 Juli 29. SchuR der Stadt Bern übergeben dem Johanniterhaus Thunstetten ihr Reglement</hi> <hi rend="italic">für die Acherumsnutzung, das in den vier Landgerichten und andern bernischen Herrschaften</hi> <hi rend="italic">gilt, umb das er sich der in sinen hölztern och behelffen und gefröwen möcht [...] (Original:</hi> <hi rend="italic">StABE, F. Aarwangen; Druck: RQ Konolfingen Nr. 32, Art. 1–4).</hi> </p>
+      </div>
+      <div>
+        <p>a–a <hi rend="italic">Von gleicher Hand am Ende der Urkunde nachgetragen.</hi> b <hi rend="italic">Siehe oben Nr. 74 b.</hi> c <hi rend="italic">Siehe oben Nr. 74 b und c.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

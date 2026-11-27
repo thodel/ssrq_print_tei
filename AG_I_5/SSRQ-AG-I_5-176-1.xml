@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Besoldungen</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-176-1</idno>
+        <idno type="uuid">e36fbb9e-f649-427a-9206-e85dbb4fba4f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Besoldungen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1594-01-01" to-custom="1594-12-31" calendar="unknown">1594</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 235), Nr. 176; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="235" facs="0255"/>
+      <div>
+        <p><lb/>Belonung miner herren schultheiß rät vnd gericht sampt den
+<lb/>weyblen vnd stattschryber.
+<lb/>Einem schultheißen gehört für sin lon fünfzig gulden.
+<lb/>Einem jeden der reten ghört 20^a gulden.
+<lb/>Item eim jeden weybel gehört xx gulden.
+<lb/>Jedem grichtherren vj gl.
+<lb/>Dem stattschryber fünfzig gulden.
+<lb/>Denne jedem weybel vij lb.
+<lb/>Den burgrechteren jedem ein gulden [sampt schryber vnd weiblē].^b
+<lb/>Den vmzüchteren jedem sampt weiblē vnd schryber jedem ein
+<lb/>gulden.
+<lb/>Jedem fleischgschouwer j gulden.
+<lb/>Vnd eim jeden brotgschouwer j lb.
+<lb/>Dem großweybel für sin holtz 24 lb.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Stadtarchiv Zofingen: Säckelmeister-Rechnungen III (Bd. 541) erstes Blatt, von der 20 Hand, die seit 1594 die Rechnungen schreibt. Von anderer Hand steht auf einem folgenden Blatt: Volget hernach myner herren banwarten, werchmeyster, murer, ziegler, fuorleitt ir vnd der knecht taglön. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

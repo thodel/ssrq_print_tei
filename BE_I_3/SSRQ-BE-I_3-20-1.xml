@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Burgrecht des Bischofs von Sitten in Bern</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1945-01-01" to-custom="1945-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_3-20-1</idno>
+        <idno type="uuid">1c21ee75-1f61-43b5-9f9e-aa35f87a2975</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Burgrecht des Bischofs von Sitten in Bern</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1296-04-04" calendar="julian">4. April 1296</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 46), Nr. 20; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="46" facs="0064"/>
+      <div>
+        <p><lb/>Nos Bonifacius --- Sedunensis episcopus, Joselinus comes de
+<lb/>Vispo et universitas de Leucha notum facimus --- quod --- nos pre-
+<lb/>dictus Bonifacius episcopus apud Berno burgensis facti sumus; pro-
+<lb/>mittentes ---, scultetum, consules ac universitatem de Berno“ bis
+<lb/>Pﬁngsten 1306 gegen die Herren <persName>Rudolf von Weißenburg</persName>, Arnold und
+<lb/><persName>Walther von Wediswil</persName> und gegen die Herren von Raron „pro totis
+<lb/>viribus rerum et personarum nostrarum, ac cum omnibus communi-
+<lb/>tatibus, gentibus et terra dicte ecclesie de terra de <placeName>Vallesio</placeName> ultra alpes
+<lb/>seu montana donec ad locum dictum Wat prope <placeName>Stretlingen</placeName> defendere
+<lb/>ac iuvare et eis iuvamen ac consilium impendere, quocienscumque ab
+<lb/>ipsis vel eorum nuntio certo fuerimus requisiti“. Siegelvermerk. ---
+<lb/>„hec acta sunt de consensu, voluntate ac consilio venerabilis capituli
+<lb/>ecclesie Sedunensis“. Datum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: St. Fach Wallis. Pergament 23×11 und Falz 1,5 cm. Siegel 1) des Bischofs, 2) des Grafen von Visp, 3) der Stadt Leuk, beschädigt. Druck: F. III. 645 Nr. 655. Zeeleider II. 437 Nr. 893. Gremaud. Doc. relatifs à l'hist. du Valais II 486 Nr. 1086. Regest: Eidg. Abach. I 381 Nr. 58. Vgl. H. Rennefahrt in der Einleitung S. 16 und 20 zu den Rqu Frutigen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

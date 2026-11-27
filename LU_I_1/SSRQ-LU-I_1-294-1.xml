@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der Eid der Fleischbeseher</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-294-1</idno>
+        <idno type="uuid">a8e0fafe-811d-4963-b1b4-0300397a94b9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 69r</idno>
+          </msIdentifier>
+          <head>Der Eid der Fleischbeseher</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1424-08-16" calendar="julian">1424 August 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 377), Nr. 294; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="377" facs="0454"/>
+      <div>
+        <p><lb/>Fleischbeseher sint gesetzzt: <persName>Hans Has</persName>, <persName>Studer</persName>, <persName>Hedingger</persName>. Die hant gesworn,
+<lb/>swinen fleisch, würst und ander fleisch ze besechen, und waz nüt gůt ist, heissen
+<lb/>dennen ze tůnt.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 69r (alt 41r): <hi rend="italic">Eintrag</hi> des Heinrich Golz zu feria <hi rend="sup">a–4^{a</hi>} post Marie <hi rend="sup">a</hi> = [1424] August 16. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Heinrich Golz, StALU RP 4 fol. 18r: Welhe fleisch beseher sint. 2. Fleischbeseher gab es in Luzern bereits zu Beginn des 14. Jh. (Nr. 9 Art. 51, 136, 221, 224). Ab 1426 wurden sie dann auch auf den Ämterlisten aufgeführt (häufig unter der Bezeichnung „Fleischschätzer“; vgl. StALU RP 4 fol. 92r, 105v, alt 63r, 76v, und passim). – Von den hier namentlich erwähnten Fleischbesehern gehörte 1424 höchstens Hans Has dem Rat an (sein Name findet sich als Nachtrag auf den Ratslisten von 1423: RP 4 fol. 13r; RP 1 fol. 417r, alt 1B fol lxvij). Die beiden anderen Fleischbeseher wurden bereits 1426 durch zwei neue ersetzt, von denen mindestens einer, der Sinner Wernher Keller, im Rat sass. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a–a</hi> Von Golz korr. aus 2<hi rend="sup">a</hi> ante Laurentii = [1424] August 7. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le bois charrié par la Sarine jusqu’au pont appartient à celui qui l’amène jusqu’à la rive</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-0.5.7-1</idno>
+        <idno type="uuid">15220a00-b6ef-4ec4-8b1c-7e04091f3a56</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc001060" xml:lang="de">Fribourg</settlement>
+            <repository xml:lang="de">Staatsarchiv Freiburg</repository>
+            <idno xml:lang="de">StAFR Législation et variétés 5 a</idno>
+          </msIdentifier>
+          <head>Le bois charrié par la Sarine jusqu’au pont appartient à celui qui l’amène jusqu’à la rive</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1440-11-25" calendar="julian">1440 novembre 25</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 394), Nr. 504 b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="393" facs="0406"/>
+      <div>
+        <p><lb/><note>fol. 141</note>Remembrance que le jour de feste Sainte Katherine, en l'an de grace corant mil
+<lb/>III et XL, est ordonnaz per messeigneurs conseil, LX et II pour le bos deis
+<lb/>fassones que aulconne foyx quant ly <placeName>Sarina</placeName> est grante se reste eis pont <note>B2: es arches dez pons.</note> et aulcon-
+<lb/>nes gens pregniont tel bos et arrestont et puix viegniont ceaulz eis quelx cez bos
+<lb/>de fassones estoent et veulent rehavoir lour bos, deis quelx chouses se porroit
+<lb/>essordre desbat. Et ensi hont ordonney que, quant ly Sarina sera grosse ou non
+<lb/>grosse et aulcons bos se restera eis <hi rend="italic">dit</hi> pont, que quel qui soit le premeyr qui
+</p>
+        <p><pb n="394" facs="0407"/><lb/>prendra le dit bos, quel cil bos soit sien, ensi qu’il ne le doit pas estachier<note>Addition de B2: ne laisser pendre.</note> eis
+<lb/>pont ne eis chevallet mais tantost aminar a rive.<note>Dans la marge gauche: f. f.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>B<hi rend="sup">1</hi>: AEF, <hi rend="italic">Législation et variétés 5 a</hi> (dite 1<hi rend="sup">ère</hi> collection des lois), fol. 141, n° 504 b. – B<hi rend="sup">2</hi>: AEF, <hi rend="italic">Législation et variétés 6</hi> (dite 2<hi rend="sup">ème</hi> collection des lois), fol. 133. </p>
+      </div>
+      <div>
+        <p>Reg.: R.D., 8, p. 237. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

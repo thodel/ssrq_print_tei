@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kriegsbereitschaft</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-80.2-1</idno>
+        <idno type="uuid">5639d029-2dc8-46e4-b474-f78fb0d58337</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 3</idno>
+          </msIdentifier>
+          <head>Kriegsbereitschaft</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1712-05-20" calendar="unknown">20. Mai 1712</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 161–162), Nr. 80; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="161" facs="0194"/>
+      <div>
+        <p><lb/>Untervogt, Richter, Räte und der Proviantsmeister ordinieren: . . .
+<lb/>[2] Ist verordnet, daß, in welchen tagman oder gmeind es ist, was jeder an
+<lb/>schmalz, käs, ziger oder vich dargibt, solle darüber durch die broveantsmeister
+<lb/>[!] bei eiden ein bretzy<note>Preis (pretium); vgl. Schweizerisches Idiotikon V. 1041. 11</note> gmacht werden, solle hierfür ein jedere gmeind der
+<lb/>zahler sein, zuomalen auch was in jederm tagman mer als die ordenanz lutet,
+<lb/>gäben wurde, solle sälbigter tagman solches an ihn selbsten haben.
+<lb/>[3] Sollen die broveantsmeister sich versächen, daß ale zeit seye für 8 tag
+<lb/>mit broveant alzeit versächen sin und das elteste vorwäg nemen, und solle hier-
+<lb/>mit von neuwen angefangen werden. Es solle also von jeder kuohe, so milch
+<lb/>gibt, 1 ⅛ anken gäben werden, item von jeder kuo 3 ⅛ ziger oder 2 ⅛ käß. Es
+<lb/>solle aber an solchen war kein vorteil gebraucht, sonder hab und wärschaft
+<lb/>gmacht werden. In fahl einem broveantsmeister nit war gäben wurde, solle
+<lb/>widerum die wahr zuoruck gäben werden, und sollen die buren die wahr den
+<lb/>broveantsmeistern bei haus zuo handen stellen.
+<pb n="162" facs="0195"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Abschrift im Staatsarchiv St. Gallen, Gaster, Fasz. 3. </p>
+      </div>
+      <div>
+        <p>[4] Willen denen herren vortragen worden, daß auch der gleichen lüt in den gmeinden hin und wider seien, die kein vich haben, aber sonst mittel, ist darüber geschlossen, daß solche gleich den andern sollen gehalten werden, jedoch jeder gmeind deswägen zuo ordenieren überlassen. [5] In fahl es dahin komen solte, daß man metzgen müöste, ist dero wägen geschlossen, daß alwo das meiste vich vorhanden, zum ersten anfangen und also die broveantmeister sollen dorzuo fleissig achtung gäben, daß sye auch vorhero versächen seien, gleich wollen auch vich nemen, das auch minsten zum schaden. Des vichs halber ist den broveantmeistern und tagmenvögten bevelch gäben, solches aufzuozeichnen und bis sonntag den herren comandanten schriftlich inhendigen sollen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

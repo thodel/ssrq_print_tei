@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zehntbezug im Dekanat Köniz</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1952-01-01" to-custom="1952-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_5-3-1</idno>
+        <idno type="uuid">6b34d1b4-a1fd-49b7-b3f6-7351b76c4d05</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zehntbezug im Dekanat Köniz</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1309-01-01" to-custom="1309-12-31" calendar="julian">1309</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/5 (Das Recht des Amtsbezirks Laupen, S. 8–9), Nr. 3; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_5/BE_II_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="8" facs="0076"/>
+      <div>
+        <p><lb/>Die Pröpste von <placeName>Interlaken</placeName>, Dürstetten, <placeName>Amsoldingen</placeName>, der Dekan von Köniz,
+<lb/>die Pfarrer (curatus) von <placeName>Gsteig</placeName>, <placeName>Frutigen</placeName>, <placeName>Wimmis und</placeName> <placeName>Äsche</placeName> teilen dem
+<lb/>Leutpriester von Bern mit: hanc consuetudinem in nostro decanatu solvendi
+<lb/>decimam, tam animalium quam bladi, fore hactenus observatam, videlicet
+<lb/>quod de fructibus agrorum, pratorum et arborum decimam partem integre,
+<lb/>nullis deductis expensis, retroacto tempore subditi ecclesiarum nostri de-
+<lb/>canatus persolverunt; item de fetibus animalium, de pullo equo IIII
+<lb/>denarios, de vitulo unum denarium, de agno unum, de duobus edis unum,
+<lb/>de duobus porcellis unum; item de quolibet examine apum IIII denarios
+<lb/>usque ad quintum, quod dividi consuevit ab ipso possessore, et in arbitrio
+</p>
+        <p><pb n="9" facs="0077"/><lb/>curati relinqui, recipere animal vel valorem ad extimationem discretorum;
+<lb/>item de sexto et septimo denariis, ut prescriptum est usque ad quintum;
+<lb/>de octavo vero et ultra unum integre solvunt; sic tamen, quod usque ad
+<lb/>decimum redditur pecunia ipsi poss[essori] sub forma memorata, nullis
+<lb/>deductis expensis. Et hec loco et tempore parati erimus juramento prestituto
+<lb/>confirmare. <hi rend="italic">Siegelvermerk. Datum.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">St. Fach Köniz. Pergament 15 × 8.5/10.3 cm; von den Siegeln sind drei abgefallen; an</hi> <hi rend="italic">dritter Stelle ist das wenig beschädigte Siegel des Propstes von Amsoldingen noch vorhanden.</hi> <hi rend="italic">Druck (vollständig): F. IV. 364 Nr. 336.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

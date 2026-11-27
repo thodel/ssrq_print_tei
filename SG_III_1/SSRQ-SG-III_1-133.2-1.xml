@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weggeld</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-133.2-1</idno>
+        <idno type="uuid">4625275d-438b-40fb-ac87-4b523d5d506e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 15</idno>
+          </msIdentifier>
+          <head>Weggeld</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1787-06-02" calendar="unknown">2./13. Juni 1787</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 232), Nr. 133; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="232" facs="0265"/>
+      <div>
+        <p><lb/>Landammann und Rat des gemeinen Standes <placeName>Glarus</placeName> urkunden und erkennen:
+<lb/>. . . daß von nun an und bis auf unsere weitere disposition die Gästeler in
+<lb/>unserem land und hingegen unsere landleute in dem Gaster des weggelts ent-
+<lb/>hoben und also disfalls gegen einander frei sein sollen, in der meynung, daß
+<lb/>das von denen Gästelern vorbeiführende (so lange die admodiation mit herrn
+<lb/>landvogt und stroßendirector <persName>Schindler</persName> dauern wird) an der <placeName>Ziegelbruck</placeName> oder
+<lb/><placeName>Piasche</placeName> ordentlich angegeben werden solle, damit solches in verzeichnus ge-
+<lb/>nommen und dem herrn landvogt Schindler von unserem arario vergütet
+<lb/>werden könne. (Schlußformel.)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 15. Siegel aufgedrückt, unter Papierdecke. Schreiber: <persName ref="per010974">Albrecht Schlitter</persName>, landschreiber. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

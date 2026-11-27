@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Die Stadt Biel kauft von Bern den Kirchensatz der Stadtkirche und den Bieler Weinzehnten</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-184-1</idno>
+        <idno type="uuid">c2b784da-4a24-4b8b-9db5-c0b7b411418f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Die Stadt Biel kauft von Bern den Kirchensatz der Stadtkirche und den Bieler Weinzehnten</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1540-08-16" calendar="julian">1540 August 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 262), Nr. 184; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="262" facs="0301"/>
+      <div>
+        <p><lb/>Wir, der schultheis unnd rhatt zů Bernn verkaufen unseren getrüwen lieben eyd-
+<lb/>gnossern meyrern, rhätten, burgern unnd der gantzen gmeind zu Biell zů gmeiner
+<lb/>irer statt handen [...] des ersten den kilchensatz daselbs zů Biell, genant die col-
+<lb/>lation, und die gerechtigkeytt, die uns von unser hus sant Johans insell zu <placeName>Erlach</placeName>
+<lb/>wägen der presentatz eins erwelten kirch und pfarherren mitt entrychtung iedes
+<lb/>mals eins marcks sylbers zůgehört hatt, so denne den winzenden by inen, obge-
+<lb/>meldtem unserm hus zů sant Johans zůgehörig [...] umb sechs hundertt gold kro-
+<lb/>nen mitt der sonnen Franckenrycher slags [...].
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StdtA Biel, CXXV 8. Original. Heft von drei Doppelblättern. Pergament. 29 x 36. Siegel der Stadt</hi> <hi rend="italic">Bern hängt an einem unmittelbar neben dem Falz durch alle drei Blätter gezogenen Pergament-</hi> <hi rend="italic">streifen. – Abschrift: StdtA Biel, CCXLVIII 2 (DokB <persName>Blösch</persName>), 505–518 (18. Jh.).</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">BEMERKUNG</hi> Mit der Säkularisation des Klosters <placeName>Erlach</placeName> waren seine Rechte auf den Staat Bern übergegangen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

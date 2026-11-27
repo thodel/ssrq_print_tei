@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kaiser Friedrich III. belehnt den Grafen Hugo X. von Montfort-Rotenfels namens und als Trager seines Vetters, Wilhelms VI. von Montfort-Werdenberg, mit den Gerichten im Prättigau, zu Davos und der Vogtei zu Churwalden</title>
+        <editor>
+          <persName>
+            <forename>Elisabeth Meyer-Marthaler unter Mitarbeit von Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Evelyn</forename>
+            <surname>Ingold</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2008-01-01" to-custom="2008-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GR-B_II_2-147-1</idno>
+        <idno type="uuid">d0647743-e1d4-4611-81e9-65feab20b194</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kaiser Friedrich III. belehnt den Grafen Hugo X. von Montfort-Rotenfels namens und als Trager seines Vetters, Wilhelms VI. von Montfort-Werdenberg, mit den Gerichten im Prättigau, zu Davos und der Vogtei zu Churwalden</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1447-09-22" calendar="julian">1447 September 22</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GR B II/2 (Landesherrschaft und Bundesrecht, S. 170–171), Nr. 147; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GR_B_II_2/GR_B_II_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="170" facs="0297"/>
+      <div>
+        <p><lb/>Wir Friedrich etc. bekennen etc., daz für uns komen ist der edel Haug, graf von
+<lb/><persName ref="per004861">Montfort</persName>, unser und des reichs lieber getrüer und hat uns diemutlich gebeten,
+<lb/>das wir jm als einem gerhaben und vormund graf Heinrich seligen, seins bruders
+<lb/>sun, graf Wilhelms von Montfort, der zu seinen verstantlichen jarn noch nit ko-
+<lb/>men ist, die herschafft Prettengo und Tafaus mit der<note>der auf der nächsten Zeile wiederholt.</note> vogtey zu Curwallden und
+<lb/>darzů die herschafft <placeName>Werdenberg</placeName> mit allen jren zugehord, die von uns und dem
+<lb/>reich lehen und durch abgang graf Heinrich von Montfort, seins vaters, erblich
+<lb/>an jn gevalen sein, jm die vor mengen zu verleihen genadich gerüchten. Des
+<lb/>haben wir angesehen etc. Geben zů Wienn, an freytag nach sand <persName>Matheus</persName> tag,
+<lb/>anno xlvi, regni 8<hi rend="sup">o</hi>.
+<pb n="171" facs="0298"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Eintrag: (B) Haus-, Hofund Staats-A Wien, RR O, fol. 257r, mit Marginalie: Graf Haugen von Montfort lehen. </p>
+      </div>
+      <div>
+        <p>Regest: Chmel, Regesta I, Nr. 2333 nach B; Vanotti, Die Grafen von Montfort, Nr. 243. – Erwähnt: Ladurner, Die Vögte von Matsch, ZFerd. III/18, S. 28. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gewicht der Goldmünzen</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-39-1</idno>
+        <idno type="uuid">b7716bfe-a079-440d-b758-3ee8a3e4eaa7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 146r: Eintrag Melchior Russ d. Ä</idno>
+          </msIdentifier>
+          <head>Gewicht der Goldmünzen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1468-12-07" calendar="julian">1468 Dezember 7</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 49–50), Nr. 39; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="49" facs="0097"/>
+      <div>
+        <p><lb/>Jtem uff mitwuchenn nach sant Niclaus tag<note>[1468] Dezember 7.</note> hant sich min herrenn bekent, dz
+<lb/>jedermann sol hin für guldin und tugattenn wegemn. Und welche die gewicht
+<lb/>hant, die sol mann nemen und geben für werschaf[t]<note>Ein Teil des f und t am Rande verloren.</note>. Welche aber nit gewicht
+<lb/>hant, sol mann nemen und gebenn dar nach und sy minder dann die rechttenn ge-
+<lb/>wicht hant, von eim gran, als dann lantlöffig ist. – Doch sol mann al gewichttenn
+<lb/>vechtten und besechenn, dz sy gevecht<note>Lesung des v nicht eindeutig, vielleicht gerecht.</note> sigenn.
+<pb n="50" facs="0098"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 146r: <hi rend="italic">Eintrag Melchior Russ d. Ä.</hi> <hi rend="italic">Druck: Haas, Münzgeschichte (1897) S. 117 Nr. 58. – Zitiert: von Segesser, Rechtsgeschichte</hi> <hi rend="italic">2,284 Anm. 2.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Vgl. Haas–Zumbühl, Geld und Geldeswert 267, Körner, Staatsfinanzen 70; ferner oben Nr. 28, unten Nrn. 63, 143 und öfter. – Vielleicht besteht ein Zusammenhang mit EA 2 S. 391 Nr. 616e (dazu jetzt: Tschudi, Chronicon 13/2 S. 438 f.). 2. StALU „Ratsprotokollfragment II“ in COD 1395 fol. 18v, Eintrag Johannes Fründs zu sexta ante Quasimodo geniti 1466 = 1466 April 11: An beid rät von der mūntz wegen und der bösen angstern wegen und dz den guldinen so vast uff gāt mit der bösen mūntz, wz man harumb fürnemen well. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

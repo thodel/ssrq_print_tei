@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Appellation vor Schultheiss, Rat und Hundert zu Luzern</title>
+        <editor>
+          <persName>
+            <forename>August</forename>
+            <surname>Bickel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1994-01-01" to-custom="1994-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_2_2-207.3-1</idno>
+        <idno type="uuid">416e242c-4c33-42bd-a7bb-726f275ea4c5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 151, 50v</idno>
+          </msIdentifier>
+          <head>Appellation vor Schultheiss, Rat und Hundert zu Luzern</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1765-05-24" calendar="unknown">1765 Mai 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.2 (Vogtei Willisau 1407-1798. Zweiter Halbband: Stadt Willisau, S. 655), Nr. 207c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.2/LU_II_2.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="655" facs="0679"/>
+      <div>
+        <p><lb/>Urteil von Schultheiss, Rat und Hundert: Das von Beat Walter Peyer appellierte,
+<lb/>von den Herren des täglichen Rates am 29. April gesprochene Urteil wird bestä-
+<lb/>tigt, jedoch mit dem zusaz, daß er und seine kinder als Willisauer geduldet
+<lb/>werden sollen, dagegen er, Beat Walter Peier, die von seinem eheweib aufzuwei-
+<lb/>sende 200 gl. in die canzley legen und solche nimmermehr extradirt werden sol-
+<lb/>len. Das appellations-gelt ist dem Peier in ansehung seiner armuth in gnaden
+<lb/>nachgelassen, übrige kosten aber gegen einander aufgehoben worden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Protokolleintrag: StALU, RP 151, 50v. Von Ratsschreiber C. M. Keller unterzeichnete Urteilsausfertigung (danach der Druck): KoA Willisau-Stadt, 225/1. Abschrift: Ebenda, 56, 372. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

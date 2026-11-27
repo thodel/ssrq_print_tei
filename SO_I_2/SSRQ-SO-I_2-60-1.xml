@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hausfriedensbruch</title>
+        <editor>
+          <persName>
+            <forename>Charles</forename>
+            <surname>Studer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1987-01-01" to-custom="1987-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SO-I_2-60-1</idno>
+        <idno type="uuid">5618d1e5-0a78-49e3-a3de-4d799418f7d7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Hausfriedensbruch</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1507-01-01" to-custom="1507-12-31" calendar="julian">1507-06-14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SO I/2 (Mandate, Verordnungen, Satzungen des Standes Solothurn von 1435 bis 1604, S. 121–122), Nr. 60; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SO_I_2/SO_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="121" facs="0129"/>
+      <div>
+        <p><lb/>hand min herren* uffgesatzt, geordnott unnd geratten, das wer den
+<lb/>anndren in dem sinen findt, in garten, ackern oder matten, unnd das
+<lb/>fürkümpt durch ein einige gloübsame person, der sol on gnad den armen
+<lb/>lütten 5 schilling bar geben, oder man sol in inn die kefie legen unnd
+<lb/>da miner herren straff erwarten, unnd sol ouch dem er schaden gethan
+<lb/>hatt, sinen schaden betzalen unnd ablegen.
+<lb/>MB 1 S. 41.
+<pb n="122" facs="0130"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>* Es werden die Namen der im Rat Anwesenden aufgeführt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

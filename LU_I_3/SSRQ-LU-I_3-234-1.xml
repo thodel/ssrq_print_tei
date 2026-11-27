@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mummenschanz</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-234-1</idno>
+        <idno type="uuid">2c2438f0-bb07-48dc-888a-fb67b9101ed0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 6 fol. 6v: Eintrag Melchior Russ d. Ä. nach 4a post Valentinì = [1484] Februar 18, vor</idno>
+          </msIdentifier>
+          <head>Mummenschanz</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1484-02-18" calendar="julian">1484 Februar 18—24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 248), Nr. 234; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="248" facs="0296"/>
+      <div>
+        <p><lb/>Bøggenn.
+<lb/>Uff sunnentag sol man ein ruff<note>Davor gestrichen b.</note> thũn, dz niemann, er sig frõw oder mann, jung
+<lb/>und alt, jn bõigen wis gån und louffen, es sig tag old nacht, by j lib. Und wer dz
+<lb/>übersichitt, dem sol man die bůß ån gnåd ab nemen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 6 fol. 6v: <hi rend="italic">Eintrag</hi> Melchior Russ d. Ä. nach 4<hi rend="sup">a</hi> post <persName>Valentinì</persName> = [1484] Februar 18, vor sant <persName>Mathis</persName> abent jm lxxxiiij jar = 1484 Februar 24. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Vgl. RQ LU 1/1 Nr. 147 und oben Nr. 179. – StALU RP 6 fol. 58r, <hi rend="italic">Eintrag</hi> Melchior Russ d. Ä. zu oder nach mendag, der Jungenn vasnacht abent = [1485] Februar 14: Bõggen verbietten. – Mann hat am cantzzel gerüfft und verboten, dz dehein bõg noch butz nit sollen uff trinckstuben noch sust jn die husser gann by j lib. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bezeichnung weiterer Hochwälder</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-162.2-1</idno>
+        <idno type="uuid">7a4bcd03-4fc2-4147-9e2f-5f066bbcf8e8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bezeichnung weiterer Hochwälder</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1530-01-01" to-custom="1530-12-31" calendar="julian">[1530]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 193), Nr. 162b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="193" facs="0253"/>
+      <div>
+        <p><lb/>Diß sindt die höltzer und howald, so deß huß Sümßwald sind: Deß er-
+<lb/>stenn der howald<note>Hochwaldpartien im Einzugsbereich des Kurzeneigrabens zwischen den Alpen Sattel, Vorder- und Hinterarni, Gde Sumiswald.</note>, vächt an am <placeName>Schwantbach</placeName> im Grabenn zwüschent mrgh
+<lb/>gütter, nemlich <placeName>Hofarny</placeName> und zForder Arny und Kurtzenn Öy, und stost zü ei-
+<lb/>nem theyll an Satell, am andernn theyll an daß Hinder Varny.
+<lb/>Der ander howald im Wittenbach<note>Wittenbachwald.</note> stost an eim ortt an Hans Hünigerß
+<lb/>weid, am andern ortt an die Bysß Egg und erwindt am <placeName>Vordern</placeName> Arny, unn-
+<lb/>denn züchy ouch an die <placeName>Byßegg</placeName>.
+<lb/>Der dritt waldt, genempt der Tschachenn<note>Hochwaldpartien im Einzugsgebiet des Hornbachs. 4 Datum des Urbars von 1530 (s. Quellenangabe). 5 Art. 1 und 2 stehen bereits im Urbar von 1530 (Anlagehand), Art. 3 nur im Urbar von 1531. 6 Datum des Urbars.</note> unnder der mattan im Ried,
+<lb/>vacht an dasälßß und gad byß an die Ried allpp zü eim theyll, zum andern
+<lb/>theyll an Petter Burckarttz schwendy.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABern Trachselwald-Urbar 25 (1530) fol. 105. </p>
+      </div>
+      <div>
+        <p>Bemerkung Der <placeName>Oberwald</placeName>, ebenfalls ein Herrschaftswald des Hauses Sumiswald, wird in den frühen Urbaren zwar namentlich nicht als solcher hervorgehoben, doch zeigt die besondere Abgabe des fuoter oder waldthaber, welche die nutzungsberechtigten Höfe zu zahlen hatten, seine Qualität als Hochwald an (StABern Trachselwald-Urbar 24 (1426) S. 32; 26 (1539) u. a. fol. 303, 310b; siehe Nr. 259). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

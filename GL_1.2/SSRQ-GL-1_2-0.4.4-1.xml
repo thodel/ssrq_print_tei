@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Befristete Aufnahmen von Landvögten</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.4.4-1</idno>
+        <idno type="uuid">57c352f9-38b9-4081-8ad8-db76b57a2504</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Befristete Aufnahmen von Landvögten</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Herr Hauptmann Iseli erhält den Beisitz im Rat, bis er auf seine Hauptmann- schaft [Wil] zieht, ebenso die Landvögte Streiff und Müller, bis zum Anfang ihrer Vogteien.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1674-01-01" to-custom="1674-12-31" calendar="unknown">1674</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 8K; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="745" facs="0237"/>
+      <div>
+        <p><lb/>Mgh unndt obere ein gantz gsäßer rath wollendt auf instanzliche vortragung
+<lb/>dem herrn vortrager Casper Trümpy biß zue der künftigen allgemeinen landts-
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>GRP41 Bemerkungen: In gleicher Weise verlieh der GgRat vom 15. Mai 1679 zwei neuen Landvögten eine Ratsstelle bis zum Amtsantritt (GRP 43). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

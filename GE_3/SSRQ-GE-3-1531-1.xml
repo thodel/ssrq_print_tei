@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Apothicaires</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1531-1</idno>
+        <idno type="uuid">5775852c-ff18-4b13-9d9c-4bb436db6ce5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Apothicaires</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1620-06-02" calendar="unknown">2. VI. 1620</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 624–625), Nr. 1531; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="624" facs="0648"/>
+      <div>
+        <p><lb/>Au magnifique Conseil des Deux Cents, lecture faicte de la pro-
+<lb/>posite faicte que l'estat des apotiquaires soit juré et que personne
+<lb/>n'y soit receu qu'il n'ait esté examiné et approuvé par les seigneurs
+<lb/>commis sur le dit estat, et veu l'advis de messeig^rs^ du Petit Conseil
+<lb/>qui, approuvant la dite propose, ont commis deux seig^rs^ sur le dit
+<lb/>estat, ausquels ils ont ordonné de faire la visite des dits apothiquaires
+</p>
+        <p><pb n="625" facs="0649"/><lb/>deux fois l'année et faire observer les ordonnances, et de ne recevoir
+<lb/>personne qu'il n'ait esté deuemement examiné et approuué. Et opiné
+<lb/>là dessus a esté arresté qu'on se tient au dit advis.
+<lb/>R. G., vol. 119, fol. 105 v° et 106; — <hi rend="italic">Édits</hi> 8, p. 57.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

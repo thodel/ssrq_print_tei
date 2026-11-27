@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ankenmarkt zu Schänis</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-72.2-1</idno>
+        <idno type="uuid">c7e5e894-7527-4988-8c30-2d2c3281de2f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 7, Nr. 2</idno>
+          </msIdentifier>
+          <head>Ankenmarkt zu Schänis</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1696-07-10" calendar="unknown">10. Juli 1696</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 156), Nr. 72; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="156" facs="0189"/>
+      <div>
+        <p><lb/>Statthalter und ganz geseßner <placeName>Landrat zu Schwyz</placeName> erkennen auf die Beschwerden
+<lb/>der kirchgenossen, als <placeName>Kaltbrunnen</placeName>, <placeName>Buchbärg</placeName>, <placeName>Maseltrangen</placeName> und Ruvy; …
+<lb/>alldie wilien die zuo Schäniß seye dahin halten und …, bei kronen fünf zuo
+<lb/>buoß, seye all ihro anken … auf den in Schäniß verlegten markt bringen
+<lb/>müessen, und daß ehe und zuovor keiner sein anken sunsten nit verkaufen
+<lb/>dörfe noch möge, und daß weder bei haus noch in der alp, welches ihn nit nur
+<lb/>eine große beschwärde, ursachen, einige bis ihn siben old acht stunden wägs den
+<lb/>anken auf Schäniß zuo fergen haben und zuo mehreren zeiten danne den anken
+<lb/>nit allein nit verkaufen können old in einem mindern preis, als seye bei haus
+<lb/>old in der alp lösen könnten; über das noch was seye in Schäniß mit dero ohn-
+<lb/>gelegenheit verzehren müessen, zuomalen wan seye zuo somers zeit widerum-
+<lb/>ben zuorug fahren müessen old den anken haimtragen lassen … Erkannnis:
+<lb/>… daß keiner schuldig ald gemuëßet wärdien solle, den anken in bedütes
+<lb/>Schäniß bringen old fergen zuo lassen, sondern nach eines jeden gelegenheit
+<lb/>auf dem markt old nach beliben zuo verkaufen. (Schlußformel.)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 7, Nr. 2; Papier, schlecht lesliche Schrift. Siegel aufgedrückt, unter Papierdecke. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

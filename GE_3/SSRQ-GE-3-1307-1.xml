@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Encans</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1307-1</idno>
+        <idno type="uuid">e8328cde-25af-4400-9336-3cb49b2c25cd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Encans</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1599-07-20" calendar="unknown">20. VII. 1599</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 469–470), Nr. 1307; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="469" facs="0493"/>
+      <div>
+        <p><lb/>S'ensuyvent les conditions que seront observees, sur les incants
+<lb/>publics et volontaires, approvees ce jourd'huy en Conseil:
+<lb/>Premierement les fermiers pourront avoir, sur tous les incants
+<lb/>volontaires qui se feront des meubles des majeurs, six deniers pour florin.
+<lb/>Item ne devront estre mis en aucun incant autres meubles es-
+<lb/>trangers sans le sceau desd. admodiataires, qui en prendront l'impost
+<lb/>comme des autres.
+<lb/>Item et après l'expedition faite, devront estre appellez les commis,
+<lb/>pour retirer ce que leur competera.
+<lb/>Item que defences soient faites aux taxeurs, officiers et autres
+<lb/>de n'asister en aucun incant volontaire des meubles des majeurs,
+<lb/>sans au prealable en advertir lesd. commis et de ne vendre ni expedier
+<lb/>aucuns meubles de tels incants sans le sceau et consentement d'iceux.
+</p>
+        <p><pb n="470" facs="0494"/><lb/>Finalement ce qui aura esté une fois expedié venant à estre
+<lb/>recréé et expedié à qui que se soit devra derechef payer comme dessus.
+<lb/>R. C., vol. 94, fol. 83 v°.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

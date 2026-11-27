@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ebenso Basel</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1956-01-01" to-custom="1956-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_4_2-192.14-1</idno>
+        <idno type="uuid">4c1d28ef-924b-45eb-a5f3-38b9f8474579</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ebenso Basel</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1583-01-01" to-custom="1583-12-31" calendar="unknown">1583</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/4.2 (Das Stadtrecht von Bern IV), Nr. 192n; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_4.2/BE_I_4.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="830" facs="0126"/>
+      <div>
+        <p><lb/>Wir, burgermeister, klein und groß rath, so man nempt die sechs der
+<lb/>statt Basell, urkunden, daß die Boten Berns, nämlich Anthoni Gasser, alt
+<lb/>venner und buwherr, Hanns Rudolff Sager venner, beid des kleinen raths,
+<lb/><persName>Hanns</persName> von Erlach der elter, alt landtvogt zu Sanen, und <persName>Samuel Meiger</persName>, herr
+<lb/>zu Rychenbach, beid des grossen raths vor ihnen erschienen sind. Inhaltlich
+<lb/>wie k, nur in der Schreibart von der Zusicherung Zürichs abweichend. Basel
+<lb/>erklärt, daß Zürich, Fryburg, Solothurn und Schaffhausen gleiche Erklärun-
+<lb/>gen abgegeben haben.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: St. Fach Eidgenossenschaft. Pergament 63×30,2 cm und 11 cm Falz. Wohlerhaltenes Siegel an schwarz-weißer Schnur in Holzkapsel. Druck: Urk.buch der Stadt Basel X (1908) 557 Nr. 574. </p>
+      </div>
+      <div>
+        <p>Bemerkung: Sch und R versprachen unter dem 13. Mai 1583 der Stadt Basel, daß unsere Welschen land und unterthonen von jezhin vermag des Eydgnoßischen pundts, als andere unsere alten unterthanen der reyßen und anderer sachen halb in friden und kriegszytten gegen - - - unseren - - - eidund religionsgnossen der statt Basel und den iren verpflichtet stan und verheiffen söllind, alles das ze thünd und erstatten, so wir gegen inen durch angeregten eydgnoßischen pundt verbunden sind, uffrecht und redlich, ohne alle geverd. (Hier nach dem Druck im Basler Urkundenbuch X 558f Nr. 574 II). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

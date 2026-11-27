@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bubenbergischer Spruchbrief</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_5-17-1</idno>
+        <idno type="uuid">b5a38a23-f314-43f0-8a51-ee896a37b3ee</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bubenbergischer Spruchbrief</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1450-01-23" calendar="julian">1450 I. 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/5 (Grafschaft Baden. Äussere Ämter, S. 47–48), Nr. 17; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_5/AG_II_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="47" facs="0061"/>
+      <div>
+        <p><lb/>Vnd als bishar ettwas spenn gewesen fint von des Zurtzach
+<lb/>mercktes fryung wegen, fol man wissen, das hinsür der <persName>Eydgenoffen</persName>
+<lb/>vnd eines vogtes ze Baden von ir wegen fryheit vnd gewaltsami mit
+<lb/>allen gerichten, kleinen vnd grossen, da selbs anvachen fol vff des
+<lb/>jarmercktes abent, so man velper anvachet lüten, vnd denn weren
+</p>
+        <p><pb n="48" facs="0062"/><lb/>vntz morndes am nechsten tag dar nach, so der jarmerkt gefin ist,
+<lb/>so man prim anwachet lüten, vssgan.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^a hier ist Zurch ausgestrichen. </p>
+      </div>
+      <div>
+        <p>Druck: Stadtrecht Kaiserstuhl 42. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

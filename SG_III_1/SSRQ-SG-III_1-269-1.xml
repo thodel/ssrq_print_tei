@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Alpmarchen</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-269-1</idno>
+        <idno type="uuid">a338e8ef-0ad3-4e31-b359-6ca60e984d53</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Alpmarchen</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Dietrich Reding, Landvogt im Toggenburg, urkundet als gemeiner Obmann eines Schiedsgerichtes im Rechtsstreite der Alpgenossen von Silun einerseits und denen von Amden, wegen ihrer anstoßenden Alp Tschellis, anderseits, betreffend die hegen, ouch marchen und laachungen zwischen beiden Alpen folgenden Ent- scheid: Und damit . . . ouch kein ander uneynigkeit deßhalber erfolge, so sollend fürhin beyde partyen die hiervor ingelybten laachen und marchen allweg miteyinanderen zuo zechen jaren umb fründtlich und nachbürlich er- nüweren, und ob ettlich abgangen oder verblichen, alßdann nüwe marchen anstat derselbigen zu verordnen . . .</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1603-02-04" calendar="unknown">4. Februar 1603</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 387), Nr. 269; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="387" facs="0420"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Ortsarchiv Amden. Pergament 57 × 71 cm + 4,5 cm Falz. Siegel: Von beiden Siegel nur noch Bruchstücke in den offenen Holzkapseln. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid des Wächters auf dem Lueginsland</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-42-1</idno>
+        <idno type="uuid">62837a0a-0587-4238-af47-bfeaaf355299</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 108v</idno>
+          </msIdentifier>
+          <head>Eid des Wächters auf dem Lueginsland</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1427-10-06" calendar="julian">1427 Oktober 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 33–34), Nr. 42; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="33" facs="0083"/>
+      <div>
+        <p><lb/>Jtem uff hütt habend min herren entsetzt und urlöb geben Petern von Geissistein<note>Lesung nicht eindeutig, vielleicht Geisststein.</note>
+<lb/>von der wacht uff dem Lûg ins land und hand dasselb wachter ampt gelichen
+<lb/><persName>Rûdin Üsikon</persName>, also das er geschworn hatt, ein gantz jar ze dienen und alle nacht
+<lb/>ze für gloffen uff den thurn gån und dar uff beliben, untz das man frû ze dem spit-
+<lb/>tal lûtet, und da mit dem horne blasen und tag künden, als dar zu gehört, und sine
+<lb/>zil getrûwlich<note>w korr.</note> wachen ân geferd, etc.
+<pb n="34" facs="0084"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 108v (alt 79v): <hi rend="italic">Eintrag Egloff Etterlins zu feria 2^{a} post Leodegarij = [1427] Ok-</hi> <hi rend="italic">tober 6.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Hans Kiel, RP 4 fol. 20r: Von der wacht uff dem Lûg ins land. 2. Vgl. unten Nr. 326a Art. 1 und Bemerkung 2. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

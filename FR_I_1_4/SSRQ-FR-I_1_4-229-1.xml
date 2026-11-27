@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Cabarets</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-229-1</idno>
+        <idno type="uuid">62d2c9e9-f574-4ffe-ae76-7a5b4dae6398</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Cabarets</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1714-01-01" to-custom="1714-12-31" calendar="unknown">1714 III 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 224), Nr. 229; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="224" facs="0250"/>
+      <div>
+        <p><lb/>Pour satisfaire à l'ordre souverain du 8^e | et ballival du 25^e de
+<lb/>ce mois émané à la noble et | honorable bourgeoisie de Gruyère, elle
+<lb/>déclare au très | honoré seigneur ballif que dans la ville dudit Gruyère |
+<lb/>il y a trois cabarets établis avec enseigne, scavoir dans | les maisons
+<lb/>de noble <persName>Jean</persName> Cattella, lieutenant, de Frantz | Jacob Gachet et de la
+<lb/>veuve du banneret <persName>Joseph Gachet</persName>, | auxquels la permission du Conseil
+<lb/>de dite bourgeoisie a | été ottroyée suivant le privilège qu'elle en a
+<lb/>et qui | lui a été confirmé par nos souverains seigneurs du | suprême
+<lb/>Sénat et dont elle a joui et pratiqué sans | contredit [et] interruption
+<lb/>de mémoire d'homme, duquel | privilège copie a esté donnée audit
+<lb/>seigneur ballif. Fait le 25^e mars 1714.
+<lb/>Original: papier 16,5/24 cm.; Arch. d'Etat, Fribourg, titre de Gruyères n^o 560.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

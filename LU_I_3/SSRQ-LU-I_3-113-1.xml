@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ausschindlinge, ausfliessendes Blut</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-113-1</idno>
+        <idno type="uuid">57669a5c-78fa-493b-b303-49864f65393e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 368v: Eintrag Melchior Russ d. Ä. nach fritag vor mitter fasten jm lxxiiij jar</idno>
+          </msIdentifier>
+          <head>Ausschindlinge, ausfliessendes Blut</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1474-03-18" calendar="julian">1474 nach März 18<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 135), Nr. 113; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="135" facs="0183"/>
+      <div>
+        <p><lb/>Jtem den metzgeren gebietten by j lib., dehein us schindling ob der Rüs brug
+<lb/>jn dz waser ze werffen und ouch dehein blût an die gassen laussen, wann sy
+<lb/>stechent, sunder dz jn ein geschir ze lassen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 368v: <hi rend="italic">Eintrag Melchior Russ d. Ä. nach fritag vor mitter fasten jm lxxiiij jar =</hi> <hi rend="italic">1474 März 18.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Bezüglich der Ausschindlinge vgl. RQ LU 1/1 Nr. 9 Art. 225; RQ LU 1/2 Nr. 58; oben Nr. 108 Art. 45. – Zur Bestimmung über das Tierblut vgl. RQ LU 1/1 Nr. 9 Art. 140, 195 f.; RQ LU 1/2 Nr. 126, 198. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

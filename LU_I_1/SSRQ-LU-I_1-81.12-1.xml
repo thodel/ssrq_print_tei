@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eindringen in Gärten und Güter</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-81.12-1</idno>
+        <idno type="uuid">633eab5b-ec53-4682-9799-ed093bc22832</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU „Ratsprotokollfragment I“ in COD 1240 fol. 8v: Eintrag Johannes Rechers</idno>
+          </msIdentifier>
+          <head>Eindringen in Gärten und Güter</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1408-08-18" calendar="julian">1408 August 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 182–183), Nr. 81l; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="182" facs="0257"/>
+      <div>
+        <p><lb/>a–a De pena illorum, qui sine scitu jntrant orthos vel bona<note>Von Recher in kleinerer Schrift (wohl nachträglich) angefügt.</note>.
+<lb/>Råte<note>Davor Kapitelzeichen.</note>, nüwe und alt, und die hundert sint einhentlich uber ein komen:
+<lb/>[1] Wer dem andern tags jn sinen garten gåt ån sin wüssen und willen, das der
+<lb/>ån gnåd umb ij lb. d. ze büsse der statt verfallen ist und dem geschadgoten ouch
+<lb/>als vil.
+<lb/>[2] Und wer dem andern also tags jn sin güt<note>Davor gestrichen s COD 1240; matt en oder gutt ze schaden Cysat (COD 1245).</note> gåt, der ist j lb. ze büsse verfallen
+<lb/>und dem geschadgoten ouch als vil.
+<lb/>[3] Wer aber dis by nacht und bi nebel tüt, von dem wil man richten nach der
+<lb/>fryhet, so man hat von einem römischen küng<note>Die Privilegien König Wenzels vom 10. Oktober 1381 und 18. Januar 1390 (vgl. Nr. 58 Anm. 1).</note>, also dz man jnn wi<note>So COD 1240.</note> haben als ein
+<lb/>diep und ouch dar nach richten. Actum sabbato ante Bartholomey<note>Es folgt (von der Hand des Heinrich Golz) Quere plus cum tali signo und ein Verweiszeichen, das auf fol. 18r bei der Nr. 186 wiederholt ist.</note>.
+<pb n="183" facs="0258"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU „Ratsprotokollfragment I“ in COD 1240 fol. 8v: <hi rend="italic">Eintrag Johannes Rechers (Druck).</hi> – StALU COD 1245 von 1573, fol. 60v: <hi rend="italic">Abschrift Renward Cysats mit der Überschrift Wär dem an-</hi> <hi rend="italic">dem jn syn garten oder gütter ze schaden gat.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. Nr. 9 Art. 142 sowie die Nrn. 186 und 242. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

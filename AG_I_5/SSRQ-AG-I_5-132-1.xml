@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zugrecht</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-132-1</idno>
+        <idno type="uuid">5b330d98-1f35-4a85-9337-db07eecbbb7d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zugrecht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1530-01-01" to-custom="1530-12-31" calendar="julian">1530</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 207), Nr. 132; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="207" facs="0227"/>
+      <div>
+        <p><lb/>Von der güttären wågen, wie mann die beziehen mag.
+<lb/>Item im xve vnd xxx jar vff suntag nach sant V̄richs tag hand
+<lb/>min herren råt vnd die fiertzig der burgeren betrachtet vnd ange-
+<lb/>ssehen, das die güttter in vnseren gerichten den vßwåndigen, so nit
+<lb/>burger find, ze kouffen geben werden, das nun<hi rend="sup">a</hi> einer statt zů nach-
+<lb/>theill reicht, hand<hi rend="sup">b</hi> daruff mit einhåligem rat beredt vnd beschlossen:
+<lb/>ob für dißhin ein vßwåndiger, der nit burger ist, ein bisang oder<hi rend="sup">c</hi>
+<lb/>gütt in vnseren gerichten kouffte, so mögent min herren oder ein
+<lb/>burger, welcher<hi rend="sup">d</hi> der ist, den selben kouff ziehen vnd den pfand-
+<lb/>schilling legen, es syge dann sach, das der kôußer in vnser statt
+<lb/>ziehen vnd vnser burger werden well<hi rend="sup">e</hi>; allsdann mag im den kouff<hi rend="sup">f</hi>
+<lb/>niemandts<hi rend="sup">g</hi> abziehen, es<hi rend="sup">h</hi> habe dann einer suß vorkouff vnd besser
+<lb/>recht darzů dann er.
+<lb/>Vnd sol solcher zug beschåhen vnd der pfandschilling geleit
+<lb/>werden in manetz frist, nach dem es offenbar worden ist vnd es der,
+<lb/>so den kouff zücht, vernommen hat.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Fast gleichzeitige Aufzeichnung — nämlich gemeinsam mit der Satzung vom 12. III. 1539 (n° 142) — im Stadtarchiv Zoffingen: Stadtbuch Bl. 77. Eine andere Überlieferung in der alten Stadtsatzung von 1595 (n° 179) als Satzung 37 mit den angemerkten Varianten. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

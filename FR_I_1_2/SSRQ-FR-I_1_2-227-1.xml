@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment de l'instituteur</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1932-01-01" to-custom="1932-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_2-227-1</idno>
+        <idno type="uuid">361366fc-7d83-42f8-9c32-5b46ed1212ee</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment de l'instituteur</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1750-01-01" to-custom="1750-12-31" calendar="unknown">1750</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 418), Nr. 227; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="418" facs="0440"/>
+      <div>
+        <p><lb/>Aurat un soing et inspection particulière sur tous les enfants
+<lb/>qui seront mis à l'escolle sur sa conduite, aprendrat les principes
+<lb/>latins à ceux qui le souhaiteront et qui en pourrón être capable,
+<lb/>les dresserat à la lecture et escripture de tout son possible, de même
+<lb/>les dresserat et élèverat pour l'éducation des bonnes moeurs et à
+<lb/>touts les principes de la religion chrestienne; et pour ce, seratus
+<lb/>et obligé d'asister à touts les catéchismes, suivre les enfants aux
+<lb/>processions et asister au chœur pour leurs inspirer la dévotion et
+<lb/>les tenir en respects et dans la bienséance chrétienne. Enfin mes-
+<lb/>sieurs du Conseil auront toute leur confiance à sa direction et vi-
+<lb/>gilance, afin que rien ne soit négligé de tout ce qui peut tendre à
+<lb/>la bonne éducation et instruction de la jeunesse et à la satisfaction
+<lb/>de la bourgeoisie.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Arch. d'Estavayer, R n° 5, fol. détaché, non numéroté. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

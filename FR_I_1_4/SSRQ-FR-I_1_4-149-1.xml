@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment du mestral</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-149-1</idno>
+        <idno type="uuid">46662c3c-d75f-4304-9e49-71074c25ecb1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment du mestral</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1640-01-01" to-custom="1640-12-31" calendar="unknown">1640</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 182–183), Nr. 149; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="182" facs="0208"/>
+      <div>
+        <p><lb/>Les mestraux prestent serement d'estre féals à la ville de Fry-
+<lb/>bourg, éviter le dommage et avancer le proffit d'icelle. A quelle
+<lb/>intention ils garderont et maintiendront leurs droits, révéleront les
+<lb/>offences et bambis commis, seront fidelles gardes des bois et devins
+<lb/>et se trouveront prompts et obéissans à tous les commandemens qui
+<lb/>de la part de Messeigneurs leurs seront faits par les officiers sous la
+<lb/>charge desquels ils sont. Et singulièrement ayant charge de saisir
+<lb/>quelque prisonnier l'exécuteront promptement sans support ou con-
+<lb/>sidération de personne; ayant charge des prisonniers les traiteront ainsi
+<lb/>que leur sera commandés, ne permettant accès aux personnes soub-
+<lb/>çonnées qui les pourroient informer et avoir intelligence avec eux.
+<lb/>Quand ils notifieront aucun gagement, devront tousjours exprimer la
+</p>
+        <p><pb n="183" facs="0209"/><lb/>somme et quantité, et en leur relation desdicts gagemens, levations,
+<lb/>venditions et autres actes juridiques attester réellement et en toute sin-
+<lb/>cérité les affaires tellement qu'ils sont passés, sans partialité et sup-
+<lb/>port. Les defences et barres ne seront notifiées que premierement
+<lb/>l'officier ne l'aye octroyé, se contenteront du salaire accostumé pour
+<lb/>leurs peines et ne surchargeront les parties de missions frustraires,
+<lb/>ny aussi dilayeront et frustreront le droit de ceux qui poursuivent leur
+<lb/>paiement, et en un mot se comporteront en l'exécution de leur office
+<lb/>ainsi qu'appartient à gens d'honneur, qu'ils en puissent rendre compte
+<lb/>à Dieu et à la Seigneurie.
+<lb/>Les mestraux prestent serement au château en présence de quel-
+<lb/>ques justiciers du lieu de la mestralie comme est à voire sur un acte
+<lb/>que trouverez au tiroir de Gruyère<hi rend="sup">1</hi>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Transcription: Arch. d'Etat, Fribourg, Livre du château de Gruyères vol. I fol. 10 v°. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

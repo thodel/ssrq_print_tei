@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Reformation</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.3.24-1</idno>
+        <idno type="uuid">aa6eb226-d032-4dfc-acc8-b7424213f3ce</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Reformation</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1675-01-01" to-custom="1675-12-31" calendar="unknown">1675</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 55D; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="848" facs="0340"/>
+      <div>
+        <p><lb/>Ein Ausschuss von fünf Mann legte dem 3fRat folgendes Projekt vor:
+<lb/>1. Für die laufenden Reparaturen am Rathaus soll der Landweibel jährlich zehn
+<lb/>Gulden erhalten.
+<lb/>2. Der Landweibel soll in Zukunft keine Beiträge ausrichten, sondern stür betler
+<lb/>sollen jeweilen vom Landammann oder Landesstatthalter mit einem brieflein an
+<lb/>den Seckelmeister gewiesen werden. In gleicher Weise soll der Landweibel bei
+<lb/>Kundschaftsaufnahmen, für Ausschüsse und dergleichen keine Sitzungsgelder
+<lb/>mehr auszahlen, sondern diese sollen vom Seckelmeister vorgeschossen und
+<lb/>gegeben werden.
+<lb/>3. Für die laufenden Reparaturen am Zollhaus usw. in <placeName>Ziegelbrücke</placeName> soll der
+<lb/>Hausmeister jährlich drei Gulden neun Batzen erhalten.
+<lb/>4. Die Läufer sollen bei gegen aussen Landes pro Tag wie bisher ½ Krone
+<lb/>erhalten. Sie haben ferner die Bussen unter 25 Gulden einzuziehen, wobei sie
+</p>
+        <p><pb facs="0341"/><lb/>pro Gulden drei Schillinge erhalten sollen. Dagegen haben sie auf die vier
+<lb/>Gulden von den Landgerichten zu verzichten, und pro Rastag haben sie sich in
+<lb/>Zukunft mit zehn Schilling, statt wie bisher 15, zu begnügen. Fremden Läufern
+<lb/>darf ein Wirt nur eine Mahlzeit für maximal einen halben Gulden aufstellen.
+<lb/>5. Bei Aufführung des Landvogts von Werdenberg und eines Hauptmanns nach
+<lb/><placeName>Wil</placeName> soll einem jeweiligen Gesandten fürhin, er sie in des landvogts spesa old nit
+<lb/>nebet dem lezigelt für roß und diener 3 fl teglich us dem landtsekel gegeben
+<lb/>werden.
+<lb/>6. Die dem Land anfallenden Kosten beim Unterhalt der Linthbrücke <placeName>Näfels</placeName>
+<lb/>sollen gesenkt werden.
+<lb/>7. Um Kosten zu sparen, sollen Kundschaftsaufnahmen in Zukunft nur noch
+<lb/>auf ausdrücklichen Beschluss des Rates vorgenommen werden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Peter Tschudi Sammlung I S. 115ff. Am 15. Juni 1675 fand eine Sitzung des 3fRates statt. Im Protokoll fehlt eine Eintragung, wonach dieses Projekt ratifiziert wurde. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

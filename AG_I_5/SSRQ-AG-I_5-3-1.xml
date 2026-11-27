@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weihe neuer Altäre</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-3-1</idno>
+        <idno type="uuid">10c0205d-0923-4c95-91d3-edb479dc4673</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weihe neuer Altäre</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1249-01-01" to-custom="1249-12-31" calendar="julian">1249</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 7), Nr. 3; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="7" facs="0027"/>
+      <div>
+        <p><lb/>Der Minderbruder Heinrich, Bischof von Semgallen und Curland
+<lb/>(fr. H. ordinis fratrum minorum, dei gratia <persName>Semigallensis</persName> episcopus),
+<lb/>bezeugt, dass habita li|centia dyocelani altare beate virginis Marie
+<lb/>a dextro latere principalis altaris et beate Marie Magdalene a fi-
+<lb/>nistro,<hi rend="sup">a</hi> | octauo die pafce in dicta ecclesia Zouingensi consecrauimus,
+<lb/>statuentes dedicationes eorundem altarium in huiusmodi octaua in-
+<lb/>mobilter | celebrari; omnibus vere penitentibus, qui huis intersuerunt
+<lb/>vel infra diem octauam uener[unt] consecrationibus, annum et xl<hi rend="sup">a</hi> dies
+<lb/>et hiis, | qui in posterum has dedicationes puro corde singulis annis
+<lb/>deuote quesierint, xl<hi rend="sup">a</hi> dies iniuncte penitentie relaxamus.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 20,8/12,3 cm (inbegr. 2,1 cm Falz) im Staatsarchiv Argau; Zofingen 25 Stift 3. An Pergamentstreifen ist eingehängt das Siegel († FR' HEN... D... SEMIGALLEN · EPS mit Rücksiegel † S FRIS · HENRIC|I · D.... Rückaufschrift: Instrumentum consecrationis seu dedicationis altarium beate virginis Marie et beate Marie Magdalene in ecclesia Zouingensi constructorum. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

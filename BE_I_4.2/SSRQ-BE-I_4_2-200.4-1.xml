@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Landmarchen bei Bösingen und Laupen</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1956-01-01" to-custom="1956-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_4_2-200.4-1</idno>
+        <idno type="uuid">c3e6947a-1c4d-4b8f-abe5-a280e8ea2172</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Landmarchen bei Bösingen und Laupen</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Regest: RQ Laupen 365 Nr. 176 Bem. 6.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1753-01-01" to-custom="1753-12-31" calendar="unknown">1753</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/4.2 (Das Stadtrecht von Bern IV, S. 1095–1096), Nr. 200d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_4.2/BE_I_4.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1095" facs="0391"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="1096" facs="0392"/>
+    </body>
+    <back>
+      <div>
+        <p>Original: St. Fach Fryburg. Pergamentband. Abschriften: U. Spruchb. MMM 496–529; Laupenbuch 2. 12–37. </p>
+      </div>
+      <div>
+        <p>Bemerkung: Spätere Bereinigungen der March längs der Sense erfolgten am 16. Juli 1773 und 13. Juni / 11. August 1792 (Laupenbuch 2. 197 ff. und 221). Original: St, Fach Fryburg, Papierurkunden. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

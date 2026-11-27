@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Helvetisches Lexikon, Supplement von Hans Jakob Holzhalb</title>
+        <editor>
+          <persName>
+            <forename>August</forename>
+            <surname>Bickel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1994-01-01" to-custom="1994-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_2_2-206.2-1</idno>
+        <idno type="uuid">84d4d05b-c147-4ef7-ba62-33fc364184fe</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Helvetisches Lexikon, Supplement von Hans Jakob Holzhalb</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1795-01-01" to-custom="1795-12-31" calendar="unknown">1795</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.2 (Vogtei Willisau 1407-1798. Zweiter Halbband: Stadt Willisau, S. 653), Nr. 206b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.2/LU_II_2.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="653" facs="0677"/>
+      <div>
+        <p><lb/>Willisau
+<lb/>Der Rath richtet auch in erster Instanz alle Civil=Händel, von hieraus aber geht
+<lb/>die Appellation an das landvögtliche Officium, so <hi rend="sup">c–</hi>dem aus <note>So im Druck.</note> jeweiligen Land-
+<lb/>vögte, so seit 1652 das präsidium führt, besteht aus dem Stadtschreiber und dem
+<lb/>Amtsschultheißen, der bey allen Civil=Händeln seine Vormeynung zu geben hat.
+<lb/>Die Stadt bekam auch vom Pabste Julius II für die, dem päbstlichen Stuhle geleis-
+<lb/>teten Dienste, die Freyheit, daß päbstliche Ehrenwappen in ihrem Panner zu
+<lb/>führen, <note>Diese Angabe stimmt nicht ganz, denn das „Juliusbanner“ wurde der Grafschaft und nicht der Stadt Willisau allein verliehen.</note> welches nebst dem Stadt= und Landesfahnen, von der hohen Landes-
+<lb/>obrigkeit, den beyden Schultheißen zu bewahren, anvertrauet wird. Die <note>Das Wort steht am Zeilenende und weist irrtümlich ein Trennungszeichen (=) auf.</note> Bürger-
+<lb/>schaft besteht aus etwas mehr, als 100 Hausvätern.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Druck: SUPPLEMENT zu dem allgemeinen helvetisch=eidsgenöbischen oder schweizerischen LEXICON des Hans Jakob Leu, hrsg. v. Hans Jakob Holzhalt. Band 6, Zürich 1795, S. 410. </p>
+      </div>
+      <div>
+        <p>a Es folgt eine Beschreibung der Stadt und ihrer Geschichte bis zum Stadtbrand von 1704. b Es folgt eine lückenhafte, bis 1756 reichende Schultheissenliste.</p>
+      </div>
+      <div>
+        <p>1 Diese Angaben sind teilweise unrichtig. Die Wahl von Leutpriester und Pfarrhelfer stand nicht dem Willisauer Rat zu. 2 Vgl. EA 3/1, S. 698, Nr. 13. 3 Herrenfastnacht oder Sonntag Estomihí: 7. Sonntag vor Ostern. 4 Ulrichstag: 4. Juli. Laurentiustag: 10. August. 5 Galli: 16. Oktober. 6 Thomastag: 21. Dezember.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

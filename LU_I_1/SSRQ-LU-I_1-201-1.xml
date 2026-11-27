@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pfennigwertes Brot</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-201-1</idno>
+        <idno type="uuid">f2aa8048-8fe8-4251-b803-87de608899d7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 3 fol. 65v: Eintrag des Heinrich Golz zu oder nach Consules, centenarii, feria 4a post</idno>
+          </msIdentifier>
+          <head>Pfennigwertes Brot</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1420-03-27" calendar="julian">1420 März 27</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 292), Nr. 201; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="292" facs="0368"/>
+      <div>
+        <p><lb/>Decretum: Dz all phister sond pfennwerdige brot, eins umb ein haller, bachen,
+<lb/>alle die wile man ein mūt kernen git under xxiiij ij<note>ij mit gleicher Tinte (nachträglich angefügt?).</note> pla. Dz ist den<note>Mit überflüssigem er-Zeichen nach d.</note> pfistern bi ir
+<lb/>eiden gebotten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 3 fol. 65v: <hi rend="italic">Eintrag</hi> des Heinrich Golz zu oder nach Consules, centenarii, feria 4<hi rend="sup">a</hi> post Marie = [1420] März 27 (Druck). – StALU COD 1245 von 1573, fol. 92v: <hi rend="italic">Abschrift / Paraphrase</hi> Renward Cysats mit der Überschrift Pfister ordnung halb. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Vgl. Nr. 9 Art. 79, 234. – In RP 3 schliesst folgende Notiz an: Coram consilio: Wie phister unsern herren nüt gent, wz si malent under ij viertlen. Darumb verhůr man den wagneister. – Vgl. die Bemerkung 2 zu Nr. 118c. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

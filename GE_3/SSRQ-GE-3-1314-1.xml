@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Monnaies</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1314-1</idno>
+        <idno type="uuid">9887ae39-0490-4b66-a09e-1beaef4f468c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Monnaies</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1602-03-24" calendar="unknown">24. III. 1602</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 475–476), Nr. 1314; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="475" facs="0499"/>
+      <div>
+        <p><lb/>Messeigneurs du Conseil des Deux Cens ont esté assemblez au
+<lb/>son de la grosse cloche pour adviser au fait des monnoyes; sur quoy
+<lb/>estant veu l'advis de mr le syndique Blondel et celuy des marchands, a
+<lb/>esté arresté qu'on se tient à l'advis des marchands, qui est que les
+<lb/>especes demeurent en leurs cours qu'ilz ont à present et qu'on face
+<lb/>batre pour douze cens on xv cens ducations de pieces de deux florins,
+<lb/>d'un florin et de six solz, toutes d'argent, de la mesme bonté et
+<lb/>tiltre desd. ducations, sans aucun alliage, et que desd. pieces pesant
+<lb/>ensemble une once ayent cours à ladite raison que vault le ducaton,
+<lb/>qu'est de 7 ff. 6 s.; la Seigneurie quictant son seigneuriage et com-
+<lb/>mandant au sr <persName>Gringalet</persName> de se contenter de raison des frais que
+<lb/>escherira à fabriquer ladite monnoye. Et que l'employ des escus ne
+<lb/>surpasse neuf florins, à la charge que lesd. debiteurs en escus seront
+<lb/>quites en payant huit florins six solz pour escu, payant les deux
+<lb/>tiers en grosse monnoye et le reste en prime.
+<lb/>R. C., vol. 97, fol. 41; - Édités 8, p. 1.
+<pb n="476" facs="0500"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

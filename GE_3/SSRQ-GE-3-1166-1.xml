@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Trappons</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1166-1</idno>
+        <idno type="uuid">902a2f9a-e3d0-4095-aac0-14ff08a29d0d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Trappons</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1574-09-06" calendar="julian">6. IX. 1574</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 311–312), Nr. 1166; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="311" facs="0335"/>
+      <div>
+        <p><lb/>Arresté qu'il soyt fayt commandement à tous ceux qui ont des
+<lb/>caves ayant leur sortie sur le public qu'il ayent à y faire des trappons
+<lb/>et les tenir fermés de nuict, à peine de 60 s. pour une chacune foyz
+<lb/>qui sera trouvé du contraire.
+<lb/>Item que tous ceux qui ont des luytiers ou jours ausquels on
+<lb/>bante jornellement et par lesquels on tire boys ou fuste, que dans
+<lb/>troys jours ilz doybjent fayre des portes ou barrieres, affin que accident
+<lb/>n'en advienne, à peine de 60 s. et de respondre du mal qui en ad-
+<lb/>viendroyt.
+<lb/>R. C., vol. 69, fol. 157; R. publ. 3, fol. 6.
+<pb n="312" facs="0336"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

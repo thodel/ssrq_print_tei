@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kaufbrief</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-147.2-1</idno>
+        <idno type="uuid">7aeaca7c-e8ca-42cb-96f3-e9e651a46638</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kaufbrief</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1755-01-18" calendar="unknown">1755 Januar 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 330–331), Nr. 147b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="330" facs="0358"/>
+      <div>
+        <p><lb/>Frauw landtschreiber Elisabetha Wolffin in Zürich verkaufft durch ampts weibel
+<lb/><persName>Heinrich Schmid zu Stadel</persName> gegen <persName>Hans Koch zu Raat</persName> mitnammen: Die ihro im
+<lb/>allgemeinen Raather auffahl anno 1754 heimb gefahlné, laut zug briefs, d. buchs
+<lb/>n<hi rend="sup">o</hi>. 10<hi rend="sup">2</hi>, 2 jucharten ohngefahr acher. <hi rend="italic">Es folgen Angaben über Anstösser und</hi>
+<lb/><hi rend="italic">Bodenzins.</hi>
+<lb/>Hieruf ist der kauff beschehen per 100 fl., die er auf obigen acher brieflich
+<lb/>versichern und nach dese jnhalt verzinsen und bezahlen solle.
+<lb/>Angegeben von amptsweibel Heinrich Schmid nammens fr[auw] verkauffe-
+<lb/>rin und dem kaüffer, den 18<hi rend="sup">ten</hi> jan. 1755; siglet hh rahts- und bergherr Joh. Con-
+<lb/>radt <persName>Heidegger</persName>.
+<pb n="331" facs="0359"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">VORBEMERKUNG</hi> Trotz des Konkurses blieben die meisten Personen weiterhin in Raat wohnhaft (StAZH E II 265a S. 552 ff.; Bevölkerungsverzeichnis von 1763). Viele Gläubiger, die Güter erworben hatten, ver- kauften diese an Einwohner von Raat, wobei ein Schuldbrief in der Höhe des Kaufpreises errichtet wurde, z. B.: </p>
+      </div>
+      <div>
+        <p><hi rend="font_change">Konzept:</hi> StAZH B XI Niederglatt 356 S. 47. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

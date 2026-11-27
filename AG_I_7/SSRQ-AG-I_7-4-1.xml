@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gericht unter der Laube</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1917-01-01" to-custom="1917-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_7-4-1</idno>
+        <idno type="uuid">5b24346a-c5cb-4e15-bbfb-99cfb2b5ec86</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Gericht unter der Laube</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Cunrad von Maisprach tauscht mit der Äbtissin von Olsberg Güter vor dem Schultheissen und vor Bürgern zu Rheinfelden — sub lobio Rinveldensi.4</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1247-01-01" to-custom="1247-12-31" calendar="julian">1247</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/7 (Das Stadtrecht von Rheinfelden, S. 3–4), Nr. 4; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_7/AG_I_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="3" facs="0019"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="4" facs="0020"/>
+    </body>
+    <back>
+      <div>
+        <p>Boos, Urkundenbuch der Landschaft Basel 8, 36. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Winkelmann et. <hi rend="sup">2</hi> Winkelmann eius. <hi rend="sup">3</hi> Winkelmann permissionis. <hi rend="sup">4</hi> 1298 XII. 26 findet ein Liegenschaftsverkauf statt vor Schultheiß und Rat zu Rheinfelden unter der richtloubc. (Abschrift der Urkde. im StARheinfelden). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

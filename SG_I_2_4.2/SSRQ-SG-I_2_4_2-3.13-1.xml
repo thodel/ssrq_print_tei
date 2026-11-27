@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Vereinbarung wegen der Appellation</title>
+        <editor>
+          <persName>
+            <forename>Max</forename>
+            <surname>Gmür</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1906-01-01" to-custom="1906-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-I_2_4_2-3.13-1</idno>
+        <idno type="uuid">7015ff53-d3cf-4175-a90a-1ed5a36977da</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Vereinbarung wegen der Appellation</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Abt Coelestinus von St. Gallen vereinbart sich mit dem Gotteshaus zu, Fischingen2 über das „Zugrecht“ des Hofes Mosnang:</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1593-01-01" to-custom="1593-12-31" calendar="unknown">1593</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/4.2 (Dorfrechte der Alten Landschaft. Toggenburg, S. 354), Nr. 3; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_4.2/SG_I_2_4.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="354" facs="0402"/>
+      <div>
+        <p><lb/>1<hi rend="sup">mo</hi> daß die gericht zu Mosnang und alle amtliche, denselbigen
+<lb/>anhängigen sachen in der grafschaft Toggenburg gefertigt und ver-
+<lb/>handlet, auch nit außerhalb gezogen werden sollen, vorbehalten die
+<lb/>mittlere appellation, die dz gotthaus Fischingen an enden und orten
+<lb/>nach ihrer komblikheit, wie von dem stift Costanz hievor auch
+<lb/>beschechen, vornemben mag.
+<pb facs="0403"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> In den beiden andern Kopien: doctor und cantzler. <hi rend="sup">2</hi> Nach Übergang des Tanneckgeramtes von Konstanz an Fischingen; der endgültige Abschluß des Kaufgeschäftes erfolgte erst am 14. Dez. 93, vergl. Nr. 4. </p>
+      </div>
+      <div>
+        <p>Original: St.A. CC4. P 1, Pergament. 4 große Siegel eingenäht. </p>
+      </div>
+      <div>
+        <p>2<hi rend="sup">to</hi> mit denen es die hergebrachte beschaffenheit behalt, namblich, wan ein frömbder sich beschwärt befunde und von des gottskaus Fischingen urtel zu appellieren begehrte, die appellation ihme an die obere hand in Toggenburg gestattet und zugelassen. 3<hi rend="sup">to</hi> auch die straffen über zechen pfund pfening nit gesteigeret werden sollen. . . . . . . </p>
+      </div>
+    </back>
+  </text>
+</TEI>

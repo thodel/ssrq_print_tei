@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Papier d'imprimerie</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1336-1</idno>
+        <idno type="uuid">b0b8c92c-eff0-48a6-8bfd-394fda2e87a1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Papier d'imprimerie</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1605-02-25" calendar="unknown">25. II. 1605</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 497–498), Nr. 1336; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="497" facs="0521"/>
+      <div>
+        <p><lb/>En suyte et en execution des dernieres ordonnances faites sur
+<lb/>le papier et les pattes, et pour obvier aux abus qui s'y glissent, de
+<lb/>nouveau, a esté arresté que le sire <persName>Bernard Cartier</persName> aura la charge
+<lb/>d'amasser les pattes qui viendront en la ville et les faire retirer aux
+<lb/>hasles, et distribuer à un chacun à rate des couches de son batoir;
+<lb/>et que esd. hasles chacun aura son cabinet fermant à clef, pour serrer
+<lb/>les pattes qui luy seront par led. commis distribuées, laquelle distri-
+<lb/>bution se fera par tour que se commencera neantmoins par sort.
+<lb/>Item que led. commis ne donnera plus haut du quintal desd.
+<lb/>pattes que neuf florins neuf solz, sur lesquelz il prendra un sol pour
+<lb/>ses peynes et vacations. Et par ce moyen ne sera loisible par cy
+<lb/>après à autre d'en achepter et retenir à soy; ains seront tenus tous
+<lb/>marchands les rapporter et renvoyer entre mains dud. commis, à
+<lb/>forme de l'ordonnance, à peyne de l'amende portée par l'ordonnance.
+</p>
+        <p><pb n="498" facs="0522"/><lb/>Item sont exhortés tous imprimeurs de n'entreprendre aucun œuvre
+<lb/>que premierement ils ne facent veoir au commis pour la visite du
+<lb/>papier et imprimeries dans leur magasin le tiers ou autre bonne
+<lb/>provision du papier necessaire pour lad. impression, à ce que par
+<lb/>ce moyen le papier sorti freschement des battoirs ne soit mis en
+<lb/>œuvre, ains gardé quelque temps pour en estre meilleur.
+<lb/>Et d'autant que les papetiers font estat de vendre le papier qui
+<lb/>appartient à leurs maistres, est defendu à qui que ce soit d'achepter
+<lb/>du papier des patiniers qui n'ont point de battoirs à eux propres,
+<lb/>à peyne d'estre convaincu de recelament de larcin et amende de 25 ff.
+<lb/>Item est ordonné à <persName>spectable Pierre Canal</persName>, commis sur la visite
+<lb/>du papier, pour salaire de ses peynes, un fort par rame de papier
+<lb/>qu'il visitera; en laquelle visite il aura un imprimeur ou libraire
+<lb/>pour adjoint, lequel changera de deux en deux mois; et ainsy s'y
+<lb/>emploieront tous esgalement à leur tour.
+<lb/>Item est mandé à tous imprimeurs de venir advertir les commis
+<lb/>au mesme jour que leur papier arrivera.
+<lb/>Item est mandé aux portiers d'advertir ceux qui amenent du
+<lb/>papier estranger, non fait aux battoirs de ceux de la ville, à ce qu'ils
+<lb/>s'alent adresser aud. commis pour la visite de leur papier.
+<lb/>R. C., vol. 101, fol. 44.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>32 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

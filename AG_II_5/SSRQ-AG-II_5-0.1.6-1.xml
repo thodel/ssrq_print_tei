@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Regesten</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_5-0.1.6-1</idno>
+        <idno type="uuid">ff36a3f4-573d-4425-aec5-be54f55415c0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Regesten</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/5 (Grafschaft Baden. Äussere Ämter, S. 261), Nr. Regesten; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_5/AG_II_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="261" facs="0275"/>
+      <div>
+        <p><lb/>1372 XII. 17. <persName>Rudolf von Kadelburg</persName>, BzKlingnau, verkauft mit seiner Ehe-
+<lb/>wirthin Benigna und seinen Söhnen Peter und Friderich dem Kloster
+<lb/>SBlasien sinen tail des vares ze Koboltz, ein recht erblehen von dem hus
+<lb/>ze sant Johans ze Clignow vmb ainem gefatzten gewonlichen wachs zinf,
+<lb/>um 160 Pfd. Stebler. — Arch. Klingnau (Or.).
+<lb/>1373 II. 8. <persName>Hainrich</persName> <persName>Schlininger</persName> ain verre von Koboltz, Mechthilt sin elich
+<lb/>hussrow, <persName>Hainrich, Hans</persName> vnd Hartman sin elichen süne verkaufen dem
+<lb/>Kloster SBlasien ainem tail des vares ze Koboltz, Erblehen wie oben,
+<lb/>um 16 Pfd. Stebler. — Arch. Klingnau (Or.).
+<lb/>1380 VII. 28. Sigi zem <persName>Tor</persName> ain edel knecht, ze Waltzhüt fesshaft, verkauft
+<lb/>dem Kloster SBlasien um 21/2 Pfd. Pfg. Stebler zwen hünr ierglichs
+<lb/>geltz, die mir . . . werden solten vff ainem tail des vares ze Koboltz,
+<lb/>den wilent hett <persName>Hainrich</persName> <persName>Schlininger</persName> von Koboltz, den aber das Kloster
+<lb/>gekauft hat. — Arch. Klingnau (Or.).
+<lb/>1413 Item von dem vierteil dez vars ze Koboltz gend die herren von fant
+<lb/>Bläsien 1 lb wachs. — Urbar Leuggern 1413 S. 24.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Über die Stüdler vgl. F. Siegfried Die Schiffergenoffenfchaft der Stüdler in Koblenz (Argovia XXXIII 179–245), insbesondere die Resse vom 21. VII. 1673 und 12. VII. 1674 (S. 186, 187) und das Memoriale von 1749 (S. 237). Ein Lauffenvndt Fahr-Recht der Schifflüthen zue 20 Coblenz, so man die Stüdler nennet, vom 20. XII. 1671 ist im Staatsarchiv Argau: Graffschaft Baden; da der bischöflich konstantzische Obervogt zu Klingnau mit gwalt gehabt, solchen aufzurichten, wurde er 1673 bezw. 1674 von der Tagsatzung kassiert (vgl. Eidg. Abschiede VI<hi rend="sup">1</hi> 1296 Art. 75, 1315 Art. 226). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

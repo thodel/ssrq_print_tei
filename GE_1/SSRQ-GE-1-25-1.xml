@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sauvegardé accordée par Rodolphe, comte de Genève, à divers hommes de Troinex</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-25-1</idno>
+        <idno type="uuid">ed4296b7-22c0-4bb8-9b67-08a673395ad6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Sauvegardé accordée par Rodolphe, comte de Genève, à divers hommes de Troinex</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1263-11-06" calendar="julian">6. XI.1263</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460, S. 37–38), Nr. 25; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="37" facs="0059"/>
+      <div>
+        <p><lb/>Nos R. comes Gebenn. notum facimus universis quod nos rec-
+<lb/>cepimus in nostra custodia et conductu <persName>Petrum Foiset</persName>, Hudricum
+</p>
+        <p><pb n="38" facs="0060"/><lb/>fratrem ejus, <persName>Willelmum de Furno</persName>, <persName>Petrum Novel</persName>, <persName>Umbertum</persName>, Wil-
+<lb/>lelmum de Sac, <persName>Willelmetam de Cresto</persName>, Brunam de Bordello, Perretum
+<lb/>de Bordello, <persName>Petrum de Chila</persName>, Willelmum de Chetaz, Willelmum de
+<lb/>Prato, <persName>Humbertum de Chila</persName>, Girol dum de <persName>Cimisterio</persName>, Petrum de
+<lb/><persName>Hütinis</persName>, Amodricum de Pezeiz, Andrean Mestraul de la Traversa de
+<lb/><placeName>Troinai</placeName>, pro xviii. octanis avene nobis annuatim in festo beati Michaelis
+<lb/>persolvendis; et si essent pauciores, nobis dictam avenam solvere
+<lb/>tanquam illi qui promiserunt tenentur. Et nos promittimus eisdem
+<lb/>bona fide ipsos tanquam nostros ligios custodire. In hujus rei testi-
+<lb/>monium presentibus litteris sigillum nostrum duximus apponendum.
+<lb/>Datum apud Gebennas, anno Domini m° cc° lx° tertio, die Martis post
+<lb/>festum Omnium Sanctorum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Nous supprimons ici l'annonce des sceaux et la liste des témoins. </p>
+      </div>
+      <div>
+        <p>Original: parch. 8,9 × 15 cm.; Arch. de Genève, P. H., n° 74. Sceau: sur simple queue, manque. Impr.: M. D. G., t. VII, p. 316. Regeste: R. G., n° 962. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

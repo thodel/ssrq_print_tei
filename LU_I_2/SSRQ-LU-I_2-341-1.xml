@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ratsordnung: Säumige Mitglieder des Rats und der Hundert</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-341-1</idno>
+        <idno type="uuid">33be0eb0-7154-430e-896b-dbe89b0945f5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 89r: Eintrag Egloff Etterlins, mit der Überschrift Ret und hundert zu sexta an</idno>
+          </msIdentifier>
+          <head>Ratsordnung: Säumige Mitglieder des Rats und der Hundert</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1447-02-10" calendar="julian">1447 Februar 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 304), Nr. 341; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="304" facs="0354"/>
+      <div>
+        <p><lb/>Ret und hundert sin überein komen, wenn man jnn rät gebüt bym eid, so einer
+<lb/>der statt und dem rat getän hett<note>Nachtrag Egloff Etterlins unter dem Abschnitt (mit Verweiszeichen).</note>, es sien den reten oder den hunderten, weller
+<lb/>dann nit dar kumpt, dem under ougen<note>Nachtrag Egloff Etterlins über der Zeile.</note> gebotten ist und öch nit urlob hett ge-
+<lb/>nommen von einem schulth[eisse]n oder von einem amman, die sollent die weibbel
+<lb/>einem schulth[eisse]n oder amman ze stund jn schrift geben. Und sol man die
+<lb/>fürderlich ze worten stossen. Kõnnet sich die denn wol versprechen, dz wellent
+<lb/>si jnen wol gōnnen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StALU RP 5B fol. 89r: Eintrag Egloff Etterlins, mit der Überschrift Ret und hundert zu sexta ante</hi> <hi rend="italic"><persName>Valentini</persName> = [1447] Februar 10.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. <hi rend="italic">Registereintrag des Hans Kiel, RP 5B fol. 1v: Dz ein yegklicher, er sy der rätten oder hun-</hi> <hi rend="italic">derten, wenn jm von den weibeln jn rät gebotten wirt, fürderlich darjn gon sol.</hi> 2. <hi rend="italic">Vgl. oben Nr. 246a Art. 1, Nrn. 261, 307, 330, unten Nr. 363 Art. 1; von Segesser, Rechts-</hi> <hi rend="italic">geschichte 2,202 Anm. 2.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

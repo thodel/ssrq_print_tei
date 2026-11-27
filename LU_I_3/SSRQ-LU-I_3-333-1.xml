@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Busseneinzug, teilweiser Bussenerlass</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-333-1</idno>
+        <idno type="uuid">302aaa48-9261-4d66-8572-d347eff86f74</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 7 pag. 34: Eintrag Petermann Etterlins mit dem Hinweis rât und c zu donstag vor Thome</idno>
+          </msIdentifier>
+          <head>Busseneinzug, teilweiser Bussenerlass</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1489-12-17" calendar="julian">1489 Dezember 17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 370–371), Nr. 333; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="370" facs="0418"/>
+      <div>
+        <p><lb/>[1] Jtem rât und hundertt hand sich geeninbertt von denen, so minen heren büssen
+<lb/>sônd, dz man denen allen, sy syent arm oder rich, jecklichem by j lib., für die buß
+<lb/>uffnâmer gepietten sol. Und wellicher dz über sicht, so sol ein weibell angentz
+<lb/>den selben umb dz pfund pfenden und jmm aber gepietten wie vor, und so dick
+<lb/>es einer übersicht, so dick sol man jnn umb j lib. pfenden.
+<lb/>[2] Jtem es sôllend ouch die buß ufnâmer gewalt haben, den aremen^a alß wol
+<lb/>als den richen halbe buß ze schencken, doch dz sy den andern halben teil bar
+<lb/>gebet.
+<pb n="371" facs="0419"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 7 pag. 34: Eintrag Petermann Etterlins mit dem Hinweis rât und c zu donstag vor Thome apostoli = [1489] Dezember 17. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. oben Nrn. 308, 315. </p>
+      </div>
+      <div>
+        <p>a So RP 7. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

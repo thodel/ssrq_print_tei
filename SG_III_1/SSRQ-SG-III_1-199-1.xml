@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Loskauf von jus spolii</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-199-1</idno>
+        <idno type="uuid">de3190dc-dd99-40b0-b153-7a1b992ee7f9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Loskauf von jus spolii</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1730-01-01" to-custom="1730-12-31" calendar="unknown">um 1730<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 302–303), Nr. 199; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="302" facs="0335"/>
+      <div>
+        <p><lb/>Anbei ist zu wüssen, auf daß des zu beziehenden spolii halber künftighin
+<lb/>keine streitigkeiten erfolgen, das die herren beneficiati folgender pfrunden,
+<lb/>wan jeder derselbigen seine pfruend 2 jahr lang wird genossen haben, alsdan
+<lb/>der stüft pro redemptione baar erlegen solle, als nämblich: ein pfarherr zu
+<lb/>Schönis 50 fl., auf <placeName>Ambden</placeName> 40 fl., auf Gauwen 30 fl. und ein caplon zu
+<lb/>Schönis 20 fl. mit diser erclerung, das wan ein solcher herr beneficiatus,
+<lb/>welcher sein auskauf nach verflossenen zweien ersten jahren bereits erstattet,
+<lb/>von selbiger pfruend auf eine bessere kommen solte, alsdan nur soll gehalten
+<lb/>sein, von allzeit der folgenden pfruend so vill pro spolio doch gleich darauf zu
+<lb/>tun und nacher zu geben, als vill die letztere pfruend besser als die erstere in
+<lb/>vorgemeltem anschlag sein wird. Jedoch mit dem auch heiteren austruick, das
+<lb/>dannethin der bezalte auskauf, es möchte der herr beneficiatus auf der pfruend
+<lb/>absterben oder widerumb ab der stüft pfrüenden hinwegziehen, der stüft alle-
+<lb/>zeit zu eigen verbleiben solle.
+<pb n="303" facs="0336"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Zettel im bischöflichen Archiv St. Gallen, Sammlung Fräfel, Fasz. 6, Nr. 88. Rückseite: Wie sich künftig geistliche herren beneficiati vom jure spolii eximieren mögen. Gleiche Hand wie Nr. 197 zuvor. </p>
+      </div>
+      <div>
+        <p>Anmerkung: Eine Zusammenstellung der Rechte und Bezüge des Stiftes aus jus spolii, für die Jahre 1558 bis 1746, findet sich in der Sammlung Fräfel, Fasz. 6, Nr. 24. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

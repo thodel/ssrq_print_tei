@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>La succession des personnes disparues</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-218-1</idno>
+        <idno type="uuid">c7a5eeb9-fe6c-4782-a190-bae8583d2ac1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 10 bis, 2, p. 84</idno>
+          </msIdentifier>
+          <head>La succession des personnes disparues</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Introduction d’un délai de trente ans, au terme duquel les proches d’une person- ne disparue peuvent s’attribuer la propriété de ses biens, à condition de fournir caution à la commune de naissance du disparu. La commune est caution au deuxième rang.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1725-12-28" calendar="unknown">1725 décembre 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 630–631), Nr. 218; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="630" facs="0677"/>
+      <div>
+        <p><pb n="631" facs="0678"/><lb/>L'avoyer etc., il est arrivé plusieurs fois que quelques-uns de nos sujets ont
+<lb/>quittés le pais et sont restés si longtems dehors qu'on [n']a pu sçavoir s'ils etaient
+<lb/>morts ou vivans. Lesquels peuvent avoir laissé des biens que leur parents vou-
+<lb/>droient s'approprier. Or comme les perquisitions qu'il faut faire pour cela cau-
+<lb/>sent beaucoup de fraix, nous avons trouvé necessaire de faire une ordonnance à
+<lb/>ce sujet et d'establir que, si quelqu'un de nos sujets à l'avenir restent trente années
+<lb/>hors du pais sans qu'on ait de leurs nouvelles, en ce cas les plus proches parents
+<lb/>sont en droit de se nentir [!] de leur biens, toutefois en donnant de bonnes cau-
+<lb/>tions à la commune du lieu de sa naissance, pour le maintient dudit bien, et afin
+<lb/>que les communes n'acceptent pas trop legerement lesdittes cautions, nous vou-
+<lb/>lons qu'elles soient riere-caution, selon quoi vous saurez vous conduire et faire
+<lb/>inscrire notre presente volonté. Dieu soit avec vous.
+<lb/>Donné ce 28 decembre 1725.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 10 bis, 2, p. 84. Autres références: ACV Ba 14, 6, p. 161–162; AVL B 18/100. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

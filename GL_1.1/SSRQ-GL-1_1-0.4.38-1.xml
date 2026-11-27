@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Marchenbrief Richisau bis Rossmattertal</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1983-01-01" to-custom="1983-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_1-0.4.38-1</idno>
+        <idno type="uuid">0088e833-f8f0-4969-9457-5c0eed00d89f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Marchenbrief Richisau bis Rossmattertal</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1538-05-01" to-custom="1538-05-31" calendar="julian">1538 anfangs Mai</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.1 (Urkunden, Vereinbarungen und Gerichtsordnungen), Nr. 137B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.1/GL_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="349" facs="0401"/>
+      <div>
+        <p><lb/>Die beiden Länder Schwyz und Glarus tun kund, obschon sie als Nachbarn in
+<lb/>Sachen Landmarken bisher früntlich unnd gütlisch gegen einandern gelept unnd
+<lb/>derhalb wenig spans gehept, dass sie, um spätere Streitigkeiten zu vermeiden,
+<lb/>die Marchen wie folgt festgelegt haben: Namlich das der bach, so uß Schwein-
+<lb/>lowwi rünnt, sol die lanntmarch heyssen unnd sin hinab bis an Horlowiberg
+<lb/>unnd da dannen uß dem bach dem understen bandt endtzwerchs dem bandt
+<lb/>nach uffhin bis uff die Egg an die platten, so under dem allpeltn, so man
+<lb/>nempt <placeName>Schönnenbül</placeName>, das der von Schwytz ist, durchin gadt unnd derselben
+<lb/>platten nach us unnd us bis in das underste bandt, so under der allp <placeName>Silbernen</placeName>,
+<lb/>so der von Schwytz, unnd ob <placeName>Grapplisfätsch</placeName>, so der von Glarus ist, durchin
+<lb/>gadt unnd demselben band nach bis in die Roßmatt, die richti an das end, da
+<lb/>unser beider ortten lannttmarch inhallt brieff unnd siglen, so wier zů beiden
+<lb/>teylenn hiervor darum uffgericht innehaben, ouch anenandern stossendt¹----.
+<pb facs="0402"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StA Schwyz Nr. 995 Orig. Perg. mit gut erhaltenen Siegeln der Orte Schwyz und Glarus. </p>
+      </div>
+      <div>
+        <p>¹ Diese Grenzziehung war nicht eindeutig. Besonders der Begriff Schweinlowwi dürfte zu Differenzen geführt haben. Ist dieser Schweinlaubach identisch mit dem unter A erwähnten Schweinalpbach oder mit dem Bach, der von der ebenfalls unter A erwähnten Schwellauwi herkam? Auch die hier verwendete Ortsbezeichnung Schönnenbühl, wie heute eine Kuppe im Silbergebiet </p>
+      </div>
+      <div>
+        <p>westlich der Alphütten von <placeName>Klönstalden</placeName> genannt wird, könnte den Eindruck erwecken, dass hier damals der Grenzverlauf für Glarus günstiger war. Der weitere Verlauf, unterstes Band unter der Alp Silbern, jedoch oberhalb des <placeName>Fäschenalpli</placeName> bis zur Alp <placeName>Dreckloch</placeName>, dürfte mit der heutigen Grenze übereingestimmt haben. Vgl. auch Nr. 194. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

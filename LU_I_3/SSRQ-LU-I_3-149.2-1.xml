@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kernenverkäufe aus dem städtischen Kornhaus</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-149.2-1</idno>
+        <idno type="uuid">d5665ee5-72a1-4b3b-98be-9c4b47ca3ce4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 312v: Eintrag Melchior Russ d. Ä., ohne Datierungsangabe</idno>
+          </msIdentifier>
+          <head>Kernenverkäufe aus dem städtischen Kornhaus</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1477-01-01" to-custom="1477-01-31" calendar="julian">1477 [Ende Januar — März]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 173–174), Nr. 149b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="173" facs="0221"/>
+      <div>
+        <p><lb/>Von des kernen wegen, so man uß der statt kornhus gibt<note>Nachtrag von jüngerer Hand (15./16. Jh.).</note>.
+<lb/>Rât und hundert hand sich bekent von des kernenn wegen, dz mann denn
+<lb/>nieman geben sol, weder pfistrenn noch andren frömnden, sunder sol mann den
+<lb/>geben allen burgeren und denen, so jn Hoff zů kilchen gehörent, auch den
+<lb/>pfistren, doch sol man nieman me geben dann zů der<note>Davor gestrichen ein.</note> wuchenn ein fiertel.
+<pb n="174" facs="0222"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 312v: <hi rend="italic">Eintrag Melchior Russ d. Ä.</hi>, ohne Datierungsangabe. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Zur Datierung vgl. oben Nr. 149a Bemerkung 3. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

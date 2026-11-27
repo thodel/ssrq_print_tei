@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Dîme et conrey</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1932-01-01" to-custom="1932-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_2-115-1</idno>
+        <idno type="uuid">c406dadf-bc64-4518-af7c-c8b4b58c9b64</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Dîme et conrey</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1539-01-01" to-custom="1539-12-31" calendar="julian">1539 VII 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 184–185), Nr. 115; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="184" facs="0206"/>
+      <div>
+        <p><lb/>Sus jeudi vingt troiziésme de juillet l'an mil cinq cents trente
+<lb/>neuff, a cause de la celebration du conrey cy deuant accoustumé
+<lb/>tenir annuellement dans la ville d'Estaunayée, ont mes tres redoubtés
+<lb/>seigneurs, petit et grand Conseil de la ville de Frybourg cognéu que
+<lb/>le diesme dont ledit conrey a este ordonné annuellement comme le
+<lb/>passé par l'aduoyer de mesdits seigneurs doibt estre admodié. En
+<lb/>apres que d'icelluy a la ville d'Estaunayer chescun an a scauoir, ce
+<lb/>pendant qu'il plaira a mesdits seigneurs, cent libures petite mon-
+<lb/>noye, et aux religieuses dames de saincte Clare cinquante libures,
+</p>
+        <p><pb n="185" facs="0207"/><lb/>en apres a l'ostel Dieu<note>Le 23 juillet 1539 est un mercredi.</note> de ladite ville aultre cinquante, tant Dieu
+<lb/>que ainsi plaira a mesdits seigneurs, doibuent estre baillées et lib-
+<lb/>urées de quoy a mesdits seigneurs a l'occasion de ce que plusieurs
+<lb/>tels ou semblables leguatz pour les inconueniens que souuentes foyz
+<lb/>en aduenoyent sont esté necessayrement a reformer ont assumé a
+<lb/>eulx l'autorité et puissance de ce faire<note>Erreur. il doit s'agir du monastère des religieuses Dominicaines.</note>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: perdu. Copie: papier, double feuillet 21,5/31,5 cm., fol. 1; Arch. d'Estavayer XVI n° 15. Impr.: Grangier Annales n° 462. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Geschirrmarkt</title>
+        <editor>
+          <persName>
+            <forename>Pascale</forename>
+            <surname>Sutter</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2007-01-01" to-custom="2007-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-II_2_1-240.2-1</idno>
+        <idno type="uuid">00521fc5-6cca-44f6-b67b-252e8ddf7110</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Geschirrmarkt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1669-08-08" calendar="unknown">1669 August 8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG II/2/1 (Rechtsquellen der Stadt und Herrschaft Rapperswil (mit den Höfen Busskirch/Jona, Kempraten
+    und Wagen), S. 672–673), Nr. 240b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_II_2_1/SG_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="672" facs="0746"/>
+      <div>
+        <p><lb/>[...] Jst aller erstlichen erkheutt, dz alle haffner, ietzige und könnftige, jhres
+<lb/>gschyrs verkauffen platz sollen fürterhin haben uf dem plätzlj bey dem <placeName>rhatthaus</placeName>
+<lb/>schopf und der kahren stras nit verstellen sollen,<hi rend="sup">d</hi> – auch derjenigen, so allda läden
+<lb/>haben, ohne klag-<hi rend="sup">d</hi>. Die Verordnungen unter a) werden bestätigt.
+<pb n="673" facs="0747"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Ratsprotokolle: StadtARap, Bd. B 14, S. 77, Pap. 20,5 x 33,5 cm. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG 1687 Mai 13. Rapperswil: [...] Auff die e-maß nach <placeName>Zürich</placeName>-e sollen seye nit mehr alß 800 stuckh fuoren [...] . Auff anderer merckht auch bescheidenheit brauchen oder man werds taxieren (Rats- protokolle: StadtARap, Bd. B 16, S. 582–583). – 1692 August 19. Rapperswil: Jtem wegen der haffneren erkentht, daß fürohin nit alle meister auf ein maß old jhrmarkt fahren sollen, sonder sollen mit einander daß loß machen und jedes mahl nur der halbe theil dahin fahren solle (Rats- protokolle: StadtARap, Bd. B 19, S. 28). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

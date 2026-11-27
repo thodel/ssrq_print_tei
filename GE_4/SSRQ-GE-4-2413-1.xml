@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Places à Saint-Pierre</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2413-1</idno>
+        <idno type="uuid">aa3dc811-492f-4da3-9415-6043a2380af7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Places à Saint-Pierre</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1676-01-21" calendar="unknown">21. et 22. I. 1676</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 430), Nr. 2413; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="430" facs="0470"/>
+      <div>
+        <p><lb/>Monsieur le premier ayant fait opiner si on donnera des places
+<lb/>aux femmes de chambre et servantes dans les sieges construits de
+<lb/>nouveau à St-Pierre, a esté dit qu'on ne leur en baillera point, et
+<lb/>que celles qui auront des places vuides les y pourront mettre.
+<lb/>R. C., vol. 176, p. 29.
+</p>
+        <p><lb/>C. O., 22 janvier 1676.
+</p>
+        <p><lb/>Monsieur le premier propose si on donnera dans les nouveaux
+<lb/>bancs au temple de St-Pierre des places à ceux qui en demandent,
+<lb/>quoy que ce ne soit pas leur paroisse, lesquelles places doyvent estre
+<lb/>de nouveau distribuées, veu que ceux qui les tiennent les occupent
+<lb/>sans l'autorité du Conseil. A esté dit qu'on n'en baille qu'à ceux
+<lb/>de la paroisse qui en ont besoin.
+<lb/>* Ibidem, p. 30.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

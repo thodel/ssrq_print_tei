@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Meieramtsbrief Bischof Humberts von Neuenburg für Reinhart von Malleray (Beispiel)</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-58-1</idno>
+        <idno type="uuid">4fbc1055-51b8-4574-a97d-e027365da94d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Meieramtsbrief Bischof Humberts von Neuenburg für Reinhart von Malleray (Beispiel)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1401-01-06" calendar="julian">1401 Januar 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 104–105), Nr. 58; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="104" facs="0143"/>
+      <div>
+        <p><lb/>Wir Humbert von Nuwenburg von gottes gnaden byschop ze Basel tund künt
+<lb/>menglichem mit disem briefe, das wir unsern lieben getruwen Reinhard von Mal-
+<lb/>rey unsern meier ze Biell gemacht hant und machen ouch mit krafft dieses brief-
+<lb/>fes, und entphelent ime ouch das selbe meiertûm und ampt mit allen sinen
+<lb/>zugehorden und rechten, und gebent ime ouch vollen gewalt jenset dem slosse
+<lb/>als es von alter har komen ist und er als ein meier da selbst von dem rechten ha-
+<lb/>ben sol, und gebietent ouch allen denen unsern da selbst, daz sie dem vorgenan-
+<lb/>ten Reinhard sweren und gehorsam sient als es von alter kommen ist und ime von
+<lb/>dem rechten zugehoret. Und des alles ze einem urkünde so hant wir unser inge-
+<lb/>sigel tun henken an disen brieff, der geben ist ze Telsperg in unser stat uff dem
+<lb/>Zwölften tage nach dem heiligen Wihennachten des jars do man zalte von gottes
+<lb/>geburd vierzen hundert und ein jar.
+<pb n="105" facs="0144"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StdtA Biel, LXXXV 127. <hi rend="italic">Original</hi>. Pergament. 34.5 x 12.5 / 11.5. Siegel des Bischofs, rot, einge- hängt. <hi rend="italic">Dorsualvermerk</hi>: Bischoff Humberts meier brieff de anno 1401 (16. Jh.). </p>
+      </div>
+      <div>
+        <p><hi rend="italic">BEMERKUNG</hi> S. Nr. 45, Bem. 2. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

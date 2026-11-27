@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weinverkauf auf dem Fischmarkt</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-230-1</idno>
+        <idno type="uuid">d77f1fb4-9bb4-446c-90eb-4b7c6812d9e5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 402r: Eintrag Melchior Russ d. Ä. nach sant Leodegaryenn abent anno domini etc</idno>
+          </msIdentifier>
+          <head>Weinverkauf auf dem Fischmarkt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1483-10-01" calendar="julian">1483 Oktober 1—17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 245–246), Nr. 230; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="245" facs="0293"/>
+      <div>
+        <p><lb/>Von der winfûrrerenn wegen ist bekent:
+<lb/>[1] Râtt und hundert hant sich bekent, dz alle winfûrer, sy sigen frômde old
+<lb/>heimsch, hin für den win nit jn die keller legen sond, als bis har beschechen ist,
+<lb/>sunder so sôllen sy an Vischmerckt mit jren wegnen faren, da bis an den dritten
+<lb/>tag den win veil haben und die zitt mit roß und wegnen hie haben. Und ob sy den
+<lb/>win jn dem zitt nit verkouffen, so mogen sy den ablegen, es sig uff <placeName>Blatten</placeName> old jn
+<lb/>keller, und sust nitt. Und die, so den win über den see verkouffen, die sôllen den
+<lb/>win ouch an Vischmerckt veil haben, wie vor stâd.
+<lb/>[2] Jtem es ist^a ouch witter bekent, welcher würt ein win fürer und ein wirt
+<lb/>ist, dz der von dem einem laussen, dz ander mag er beheben, weders einer wil.
+<lb/>Dz sôllen die win fürer an helgen schweren.
+<pb n="246" facs="0294"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 402r: <hi rend="italic">Eintrag Melchior Russ d. Ä. nach sant <persName>Leodegaryenn</persName> abent anno domini</hi> <hi rend="italic">etc. lxxxiij = 1483 Oktober 1, vor fritag post <persName>Galli</persName> anno etc. lxxxiij^o = 1483 Oktober 17.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. RQ LU 1/2 Nr. 366 und oben Nr. 114. </p>
+      </div>
+      <div>
+        <p>^a Über der Zeile nachgetragen (von Russ d. Ä.). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Salzhandel</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-103.2-1</idno>
+        <idno type="uuid">5d13b811-bf63-438a-81b8-2ebd0a911437</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 12, Unterschrift des Landschreibers Äbli</idno>
+          </msIdentifier>
+          <head>Salzhandel</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Der Rat zu Glarus erkennt auf Beschwerde des Gaster:</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1736-05-06" calendar="unknown">6./17. Mai 1736</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 201), Nr. 103; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="201" facs="0234"/>
+      <div>
+        <p><lb/>[1] daß der salzadmodiator zu all und jeden zeiten gnungsamb [!] salz an
+<lb/>der hand habe, das Gaster besalzen zu können;
+<lb/>[2] Zweitens danne so solle der salzadmodiator pflichtig sein, einem jedem,
+<lb/>der in <placeName>Wesen</placeName> ein ganz meeß salz begeret, solches bei solch ganzem meeß zuzu-
+<lb/>messen oder zumessen zu lassen; was aber nit ein ganzes meeß ist, so mag er
+<lb/>danne das zweiköpfig und köpfig meeß gebrauchen und durch sein bestelte
+<lb/>meeßer auch zumessen lassen.
+<lb/>[3] Dritens danne, und damit es den untertanen nit zu beschwäbrlich fälle,
+<lb/>das salz allzuweit abzuholen, solle er in die tagmen, als <placeName>Schäniss</placeName> und <placeName>Kalt</placeName>-
+<lb/>brunnen etc., wo es nötig, auch salz hinstellen und ausmessen lassen, zu köpfen
+<lb/>und weniger, wie einer es verlangt. Es sollen aber die tagmen ihme ehrliche
+<lb/>leit an die hand geben, welche die messeri übernehmen, und daß solche salz
+<lb/>bei ehr und eid ausmessen; zu deme solle jede gmeind, allwo sie ein solchen
+<lb/>salzmesser haben wollen, verfügen, daß der messer selbsten dem herrn ad-
+<lb/>modiatoren ein gnugsam bürge umb das, was er für salz empfangt, an die hand
+<lb/>gebe, oder ihm fahl [!] dis nit geschehe, solle der tagmen selbsten ein solchen
+<lb/>bürgen darzustellen schuldig sein, mithin aber solle der herr admodiator den
+<lb/>gebührenden lohn dem messer bezalen und erstatten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 12, Unterschrift des Landschreibers Äbli. Kopie ebendort. 1742, Februar 2./13., bewilligt der Rat zu Glarus eine Erhöhung des Salzpreises, weil die Salzfuhr aus dem <placeName>Tirol</placeName> teurer geworden sei (Staatsarchiv St.Gallen, Gaster, Fasz. 12). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

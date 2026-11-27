@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lehenbrief um die Gerichte</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-15.5-1</idno>
+        <idno type="uuid">4a8453f8-a0c5-4698-bac4-b39544b729a8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Lehenbrief um die Gerichte</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Die gedruckte St. Gall. Docum.-S. im St. A. St. G., A. 68 enthält in extenso die Lehen (revers)briefe von Mara Blarer auf Kempten, dat. 1624 August 21., Erhard Blarer, dat. 1625 Dezember 9., ebendemselben, dat. 1631 Mai 21., Hans Rudolf Meiss zu Wetzikon für sich und als Träger von Heinrich Schmid von Zürich, dat. 1631 Mai 19., Hans Dietrich Meiss auf Kempten, dat. 1634 Februar 14., dsgl. 1640 Oktober 10. (Blarer'sche Anteil an der Gerichtsherrlichkeit), endlich für Hans Friedrich Meiss für sich und als Träger Hans Stuckys, dat. 1647 August 22. und Achior Meiss und Hans Erhard Schmid, dat. 1647 August 22.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1624-08-21" calendar="unknown">1624 August 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 376), Nr. 15; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="376" facs="0396"/>
+      <div>
+        <p><lb/>Friedrich Ludwig, Freiherr von <persName>Sax von der Hohensax</persName>, em-
+<lb/>pfängt von <persName>Abt Bernhard von St. Gallen</persName> zu lehen den halben thail an
+<lb/>dem burgstal und grichten zu <placeName>Gryffenberg</placeName> und Kempten, im Zürichbisth,
+<lb/>mit zwing, penn, zinfen, stüren, rendten, gülden sampt den zehenden, auch der
+<lb/>vischentz im <placeName>Kemperbach</placeName> und aller eigenschaften, tagwan, vasnachtthennen,
+<lb/>weyern, höltzern, ferner die zwo Weiden Hürnadel und <placeName>Bütenarsch</placeName> —,
+<lb/>die vogtey mitsampt gericht, zwingen und pennen zů Beredschwil, auch
+<lb/>die lehen herlangend von <placeName>Hünwyl</placeName> und <placeName ref="loc008734">Wyldtberg</placeName>, deßgleichen die vischentz
+<lb/>auf dem Riet<note>Ried, zwischen dem Pfäffikersee und Robenhausen. Topogr. Atl. Bl. 213.</note> sampt den graben auf demselbigen Riet, an der Aw<note>Aabach, der Bach, der den Pfäffikersee speist. Topogr. Atl. a. a. O.</note> gelegen.
+<lb/>Es siegelt der Abt.
+<lb/>Geben den ein und zwantzigilten tag monats augusti 1624.
+<pb facs="0397"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Druck: St. Gall. Dokum. S. im St. A. St. G., A. 68. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eriswil</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-283.2-1</idno>
+        <idno type="uuid">2cf83378-857b-455b-8fc7-a26a37d5c7b3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Eriswil</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1622-07-06" calendar="unknown">1622 Juli 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 490), Nr. 283b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="490" facs="0550"/>
+      <div>
+        <p><lb/>Auf Bitte der Gemeinde Eriswil, die viele Zuzüger hat, zumal wegen der son-
+<lb/>dren güten gnoßsame irer wunn und weiden und anderer gmeinen rechtsa-
+<lb/>men, erlassen Sch und R folgende Regelung:
+<lb/>[1.] Das die jhenigen, so usserthalb irer kilchhörj und gmeind, ouch höffen
+<lb/>gesessen und von inen uff pittliches und werbliches anhalten by einer ersa-
+<lb/>men gmeind zu kilch-, dorff- und hoffgenossen uff- und angenomnen wer-
+<lb/>dend, dryssig cronen inzuggält zuerlegen und also paar zuentrichten schul-
+<lb/>dig syn.
+<lb/>[2.] Wan ein ingeseßner irer gmeind ein tweiders uß dem dorff und dero
+<lb/>march uff einen hoff oder ab einem hoff in die dorffmarch hußheblisch sich
+<lb/>versetzen wurde, umb was ursachen es joch geschechen möchte, das ein jeder
+<lb/>in söllichem fahl sich für ein gmeind darumb stellen und uff deren verwilli-
+<lb/>gung zechen cronen dem theil, dahin er ziehen wirt, für den inzug ußrichten
+<lb/>sölle.
+<lb/>[3.] Das die jhenigen usseren, welche ein lechen oder empfachenschafft, es
+<lb/>sye in irer dorffmarch und gmeind oder uff den usseren höffen bestahn und
+<lb/>empfachen wurdend, ein ersame gmeind vorderst darumb ansüchen und
+<lb/>dann, so mit derselben gunst und willen sy das erlangen mögend, deß inzugs
+<lb/>halben nach billicher erkantnus der gantzen gmeind einen zimlichen willen
+<lb/>und vernügen schaffen söllindt [...] Siegelvermerk, Datum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: GdeA Eriswil, Perg. 40,5 × 24,5 cm, Stadtsekretssiegel in Holzkapsel anhängt. USprB NN 546. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

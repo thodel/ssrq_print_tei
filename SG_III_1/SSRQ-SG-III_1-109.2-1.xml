@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fremde Beistände</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-109.2-1</idno>
+        <idno type="uuid">0d389661-dc9d-4f66-9049-d8bd5daa661a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 6, Nr. 7</idno>
+          </msIdentifier>
+          <head>Fremde Beistände</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1742-05-26" calendar="unknown">26. Mai 1742</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 206), Nr. 109; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="206" facs="0239"/>
+      <div>
+        <p><lb/>Beifall des Landvogts Carl Baron de <persName>Reding</persName>: Nach deme vor mir und gericht
+<lb/>im Gaster ein ortstim under dem landssigel hochloblichen stands <placeName>Schweiz</placeName>, sub
+<lb/>dato den ersten juli 1666, ist vorgelesen worden, das kein beistand, so nit
+<lb/>insäs in dem Gaster sei, vor dem gericht in Schänis und Gaster nit könne ge-
+<lb/>braucht werden, es sei dan in ehrenreürischen sachen old anderen groben un-
+<lb/>geschicklichkeiten; hingegen herr secretari <persName>Hauser</persName> von <placeName>Glarus</placeName> eine ratserkant-
+<lb/>nus von bemeltem hochloblichem stand Glarus, von dem herrn landschreiber
+<lb/><persName>Elmer</persName>, ohne landsigil under dem 14./25. mai datiert 1742, so zuogibet, das die
+<lb/>im Gaster woll mögen sich verbeiständen lassen von den landleüten Schweiz
+<lb/>und Glarus, so nit als frömde sollen noch mögen angesehen werden. Weilen
+<lb/>dan diese beide hochlobliche ständ dieser sach halber entzweiet, als hat ein
+<lb/>gericht im Gaster mich ersuecht nach alten brüchen den beifal zuo tuon,
+<lb/>welchen ich mit gegenwärtigem bezegue: das ich durchaus zuo der gesigletten
+<lb/>erkantnus meiner gnädigen herren und obern hochloblichen stand Schweiz
+<lb/>falle und dero solle nachgelebt werden. Es sei dan sach, das die hohe regierende
+<lb/>ständ finden wurden, das dis ein hohes regal sei, wie herr secretari Hauser es
+<lb/>hat verdeüten wollen, und kein beifall möge noch könne darin geben werden.
+<lb/>So lasse ich es meinen hohen gnädigen herren und obern zuo dero klugheit zuo
+<lb/>entscheiden. (Schlußformel und Unterschrift des Landvogtes Reding.)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 6, Nr. 7. Siegel Redings aufgedrückt. Kopie im Staatsarchiv Schwyz, Fasz. 116. – Kopie der oben angezogenen Ratserkannnis von Glarus im Stiftsarchiv Einsiedeln, H DA 64. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

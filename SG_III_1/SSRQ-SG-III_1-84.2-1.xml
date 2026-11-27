@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Abzug, Fallrecht usw. mit Rapperswil</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-84.2-1</idno>
+        <idno type="uuid">49895687-4f16-4a4d-8a68-9b44335d0777</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Abzug, Fallrecht usw. mit Rapperswil</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Bericht des Landschreibers Glaus: Es ligt der hiesige herr pfarrherr schon lang in einer gefährlichen krankheit darnieder, ohne hoffnung der reconvaless- cenz, pitte gleicher gestalten, ob bei dessen tödtlichen hintritt (welcher eben- mässig ein Rapperschweiler) von dessen mittlen der abzug, als 5 von 100, nit auch solle zuo handen beider hochloblichen orten und der landschaft bezogen werden.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1721-01-01" to-custom="1721-12-31" calendar="unknown">23. Jänner 1721</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 163–164), Nr. 84; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="163" facs="0196"/>
+      <div>
+        <p><pb n="164" facs="0197"/><lb/>Hier volgt der extract aus herrn undervogt <persName>Wilhelms</persName> sel. büechlin:
+<lb/>Item gegen Rapperschweil halt man das gegenrecht in erbßahl: in schatzung,
+<lb/>auffel und stür und breüch. Item den abzug nimbt man von einanderen.
+</p>
+        <p><lb/>Kundschaft:
+</p>
+        <p><lb/><persName>Leonti Jud</persName> von Bänken, in unserem land Gaster, redt bim eid zuo bestetten,
+<lb/>daß er vor einigen jahren <persName>Catharina Hessenin, Johannes Hessen dochter</persName>, von
+<lb/>Booskirkh in dem <placeName>Rapperschweiler</placeName> hof, geheüratet, und nachdem er die
+<lb/>mittel, so ihro zuostendig worden, dorten wegziehen wollen, hab er, Jud, von
+<lb/>dero mittlen von vatter und müötterlich guot für abzug 10 fl per centum geben
+<lb/>müössen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Sic. </p>
+      </div>
+      <div>
+        <p>Landesarchiv Glarus, 25. Clab, Nr. 59. Die Kundschaft befindet sich auch im Staatsarchiv St. Gallen, Gaster, Fasz. 6, Nr. 8. Ebendort liegt eine Ratserkantnis von <placeName>Schwyz</placeName>, 1721, Februar 12., wonach mit <placeName>Rapperswil</placeName> über den Abzug nochmals verhandelt werden solle, insbesondere über eine Herabsetzung auf 5 pro cento. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Repas des ouvriers maçons</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2249-1</idno>
+        <idno type="uuid">f94dc268-1f28-4eb9-bc85-d7dad3f23e9d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Repas des ouvriers maçons</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1669-04-13" calendar="unknown">13. IV. 1669</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 360–361), Nr. 2249; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="360" facs="0400"/>
+      <div>
+        <p><lb/>Les seigneurs commis sur l'estat des massons ayans fait appeller
+<lb/>les maistres jurez sur des plaintes faites par divers particuliers que
+<lb/>plusieurs ouvriers dudit estat abusoyent du temps auquel ils doivent
+<lb/>prendre leur repas, ont trouvé bon d'ordonner que tous les ouvriers
+</p>
+        <p><pb n="361" facs="0401"/><lb/>travaillans soit pour la Seigneurie ou pour des particuliers seront
+<lb/>obligez de travailler assiduellement en la besoigne qui leur sera baillée
+<lb/>dès que le jour permettra le travail jusques au soir à la retraite.
+<lb/>Et pour les repas qu'ils doivent faire pendant la journée seront au
+<lb/>nombre de trois dès le 15e aoust jusqu'au premier d'apvril; et le sur-
+<lb/>plus de l'année à quatre repas, sous le bon plaisir de nos magni-
+<lb/>fiques et très honorez seigneurs.
+<lb/><hi rend="italic">Édite 7, p. 376.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Au-dessous de cet arrêté se trouve la note suivante: Du ix<hi rend="sup">e</hi> septembre 1671. En Conseil ordinaire, veu le reglement susescript, arresté que l'on l'approve en tout son contenu, tant pour l'estat des massons que pour celuy des charpentiers. — Du Puy. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

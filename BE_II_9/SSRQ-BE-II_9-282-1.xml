@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kirchberg. Zolltarif</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-282-1</idno>
+        <idno type="uuid">73bf323f-10e6-4e71-bd03-a7553c69d428</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kirchberg. Zolltarif</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1529-01-01" to-custom="1529-12-31" calendar="julian">1529</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 413–414), Nr. 282; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="413" facs="0522"/>
+      <div>
+        <p><lb/>Der Zoll rodell gann Kilchberg anno xxviiiij°
+<lb/>Item am ersten von einem bast ij d. 
+<lb/>Item von einem wagenlast, so dick er kuntt ij ß
+<lb/>Item von einem karen j ß
+<lb/>Item von einem Friburger wagen last gitt j ß vj d.
+<lb/>Item von einen karen von Friburg viij d.
+</p>
+        <p><pb n="414" facs="0523"/><lb/>Item von kisten, kasten oder vonn andrem hußratt, von jeglichem ortt ij d. 
+<lb/>Item von bettgewand, von jegklichem zopffen j ß iij d. <note>undat., fast gleichlautende Zollrödel 17. Jh. auf Papier (Hoch- format) bei. Die z. T. veränderten Tarife s. in den Anmerkungen zum obigen Zollrodel.</note>
+<lb/>Item gitt man von einem ledigen rosß ij d. 
+<lb/>Item gitt man von denn rindern und rinderhafftenn vecht von eim hüpt j d. ;
+<lb/>hatt er in der statt zollett, so gitt er nütt.
+<lb/>Item gitt man von zweyenn sug kalbernn j d. 
+<lb/>Item gitt man von zweyenn schaffenn j d. 
+<lb/>Item gitt man von zweyen schwinenn j d. <note>Zollrödel 17. Jh.: Ersetzt durch j vierer. 2 Zollrödel 17. Jh.: Ersetzt durch j ß iij d.</note>
+<lb/>Item geben zwenenn... <note>Eintrag bricht ab; fehlt in den Zollrödeln 17. Jh.</note>
+<lb/>Item gitt man von zweyenn giessen j d. <note>Fehlt in den Zollrödeln 17. Jh.</note>
+<lb/>Item von jedem zännntner anncken sol ein zolner höuschen viij d. <note>Von späterer Hand. In den Zollrödeln 17. Jh. folgt danach der Eintrag: zületst von einem jeden krätzenträger iij d.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original: StABE, F. Burgdorf, Perg.Heft (14 x 23 cm) mit 2 Diplomen, ohne Beglaubigung. Abschrift: F 15, 229 (17. Jh., Tarif unverändert wie 1529).</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Dem Zollrodel von 1529 liegen</p>
+      </div>
+    </back>
+  </text>
+</TEI>

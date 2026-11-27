@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ein Wirt darf kein Handwerk betreiben</title>
+        <editor>
+          <persName>
+            <forename>August</forename>
+            <surname>Bickel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1994-01-01" to-custom="1994-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_2_2-203-1</idno>
+        <idno type="uuid">9b093c67-068b-4c16-abd0-775eaea3e46b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 108, 197v</idno>
+          </msIdentifier>
+          <head>Ein Wirt darf kein Handwerk betreiben</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1760-03-31" calendar="unknown">1760 März 31</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.2 (Vogtei Willisau 1407-1798. Zweiter Halbband: Stadt Willisau, S. 640–641), Nr. 203; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.2/LU_II_2.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="640" facs="0664"/>
+      <div>
+        <p><lb/><hi rend="italic">Urteil von Schultheiss und Rat:</hi> Jost Leber, gebürthig von Krienss, dermahlen
+<lb/>wihrt bey dem Schlüssel zu Willisau, beschweret sich, dass jhme von einer statt
+<lb/>und schuostern meisterschafft zu Willisau wolle versperrt werden, das er als wihrt
+<lb/>sein handwerck noch zu statt noch zu land treiben könne, welches jhme sehr hart
+<lb/>vorkomme, da er sich förmlichen eingekauftt und die erforderliche beschwerden
+<lb/>ausgehalten. Herr Heinrich Troxler nahmenss des raths alda und meister Joseph
+</p>
+        <p><pb n="641" facs="0665"/><lb/>Peyer, pfleger, auch meister Baltz Amstein namens der meister schuostern bezie-
+<lb/>chen sich so wohl auff die disfalss ergangene oberkeitliche urkund und recess
+<lb/>a-als auch da dardurch jhrer burgerschafft ein mercklicher schaden zugefüögt
+<lb/>wurde-a, welche disseres vollkommen abstellen. Worüber erkent worden, dass zu
+<lb/>folg vor-bemelter oberkeitlichen urkunden und recessen jhme, Jost Leber,
+<lb/>vollkommen solle untersagt und verboten seyn, sein schuoster handwerck mit
+<lb/>und nebst der wihrschafft, auff was weiss und form es seyn möchte, noch für
+<lb/>statt noch statt-kirchgang, noch auff die märcht hin zu treiben, weswegen er auch
+<lb/>als unterliegender theil die billichmässige kösten für 2 ausgeschossene aushalten
+<lb/>und entrichten solle.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Protokolleintrag: StALU, RP 108, 197v. Urteilsausfertigung (danach der Druck): KoA Willisau-Stadt, 317. Unterzeichnet von Ratsschreiber Pfysffer. Abschrift: Ebenda, 56, 406 (zeitgenössisch). </p>
+      </div>
+      <div>
+        <p>a-a Einschub; im Ratsprotokoll am Rand plaziert, bei der Urteilsausfertigung in störender Weise in den Text integriert. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Neuauflage der Straßenmandate – a)</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2006-01-01" to-custom="2006-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_9-180.1-1</idno>
+        <idno type="uuid">1a897c64-3df8-4a00-9718-743b417f263f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG AA/2567, Nr. 131</idno>
+          </msIdentifier>
+          <head>Neuauflage der Straßenmandate – a)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1780-08-09" calendar="unknown">1780 August 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/9 (Die Freien Ämter II: Die Landvogteiverwaltung 1712 bis 1798. Die Reuß bis 1798, S. 372), Nr. 180a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_9/AG_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="372" facs="0464"/>
+      <div>
+        <p><lb/>2. Solle auch jeder gemeind die beständige gute unterhaltung ihres straßen-
+<lb/>bezirks so weit obligen, daß sie aus ihrem mittel einen verständigen straßen-auf-
+<lb/>seher zu sezen und dem landvogteyamt zu ohnentgeltlicher begnehmigung vor-
+<lb/>zustellen hat, welchem dann obligen soll, alle 14 tag fleißig und besonders bey
+<lb/>anhaltendem regen- oder thauwetter, wie auch zu frühlings- oder herbstzeiten zu
+<lb/>übergehen und zu sehen, ob solche nirgends keinen schaden empfangen haben.
+<lb/>Und falls er solches oder etwas anders bemerkte, solle er davon seiner gemeind
+<lb/>ungesaumte anzeige thun und diese pflichtig seyn, das mangelbare ohne anstand
+<lb/>wieder auszubessern. Der aufseher aber neben dem auch gehalten seyn, dem
+<lb/>landvogteyamt alle vierteljahre von dem zustand seines bezirks einen genauen
+<lb/>bericht abzustatten. Zu welch genauer erfüllung dann auch dieser beydseitigen
+<lb/>pflichten dem herrn landvogt aufgetragen ist, alle halb jahr entweder in eigener
+<lb/>person oder durch beamtete auf allen straßen hierüber die nöthige besichtigung
+<lb/>vorzunehmen [...]
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Dieses Straßenmandat stimmt mit jenem von der Kanzlei der Grafschaft Baden</hi> <hi rend="italic">1769 erlassenen Mandat weitgehend wörtlich überein (siehe oben Nr. 166). Neu</hi> <hi rend="italic">gefasst wurde lediglich die nachfolgende Ziffer 2:</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Druck (zeitgenössisch): StAAG, AA/2567, Nr. 131, Papier fol., Kanzlei-Signet aufgedruckt.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

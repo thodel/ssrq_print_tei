@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wahl eines Schreibers für das Neuamt</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-17.1-1</idno>
+        <idno type="uuid">bc0920f5-f42b-469a-8cf5-a4549817b299</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH B V 19 fol. 93v</idno>
+          </msIdentifier>
+          <head>Wahl eines Schreibers für das Neuamt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1571-10-06" calendar="julian">1571 Oktober 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 62), Nr. 17a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="62" facs="0090"/>
+      <div>
+        <p><lb/>BmuR urkunden: Als wir jnn unßerer vogtj jm Nüwenampt eines andderen
+<lb/>schrybers uff absterben des alten selligen mangelbar unnd nothurfftig gweßen,
+<lb/>unnd unns darauf der unser Cunrat Volckhart von Hörj ganttz undderthenig an-
+<lb/>gesucht unnd gepaten, das wir jme sollichen diennst lychen unnd jnne daselbst-
+<lb/>hin zu unßerm schryber annehmen mit erpietung, das er mit schryben unnd jnn
+<lb/>anderweg unßeren ordnungen unnd satzungen geflissen nachkhomen welte,
+<lb/>unnd nun wir verstendiget, das er bißhar solliche vogtj mit schryben jnn zimlig-
+<lb/>keit versehen, unnd jme fürer je lennger je mer aller beßerung unnd flyßes ver-
+<lb/>thruwend, so habent wir jnne zu unßerm schryber jnn unßerer vogtj jm
+<lb/>Nuwenampt angenomen unnd jme bevollen, diße schrybery zum thrüwliche-
+<lb/>sten unnd flyssigesten zu versehen unnd unßern ordnungen unnd satzungen
+<lb/>(wie er die selben zu halten geschworen) mit schryben unnd der belonung flyssig
+<lb/>unnd redlich nachzegen unnd statt zethund, unnd denselben zuwider nützit für-
+<lb/>nemen noch handlen solle. Alles, so lang er unns hiertzu gefellig unnd gut syn
+<lb/>beduncken wirt. Siegelvermerk. Sambstags, den sechßten tag octobris 1571.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Konzept: StAZH B V 19 fol. 93v. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Seit dem 17. Jahrhundert waren die Landschreiber im Neumt regelmäßig Stadtbürger, die in Zürich wohnten. Sie wurden von den beiden Obervögten gewählt. <hi rend="sup">1</hi> Bezüglich der Namen der Land- schreiber im Neumt vgl. das Verzeichnis von G. Sibler (Bibliothek des StAZH). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

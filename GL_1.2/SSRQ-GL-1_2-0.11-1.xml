@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einsetzung</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.11-1</idno>
+        <idno type="uuid">9c40f27a-5e23-4aa0-b9a5-4d9f09f60705</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Einsetzung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1534-01-01" to-custom="1534-12-31" calendar="julian">1534</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679, S. 757), Nr. 14A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="756" facs="0248"/>
+      <div>
+        <p><lb/>Unnd ob etwas zeschaffen, das nit von noth für ein gantzen rat zů bringen, sol
+<lb/>ein aman gwalt haben mit denn ratzheren, so er an einem mentag haben,
+<lb/>handlenn unnd dann fürer ein aman unnd ratt unbekümbert lassen, was
+<lb/>forhin gehandlet ist.
+</p>
+        <p><pb n="757" facs="0249"/><lb/>GRP 1
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bemerkungen: 1549 gab der GgRat dem Montagsrat die Kompetenz, falls um den St. Gallentag herum kein GgRat stattfinde, die Landgerichte anzusetzen (GRP 5 S. 4), und 1552 bestimmte der Montagsrat ein Sondergericht im Streit zwischen <placeName>Glarus</placeName> und <placeName>Riedern</placeName> (GRP 6 S. 214). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

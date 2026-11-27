@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Interdiction de donner le titre de noble aux roturiers</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-301.1-1</idno>
+        <idno type="uuid">a702a653-fb0e-468c-9fab-8bcb2ff7ad21</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 30, 4, p. 192</idno>
+          </msIdentifier>
+          <head>Interdiction de donner le titre de noble aux roturiers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1782-03-19" calendar="unknown">1782 mars 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 768–769), Nr. 301a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="768" facs="0815"/>
+      <div>
+        <p><lb/>Du 19<hi rend="sup">eme</hi> mars 1782. Expedié à messieurs les notaires du balliage les mandats
+<lb/>comme suit
+<lb/>Nous etc., à vous egregé..., Leurs Excellences ont remarqué que les notaires
+<lb/>du Païs de Vaud s'emancipent de donner dans les actes qu'ils stipulent le titre de
+<lb/>noble<note>été immédiatement informée de cette erreur, puisque le Conseil casse le mandat baillival et exige que le bailli d'Yverdon en informe les notaires du bailliage. Ce dernier s'exécute le 5.4.1782, en joignant à sa missive une traduction littérale de la lettre du commissaire général du 8.3.1782:</note> à diverses personnes à qui il n'appartient nullement. Aussy ensuite du
+<lb/>decret de leursdites Excellences du 7<hi rend="sup">eme</hi> courant<hi rend="sup">3</hi>, deffense très serieuse vous est
+<lb/>fait par les presentes, de même qu'à tous les notaires de ce balliage, de qualifier
+<lb/>par la suite dans les actes publics ou particuliers passés sur vos mains qui que ce
+<lb/>soit de noble, à moins que ce titre n'aye été authentiquement reconnu et approuvé
+<lb/>par le souverain. Lequel present ordre vous inscrirez dans vos registres pour reg-
+<lb/>le future.
+<lb/>Donné ce 19<hi rend="sup">e</hi> mars 1782.
+<pb n="769" facs="0816"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 30, 4, p. 192. </p>
+      </div>
+      <div>
+        <p>REMARQUE Pourtant une erreur s'est glissé dans ce texte du bailli. Au lieu d'exiger l'approbation des titres de noblesse par la Chambre des bannerets, la missive baillivale porte: „titre...authentiquement reconnu et approuvé par le souverain“, terme qui désigne le Conseil des deux cents4. Il semble que Berne</p>
+      </div>
+    </back>
+  </text>
+</TEI>

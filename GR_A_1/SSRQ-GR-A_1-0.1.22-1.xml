@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>liber XXI</title>
+        <editor>
+          <persName>
+            <forename>Elisabeth</forename>
+            <surname>Meyer-Marthaler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1966-01-01" to-custom="1966-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GR-A_1-0.1.22-1</idno>
+        <idno type="uuid">ea19112d-46e5-4b62-a02d-831a3bf25239</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>liber XXI</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="0700-01-01" to-custom="0799-12-31" calendar="julian">1. Hälfte 8. Jh.</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GR A 1 (Lex Romana Curiensis, S. 415–416), Nr. liber XXI; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GR_A_1/GR_A_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="415" facs="0479"/>
+      <div>
+        <p><lb/>XXI Incipit nouelli diuii Seucri.
+<lb/>I I De abrogatis capitibus iniustis.
+<lb/>Imperator Leo. Data .X. kal. Mař. Interpretatio. In hac lege
+<lb/>similiter<note>Ziffer fehlt AbAc. –</note> dicit<note>legi Ac. –</note>, sicut in anteriorem<note>Incip AcBb. –</note> legem scripsimus. Mulier
+<lb/>post mortem mariti sui nec de sua dote, quod ei suus maritus
+<lb/>fecit, nec de aliam<note>di. uii Ac, diui Bb.</note> facultatem<note>facul- tate Bb. –</note>, quod ei suus maritus dimisit,
+<lb/>nullam<note>nulla Ac, nullum Bb. –</note> licenciam<note>licentia Ac. –</note> exinde<note>folgt in Bb das in AbAc fehlende non, das wohl zum ursprüngl. Text gehörte. –</note> abet<note>Ab, habet Ac, statt non habeat wie Bb. –</note> alienare, nisi tantum usufruc-
+<lb/>tum<note>usu- fructu Bb. –</note> exinde habeat; et postea si a<note>ad AcBb. –</note> secundas nupcias uenerit,
+<lb/>aut si mortua<note>Ende von f. 58' Bb. – o Expl Ac, expli Bb. – p di.uii Ac, diui Bb.</note> fuerit, omnem facultatem mariti sui ad filios suos
+<lb/>dimittat.<note>a Dā x k. Mā Bb. – b similt Ab. – c die AbBb. – d anteriore Ac. – e alia AcBb. –</note>
+</p>
+        <p><pb n="416" facs="0480"/><lb/>Incipit Liber Gaii.
+<lb/>I.
+<lb/>Gaius Institutionum libro primo dicit, omnes homines aut liberos
+<lb/>esse aut servos. Sed ex his ipsis, qui liberi sunt, alios esse ingenuos,
+<lb/>alios libertinos. Ingenuos, qui ingenui nati sunt: libertinos, qui pro
+<lb/>iusta servitute manumissi liberi fiunt. Ingenuorum omnium unus
+<lb/>status est. Libertorum vero ideo non unus est, quia tria sunt genera
+<lb/>libertatum: quia liberti aut cives Romani sunt, aut Latini, aut
+<lb/>dediticii. Tamen, qui cives Romani sint, qui Latini, qui dediticii,
+<lb/>breviter explanandum est.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Explicit<hi rend="sup">o</hi> diuii<hi rend="sup">p</hi> Seucri. </p>
+      </div>
+      <div>
+        <p>XXI a Die Indexvarianten von Bb s. S. 12. –</p>
+      </div>
+      <div>
+        <p>1 Vgl. dazu LRC III/13, 2. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

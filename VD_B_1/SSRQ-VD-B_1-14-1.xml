@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le pape recommande l'évêque à l'empereur</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-14-1</idno>
+        <idno type="uuid">a4908465-d730-4aef-aa74-da94deea1286</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C III a 11</idno>
+          </msIdentifier>
+          <head>Le pape recommande l'évêque à l'empereur</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1246-01-01" to-custom="1246-12-31" calendar="julian">3 XII 1246</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 14; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="9" facs="0041"/>
+      <div>
+        <p><pb facs="0042"/><lb/>Innocentius episcopus servus servorum Dei carissimo in Christo filio
+<lb/>H[enrico] regi Romanorum illustri et semper augusto salutem et apostoli-
+<lb/>cam benedictionem.
+<lb/>Cum subsidia regalis potentis illi potissimum debeant experiri qui
+<lb/>tamquam nobilia ecclesie membra decorem nituntur domus Domini pro
+<lb/>concessis sibi iuribus divinatius ampliare ne perversorum audacia que matri
+<lb/>satagit impedire profectus ecclesiasticam corruscet temere libertatem, sere-
+<lb/>nitatem regiam rogandam dicimus attentius et movendam quatenus vene-
+<lb/>rabili fratri nostro episcopo lausannensi ob reverentiam apostolice sedis
+<lb/>et de tue munificentie largitate recuperandi quedam castra, villas et pos-
+<lb/>sessiones in sua diocesi positas ad ipsum ecclesie sue nomine sicut acce-
+<lb/>pimus de iure spectantes sibi si quid iuris in eis obtines condonato de manu
+<lb/>Conradi, filii Frederici quondam imperatoris licentiam largiaris.
+<lb/>Datum Lugduni in nonis decembris pontificatus nostri anno quarto.
+<lb/>Bulle de plomb manquante <note>Sur les difficultés de l'évêque de Lausanne et de l'avoué, cf. DE GINGINS, Mémoire sur le Rectorat de Bourgogne, MDR I, pp. 75, 143 et pièces justificatives XXII, XXIII; Marc CHAPUIS, Recherches sur les institutions politiques du pays de Vaud du XIe au XIIIe siècle, Thèse Lausanne 1940; Edouard SECRETAN, « Un procès au XIIe siècle ou l'avouerie impériale dans les trois évêchés romands », in Archiv für schweizerische Geschichte, t. XVI ZH 1868.</note>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C III a 11 (Parchemin original) </p>
+      </div>
+      <div>
+        <p>9 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

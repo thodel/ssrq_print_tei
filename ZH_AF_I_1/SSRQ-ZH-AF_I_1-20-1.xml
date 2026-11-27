@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tausch um Weidgerechtigkeiten</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-20-1</idno>
+        <idno type="uuid">ac37f330-a65f-4aa0-99c8-b9015649811f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Tausch um Weidgerechtigkeiten</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Hansen Mendly, der Müller zu Altikon, gewährt der dortigen Gemeinde trätt und weidrächt auf seiner uff der Höhy2 gelegenen Wiese, wogegen die Gemeinde auf den ihr bisher zugestandenen Weidgang in des Müllers Gieffenwis1 verzichtet. Ausdrücklich wird aber bestimmt, dass, wenn die Thur über kurz oder über lang . . ab der Höhywis schliffe und</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1556-11-24" calendar="julian">1556 November 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 234), Nr. 20; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="233" facs="0253"/>
+      <div>
+        <p><pb n="234" facs="0254"/><lb/>der weidgang geschwecht wurde, so fülle . . . Mendly . . oder [sine] erben
+<lb/>in der Giessenwis widerumb uschlussen und ussthân, so vil dan ab der
+<lb/><placeName>Höhywis</placeName> geschliffen were, und ob es aber sach were, das die <placeName>Thur</placeName> die
+<lb/>Höhywis allterting und gar abschliffe, es were dan über kurz oder lang,
+<lb/>das der weidgang nit mer were, so fülle dan diser thunsch nüßzid mer gelten
+<lb/>und der brieff danonthin krafftlos, tod und ab sin und die nun des Hansen
+<lb/>müllers Giessenwis widerumb der gmeind offen trätt sin, wie von alterhar,
+<lb/>in füllcher gestalt, wie die anderen Giessenwysen.
+<lb/>Es siegelt <persName>Urban Löwenberg</persName>.
+<lb/>uff zinfstag nächst vor sant Anderes tag.
+<lb/>Siegelsragment an Pergamentstreifen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original, Perg. 20⅓ cm. St. A. Z., Urk. Altikon n° 34. Kopie: Kopialbuch Altikon I, 201. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Art. 21 ff. <hi rend="sup">2</hi> Höhe, Flurname unterhalb Veidi. Topogr. Atl. Bl. 55. Vgl. oben S. 220 Anm. 3. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

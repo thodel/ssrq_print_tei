@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Straßenordnung</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-138.2-1</idno>
+        <idno type="uuid">5dc9ffcc-e87a-455b-b95c-edda4f024f55</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 4, Nr. 1</idno>
+          </msIdentifier>
+          <head>Straßenordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1789-01-01" to-custom="1789-12-31" calendar="unknown">1. Herbstmonat 1789</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen), Nr. 138; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="234" facs="0267"/>
+      <div>
+        <p><lb/><placeName>Glarus</placeName> verfügt auf das Begehren der Gasterländer, das ihnen auch die gnädige
+<lb/>erlaubnus zu erteilen, bäum in den güteren nache an die landstraß, nämmlichen
+<lb/>das solche 3 bis 4 schuh, an statt 2 klafeter zusetzen dörften: . . . verbleiben
+<lb/>meine gnädige herren durchaus wegen sezung der bäumen bei denen zwei
+<lb/>klafeteren, laut ehevoriger verordnung. (Datum.)
+<lb/><persName>Fridolin Joseph Hauser</persName>, landschreiber.
+</p>
+        <p><lb/>1789, Weinmonat 3., kommen Landammann und Rat zu Schwyz den Gaster-
+<lb/>ländern entgegen: daß diejenige bäum, so zum aussezen bei dieser herbstzeit noch
+<lb/>tüchtig sind, als auch diejenige, so künftighin neü gesezt oder gepflanzt wer-
+<lb/>den möchten, ihre erste stellung bei hoher straf und ungnad nächer nicht als
+<lb/>beiläufig ein klafeter von der landstraß entfernt haben, und also für die zukunft
+<lb/>es verplogen werden solle. (Datum.) Landschreiber Faßbind.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Staatsarchiv St.Gallen, Gaster, Fasz. 4, Nr. 1. </p>
+      </div>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 4, Nr. 1. Auf demselben Blatt folgt der Beifall des Landvogtes <persName>Joseph Heinrich Strüby</persName> (von Schwyz), beschechen zu <placeName>Schönis</placeName> auf dem rathaus, in beisein des loblichen landvogteiamts, den 14ten april 1790. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

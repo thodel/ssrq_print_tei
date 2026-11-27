@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Aussagen von Leuten aus Neerach, Raat, Schüpfheim, Weiach, Riedt und Stadel</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-0.5-1</idno>
+        <idno type="uuid">c593f350-7e92-4e3f-9f69-79138297cb62</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH C I Nr. 2983</idno>
+          </msIdentifier>
+          <head>Aussagen von Leuten aus Neerach, Raat, Schüpfheim, Weiach, Riedt und Stadel</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1429-01-01" to-custom="1429-12-31" calendar="julian">[um 1429]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 3), Nr. 2aaa; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="3" facs="0031"/>
+      <div>
+        <p><lb/>aa) Aussagen von Leuten aus Neerach, Raat, Schüpfheim, Weiach, Riedt
+<lb/>und Stadel
+<lb/>Cūny <persName>Hilding von Nerrach</persName> ist ab lx jaren alt und seit, dz er drů jar undervogt ze
+<lb/>Nerrach sye geweßen und dz er allweg gehört und vernomen hab, wz gotzhus-
+<lb/>lüten jn dem ampt Regensperg und under den von Landenberg gesesßen syen, us-
+<lb/>genomen Boppensol und <placeName>Otelffingen</placeName>, dz die gen Kiburg stüren süllen und
+<lb/>gewonlich dienst tūn.
+<lb/><persName>Hans Valdey von Rat</persName> ist ob lxx jare alt und seit als Cūny Hilding, doch usge-
+<lb/>nomen dz er nit vogt ze Nerrach sy geweßen.
+<lb/>Die drei folgenden Zeugen (<persName>Hans Koch</persName> von Schupffen, <persName>Ŭly</persName> Meyer von
+<lb/>Wyach, <persName>Heini</persName> Meyer von Riet) bestätigen die Aussagen von Cūny Hilding.
+<lb/>Cūn <persName>Man von Nerrach</persName> ist by xl jaren alt und seit als Cūny Hilding, und hat dz
+<lb/>allwegen ze Nerrach jm [!] dem hof gehörettt offenen.
+<lb/>Hans Rummy von Stadel ist ob xl jaren alt und seit als Cūny Man.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: StAZH C I Nr. 2983, Papier. Dorsualnotiz aus der Entstehungszeit: Kuntsch[aft] umb die stür ze Nerrach. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schirmbrief des Bischofs Heinrich III. von Chur für die Schwestern von Wesen</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-279-1</idno>
+        <idno type="uuid">4f407e20-6b5e-4b9b-b5b0-c91f8438c2b8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schirmbrief des Bischofs Heinrich III. von Chur für die Schwestern von Wesen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1256-10-07" calendar="julian">7. Oktober 1256</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 397), Nr. 279; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="397" facs="0430"/>
+      <div>
+        <p><lb/>Hainricus, dei gratia episcopus Curiensis, dilectis in Christo filiabus sororibus
+<lb/>de congregatione in Wesen salutem in domino Jesu Christo. Devotioni vestre
+<lb/>in domino congaudentes et in obsequio Christi vos defendere cupientes sub
+<lb/>pena excommunicationis districcius [!] prohibemus, ne aliquis vos in personis
+<lb/>aut rebus vestris contra justiciam gravare presumat nec ad recipiendum in
+<lb/>consortium vestrum aliquam personam contra voluntatem vestram vos con-
+<lb/>pellere adtemptet. Et ut nostram vobis adesse gratiam sciciatis, omnibus
+<lb/>vobis pro Christo benefacientibus sive singulis XX dierum indulgenciam pre-
+<lb/>sentium tenore concedimus et largimur. Datum Curie anno domini millesimo
+<lb/>CCC° L° vj, nonis octobris.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Vidimus des Bischofs <persName>Johannes</persName> II. von Chur, vom 1. Februar 1380, im Archiv des Domini- kanerinnenklosters Wesen. Pergament 37 × 55 cm + 3,5 cm Falz. Siegel hängt an Pergament- streifen, wohl erhalten. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

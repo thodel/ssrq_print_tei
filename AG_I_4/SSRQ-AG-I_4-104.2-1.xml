@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bericht über das Fertigungsrecht der Stadt</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1909-01-01" to-custom="1909-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_4-104.2-1</idno>
+        <idno type="uuid">40cab090-dac0-4079-8dd6-b2c80e8b84d4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Brugg-Buch A 458 f</idno>
+          </msIdentifier>
+          <head>Bericht über das Fertigungsrecht der Stadt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1697-01-01" to-custom="1697-12-31" calendar="unknown">1697</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg, S. 359–360), Nr. 104; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_4/AG_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="359" facs="0377"/>
+      <div>
+        <p><lb/>Wolgeachte etc. Vnhgh. schreiben sub 18. 9^br. jüngsthin habend
+<lb/>wir wol empfangen und dero begehren, unsers rechts und übung in
+<lb/>fertigung der ausserhalb der statt und burgeren zihlen und dannoch
+<lb/>in unserem gerichtszwang und eynung gelegenen güeteren verstanden,
+<lb/>harüber wir wegen sonderlicher alter fründschaft und güter nachbar-
+<lb/>schaft dieselben züberichten nit umgehen wollen, daß namblchen
+</p>
+        <p><pb n="360" facs="0378"/><lb/>wann zwey oder mehr burger inn- oder vßerhalb der statt und in
+<lb/>unsers gericht gehörend, allein berührend und kein ußerer belangt,
+<lb/>vnd vmb sachen, verkommüssen, contracten und güterem, die in unserem
+<lb/>eynung ligend, verhandelnd, daß dieselben am rechten in unser statt
+<lb/>gefertigt und bestiglet werden.
+<lb/>Aber all ander brief, verkommüssen und contracten, so uns nit
+<lb/>alleinig angahnd, als da ein burger mit einem ußeren oder beide
+<lb/>ußere obgestalter massen etwas mit einanderen contrahierten und
+<lb/>handelten, solche fertigung einem jwesenden regierenden herrn land-
+<lb/>vogt und landschreiber überlassen ist vermög eines briefs von unghh.,
+<lb/>so datiert mitwochengs den 25. Januarii 1548.<hi rend="sup">1</hi>
+<lb/>Ungh. neben versicherung vernerer geneigtwilligkeiten in den
+<lb/>schirm des höchsten wohlempfehlend, verbleibend dat. 20. 9<hi rend="sup">brs</hi>. 1697
+<lb/>der hochgeehrten herren nachbaren
+<lb/>dienstbereitwilligste
+<lb/>Schultheiß und Rhath zu Lenzburg.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^1 sic. </p>
+      </div>
+      <div>
+        <p>Staatsarchiv Argau: <placeName>Brugg</placeName>-Buch A 458 f. Die Stadt Brugg hatte damals Streit mit Bern wegen des Fertigungsrechts und holte bei ihrer Tochterstadt Lenzburg einen Bericht ein über die dortigen Rechts- verhältnisse, vgl. Stadtrecht von <placeName>Brugg</placeName> 9 f. und 272 n<hi rend="sup">o</hi> 201. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

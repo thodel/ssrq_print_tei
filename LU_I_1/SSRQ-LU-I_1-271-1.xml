@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Die für die Gefallenen der Schlacht von Arbedo zu entrichtenden „Fälle“</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-271-1</idno>
+        <idno type="uuid">3b8672f8-3c67-4f49-ba88-ce77a5726e7f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Die für die Gefallenen der Schlacht von Arbedo zu entrichtenden „Fälle“</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>StALU RP 4 fol. 48r (alt xx): Eintrag des Heinrich Golz mit dem Hinweis Consules, centenarii zu feria quarta post Othmarib = [1423] November 17.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1423-11-17" calendar="julian">1423 November 17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 354–355), Nr. 271; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="354" facs="0431"/>
+      <div>
+        <p><lb/>Jtem als die unsren ze Bellentz<note>Am 30. Juni 1422, vgl. Nr. 240 Bemerkung 2.</note> erslagen sint, die aber gotzhus güter hant, dor-
+<lb/>umb die <persName>herren</persName> jm Hof velle nemend, daran sich die unsren vast gespert hant,
+<lb/>doch nach vil red, so gebent die unsren die vell. Aber wir hant mit den herren vast
+<lb/>gerett, dz si<note>Über der Zeile nachgetragen (wohl von Golz). b Davor gestrichen Martini.</note> die unsren süllent bescheidenlich halten, so also erslagen sint oder
+<lb/>noch werdent in unsren nöten, dann es ein grosser underscheid ist, do einr hie
+<lb/>heim im bett stirbet und einr in der reise.
+<pb n="355" facs="0432"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>BEMERKUNGEN 1. Registereingriff des Heinrich Golz, StALU RP 4 fol. 17r: Von der <persName>herren</persName> im Hof und vellen wegen. 2. Unmittelbar vor der Satzung notierte Golz auf derselben Seite des RP 4 zum gleichen Da- tum: Wir haben erkent von <persName>Schilligers</persName> wegen, der ein gütt hat ze <placeName>Tripschen</placeName>, do der probst ein val vordert und man meint, dz gütt wer fry, dz sin erben sond ein val geben, sid er dz gütt enpfangen hat. Und sol v lib. gen. 3. Gestrichener Eintrag des Heinrich Golz, StALU RP 3 fol. 80b, zu oder nach feria vigilia Nativitatis Marie = [1422] September 7, vor feria sexta ante Crucis = [1422] September 11: Item gedenk von der <persName>herren</persName> im Hof wegen umb die vell und gnosami – für ret und hundert. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

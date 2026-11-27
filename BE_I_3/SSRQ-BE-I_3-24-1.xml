@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>König Albrecht überträgt der Stadt Bern den Schutz der Abtei Trub</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1945-01-01" to-custom="1945-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_3-24-1</idno>
+        <idno type="uuid">d857a4c6-5e42-4a38-bc98-9ccfb8806019</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>König Albrecht überträgt der Stadt Bern den Schutz der Abtei Trub</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1301-03-20" calendar="julian">20. März 1301</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 50), Nr. 24; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="50" facs="0068"/>
+      <div>
+        <p><lb/>Albertus, dei gratia Romanorum rex semper augustus, pruden-
+<lb/>tibus viris sculteto, consulibus et universis civibus in Berno, fidelibus
+<lb/>suis dilectis, gratiam suam et omne bonum. Cum nos honorabilem
+<lb/>virum abbatem et monasterium in Troba cum hominibus, bonis et
+<lb/>rebus suis quibuscunque in nostram et imperii tuicionem et pro-
+<lb/>tectionem receperimus specialem, prudentiam vestram rogamus attente,
+<lb/>volentes seriose, quatenus dictum abbatem et monasterium cum per-
+<lb/>sonis, possessionibus et rebus suis universis nostro nomine manuteneré
+<lb/>et fideliter defendere studeatis, non sinentes injuriosam turbationem
+<lb/>vel molestiam indebitam ab aliquo sustinere, maxime cum in Berno
+<lb/>nostri sint cives et imperii abbas et fratres monasterii supradicti.
+<lb/>Datum apud Constantiam, XIII kalendas aprilis, regni nostri anno tertio.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original fehlt. Vidimus: ausgestellt vom Comthur des Deutschordenshauses Sumiswald, Himmann von Luternau, in St. Fach Freiheiten. Pergament 24×15 cm. Stiegel stark beschädigt. Druck: F. IV. 52 Nr. 46. </p>
+      </div>
+      <div>
+        <p>Bemerkungen: 1. Mit Urkunde vom 27. Oktober 1298 hatte König Albrecht „<persName>Diethelmum</persName> abbatem sancte crucis in Troba, ordinis sancti Benedicti, et suum monasterium cum hominibus et possessionibus suis … in nostram et imperii protectionem recipimus specialem“ (F. III 721 Nr. 714). 2. Aus Furcht vor einem Überfall des „nobilis et miles <persName>Thuringus de Brandeis</persName>“ verbrachten um 1302 die Mönche des Klosters Trub „sancte crucis reliquias, Christi san- guine dedicatas et ex membris domini tamquam margaritis splendidissimis adornatas“ „in locum securum in civitatem Berno“, ihren Schutzort (F. IV 118 Nr. 106; Urkunde vom 15. Januar 1303). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

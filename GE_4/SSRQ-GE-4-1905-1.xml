@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Carrosses</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-1905-1</idno>
+        <idno type="uuid">41d8ca7f-091d-4da0-a8f1-6f5c0ab426c4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Carrosses</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1648-03-03" calendar="unknown">3. et 17. III. 1648. et 3. 17. III</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 193), Nr. 1905; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="193" facs="0233"/>
+      <div>
+        <p><lb/>A esté arresté que defenses sont faictes à tous citoyens, bourgeois,
+<lb/>habitants et residents en ceste cité de se servir d'aucuns carrosses
+<lb/>en la ville et terres de la Seigneurie, à peine de cinq cents escus
+<lb/>d'amende et confiscation desd. carrosses, mandant aux seigneurs
+<lb/>commis en la Chambre de Reformation de tenir la main à l'execution
+<lb/>du present arrest.
+<lb/>R. C., vol. 147, p. 111.
+</p>
+        <p><lb/>CC, 17 mars 1648.
+</p>
+        <p><lb/>A esté arresté qu'on permet l'usage des carrosses pour les champs
+<lb/>tant seulement, faisant très expressés inhibitions et defenses à tous
+<lb/>citoyens bourgeois, habitants et residents en ceste cité d'user desd.
+<lb/>carrosses pour les promenades au <placeName>Plainpalais</placeName> et pour les mariages
+<lb/>hors la ville.
+<lb/>Ibid., p. 133.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

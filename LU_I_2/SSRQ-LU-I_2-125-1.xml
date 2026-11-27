@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einschränkung des Verkaufs von Hühnern</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-125-1</idno>
+        <idno type="uuid">0653aaf8-0a48-4190-b1df-8935a22c324e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU „Ratsprotokollfragment III“ = PA 731/15070 pag. 4</idno>
+          </msIdentifier>
+          <head>Einschränkung des Verkaufs von Hühnern</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1430-05-17" calendar="julian">1430 Mai 17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 92–93), Nr. 125; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="92" facs="0142"/>
+      <div>
+        <p><lb/>Jtem es sol nieman hie kein hūn Es sol niemannt hie kein hūnr kauf-
+<lb/>kouffen, won dz er essen wil. Und sol fen, wann die er essen wil. Und sol
+<lb/>man es werren. Wer es aber<note>Davor gestrichen tāt.</note> dar über man es werren. Wer es aber darüber te-
+<lb/>tāti, dem sol man si nemen. ti, dem sol man sy nemen.
+<pb n="93" facs="0143"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU „Ratsprotokollfragment III“ = PA 731/15070 pag. 4 (alt fol. iiʲ): Gestrichener <hi rend="font_change">Eintrag</hi> Egloff Etterlins, wohl zu 4<hi rend="sup">a</hi> post Cantate = [1430] Mai 17 (Druck, linke Spalte). – StALU RP 4 fol. 151v (alt 122v): <hi rend="font_change">Eintrag</hi> Johannes Friinds zu 4<hi rend="sup">a</hi> post Cantate = [1430] Mai 17 (Druck, rechte Spalte). </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Hans Kiel, RP 4 fol. 23r: Dz nieman kein hūrre kouffen sol, denn die er essen will. 2. Vgl. RQ LU 1/1 Nr. 9 Art. 81, 152, Nr. 118a Art. 1, Nr. 313 Art. 1 und unten Nr. 203, aber auch unten Nrn. 129 f., 132. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

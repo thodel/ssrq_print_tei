@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rudolf der Sümer</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1983-01-01" to-custom="1983-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_1-0.4.3-1</idno>
+        <idno type="uuid">89133c72-40df-42b5-b653-ea3407f7b26c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Rudolf der Sümer</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1302-01-01" to-custom="1302-12-31" calendar="julian">1302</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.1 (Urkunden, Vereinbarungen und Gerichtsordnungen), Nr. 10A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.1/GL_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="18" facs="0070"/>
+      <div>
+        <p><lb/>A Rudolf der Sümer<note>Vermutlich aus dem Gaster stammendes Geschlecht mit Zusammenhängen mit der Innerschweiz (vgl. UB SG ST II Nr. 928 Anm. 1).</note>, Ammann zu Glarus und im Niedern Amt erscheint im
+<lb/>Auftrag seiner Herren, der Herzoge von Österreich, Vögte und Schirmer des
+<lb/>Gotteshauses Schänis, in diesem Kloster und ver hört vor allem Zeugen aus dem
+<lb/><placeName>Gaster</placeName> in einem Rechtsstreit zwischen dem Kloster und Johann von Windegg<note>Aus der Familie der Meier von Windegg; vgl. z. B. Nr. 8.</note>
+<lb/>um das Eigen tum an Hörigen.
+<lb/>1302 Schänis
+<pb facs="0071"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Druck: UB SG ST II Nr. 928 S. 120f. Tschudi Chron. 1. Ergänzungsband S. 428ff., Blumer I Nr. 33. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

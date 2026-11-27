@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Anstellung von bezahlten Wächtern (als Versuch)</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-251-1</idno>
+        <idno type="uuid">1d4f5563-17cd-4fae-b24f-ee9fba4e584c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 91v: Eintrag Johannes Fründs mit der Überschrift Consules et c zu quarta post</idno>
+          </msIdentifier>
+          <head>Anstellung von bezahlten Wächtern (als Versuch)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1436-09-26" calendar="julian">1436 September 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 228), Nr. 251; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="228" facs="0278"/>
+      <div>
+        <p><lb/>Ret und hundert hant sich aber geeninbert von der wacht wegen, dz die ungelter
+<lb/>beid, <placeName>Gir</placeName> und der wachtmeister, sôllent stellen umb wechter, so man denn minst
+<lb/>haben môcht, und doch nach notdurfft, und mit denen verkomen umb ein genannt
+<lb/>gelt untz ze Wienacht jn beiden stetten –, und dann aber bringen c und ret, ob si
+<lb/>dann die wacht aber uff oder ab setzen oder furer lassen hieby an<note>Über der Zeile nachgetragen. 1 November 11.</note> stân.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 91v: <hi rend="italic">Eintrag</hi> Johannes Fründs mit der Überschrift Consules et c zu quarta post Mauricij = [1436] September 26. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Dazu oben Nr. 246a Art. 3. – Dass der Versuch mit den bezahlten Wächtern nach Weihnachten weitergeführt wurde, ist aus der Nr. 260 und aus Nr. 326a Art. 2 zu erschliessen. – Vgl. auch Nr. 346. – Zum Wachdienst generell: Glauser, Kleinstadt 34–38. 2. StALU RP 5A fol. 79v, Eintrag Egloff Etterlins zu oder nach 4<hi rend="sup">a</hi> post Johannis baptiste = [1436] Juni 27: Jtem man sol fürbringen, dz die wechter redent, dz Bramberg, der wachtmeister, sider sant <persName>Martis</persName> tag<hi rend="sup">1</hi> nie zû jnen uff die wacht noch zu den toren komen sye, etc. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

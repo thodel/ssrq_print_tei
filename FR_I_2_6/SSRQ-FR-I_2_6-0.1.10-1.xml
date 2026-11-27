@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance sur le toit de la halle de Fribourg</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-0.1.10-1</idno>
+        <idno type="uuid">86e1a723-8171-4726-ab0b-3729443508d0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordonnance sur le toit de la halle de Fribourg</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1427-06-27" calendar="julian">1427 [juin?] 27<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 270), Nr. [352 a]; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="270" facs="0283"/>
+      <div>
+        <p><lb/>Por lo teif &lt;...&gt;^a
+<lb/><note>fol. 100 b</note>
+<lb/>Remembrance que le XXVII^e jour dou moy &lt;...&gt;, [en l'an] mil III^c et XXVII,
+<lb/>est ordunaz per conseil, LX et II^c concordablemant [que on] retraise lo teif de
+<lb/>l'ale ensi coment il est fait de la partie de Grabenczalles &lt;...&gt;, l'on le laissot en
+<lb/>tel estat jusque a tant que messeignior en ordunaent plus [avant].^b
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Reg.: R.D., 7, p. 256. Litt.: M. Strub, La ville de Fribourg, t. 1, p. 354–356. </p>
+      </div>
+      <div>
+        <p>a Folio très endommagé: le coin droit, en haut, qui portait la foliotation a disparu. La foliotation en chiffres romains passe ainsi du folio C au folio CIII (folioté aujourd'hui 101): deux folios ont donc été arrachés dès le XVIe siècle, voir note à l'acte n° 353 et voir les remarques du Chanoine Fontaine à ce propos, Bibliothèque cantonale et universitaire de Fribourg, Manuscrit L 433, t. 10, p. 92, et sa transcription du présent acte, p. 103. b Cancellé. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

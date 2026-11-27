@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Service militaire</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-22-1</idno>
+        <idno type="uuid">7477fe95-3a0a-4acd-b22a-63533042fa55</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Service militaire</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1448-01-01" to-custom="1448-12-31" calendar="julian">1448 II 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 32–33), Nr. 22; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="32" facs="0058"/>
+      <div>
+        <p><lb/>Nos Franciscus, dominus et comes Gruerie, vniuersis et singulis
+<lb/>serie presentium sit manifestum quod cum fideles homines patriote |
+<lb/>et subdicti nostre ville et <placeName>castellanie</placeName> nostre Gruerie ac resorti eius-
+<lb/>dem nobis in armata illustrissimi principis domini mei domini |
+<lb/>Ludouici, ducis Sabaudie, domini mei metuendissimi, contra Fri-
+<lb/>burgenses destinata, seruierint et seruire velint et intendunt | nostri
+<lb/>contemplacione et amore, ecce quod nos, nolentes nec intendentes
+<lb/>quod seruicium per dictos fideles homines et subditos | nostros
+<lb/>factum et fiendum vltra terminos et limites eisdem consuetos pre-
+<lb/>dictis fidelibus hominibus et subditis nostris | in suis libertatibus,
+<lb/>consuetudinibus et franchesiis possit vel valeat imposterum preiudi-
+<lb/>cium aliquod generare, quoniam dictum | seruicium confitemur et
+<lb/>recognoscimus de gracia speciali nobis factum fuisse, nec illud vo-
+<lb/>lumus in futurum ad consequenciam | trahi posse nec debere per
+<lb/>nos aut nostros quoscunque successores et heredes, promittentes pro
+<lb/>nobis et nostris | bona fide nostra contra premissa non facere vel
+<lb/>venire in futurum. In cuius rei testimonium sigillum nostrum |
+</p>
+        <p><pb n="33" facs="0059"/><lb/>presentibus duximus apponendum vnacum signeto manuali notarii
+<lb/>et secretarii nostri subscripti. Datum in Rotundo-|monte die decima
+<lb/>sexta mensis februarii anno Domini millesimo quatercentesimo
+<lb/>quadragesimo septimo.
+<lb/>A. <persName>Pedis</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: parch. 29,5/13 cm.; Arch. de Gruyères n° 24. Il est en mauvais état: 5 plusieurs mots ont été rétablis par la copie de Fribourg. Sceau: détruit. Copies: 1° du XVIe siècle, parch. 28,5/15,5 cm.; Arch. d'Etat, Fribourg, titre de Gruyères n° 136; GIRARD Essais historiques VIII (non paginé). Impr. partielle de la copie: MDR 1e série XXIII p. 409 n° 513. Regeste: MDR 2e série XVI p. 93 n° 916. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

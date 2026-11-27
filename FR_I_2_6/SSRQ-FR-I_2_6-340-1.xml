@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnnance au sujet du cours de l’or</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-340-1</idno>
+        <idno type="uuid">8a08613e-c956-47ac-80ee-fe756f7162b3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordonnnance au sujet du cours de l’or</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1425-10-09" calendar="julian">1425 octobre 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 262–263), Nr. 340; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="262" facs="0275"/>
+      <div>
+        <p><lb/>Por lo fait deis cors deis monnees
+<lb/>Remembrance que le IX jour dou moix d'octobre, l'an mil III<hi rend="sup">c</hi> et XXV, est or-
+<lb/>dinaz per consel<hi rend="sup">a</hi>, LX et<hi rend="sup">b</hi> II<hi rend="sup">c</hi> et III banderés, per XXX hommes que aucuns non
+</p>
+        <p><pb n="263" facs="0276"/><lb/>soit entenuz de prendre ou recevoir or^c ensi <hi rend="italic">com</hi> escut <hi rend="italic">ou</hi> mutton ou autre or de
+<lb/>romains pays, forque por sa valour, ensi <hi rend="italic">com</hi> il le penserez et <hi rend="italic">pourra</hi> empleyer
+<lb/>solong la bonté et la valour de l’our et dou poix.^d
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Ed.: R.D., n° 499. – N. Morard, Essai d’une histoire monétaire du canton de Fribourg, dans Mon-</hi> <hi rend="italic">naies de Fribourg, Fribourg, 1969, doc. 13, p. 130.</hi> </p>
+      </div>
+      <div>
+        <p>^a <hi rend="italic">Suivi de et biffé.</hi> ^b <hi rend="italic">Suivi de L biffé.</hi> ^c <hi rend="italic">Suivi de est biffé.</hi> ^d <hi rend="italic">Cancellé. – A droite du titre, main de F. Gurnel: Munz.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Anordnung regionaler Waffenschauen</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.4.39-1</idno>
+        <idno type="uuid">abc9d935-7220-45de-ab9f-7e520b39fb20</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Anordnung regionaler Waffenschauen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1559-01-01" to-custom="1559-12-31" calendar="julian">1559</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 71B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="876" facs="0368"/>
+      <div>
+        <p><lb/>An diser landtsgemeind ist ouch ermeeret worden, das alle die so zü
+<lb/><placeName>Schwanden</placeName> unnd hinder Schwanden sesshafft unnd sich für mannswert achtind
+<lb/>gen Schwanden unnd die underhalb gen <placeName>Glarus</placeName> umb den 1. herpstsmonat mit
+<lb/>gewer und harnest züchen söllind unnd man dann einem jetlichen us des
+<lb/>landsseckel ein ürtten gebe.
+</p>
+        <p><lb/>GRP 7
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bemerkungen: Am 22. August setzte dann der Rat die Inspektion für das <placeName>Hinterland</placeName> auf die Schwander Kirchweih und für den übrigen Landesteil auf den Mathestag (21. September) fest, wobei die Urte pro Mann zwei Schwyz erbatzen betragen sollte (GRP 7). Am 30. August 1559 bestimmte der Rat ferner die Inspektoren (GRP 7), und am 29. November wurde ein Büchsen- macher gewählt (GRP 7). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

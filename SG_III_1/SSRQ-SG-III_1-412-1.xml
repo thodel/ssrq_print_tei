@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gemeinwerk</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-412-1</idno>
+        <idno type="uuid">1a5c3c01-0b42-470e-ac45-7a92b5a4ddb4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Gemeinwerk</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1712-10-23" calendar="unknown">23. Oktober 1712</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 558–559), Nr. 412; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="558" facs="0591"/>
+      <div>
+        <p><lb/>Beschluß der tagman gmeint:
+<lb/>[1] Erstlichen, so ist den gmeinen wärchen halber erkändt worden, daß,
+<lb/>wan solche gehalten wärden, in der kirchen, sambt was jede roth für instru-
+<lb/>ment und wärchgscheir<note>Sic; Werkgeschirr.</note> mitnämien solle, ufgekündt wärden.
+<lb/>[2] Zum andern solle ein jeder, so die gmeinen wärch ufgekündt seind,
+<lb/>sumers zeit bis umb 7, weinters [!] zeit bis 8 uhren uf dem blatz sich er-
+<lb/>füegen [!]. Alsdan uf benamßete stund der sigrist mit der mitlisten glocken
+<pb n="559" facs="0592"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ein zeichen geben soll, woruf die rothmeister der [!] rodel ablösen sollen, und welche nit anwäsedt [!] uf dem blatz wären, sollent 40 schlig zur buoß verfallen sein. Ferner solle [sich] auch keiner vorhein heim oder darvon machen, bis das gmeine wärch ein end, woruf die rothmeister widerumb der rodel [!] ablösen sollen, und welche aber nit anträffent waren, auch 40 ß buoß verfallen seind; alß auch die rothmeister ihrer obangezogen schuldigkeiten eine übersächen, sollen mit 2 fachter buoß angesächen wärden. Es sollen auch der ungehorsamen buoßen dem tagman zum nötigen wärchgschir angelegt wärden und ihnen, bis und so lang seye das ihrige, die buoßen, [nicht] bezalt haben, den Bängen riet teil nit geben solle wärden. [3] Pflicht, die Schweine uf dem seinigen zu haben. Tagwanund Marchenprotokoll von 1689 im Archiv der Ortsgemeinde Kaltbrunn. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

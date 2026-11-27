@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>La légitimation des personnes de naissance illégitime par autorité du Conseil</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-246-1</idno>
+        <idno type="uuid">dc0d85ce-8e9c-4f29-b995-d21fc8df4299</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 28, 7, p. 444–445</idno>
+          </msIdentifier>
+          <head>La légitimation des personnes de naissance illégitime par autorité du Conseil</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1746-11-17" calendar="unknown">1746 novembre 17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 677–678), Nr. 246; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="677" facs="0724"/>
+      <div>
+        <p><lb/>Pour demander la légitimation, il faut se présenter en personne devant le Con-
+<lb/>seil. A cette occasion, le requérant présente une demande écrite, à laquelle le
+<lb/>bailli de sa circonscription aura apposé son sceau.
+<lb/><note>p. 444, al. 16</note>L’avoyer et conseil de la ville de Berne, notre salutation premise, noble, cher et
+<lb/>feal baillif, à l’occasion des legitimations des enfans bâtards qui nous sont de
+<lb/>temps en temps demandées, on a remarqué que les personnes qui veulent se faire
+<lb/>legitimer ne paroissent pas en personne par devant nous, comme cela se doit fai-
+<lb/><note>p. 445, al. 1</note>re. C’est pourquoi nous t’ordonnons par les presentes, pour ton / instruction à ve-
+<lb/>nir, que quand telle partie s’adressera à toi pour obtenir le sceau de la requête,
+<lb/>d’adresser toujours dès là, ici auprès de nous, la personne elle-même qui pour
+<lb/>cause de naissance illegitime desire de se faire legitimer. C’est ce que tu feras en-
+<lb/>register en son lieu pour observation à venir.
+<lb/>Dieu soit avec toi.
+<lb/>Donné le 17 novembre 1746.
+<pb n="678" facs="0725"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 28, 7, p. 444–445. Autre référence: ACV Ba 30, 3, p. 378–379. </p>
+      </div>
+      <div>
+        <p>REMARQUE Dans les cas de reconnaissance d’un enfant naturel par le père, la procédure, qui relève alors de la compétence des consistoires, est différente<hi rend="sup">1</hi>. Le 7.9.1795, le Conseil ordonne aux baillis de joindre aux demandes de légitimation un rapport circonstancié, portant notamment sur la situation financière des requérants<hi rend="sup">2</hi>. <hi rend="sup">1</hi> Cf. l’éclaircissement du 8.3.1759 et l’ordonnance du 8.2.1780, ci-dessous, No 298, p. 762. <hi rend="sup">2</hi> Cf. l’ordonnance du 7.9.1795, ACV Ba 11, 12, p. 184, enregistrée à Vevey à la date du 21.3.1796, ACV Ba 28, 12, p. 356. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

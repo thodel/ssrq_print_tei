@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Die Fasnachtshühner der Leute am Obergrund für den Kirchherrn</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-252-1</idno>
+        <idno type="uuid">1df09ba9-7c0e-4872-85f1-d608832d126a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 30r</idno>
+          </msIdentifier>
+          <head>Die Fasnachtshühner der Leute am Obergrund für den Kirchherrn</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1423-02-26" calendar="julian">1423 angeblich Februar 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 341), Nr. 252; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="341" facs="0418"/>
+      <div>
+        <p><lb/>Unser kilcherr het klegt, wie die lût am Obren grund gesessen im nit wellent vas-
+<lb/>naht hûnr gen, als aber dz von alter her kon ist. Dawider redent die selben lût, dz
+<lb/>si von reht die hûnr nit gen sôllen: Wer<note>Davor gestrichen wed.</note> jnwendig <persName>Hartmans von Stans</persName> gût sitzt,
+<lb/>die sond nit hûnr gen. Darumb sol man erber lût verhôren. – Die sint verhôrt. Dar
+<lb/>uf haben wir ûns erkent: Sid die am Obren grund me denn xxx iar har die hûnr
+<lb/>gen hant, das si ouch jme die hinannthin geben sôllent.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 30r (alt ij): <hi rend="italic">Eintrag</hi> des Heinrich Golz mit dem Hinweis Consules zu feria 6<hi rend="sup">a</hi> ante Reminiscere = [1423] Februar 26. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Registereintrag des Heinrich Golz, StALU RP 4 fol. 16r: Von des kilcherren und der am Obren grund. – Die Tagesangabe in RP 4 beruht möglicherweise auf einem Irrtum. Die Einträge, die dort folgen, sind zu feria sexta ante Valentini = [1423] Februar 12 und zu feria 2<hi rend="sup">a</hi> ante Reminiscere = [1423] Februar 22 datiert, die unmittelbar vorangehenden zu feria 2<hi rend="sup">a</hi>, vigilia Purificationis = [1423] Februar 1. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

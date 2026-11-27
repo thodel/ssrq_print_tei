@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>«Wagner»</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.7.47-1</idno>
+        <idno type="uuid">e2e634c2-44f0-4ca8-bd7f-4402620370b6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>«Wagner»</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1566-01-01" to-custom="1566-12-31" calendar="julian">1566</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 135B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="981" facs="0473"/>
+      <div>
+        <p><lb/>Der wagnern halb, die begerend, das man inen ir lon bessere, dann inen umb
+<lb/>den alten lon zefüren nit mer muglich, zudem das man inen ouch von den leren
+<lb/>fassen unnd rörlinein ir blönung geben welle unnd das myn herren hierinn eyn
+<lb/>ordnung stellen etc. ist erkennnt, das man inen hierfür bis har gen <placeName>Glarus</placeName> sölle
+<lb/>von eyneim müt kernen geben II werschaft schilling, von einem eymer wyn III
+<lb/>werschaft schilling, von eyneim müt haber 1 topfer und von den leren
+<lb/>wynfassen, die wider hinab zefüren, von eyneim eymer II d. Unnd sölle dann
+</p>
+        <p><pb facs="0474"/><lb/>der lon im land allenthalben gebeseret syn, namlich bis gen <placeName>Nefels</placeName> den halben
+<lb/>theyl und bis gen <placeName>Schwanden</placeName> den dritten theyl und dann sölen sy inen die
+<lb/>rörli vgebens hinabzefüren schuldig sin.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>GRP 9 S. 520 </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Am 14. August bestätigte der GgRat obige Ordnung mit dem Beifügen unnd welcher wagner eim die kernen gfürt, sölle er die lären rörli auch füren, unnd söllend minen herren anzeigen, ob sy wagen wellind oder mitt und ob einer die vollen rörli gfürt und einanderer die lären aberer fürte, sol der den lon geben, der die vollen gfürt hat (GRP 9 S. 535). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

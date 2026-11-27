@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mouliniers</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1489-1</idno>
+        <idno type="uuid">a0080fc6-5939-4294-a172-7d0c4b5e7820</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Mouliniers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1617-07-23" calendar="unknown">23. et 29. VII. 1617</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 586–587), Nr. 1489; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="586" facs="0610"/>
+      <div>
+        <p><lb/>En Conseil arresté que chaque moulinier soit tenu de monter
+<lb/>la moitié de ses moulins pour le service des marchands de la ville,
+<lb/>et de soye prime, pour l'usage de ceux qui font manufacturer des
+<lb/>draps de soye, à peine aux contrevenans de 25 florins d'amende pour
+<lb/>la première fois, la seconde arbitraire, et autrement selon le bon
+<lb/>plaisir de mes seigneurs. Mandant aux maîtres jurés desdits mou-
+</p>
+        <p><pb n="587" facs="0611"/><lb/>liniers de faire la visite desdits moulins de deux en deux mois,
+<lb/>accompagnés d'un des marchands qui leur sera baillé par le seigr
+<lb/>commis et surintendant sur ledit estat, pour avoir l'oeil sur l'obser-
+<lb/>vation du present arrest et sur l'article des ordonnances concernant
+<lb/>le tems dans lequel lesdits moulins doivent rendre la soye appretée 5
+<lb/>aux marchands de la ville.
+<lb/>Dumont.
+</p>
+        <p><lb/>C. O., 29 juillet 1617.
+</p>
+        <p><lb/>En Conseil arresté que les compagnons mouliniers qui quitteront
+<lb/>leur besogne sans congé de leurs maîtres perdront leur journée et 10
+<lb/>seront tenus payer celles des filles qui ne pourront travailler à
+<lb/>l'occasion de leur absence, permettant auxdits maîtres mouliniers de
+<lb/>pouvoir tenir un apprentif de plus qu'il ne leur étoit par cy devant
+<lb/>permis.
+<lb/>Recueil de J. De Lacobière, p. 146.
+<lb/>15
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Ne se trouve pas dans le R. C. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

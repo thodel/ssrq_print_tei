@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Toro</title>
+        <editor>
+          <persName>
+            <forename>Mario Fransioli con Luisa</forename>
+            <surname>Cassina</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Andrea a</forename>
+            <surname>Marca</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2006-01-01" to-custom="2006-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-TI-A_1-76-1</idno>
+        <idno type="uuid">963f41f2-62e9-4fee-99aa-71499d9d02b1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Toro</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="it"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1702-12-31" calendar="unknown">1702 dicembre 31</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ TI A 1 (I. Ordini di Dalpe e Prato (1286—1798), S. 25), Nr. 76; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/TI_A_1/TI_A_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="25" facs="0102"/>
+      <div>
+        <p><lb/><note>li. 1.1, f. 53v</note>A' di 31 decembre 1702 essendo congregatti li gieneral vicini di Dalpe giorno
+<lb/>solitto et cosí ànno fatto per gieneral magioranza et ànno casatto l'ordine di
+<lb/>doperar il toro grosò da primavera et ànno fatto di lasiarlo doperare sina a calen
+<lb/>di aprile et non più et chi più avanti il dopererà et tenuto a sottogiacer a ttuti^a li
+<lb/>dani che potrà pattire chi si sia o gienereale o particolre come ancor con pena di
+<lb/>lire 6 per ogni giorno che lo doperarano essendo console messer Giovanni Pietro
+<lb/>Steffano.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^a Così nel testo. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

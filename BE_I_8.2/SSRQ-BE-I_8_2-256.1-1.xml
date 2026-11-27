@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Steinmetzenordnung</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1966-01-01" to-custom="1966-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_8_2-256.1-1</idno>
+        <idno type="uuid">d1166097-b00f-44dd-82b7-88cbe2f94583</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Steinmetzenordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1520-01-01" to-custom="1520-12-31" calendar="julian">1520</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/8.2 (Das Stadtrecht von Bern VIII: Wirtschaftsrecht, S. 709), Nr. 256a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_8.2/BE_I_8.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="709" facs="0191"/>
+      <div>
+        <p><lb/>und jemand, so buwen welte, eins meisters begeerte und im solchs nit
+<lb/>möchte verlangen, alldann der selb gewalt haben, ein meister nach sinem
+<lb/>gefallen, heimschen oder frömden, zu nämen und anzustellen; und sol ouch
+<lb/>derselbe witer nit, dann mit 30 ß beladen werden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>RM 187.18. Bemerkung: 1525 Januar 4: Sch und R ordnen, daß kein Steinhauer mer dann zwen buw annämen und verdingen dürfe; es mag ouch ein jecklicher sovil knächt annämen nach sinem gefallen --- (RM 204.18). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

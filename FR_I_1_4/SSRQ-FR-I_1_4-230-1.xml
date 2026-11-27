@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Entretien des remparts</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-230-1</idno>
+        <idno type="uuid">384b6bd3-9964-4d28-b5d6-7d49c2901047</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Entretien des remparts</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1717-01-01" to-custom="1717-12-31" calendar="unknown">1717 XI 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 224–225), Nr. 230; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="224" facs="0250"/>
+      <div>
+        <p><lb/>Les commis des honorables cinq communes du ressort | de
+<lb/>Gruyère estans ce jourd'huy comparus en | Sénat contre les seigneurs
+<lb/>commis de la noble et | honnorable bourgeoisie de la ville de | Gruyère
+</p>
+        <p><pb n="225" facs="0251"/><lb/>au sujet de leur conteste concernant | le refus desdits instants de
+<lb/>contribuer comme | du passé pour leur rate aux réparations et | maintien
+<lb/>des murailles de ladite ville, etc. Leurs | Excellences mes souverains
+<lb/>seigneurs et supérieurs, ayants | entendu lesdites parties en leurs rai-
+<lb/>sons et advan- | mis et production de leurs titres, ont trouvé | lesdites 5
+<lb/>communes mal fondées dans leur demande, | par ainsi cognu et sen-
+<lb/>tencé lesdites communes devoir payer et contribuer auxdites répara-
+<lb/>tions | nécessaires suivant titres et usage cy devant | pratiquée et
+<lb/>comptes des gouverneurs du- | dit ressort rendus, condamnants Leurs-
+<lb/>dites Excellences | les prédites communes à payer quatre escus blands | 10
+<lb/>auxdits sieurs commis de ladite noble et | honorable bourgeoisie dedit
+<lb/>Gruyère pour | les fraix de ce voyage. Fait le 9me | 9re 1717.
+<lb/>Vice-secrétaire de Fribourg.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: papier 20/32 cm.; Arch. de Gruyères, fonds du ressort, sans cote. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Holzschlag</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-256-1</idno>
+        <idno type="uuid">344f945a-efbe-4e8d-b6c0-72b36fd683f1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Holzschlag</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1469-01-01" to-custom="1469-12-31" calendar="julian">1469 II 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 235–236), Nr. 256; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="235" facs="0259"/>
+      <div>
+        <p><lb/>Die et anno vt supra statutum et ordinatum fuit et est, quod ex
+<lb/>instanti requisicione nobis facta per nonnullos nobis subiectos, habentes
+<lb/>nemora in districtu nostro Mureti etc., ordinamus et statumus vt
+<lb/>prefertur, quod deinceps nulli hominum liceat scindere nemora in ne-
+<lb/>moribus aliquibus sitis et iacentibus in nostra iurisdictione non habenti-
+<lb/>bus sine habentes mussillarios sine mussillariarum, nisi de voluntate
+<lb/>tenentis nemus; contrarium faciens et scindens vnam plantam quercus
+</p>
+        <p><pb n="236" facs="0260"/><lb/>feu plantam vagus in huiufmodi nemoribus fine licentia tenentis,
+<lb/>talis feindens est pro XV solidis lauf. bonorum. Educens carrum
+<lb/>ponderatum ex aliis nemoribus quibufcunque est pro banno nouem
+<lb/>solidorum lauf., portans in humeris fuis vel alias vnum vafchiculum<note>sic. 25 35</note>
+<lb/>nemorum est pro banno,quinque solidorum lauf., vbiunque repertus
+<lb/>fuerit, et hoc fine gracia. Quorum bannorum supra fcriptorum tercía
+<lb/>pars pertinet domino caftellano, tercía pars ville Mureti, et vltima
+<lb/>tercia pars pertinet tenenti nemus.<hi rend="sup">2</hi>
+<lb/>Satungen VII S. 42.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

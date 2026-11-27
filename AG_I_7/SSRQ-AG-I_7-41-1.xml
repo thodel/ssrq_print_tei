@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Freiheitsbrief Herzog Leupolds</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1917-01-01" to-custom="1917-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_7-41-1</idno>
+        <idno type="uuid">f029a0c8-92fa-4032-94cc-bb2d27dface5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Freiheitsbrief Herzog Leupolds</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1369-01-01" to-custom="1369-12-31" calendar="julian">1369</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/7 (Das Stadtrecht von Rheinfelden, S. 38), Nr. 41; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_7/AG_I_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="38" facs="0054"/>
+      <div>
+        <p><lb/>Wir Lûppolt von gots genaden hertzog ze <persName>Ôsterrich</persName>, ze Styre,
+<lb/>ze Kernen vnd ze Chrain, herre vf der Wynndischen marich vnd
+<lb/>ze | Porttenowe, grafe ze Habsburg, ze <placeName>Tyrol</placeName>, ze Phyrst vnd ze
+<lb/><placeName>Kyburg</placeName>, marichgraf ze <placeName>Burgowe</placeName> vnd lantgraf in <placeName>Elsazze</placeName>, bekennen |
+<lb/>vnd tûn kunt offenbar mit difem brieve, wan vnserm liben brüder,
+<lb/>hertzog Albrechten, vnd vns die stat ze Rynuelden mit alle<hi rend="sup">1</hi> | die
+<lb/>vnd darzû gehôrent von dem heiligen Rômîschen riche in phandes
+<lb/>wise vesetzet ist, haben wir den burgern derselben stat | von besunder
+<lb/>genad wegen, die wir zû inen haben, gelobt vnd verheizzzen vnd ge-
+<lb/>loben mit difem gegenwürtigem vnserm brieve, alle | ire recht vnd
+<lb/>gût gewonheit, die si von Rômîschen künigen vnd keysern har ge-
+<lb/>pracht vnd gehabt habent vntz vf disen tage, stet | ze haltend vnd
+<lb/>ze volfürend in alle der wise als die brieve sagent, die si von den
+<lb/>vorgenanten Rômîschen künigen vnd keysern | darüber habent, vnd
+<lb/>als si ouch des von vnserm liben herren vnd vatter hertzog Albrechten
+<lb/>seliger gedechtnüsse einen sôlichen gelichen | brief habent. Vnd also
+<lb/>zû gelicher wise geben wir in den brief besigalten mit vnserm grozzem
+<lb/>fürstlichem insigel, der geben ist | ze <placeName>Basel</placeName> an zinstag vor aller heiligen
+<lb/>tag nach Kristi gebürt tusent drûhundert iar vnd darnach in dem
+<lb/>nûn vnd sech-|tzigstem jare.
+<lb/>dominus dux.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original: Perg. 35,3/15 cm (inbegr. 4,3 cm Falz) im StARheinselden Urk. 58. An</hi> 30 <hi rend="italic">Pergamentstreifen hängt das am Rande etwas beschädigte Reitersiegel.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

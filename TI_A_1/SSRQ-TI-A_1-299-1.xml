@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordine per le capre e pecore</title>
+        <editor>
+          <persName>
+            <forename>Mario Fransioli con Luisa</forename>
+            <surname>Cassina</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Andrea a</forename>
+            <surname>Marca</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2006-01-01" to-custom="2006-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-TI-A_1-299-1</idno>
+        <idno type="uuid">244eacb2-69f5-4207-9956-072cc95aeff2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordine per le capre e pecore</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="it"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1785-01-03" calendar="unknown">[1785 gennaio 3]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ TI A 1 (I. Ordini di Dalpe e Prato (1286—1798), S. 117), Nr. 299; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/TI_A_1/TI_A_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="117" facs="0194"/>
+      <div>
+        <p><lb/><note>li. 2, f. 5r</note>Si è statuito che chi meterà capre e pecore in roda e che li piliano fori della roda
+<lb/>alla fiera di magio e vendendoli siano obligati a rodarli per metà giugno^a e non
+<lb/>altro e queli che pil[i]arano fori a sant Pietro siano tenuti a rodarli in pieno e
+<lb/>pagar in pieno come le altre che terano tutta l'estate quele da late, ciovè che
+<lb/>prendano in affitto abino a rodarli una volta secondo il consueto e pagar in pieno.
+<lb/>E il console che sarà pro tempore sia obligato a numerare le capre e pecore che
+<lb/>averano il giorno di santo Giovani li 24 giugno.^b
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^a Aggiunto sopra la linea. ^b Ordine cassato, segue aggiunta ottocentesca pure cassata. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

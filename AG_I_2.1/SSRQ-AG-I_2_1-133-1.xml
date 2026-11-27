@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Burgrecht</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1899-01-01" to-custom="1899-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_2_1-133-1</idno>
+        <idno type="uuid">965e8e5f-ef14-4b64-8e09-909ddf1f8a5e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Burgrecht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1518-01-01" to-custom="1518-12-31" calendar="julian">1518-10-01</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/2.1 (Das Stadtrecht von Baden, S. 175), Nr. 133; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_2.1/AG_I_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="175" facs="0199"/>
+      <div>
+        <p><lb/>Vff frytag näch fant Michels tag anno domini M<hi rend="sup">o</hi>V<hi rend="sup">o</hi> vnd XVIII<hi rend="sup">o</hi>
+<lb/>jare habent min herren rät vnd vierzig durch ir gemeinen statt
+<lb/>nutz vnd er willen angesehen vnd geordnet, das man nu hinfür
+<lb/>kein burger annemen sol dann mit eim völlissen rat, vnd wenn der
+<lb/>völlig rät nit da sin mag, so sol man den rät mit minen herren den
+<lb/>viertzigen ersetzen, damit der rät völlisse sye, vnd sol der, so burger
+<lb/>werden will<hi rend="sup">1</hi> züuor brief vnd sigel von sinen herren, dannen er ist
+<lb/>bringen, das er frommklich vnd erlich von heimet gescheiden, vnd
+<lb/>das er ouch elichen erborn sye, vnd welicher also zü burger ange-
+<lb/>nomen vnd empfangen wirt, der sol geben xii lib. haller vnd xi ß
+<lb/>haller. Doch so behalten sy inen vor, das sy vnd ir nachkommen
+<lb/>sölich mogent mindern vnd meren, nach dem vnd si wil beduncken,
+<lb/>das es der statt nutz vnd er sye.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABaden: Regimentbuch I. Ordnungen und Satzungen fol. 4. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Holzausgabe an neue Haushalte</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-58.1-1</idno>
+        <idno type="uuid">f61d908b-7726-4a37-b2b3-5f173ee42ae7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Holzausgabe an neue Haushalte</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1736-02-21" calendar="unknown">1736 Februar 21 - 1742 August 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 153), Nr. 58a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="153" facs="0181"/>
+      <div>
+        <p><lb/>Den 21. t[a]g hornung 1736 hat ein ehrsame gmeind Hochfelden und Wilen er-
+<lb/>kent, daß wan einer anfahet, für sich selbst eine haußhaltung zu führen, so sol er
+<lb/>von der gmeind ein fuder holz empfahren, wan er vor der ernd oder vor dem 1.
+<lb/>t[a]g augstmonat für sich selber und alein hauße; wan aber einer darnach tete al-
+<lb/>ein haußen, sol er kein holz empfachen, biß man ein hau uß gibt.
+<lb/>Den 4. t[a]g mertz hand wir dem <persName>Daniel Horner</persName> 1 fuder bren holz zeiget.
+<lb/>Den 6. t[a]g mey 1736 hand wir dem Jung Hanß Fröli, Anderesen Jacoben
+<lb/>[sohn], auch 1 fuder holz zeiget.
+<lb/><hi rend="sup">a</hi>-Den 13. t[a]g augst monat 1742 ist dißes wider von einer gantzen gmeind uf
+<lb/>gehebt worden. -<hi rend="sup">a</hi>
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

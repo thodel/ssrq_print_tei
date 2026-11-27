@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzugbrief</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-6.3-1</idno>
+        <idno type="uuid">4b292921-37c2-4f99-94dc-8cb1aa8bf0aa</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH A 99. 1</idno>
+          </msIdentifier>
+          <head>Einzugbrief</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Auf Ansuchen der Gemeinde vom 18. April (Eingabe bei den Akten a. a. O.) erhöhen B. M. und R. das Einzugsgeld für zürcherische Angehörige auf 80, für Eidgenossen auf 60 fl. Im übrigen stimmen die Bestimmungen des neuen Einzugbriefes fast wörtlich mit denen des früheren von 1609 Juli 15. überein; einzig Art. 13 ist weggelassen. Ein später, am 12. April 1650, der Gemeinde erteilter Einzugbrief ist dem Wortlaute nach nicht mehr überliefert. Derselbe findet sich erwähnt in einem Aktenstück betreffend den Weidgang, dat. 1674 Februar 7. (St. A. Z., A. 128. 8. Vgl. unten).</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1631-05-09" calendar="unknown">1631 Mai 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon), Nr. 6; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="87" facs="0107"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kanzleiabschrift, St. A. Z., A 99. 1. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Groppenfang in der Reuss</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-252-1</idno>
+        <idno type="uuid">8cc676d5-e5a6-440d-a76c-31a08c99419f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 6 fol. 58v: Eintrag Melchior Russ d. Ä. zu oder nach mendag nach der Alttten vasnacht</idno>
+          </msIdentifier>
+          <head>Groppenfang in der Reuss</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1485-02-21" calendar="julian">1485 Februar 21, oder danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 259–260), Nr. 252; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="259" facs="0307"/>
+      <div>
+        <p><lb/>Groppenn.
+<lb/>Bed rât hant laussen ein rüff tûn, dz niemann jn der <placeName ref="loc010214">Rüß</placeName> groben sol, der die
+<lb/>groppen verkoufft. Und wer dz über sicht und grobet und die groppen verkoufft,
+<lb/>der old die sollen ze bûs geben j lib. än gnäd, so dick das beschiht. Und sol dz
+<lb/>jedermann leiden by dem eid.
+<pb n="260" facs="0308"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 6 fol. 58v: <hi rend="italic">Eintrag</hi> Melchior Russ d. Ä. zu oder nach mendag nach der Alttten vasnacht = [1485] Februar 21. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Zum Groppenfang vgl. auch Nr. 338 Art. 68 (bei Anm. 2). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

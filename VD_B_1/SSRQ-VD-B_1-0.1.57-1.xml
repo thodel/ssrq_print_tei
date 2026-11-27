@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Les châtelains</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-0.1.57-1</idno>
+        <idno type="uuid">927cdec0-f998-41f3-b53a-abf74b7001e8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Les châtelains</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. Par. 2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="648" facs="0680"/>
+      <div>
+        <p><lb/>Broyam in minimis villis dicte castellanie, excepta <placeName>villa</placeName> de Cultillia, videli-
+<lb/>cet /10/ a quolibet foco dictarum villarum. A quibus dominis avenariam
+<lb/>percipit unam cupam avene singulis annis. Item percipit cum dictis nobili-
+<lb/>bus... in villa de Villabrainaz castellanie de Villarsel a quolibet /11/ foco
+<lb/>aveneriam debente unam cupam, avene singulis annis, salvis tamen partagiis
+<lb/>nostris. Item mensure bladi et vini exceptis eminjs molendinorum iustifi-
+<lb/>catorum et debent iustificari per me et dictos Vuilliermum /12/ et Iacobum
+<lb/>maiores predictos ; quas mensuras et ulnas teneamur sigillare. Item... teneo
+<lb/>sub feudo maiorie predicte medietatem feudi maiorie de Villar quam
+<lb/>maioriam a me et dictis /13/ Vuilliermo de Villarsel et Iacobo tenet Iohan-
+<lb/>nes mistralis de Villar loz Comtez ad quinque solidos <hi rend="italic">pour le ressort</hi>. De
+<lb/>quo feudo sunt clame sex denariorum. Et de quibus...., ego etiam percipio
+<lb/>medietatem...
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Sceau manquant de l'official. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Viehzoll in Elm</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.7.16-1</idno>
+        <idno type="uuid">86274366-f541-4dc4-99da-be2a67ac318d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Viehzoll in Elm</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1581-01-01" to-custom="1581-12-31" calendar="julian">1581</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 57B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="851" facs="0343"/>
+      <div>
+        <p><lb/>Welche welschen durch unser land veche über die brugk zu Jätz inn bündt
+</p>
+        <p><pb facs="0344"/><lb/>tryben, söllent von jedem haupt min herren II d weggelt geben, welche
+<lb/><persName>Jochem</persName> Ellmer ordenlich vorderen und inzüchen soll.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bemerkungen: Winteler und Georg Thürer sind der Auffassung, dass bereits 1567 in Elm ein Zoll erhoben worden sei (z. B. Winteler I S. 436). Sie schliessen dies wohl aus der Tatsache, dass 1567 der Graue Bund dem Gericht Waltensburg die Erlaubnis erteilte, für die Benutzung der vor etlichen Jahren gemachten «Strasse» über den Berg Wany einen Viehzoll zu erheben (Absch. vom Jahr 1816 Beil. Q vgl. auch S. 156f.). Für Elm liegt aber kein diesbezüglicher Beleg vor. Über die Verbesserung des Weges über den Panixer vgl. Band I Nr. 147 A. Später scheint dieser Viehzoll in Elm wieder in Abgang gekommen zu sein. Auf alle Fälle sah sich der GgRat 1678 veranlasst, die Wiedereinführung zu beschliessen, indem er bestimmte, dass nach erfolgier Verbesserung des Weges nach Weisungen des Seckelmeisters danethin von unsern landtleuthen und übrigen, so nit zoölfrey seigen, ein ordenlich wäggelt von jedem stuckh benehmen werden solle maßen dann herr kilchmeyer <persName>Freitag</persName> zum zoler verordnet ist, der dann sein eydt prästiren und drüberhin ihmme ein zohltafflen zuogestelt (GRP 42 April 25). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

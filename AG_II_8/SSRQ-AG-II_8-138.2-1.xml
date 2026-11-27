@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tax und Ordnung der briefbelonungen</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1976-01-01" to-custom="1976-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_8-138.2-1</idno>
+        <idno type="uuid">acb1a5f2-fa7d-46a0-8d93-6d8672911835</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Tax und Ordnung der briefbelonungen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1617-01-01" to-custom="1617-12-31" calendar="unknown">s.d. [um 1617]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/8 (Die Freien Ämter I: die Landvogteiverwaltung bis 1712, S. 367), Nr. 138b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_8/AG_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="366" facs="0374"/>
+      <div>
+        <p><lb/>Item von gült-schuldtsverschrybungen und ußrichtungen von jedem
+<lb/>hundert 1 gl schryberlon.
+<lb/>Item von koufbriefen von jedem hundert ½ gl.
+<lb/>Item von appellationbriefen je nach gestalt des kleinen oder großen pro-
+<lb/>cesses ein, zwo, drey oder vier cronen.
+<lb/>Item bürgschaftbrief 1 gl.
+<lb/>Item mannrecht on bürgschaft 1 gült gl.
+<lb/>Item gandtbrieff ½ gl.
+<lb/>Item von kondtschaft ufzeichnen von jeder 2 bz und vom brief
+<lb/>1 gült gl, were dann, das vil kondtschaft darin vergriffen, mag man drüber
+<lb/>nach gebür vordern.
+<lb/>Item von fürdernuß-messiphen ½ gl.
+<lb/>Item von einer quittantz mag auch gevordert ½ gl oder 5 bz.
+<lb/>Item lëchen- und reversbrief nach gestalt der sach.
+<lb/>Item von allerlei urkunt und urtheilbriefen 1 güten gl, weren dann mit
+<lb/>kondtschaft und gerichtlichen proceß so wytloüfig, mag man mer vordern,
+<lb/>je nach gestalt der sach.
+</p>
+        <p><pb n="367" facs="0375"/><lb/>Item von libellen und urbarn vordert man ouch nach gelegenheit und
+<lb/>viler unrrüwen.
+<lb/>Item wievil allwegen schryberlon, also vil ist ouch sigelgelt.
+<lb/>KbAG Zurl. Acta Helv. 132. 125.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">3</hi> Möglicherweise handelte es sich um eine Aufstellung für den Landschreiber-Substituten <persName>Uriel Seiwit</persName> von Bremgarten (siehe vorn Nr 77 Bemerkungen A Ziffer 6 und B Ziffer 6). </p>
+      </div>
+      <div>
+        <p>Bemerkung In KbAG Zurl. Acta Helv. 103. 67–84 v findet sich eine undatierte Formulsammlung des Landschreibers in Freien Ämtern. Die Sammlung enthält: Schuldverschreibung wan bürgschaft darbey; schuldverschreibung einer witfrawen, die bevogtet ist; schuldverschreibung, in welcher auf abgang der underpfanden ein bürg gesetzt wirdt; tauschbrief; auskauf; aufschlagbrief; gantbrief; thalerzedul; ruofzedul; gültbrief; gültbrief, si plures sint debitores; kaufbrief. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

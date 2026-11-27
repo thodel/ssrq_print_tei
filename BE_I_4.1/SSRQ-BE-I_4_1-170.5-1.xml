@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Burgrecht des Markgrafen Philipp von Hochberg</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1955-01-01" to-custom="1955-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_4_1-170.5-1</idno>
+        <idno type="uuid">3344ef65-c476-43cb-a334-1dd18dc89ecc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Burgrecht des Markgrafen Philipp von Hochberg</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1486-01-01" to-custom="1486-12-31" calendar="julian">1486</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/4.1 (Das Stadtrecht von Bern IV, S. 467–468), Nr. 170e; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_4.1/BE_I_4.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="467" facs="0491"/>
+      <div>
+        <p><lb/>Schultheiß, Räte, Burger und die Gemeinde gemeinlich der Stadt Bern,
+<lb/>einerseits, und Markgraf Philipp von Hochberg, andererseits, bestätigen, daß
+<lb/>sie einer ewigen getruwen früntschaft übereinkomen sind in folgenden
+<lb/>worten und gedingen:
+<lb/>Markgraf Philipp für uns und unser erben und all unser nächkommen,
+<lb/>die wir auch harzů vestenlich verbinden, hat in Bern das ewige Burgrecht
+<lb/>an uns genomen und empfangen - - - [weiter wie RQ Bern III 374 Nr.
+<lb/>125c Ziff. 1–19, mit dem Unterschied, daß nun jeweilen graf Philipp statt graf
+<lb/>Cünrat zu lesen ist. Dann Verpflichtungsformel, Siegelvermerk, Datum.
+<pb n="468" facs="0492"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Originale: 1. St, Fach Neuenburg. Pergament 74,5 × 47 cm und Fals 10 cm. Siegel des Grafen Philipp, zerdrückt, und kleines Siegel der Stadt Bern, gut erhalten, hängen an Pergamentstreifen. Rückseite: burgkrecht zwischen dem jungen marggraven Philipp von Hochberg etc und einer statt Bernn. 2. St. Neuenburg, wonach der fast wörtlich mit dem Berner Doppel übereinstimmende Druck: J. JEANJAQUET, Traités d'alliance etc. (1923) 149 Nr. 36. Dort sind auch die Abschriften und Übersetzungen vermerkt. Regest: E. A. III Abt. I. 254 Nr. 285. </p>
+      </div>
+      <div>
+        <p>Bemerkung: Am 10. Dezember 1486 erneuerte Markgraf Philipp das von den früern graven und herren, gräfinen und frowen zů Nüwenburg seit alter Zeit beschworene Burgrecht mit der Stadt Solothurn (J. JEANJAQUET aaO 158 Nr. 37, mit alter französicher Übersetzung). Am 22. Juli 1495 trat Philipp auch in das Burgrecht Fryburgs (JEANJAQUET aaO 175 Nr. 39) und am 21. Juli 1501 in dasjenige Luzerns (JEANJAQUET aaO 198 Nr. 41). Vgl. GISELE REUTTER aaO 46. – ANSHELM I. 296f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

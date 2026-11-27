@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Thunstetten, Aarwangen. Grenzbeschreibung</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_10-18-1</idno>
+        <idno type="uuid">67917197-e8da-4f0e-a883-31d016575300</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE C 1 b Nr. 5, 415 f</idno>
+          </msIdentifier>
+          <head>Thunstetten, Aarwangen. Grenzbeschreibung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1400-01-01" to-custom="1499-12-31" calendar="julian">[15. Jh.]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/10 (Das Recht im Oberaargau. Landvogteien Wangen, Aarwangen und Landshut, Landsvogtei
+    Bipp, S. 29), Nr. 18; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_10/BE_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="29" facs="0110"/>
+      <div>
+        <p><lb/>Item zu dem ersten vahet an obenan im <placeName>Batzwil</placeName>, stät der erst marchstein under
+<lb/>Bützberg, und dadannen diem alten wäg nach dem gezeichneten <placeName>Bernerholtz</placeName> an
+<lb/>den anderen marchstein, stat auch in der Oberhartt, und da dannen den zeichne-
+<lb/>ten beümen nach hinüber an den hubel und da als den beümen nach untz an den
+<lb/>dritten marchstein, stat ob Hapferen, sind zween steinen gegen einander, und von
+<lb/>denselben beeden steinen dericht hinüber an dirre holtz, genant die <placeName>Niederhartt</placeName>,
+<lb/>und daneben hin untz an den schaffweg, vahet an in der Hapferen bi den zweyen
+<lb/>gezeichneten beümen und ist in der Hapferen, die gan Arwangen gehört, und da-
+<lb/>dannen darunder dem schaffweg und den gezeichneten beümen nach untz an den
+<lb/>vierten marchstein, lit an der alment zu Langenthal, und da dannen den ge-
+<lb/>zeichneten beümen nach, ist alles der schaffweg untz an daß veld von Langen-
+<lb/>thal, genant Hapfren, und gat vor an dem eichbaum, darin ein creütz gehauwen
+<lb/>ist [...]
+<lb/>[Durch den Schreiber:] Ein alte verzeichnuß der marchen zwischen Arwan-
+<lb/>gen und Tunstetten, so in der sacristey under den stiftgwahrsamen gefunden und
+<lb/>alhier zur gedechtnuß ynverlybet worden [...]
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Abschrift: StABE, C 1 b Nr. 5, 415 f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

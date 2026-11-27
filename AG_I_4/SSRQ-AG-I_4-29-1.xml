@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Burgerannahme</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1909-01-01" to-custom="1909-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_4-29-1</idno>
+        <idno type="uuid">6f11fd21-d86d-4cf5-8fd1-f564eb555752</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Burgerannahme</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1428-01-01" to-custom="1428-12-31" calendar="julian">1428</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg, S. 64), Nr. 29; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_4/AG_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="64" facs="0082"/>
+      <div>
+        <p><lb/>Zûwüssen, das schultheiß, rât, alt vnd niû, vnd die geschworen
+<lb/>gmeind ze Bremgarten miteinandern vbereyn komen sind vff vnser
+<lb/>lieben frowen tag assumptionis Marie anno domini 1428, das man
+<lb/>fürhin dhein ingeseffnen burger sol empsachen, er gebe dann ein
+<lb/>armbrost oder dry gulden an gold darfür; wol mag einer ziehen in
+<lb/>vnser statt vnd da ein bysaß sin vnd nit burger vnd sol dannocht
+<lb/>einem schultheiß vnd rath ghorsam sin vnd dienen als ander burger
+<lb/>vnd einem schultheis vnd raath schweren, doch so<hi rend="sup">1</hi> er dhein khur
+<lb/>nit han, doch sol man dheinen empsachen, er gfall dann schultheiß
+<lb/>vnd rath.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>20 Abschrift in einer Deducationschrift betr. Abzug vom 6. VII. (die Mercurii post V<hi rend="sup">o</hi>dalicis) 1558 im Staatsarchiv Zürich: Akten A 317.2. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Imprimeurs</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1096-1</idno>
+        <idno type="uuid">e2fc108a-086a-47e2-b709-91c331291e55</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Imprimeurs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1568-05-13" calendar="julian">13. V. 1568</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 265–266), Nr. 1096; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="265" facs="0289"/>
+      <div>
+        <p><lb/>Sur ce que fu-t dernièrement arresté de reformer les ordonnances
+<lb/>faites sur les imprimeurs, les srs de la Chambre, joint avec eux le
+<lb/>sr lieutenant et le sr de <persName>Verasse</persName>, ont raporté avoir advisé que desor-
+<lb/>mais soyt permis aux imprimeurs qui seront jugés capables et qui le
+<lb/>demanderont de tenir autant de presses qu'ilz pourrnt, affin d'entre-
+<lb/>tenir d'avantage d'ouvriers en la ville. Et neanmoins ne puissent im-
+<lb/>primer aucun livre nouvellement composé ou traduit, ou qui n'aura
+<lb/>point encore esté imprimé en ceste ville, sans licence; laquelle ob-
+<lb/>tenant, debvront jouir du terme estably par les dernieres ordonnances
+<lb/>ou qui leur seroyt plus outre ottroié par privilege, sans qu'il soyt
+<lb/>loisible à autre de l'imprimer pendant led. temps, en delivrunt aux
+<lb/>srs du Conseil et à la Bibliotheque, à chacun un desd. livres nou-
+<lb/>vellement composés ou traduits, au cas qu'ils ne soient de grand
+<lb/>valeur et en grand volume. Et d'autant que les imprimeurs et libraires
+<lb/>souffrent grand interest, en ce qu'ilz n'osent imprimer le viel et nou-
+</p>
+        <p><pb n="266" facs="0290"/><lb/>veau testament avec annotations, parce qu'il y a environ quatre ans
+<lb/>qu'on avoyt remis à les reveoir et corriger, qu'on en parle à mons^r de
+<lb/><persName>Beze</persName> et autres ministres, pour bailler la charge à quelcun qui puisse
+<lb/>achever celles que mons^r <persName>Calvin</persName> avoyt bien avancees, on aittement
+<lb/>y prouvoir au plustost.
+<lb/>R. C., vol. 63, fol. 47 v^o.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

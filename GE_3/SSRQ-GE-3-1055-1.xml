@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Peste</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1055-1</idno>
+        <idno type="uuid">4dae7612-2f52-4099-a1c3-01a4b535531f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Peste</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Ordonnance faicte en Conseil Ordinaire le 14e d'aoust 1564, sur ceux qui sont infectés de peste et de ceux qui se sont meslés.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1564-08-14" calendar="julian">14. VIII. 1564</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 158–159), Nr. 1055; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="158" facs="0182"/>
+      <div>
+        <p><pb n="159" facs="0183"/><lb/>Premierement que ceulx qu'il plaira à Dieu visiter de peste doibgent
+<lb/>vuider la maison et la faire nettoyer, et demourer dehors l'espace de
+<lb/>quarante jours.
+<lb/>Ceulx qui n'auront faict qu'entrer et sortir tout incontinent en
+<lb/>maison infecte debvront demeurér douze jours dehors la ville ou en-5
+<lb/>fermez en une maison sans se mesler avec les gens.
+<lb/>Ceulx qui auront beu et mangé sans estre residans demeurèrent
+<lb/>vingt jours hors la ville ou enfermez comme dict est.
+<lb/>Le medecin qui sera entré en maison infecte demeurera vingt
+<lb/>jours hors la ville ou enfermé comme dict est.
+<lb/>Le barbier qui aura saigné les infectez demeurera ung moys en-
+<lb/>fermé ou hors la ville.
+<lb/>Celle qui aura allaicté une fois ung enfant d'une femme malade
+<lb/>demurera douze jours enfermee.
+<lb/>Celle qui prendra à nourrir l'enfant d'une mere qui seroit morte
+<lb/>de peste, après avoir esté l'enfant lavé de vin et remis à la nourrice,
+<lb/>elle demurera vingt jours enfermee.
+<lb/>Item que tous infectés doibgent faire nettoyer et curer leur maison.
+<lb/>R. C., vol. 59, fol. 89; P. H., n° 1765.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

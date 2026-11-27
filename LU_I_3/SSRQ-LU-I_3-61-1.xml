@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schnabelschuhe</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-61-1</idno>
+        <idno type="uuid">e8df82e9-5e3f-4fde-99bc-63631fc6c251</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 217v: Eintrag Melchior Russ d. Ä</idno>
+          </msIdentifier>
+          <head>Schnabelschuhe</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1470-01-20" calendar="julian">1470 Januar 20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 67–68), Nr. 61; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="67" facs="0115"/>
+      <div>
+        <p><lb/>Jtem uff sant Sebastjons tag<note>[1470] Januar 20.</note> hant sich min herren rât und c bekent, dz mann
+<lb/>schnebel<note>Am Rande von der Hand Renward Cysats an schûchen. b Danach von jüngerer Hand (wohl derjenigen Renward Cysats) an schûchen abzustellen.</note> ze tragen verbietten sol by j lib., dann man sols nit lenger tragen
+<lb/>dann ij finger breit lang, als die unseren. Und sond die weibel sômlich bûsen jn
+<lb/>ziechem.
+<lb/>Doch frômd lûtt, die hie nit dienst sint, die mogen schnebel tragenn. und sust
+<lb/>niemann.
+<pb n="68" facs="0116"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 217v: <hi rend="italic">Eintrag Melchior Russ d. Ä.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Vgl. unten Nr. 90 Art. 2. – StALU RP 5B fol. 189r, Eintrag Melchior Russ d. Ä., wohl zur ersten Hälfte oder Mitte 1462 (anschliessend an Nr. 3): Jtem an bed rett von der schneblen wegen<hi rend="sup">b</hi>. StALU RP 5B fol. 199r, Eintrag Melchior Russ d. Ä. zu oder nach mentag nach Dorothee = [1463] Februar 7, vor oder zu frittag vor der Allten vasnacht anno lxiiij jar = 1463 Februar 25: Jtem an bed rett und an die hundert fon der schneblen und der kurzen rücken, ouch ander dingen wegen. – Zu den kurzen Mannskleidern unten Nr. 239. 2. Die Vorstösse von 1462/1463 und das Verbot von 1470 entsprechen in zeitlicher Hinsicht ungefähr der berühmten Berner Kleider- und Sittenordnung von 1464, welche während des Twingherrenstreits von 1470 erneuert und modifiziert wurde; darin spielten ebenfalls die zu langen Schuhschnäbel und die zu kurzen Mannskleider eine prominente Rolle. Vgl. RQ BE 1/1,2 (2. Aufl.) S. 368 ff. und dazu Regula Schmid, Reden, rufen S. 224 ff. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

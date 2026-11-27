@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Metzger</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-106-1</idno>
+        <idno type="uuid">a75e3f3b-1a9c-4f16-b1d0-5864c136a0b7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Metzger</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1406-01-01" to-custom="1406-12-31" calendar="julian">1406 VIII 1</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 157–158), Nr. 106; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="157" facs="0181"/>
+      <div>
+        <p><lb/>Prima die augusti anno etc. CCCC<hi rend="sup">mo</hi> sexto statutum est et ordi-
+<lb/>natum per aduocatum, consules et communitatem de Mureto predictos,
+</p>
+        <p><pb n="158" facs="0182"/><lb/>quod quicunque carnifex de hiis qui juraerunt, qui non fecerit carnes
+<lb/>in macello competenter qualibet die, videlicet fabbato et^1 martis ac
+<lb/>jovis, qua non fecerit carnes competenter, quociens contigerit infra
+<lb/>Martinum yemalem proximum committit quinque solidos lauf.
+<lb/>Satungen IV S. 59.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Später beigefügt von der selben Hand Intelligitur, casu quo homo uel mulier in domo cuius ludus fuerit factus non committit bannum, casu quo iurauerit, quod nesci- uerit ludum forefactum. <hi rend="sup">2</hi> Die Satzung wurde 1409 I 29 wiederholt, vgl. Satungen IV S. 72. <hi rend="sup">3</hi> sic. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

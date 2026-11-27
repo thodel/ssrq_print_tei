@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bibliotheksordnung</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1979-01-01" to-custom="1979-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_12-54.1-1</idno>
+        <idno type="uuid">95a079df-1bca-4e8e-ab7d-f749d087e3cd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bibliotheksordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1579-01-01" to-custom="1579-12-31" calendar="julian">1579</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/12 (Das Stadtrecht von Bern XII: Bildungswesen, S. 160–161), Nr. 54a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_12/BE_I_12.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="160" facs="0172"/>
+      <div>
+        <p><lb/>SchuR lassen nicht zu, daß jemand köstliche und ungemeyne bücher uß
+<lb/>der bibliothek in sin hus trägt; auch Prädikanten und Professoren sollen sie
+<lb/>in der bibliothec bruchen.
+<lb/>O.-B I 13; RM 398.180.
+<pb n="161" facs="0173"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bemerkungen 1. 1623 s.d. erfolgte eine näwe fürschung wegen der libery: An Stelle des Herrn <persName>Rüttemeyer</persName> werden zu gmeinen bibliothecarii geordnet die Herren <persName>Hentzi</persName> und <persName>Lütthart</persName>, deren jeder allein ein schlüssel zur bibliothek han, und die übrigen herren samptlich ihre herus geben sollen. Herrn Lütthart ist die verwaltung des seckels übergeben; --- wann bücher ynzekoufen, sollen sy ohne eines decani und der übrigen herren consens darinnen nützit schließlich hand- len; auch schöne bücher, gantze opera, nit gmeine tractat ynkouft werden (B III 110.391). 2. 1624 s.d. wird anläßlich der jaar-schülrechnung nützlich erkannt, das die biblio- thecarii zween indices über die libery machen, deren einer hinder ihnen verbleyben, der ander aber hinder den decanum gelegt --- werden sölle; außerndem sollen sie einen rodel machen, worin verzeichnet werde, was jeder für ein buch darus entleent --- habe ---. Beschluß, daß, wer Bücher entlehnt, schuldig --- syn solle, solche innerthalb einem vierteljaar widerumb ynzuhendigen; oder so er des einen und anderen ferners mangelbar syn wurde, solle er solches wiederum in rodel mit eigner hand ynschryben, und sich erkennen, das er daßelbig noch hinder ihne habe. Und das auch keiner mehr uf einmal, als vier bücher ufs meist darus nemen, und deren keins lenger, dann ein jaar behalten --- sölle, damit, wann jârlich ein revision der bibliothec beschiht (wie dann eigentlich beschehen sol), daßelbig by handen sye, und man sehe, wie es in ehren gehalten worden (B III 110.408). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

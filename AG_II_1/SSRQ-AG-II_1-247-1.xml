@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weidgang</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-247-1</idno>
+        <idno type="uuid">baf8fd84-567b-4a05-8ae0-42edd66445c2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weidgang</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1541-07-10" calendar="julian">1541 VII. 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 594), Nr. 247; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="594" facs="0614"/>
+      <div>
+        <p><lb/>Spruch zwischen der Stadt <placeName>Lenzburg</placeName> und gemeinen Vögten, Viert-
+<lb/>leuten und Einwohnern des Dorfes Staufen wegen der <placeName>Frühlings</placeName>- und
+<lb/>Herbstweide in den nüwen matten vnder dem weg vßhin, so gan <placeName>Seeon</placeName>
+<lb/>zügat, dahin, daß die von Staufen in die unteren Matten. so vnder dem
+<lb/>dorf Stoufen ab vnden am Seoner weg zů nechtst gelägen, wie die
+<lb/>selbigen <placeName>matten</placeName> in wyte gelägen in hegi zwüschen Oberlenz weg vnd
+<lb/>Vli <persName>Bumans</persName> nüwen matten, in wyte wie die hegi vnd eefädi die be-
+<lb/>gryffen vnd insallen ist, einzig Weidgang haben sollen, wogegen der
+<lb/>Stadt in gleicher Weise zu alleinigier Nutzung zugesprochen werden die
+<lb/>weyden in den oberen matten, so auch vnder dem Seoner weg nechtst
+<lb/>gelägen vnd nüwlich zů matten vß acheren gemacht vnd etlicher
+<lb/>von Stoufen vnd anderen sind, ebens in der Wylmatten. Infolge-
+<lb/>dessen, als bishar die alt eefädi vnden an dilen stucken anhin gangen,
+<lb/>ist berett, das die selbige nun hinsür solle an dilen matten obenhar
+<lb/>anhin gan bis hinab an Herdis von Stoufen zů Oberlenz matten.
+<lb/>Folgen noch Bestimmungen über das Hagen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. im Stadtarchiv Lenzburg: Urk. 69; das Siegel des Obervogts <persName>Kammerer</persName> ist stark beschädigt. Abschriften: Handveste I 60, II 150 daselbst. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

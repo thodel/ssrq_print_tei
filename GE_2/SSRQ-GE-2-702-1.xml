@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Écoles</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-702-1</idno>
+        <idno type="uuid">05872ca3-2099-4124-8c51-0523e971901c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Écoles</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1536-05-21" calendar="julian">21. V. 1536</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 313), Nr. 702; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="313" facs="0337"/>
+      <div>
+        <p><lb/>Icy est aussy esté proposé l'article des escolles, et sur icelluy
+<lb/>par une mesme voix est resolu que l'on taiche à avoir homme à cela
+<lb/>faire scavant, et que l'on le sallaire tellement qu'il puyse nourrir et
+<lb/>enseigner les paovres sans leur rien demander de sallaire; et aussy
+<lb/>que chescung soit tenu envoyer ses enfans à l'escholle et les faire
+<lb/>apprendre. Et tous escolliers et aussi pedagoges soyent tenus aller
+<lb/>faire la residence à la grande escolle, où sera le recteur et ses ba-
+<lb/>chelliers.
+<lb/>R. C., vol. 29, fol. 112 v°.
+<lb/>Impr.: Histoire du Collège de Genève (Genève, 1896), Introduction par Louis-J.
+<lb/><persName>Thévenaz</persName>, p. 12 n. 3; et, avec le n° 701, dans Opera Calvini t. XXI, col. 201.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Entlöhnung für Dachdeckerarbeiten im Kloster im Hof</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-140-1</idno>
+        <idno type="uuid">0b4e0413-f338-4c96-8a5b-234d7052e75e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 159v</idno>
+          </msIdentifier>
+          <head>Entlöhnung für Dachdeckerarbeiten im Kloster im Hof</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1431-02-19" calendar="julian">1431 Februar 19–23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 106), Nr. 140; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="106" facs="0156"/>
+      <div>
+        <p><lb/>Wir hant uns erkent zwischent den herren jm Hoff und den zimmer emptern, was
+<lb/>die herren tekent, d[z]<note>z durch Klecks verdeckt.</note> die zimmer åmpter lonen sullent nach eins bermendis
+<lb/>růdellis<note>Vgl. Nr. 220 Vorbemerkung 4.</note> sag, etc., das auch da die empter lon geben sullent nach desselben rodels
+<lb/>sag. Wůltent si aber des růdels gern abschriftt han, das sůllent sy erwerben vor
+<lb/>dem hofgericht<note>Das Gericht am Staffel.</note>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 159v (alt 130v): <hi rend="italic">Eintrag</hi> des Johannes Fründ mit der Überschrift Beid ret nach 2<hi rend="sup">a</hi> post Invocavit = [1431] Februar 19, vor 6<hi rend="sup">a</hi> post Invocavit = [1431] Februar 23. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Hans Kiel, RP 4 fol. 23v: Der herren jm Hoff und der zimmer emptern halb. 2. Inhaltliche Entsprechungen finden sich in Nr. 220 Art. 56–64; vgl. ebenda Art. 35, 51. – Zur Frage der Abschriften vgl. Nr. 160. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

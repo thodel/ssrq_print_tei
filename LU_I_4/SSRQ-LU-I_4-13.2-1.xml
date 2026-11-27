@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Erneuter Vorstoss</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2012-01-01" to-custom="2012-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_4-13.2-1</idno>
+        <idno type="uuid">324d81c1-7510-4492-b5c0-f6188a26423f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU Staatsprotokoll 3 pag. 212: Eintrag von der Hand des Unterschreibers Franz Sales Bern- ha</idno>
+          </msIdentifier>
+          <head>Erneuter Vorstoss</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1751-03-05" calendar="unknown">1751 März 5</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/4 (Stadt und Territorialstaat Luzern. Geschworener Brief, Eidbücher (16.–18. Jh.)), Nr. 13b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_4/LU_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="439" facs="0485"/>
+      <div>
+        <p><lb/>Den 5^ten mertz 1751 vor rhat.
+<lb/>Auff beschechenen anzug, das nunmehr zeit wäre, das auch dermahleinst
+<lb/>über die eydt- und besatzordnung geredt und darüber abgerathen wurde, wie
+<lb/>selbe künfftighin einzurichten und zwahr auff einen solchen fuess zu stellen, das
+<lb/>sie könne und möge gehalten und das gewüßen und ehr damit nit beschwährt
+<lb/>werden, etc., haben u. gg. hhr. und oberen erkannt, das nechsten monntagß<note>8. März 1751. – Der 5. März war ein Freitag.</note> ob-
+<lb/>bemelte ordnung vor u. gg. hhr. dennen täglichen rhäten zur praecognition ab-
+</p>
+        <p><pb facs="0486"/><lb/>geleßen und demnach ein parere darüber abgefast und vorläufig errichtet
+<lb/>werden solle oder daß mann es beym alten verpleiben laßen wolle.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>439 </p>
+      </div>
+      <div>
+        <p>StALU Staatsprotokoll 3 pag. 212: <hi rend="italic">Eintrag</hi> von der Hand des Unterschreibers Franz Sales Bern- hard <persName>Hartmann</persName>. </p>
+      </div>
+      <div>
+        <p>Mit Bezug auf das Eidbuch verfocht der Antragsteller erneut das Anliegen, das 40 Jahre früher (Nr. 13a) eine Kommission beschäftigt hatte. Was er an der inzwischen revidierten Besatzungsordnung auszusetzen fand, ist unklar. – Der Vorschlag dürfte am 8. März abgewiesen oder hinausgeschoben worden sein. In den Ratsprotokollnotizen zu diesem Tage (StALU RP 104 fol. 165r) wird das Geschäft nicht erwähnt. Auch das Staatsprotokoll überliefert keine weiteren Einträge zum Thema.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

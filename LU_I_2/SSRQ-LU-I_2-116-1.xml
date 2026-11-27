@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Steine für Mauerwerk</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-116-1</idno>
+        <idno type="uuid">c85e4903-5489-4a53-a299-d1bef529977f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU „Ratsprotokollfragment II“ in COD 1395 fol. 10v</idno>
+          </msIdentifier>
+          <head>Steine für Mauerwerk</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1430-01-20" calendar="julian">1430 Januar 20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 86), Nr. 116; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="86" facs="0136"/>
+      <div>
+        <p><lb/>Jtem wer muren wil, dem sol man
+<lb/>stein geben, es syen murstein oder
+<lb/>türen- oder pfensterstein, er houws und pfensterstein<note>Das zweite st korr. aus g. b A nicht mehr zu erkennen.</note>.
+<lb/>denn, wie er wil. Wer ouch buwt oder
+<lb/>buwen wil, mag dz tûn.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU „Ratsprotokollfragment II“ in COD 1395 fol. 10v (alt j’): *Gestrichener Eintrag Johannes Fründs zu sexta post [A]ntoni<hi rend="sup">b</hi> = [1430] Januar 20 (Druck, linke Spalte). – StALU RP 4 fol. 148v (alt 119v): <hi rend="font_change">Eintrag</hi> Johannes Fründs zu sexta post <persName>Antoni</persName> = [1430] Januar 20 (Druck, rechte Spalte). </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. In RP 4 am linken Rande (wohl von der Hand Fründs) stat[utum]. – Registereintrag des Hans Kiel, RP 4 fol. 23r: Wer muren wil, dz man dem stein geben sol. 2. Vgl. RQ LU 1/1 Nr. 94 Art. 1 und Bemerkung 3, oben Nr. 37. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

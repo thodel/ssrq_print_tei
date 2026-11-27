@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Salzmonopol</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-88-1</idno>
+        <idno type="uuid">5165a25c-7ecf-4ad6-a9e8-42b7f4021fa1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Salzmonopol</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1473-05-04" calendar="julian">1473 Mai 4</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 135–136), Nr. 88; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="135" facs="0174"/>
+      <div>
+        <p><lb/>Anno domini m<hi rend="sup">o</hi> cccc<hi rend="sup">o</hi> lxxij<hi rend="sup">o</hi> uff dem zinstag nach des heiligen Krûtzes tag im
+<lb/>Meyen in gemeinem râte sint min hern uberkomen mit dem venvr von des saltz
+<lb/>wegen also, dz er die statt versorgen sol dis jars an saltz, und sol dz geben umb
+</p>
+        <p><pb n="136" facs="0175"/><lb/>xxj d. und nit türer; und davon sol er der statt geben xl lib. d., und sol dz jar an-
+<lb/>fachen zür Uffart, und sol sussz nieman kein saltz harin füren nach verkouffen,
+<lb/>es sie denn schib saltz: was man des har in füren mag, dar in hat er nützit zereden.
+<lb/>Wäre aber sache, dz kriegs löuff infielen, dz dz saltz nit harus komen möchte, so
+<lb/>sol er füer darinn nit zwungen noch verbunden sin, und was er bis dar, so die
+<lb/>löuff ufstünden, [einführt]<note>Fehlt in der Vorlage.</note> dz sölte er der statt bezalen nach marchzal. Und was
+<lb/>saltz er verkoufft untz zür Uffart oder yetz verkoufft hat, sol er der statt bezalen
+<lb/>und verzolnen alz bishar, und sol dz saltz untz dar umb xx d. geben.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StdtA Biel, CCXLVII 12 (Stadtbuch), 166. </p>
+      </div>
+      <div>
+        <p>a Titel in der Vorlage: Von des saltz wegen; ganzer Text gestrichen.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

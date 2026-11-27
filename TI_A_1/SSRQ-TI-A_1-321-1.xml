@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordine per la rassa</title>
+        <editor>
+          <persName>
+            <forename>Mario Fransioli con Luisa</forename>
+            <surname>Cassina</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Andrea a</forename>
+            <surname>Marca</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2006-01-01" to-custom="2006-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-TI-A_1-321-1</idno>
+        <idno type="uuid">95df8aba-c074-432c-9e4f-049b65b6169e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordine per la rassa</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="it"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1791-12-31" calendar="unknown">1791 dicembre 31</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ TI A 1 (I. Ordini di Dalpe e Prato (1286—1798), S. 124), Nr. 321; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/TI_A_1/TI_A_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="124" facs="0201"/>
+      <div>
+        <p><lb/><note>li. 2, f. 28r</note>1791 li 31 decembre la general dugagnia di Dalpe e Cornone ano statutuìto^a et
+<lb/>ordinato per publica magioranza che da oggi in avvenire nessuna persona ardischa
+<lb/>di andare a fare rassa nelle faure della dugagnia sotto la pena de lira Milano 1:4
+<lb/>per ogni persona e volta che si troverano e sia data la terza parte^b al acusatore e
+<lb/>questo fu fatto per magioranza unita essendo console Giuseppe Sartore Barbis.
+<lb/>Antonio Fransìoli [ho] scritto per comisione.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^a <hi rend="italic">Così nel testo.</hi> ^b <hi rend="italic">-r- aggiunto sopra la linea.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

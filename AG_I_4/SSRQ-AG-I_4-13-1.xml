@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Burgrecht</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1909-01-01" to-custom="1909-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_4-13-1</idno>
+        <idno type="uuid">2b9c39d4-9424-4f83-a82f-80892931d7f2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Burgrecht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1400-01-01" to-custom="1400-12-31" calendar="julian">1400</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg, S. 43), Nr. 13; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_4/AG_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="43" facs="0061"/>
+      <div>
+        <p><lb/>In einem Rechtstreite wird von der Stadt Bremgarten geltend ge-
+<lb/>macht, mit ihrem Burgrecht verhalte es sich also: wer inen burgrecht
+<lb/>swert, dz der vnser gnedigen herrschafft von Österrich vnd allen
+<lb/>burgern von Bremgarten vnd gemeiner stat nutz vnd er sol fürdern
+<lb/>vnd vor allem schaden warnen, vnd weler von dem burgrecht schei-
+<lb/>den wil, der sol es usgeben offenlich vor einem schultheis vnd vor
+<lb/>einem rat ze Bremgarten vnd sol ouch vertrösten, darnach jar vnd
+<lb/>tag das recht ze haltende allen burgern zů Bremgarten, vnd sol ouch
+<lb/>dazwüschen enkeinen ir burger bekümberen noch schaffen bekümberet.
+</p>
+        <p><lb/>In einem Rechtstreite wird von Bremgarten am 17. III. 1439 vor dem Hofgericht zu
+<lb/>Rotwil geltend gemacht, wie das sy ain recht vnd herkomen ze Bremgarten haben, welher
+<lb/>da burger sye vnd sin burgerrecht vffgeben wölle, das der sweren müsse einen eid zů
+<lb/>gott vnd den hailgen, ob er dhainerlay ansprach an die gemainen stat Bremgarten,
+<lb/>an ir burger vnd die in zůuersprechen standen, hette, das er denn darumb recht von
+<lb/>in nemen sollte vor irem gericht vnd stab nach vffgebung sins burgerrechtz in jars frist
+<lb/>vnd sich des da benügen lassen noch sy fuß mit dheinen fremden gerichten nit be-
+<lb/>kümbern.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Stadtarchiv Bremgarten: Urk. 105. </p>
+      </div>
+      <div>
+        <p>Stadtarchiv Bremgarten: Urk. 305. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

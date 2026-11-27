@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment des forestiers</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1932-01-01" to-custom="1932-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_2-222-1</idno>
+        <idno type="uuid">03aa7a6c-279d-40f0-99e9-36837c34d0ee</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment des forestiers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1745-01-01" to-custom="1745-12-31" calendar="unknown">1745 II 4</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 414), Nr. 222; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="414" facs="0436"/>
+      <div>
+        <p><lb/>Prendront garde que l'on endommage les dits bois, y rencontrant
+<lb/>quelque personne les endommageant ils seront obligés par leurs serre-
+<lb/>ment sans support de personne les accuser aux seigneurs bannerets
+<lb/>sans permettre qu'on coupe aucun bois qu'avec billet de mes hon-
+<lb/>norés seigneurs du Conseil, et seront convoqués pour voir charger
+<lb/>le bois qu'on y coupera par ceux qui auront billet. De plus seront
+<lb/>tenus rapporter à messieurs les bannerets tous les dégâts qu'ils trou-
+<lb/>veront aux dits bois qu'ils ayent attrapés ceux qui ont fait les dé-
+<lb/>gâts ou non. De même seront obligés de garder et avoir soin des
+<lb/>bois des charrières de ville.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: perdu. Vidimus: papier, double feuillet 22/34 cm.; Arch. d'Estavayer XVIII, paquet n° 68. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

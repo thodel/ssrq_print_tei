@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sonntagsheiligung</title>
+        <editor>
+          <persName>
+            <forename>Pascale</forename>
+            <surname>Sutter</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2007-01-01" to-custom="2007-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-II_2_1-188.5-1</idno>
+        <idno type="uuid">7988b1ab-0674-427e-bdc0-ebc29f138136</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Sonntagsheiligung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1657-07-17" calendar="unknown">1657 Juli 17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG II/2/1 (Rechtsquellen der Stadt und Herrschaft Rapperswil (mit den Höfen Busskirch/Jona, Kempraten
+    und Wagen), S. 564), Nr. 188e; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_II_2_1/SG_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="564" facs="0638"/>
+      <div>
+        <p><lb/>Die metzger sollen an sonn- und feyrtagen nit ußhawen ehe die früemess uß ist
+<lb/>und wann mann das erste zeichen ins ampt leithet widerumb eingelegt haben.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Ratsprotokolle: StadtARap, Bd. B 12, S. 96, Pap. 20,5 x 33 cm; ebenso: Ratsurteilbuch: StadtARap, Bd. B 53, fol. 40v, Pap. 28 x 42,5 cm. – Kopie (Ende 18. Jh.): StadtARap, Bd. A 7, S. 353–357. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Am 1. Oktober 1669 wurde die Verordnung bei Androhung einer Busse von 5 lb wiederholt (Ratsprotokolle: StadtARap, Bd. B 14, S. 86, vgl. auch B 15a, S. 526; B 15b, S. 193). 2. 1657 August 7. Rapperswil: Die metzger sollen fürterhin an sonnund feyrtagen ohne erlaubnus und befragen der herren fleischschetzern vor mittag nichts mehr, sonder am abendt darvor metzgen (Ratsprotokolle: StadtARap, Bd. B 12, S. 101; ebenso: Ratsurteilbuch: StadtARap, Bd. B 53, fol. 40v). Vgl. auch Ratsprotokolle: StadtARap, Bd. 12, S. 191; B 16, S. 379–381 und Nr. 156 b; 272 c. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

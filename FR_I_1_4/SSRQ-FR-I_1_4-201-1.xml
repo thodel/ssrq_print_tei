@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Transfert et rétablissement des foires</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-201-1</idno>
+        <idno type="uuid">874e0916-9bb7-4e9c-9c4d-cb0e7ca078af</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Transfert et rétablissement des foires</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1688-01-01" to-custom="1688-12-31" calendar="unknown">[1688 XI 3?]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 210–211), Nr. 201; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="210" facs="0236"/>
+      <div>
+        <p><lb/>Nous l'avoyer et Conseil de la ville et canton de Fribourg, sçavoir
+<lb/>faisons qu'ayans entendu la très humble requeste à nous présentée
+<lb/>par notre cher et féal banneret de Gruyère, sieur …<note>Le prénom est laissé en blanc dans le texte.</note> <persName>Gachet</persName>, au nom
+<lb/>de l'honorable bourgeoisie dudit lieu, tendante à ce qu'il nous plut
+<lb/>de transférer et reculer de huit jours la foire qu'a accoustumé d'estre
+<lb/>tenue endite ville de Gruyère le premier mecredi immédiat après la
+<lb/>saint Martin, pour icelle tomber trop près de celle qui se tiend en
+<lb/>nostre ville capitale de Fribourg le jour et feste S<hi rend="sup">t</hi> Martin, ensemble
+<lb/>d'establir celle que jadis se tenoit le 16<hi rend="sup">e</hi> septembre, sur le premier
+<lb/>mecredi après l'Invention S<hi rend="sup">te</hi> Croix 3<hi rend="sup">e</hi> de may, nous, considéré cela
+</p>
+        <p><pb n="211" facs="0237"/><lb/>redonder au proffit et bien public, désirans d'ailleurs dépar-
+<lb/>tir à nos chers et féaux les bourgeois dedict Gruyère marque
+<lb/>de notre bienveillance souveraine, leurs avons interiné les
+<lb/>fins requestées de manière que lesdites foires seront et de-
+<lb/>vront être dorenavant tenues sur les jours ci-dessus men-
+<lb/>tionnés en nostrédite ville de Gruyère, et ainsi
+<lb/>être et demeurer establies jusques à ce que par nous il en
+<lb/>soit autrement ordonné.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1 Sic, le mot est répété dans le document.</p>
+      </div>
+      <div>
+        <p>Arch. d'Etat, Fribourg, titre de Gruyères n° 421 (papier 20,5/33 cm.). Ce document non daté ni signé parait être une copie incomplète ou le brouillon de l'ordonnance: ce doit être l'ordonnance mentionnée sous le n° suivant. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

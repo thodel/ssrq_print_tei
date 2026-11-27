@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fischen hinter der Hofbrücke</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-321.1-1</idno>
+        <idno type="uuid">92c41d6d-d648-41b4-aa55-6163f864d224</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 7 pag. 7: Eintrag Petermann Etterlins zu oder nach fritag post Petri et Pāly apostolor</idno>
+          </msIdentifier>
+          <head>Fischen hinter der Hofbrücke</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1489-07-03" calendar="julian">1489 Juli 3—8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 357), Nr. 321a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="357" facs="0405"/>
+      <div>
+        <p><lb/>Jtem min heren beyd rātt hand auch gesezt und geordnet, dz niemantz mer sol
+<lb/>fischen hinder der Hoffbrug. Und sol man dz am kantzelt verruöfflen. Und wer
+<lb/>dz übersicht, den sol man än alle gnad pfenden umb ein lib., so dick dz beschiht.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 7 pag. 7: <hi rend="italic">Eintrag Petermann Etterlins zu oder nach fritag post <persName>Petri</persName> et Pāly apostolorum</hi> = [1489] Juli 3, vor mitwuchen nāch sant Ulrichs tag = [1489] Juli 8. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Vgl. RQ LU 1/2 Nr. 154 Art. 6, oben Nr. 273 Art. 1 (= unten Nr. 338 Art. 75.1) und hier Nr. 321b Art. 4. 2. Zum Anlass: oben Nr. 313 Vorbemerkung 2, Nr. 320 Bemerkung 2. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

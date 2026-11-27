@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weinkontrolle</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-214.2-1</idno>
+        <idno type="uuid">4c8a65b9-7cb5-41e2-8346-69d01d0e39f2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 3 fol. 71r: Eintrag des Heinrich Golz nach feria 2 a post Invocavit b = [1421] Februar</idno>
+          </msIdentifier>
+          <head>Weinkontrolle</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1421-02-10" calendar="julian">1421 Februar 10–12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 307), Nr. 214b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="307" facs="0383"/>
+      <div>
+        <p><lb/>[1] Und sol der sinner alle vas sinnen. Und sol nieman kein win in dehein geschirr
+<lb/>am <placeName>Vischmerkt</placeName> uszien, e dz der winsticher gnot alle vas umbgestochen und ge-
+<lb/>trunken het, bi <hi rend="sup">a–x</hi> ß. Dz sol der winsticher leiden .
+<lb/>[2] Und sol am <placeName>Vischmerkt</placeName> kein wirt noch fürmann kein wasser in den win
+<lb/>schütten, bi <hi rend="sup">a–x</hi> ß <note>post Na- tivitatem = [1420] Dezember 30: Jtem gedenk an die wirt, an sinner, die vas ze sinnen, und dz Grotz übel rett mit den karre rin von des wins wegen, alz man den verendert.</note>.
+<lb/>Es sol ouch kein wirt kein win schrenken in sim kelr.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 3 fol. 71r: <hi rend="italic">Eintrag</hi> des Heinrich Golz nach feria 2 <hi rend="sup">a</hi> post Invocavit <hi rend="sup">b</hi> = [1421] Februar 10, vor feria quarta post Invocavit = [1421] Februar 12 (Druck). – StALU COD 1245 von 1573, fol. 96r: <hi rend="italic">Verkürzte Abschrift</hi> Renward Cysats mit der Überschrift Aber der wynordnung halb (Art. 1); Art. 2 an Nr. 214a Art. 2 angefügt. Zitiert: von Segesser, <hi rend="italic">Rechtsgeschichte</hi> 2, 301 Anm. 2. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Die Artikel befinden sich auf fol. 71r auf gleicher Höhe wie diejenigen der Nr. 214a auf fol. 70v (als Ergänzung?). Sie sind jedoch sicher vor den Einträgen zum 12. Februar geschrieben worden. 2. Eintrag des Heinrich Golz, StALU RP 3 fol. 70v, zu Consules, centenarii, feria 2</p>
+      </div>
+      <div>
+        <p>a–a Möglicherweise nachgetragen, davor gestrichen 1 lb. b Davor gestrichen Purificationem. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

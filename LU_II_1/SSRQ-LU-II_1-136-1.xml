@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eisen- und Waffenschmiederecht</title>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_1-136-1</idno>
+        <idno type="uuid">7ab6c6c6-20fc-408a-858c-1363b1cb6880</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 155, fol. 291r</idno>
+          </msIdentifier>
+          <head>Eisen- und Waffenschmiederecht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1778-07-01" calendar="unknown">1778 Juli 1</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 334), Nr. 136; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="334" facs="0403"/>
+      <div>
+        <p><lb/>Dahiesigem bürger meister <persName>Michael</persName> Dub haben ugghh. und obren aus sondern gnaden
+<lb/>auf sein gezimmedes ansuchen hin vergünstiget, das er an dem <placeName>Müllenbach zu Wäggis</placeName>
+<lb/>eine eisen- und waffenschmieten anlegen möge, dassnachen jhme somit mit folgenden
+<lb/>beygefügten ohnabenderlichen bedingnissen ein förmliches urkund behändiget werden
+<lb/>solle, das gedachte schmiten zu ewigen zeiten in bürgerlichen handen verbleiben, wiedri-
+<lb/>gen fahls aber, fahls solche nicht einem bürger käüflichen überlassen würde, solches prive-
+<lb/>legium [!], um welches dem supplicanten der sonst übliche canon aus sondern beweg-
+<lb/>gründen nachgelassen worden, also bald aufhören solle.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StA LU RP 155, fol. 291r </p>
+      </div>
+      <div>
+        <p>Bemerkung: 1795 August 28: Die Luzerner Obrigkeit gestattet dem Artilleriehauptmann <persName>Jost Cassian</persName> Meyer, das von Michael Dub erkaufte Eisen- und Waffenschmiederecht am <placeName>Röhrlibach</placeName> zu Weggis auf das neue Ne- bengebäude seiner im Amt Kriens liegenden Kupferhammerschmiede zu übertragen, aber unter gleich- chem Vorbehalt bei Veräusserung der Schmiede (StA LU RP 161, fil. 310r). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

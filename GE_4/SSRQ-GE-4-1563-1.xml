@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Brigues</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-1563-1</idno>
+        <idno type="uuid">8c1473fa-bf5e-485a-9142-f546a5883d74</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Brigues</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1622-04-05" calendar="unknown">5. IV. 1622</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 12–13), Nr. 1563; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="12" facs="0052"/>
+      <div>
+        <p><lb/>Que par ci après nul ne soit esleu en charge publique qui se
+<lb/>sera recommandé ou fait recommander directement ou indirectement;
+<lb/>et que, pour cest effect, ceux qui esliroont prestent serment de ne
+<lb/>nommer point ceux qui leur auront esté recommandez, afin d'éviter
+<lb/>par ce moyen toutes brigues et autres pratiques illicites.
+<lb/>Qu'en toutes elections qui se feront en Petit Conseil, des Deux
+<lb/>Cents et General, ceux qui esliroont prestent ce serment, outre l'or-
+</p>
+        <p><pb n="13" facs="0053"/><lb/>dinaire: «Nous promettons de ne nommer point en l'election presente
+<lb/>ceux qui se sont recommandés ou fait recommander, directement ou
+<lb/>indirectement par quelque voye que ce soit; et en outre de reveler
+<lb/>à la Seigneurie ceux que nous scaurons avoir brigué, soit pour eux
+<lb/>soit pour autruy, à peine d'estre les uns declarez perjurs et les autres
+<lb/>chastiez selon l'exigence du cas.»
+<lb/>Item a esté arresté . . . de defendre tous festins et banquets
+<lb/>sans aucun subject six sepmaines avant les elections, tant du mois
+<lb/>de novembre que de janvier, avec declaration que ceux qui s'y seront
+<lb/>trouvez seront forclos de l'election.
+<lb/>R. C., vol. 121, fol. 62 v°—63 v°.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

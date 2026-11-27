@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Supplique de l’abbé de St-Maurice</title>
+        <editor>
+          <persName>
+            <forename>Gregor</forename>
+            <surname>Zenhäusern</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2017-01-01" to-custom="2017-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VS-II_2_1-70.1-1</idno>
+        <idno type="uuid">63d7a963-93c6-466b-846c-372a9b5321d1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Supplique de l’abbé de St-Maurice</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown">s. d.</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VS II/2/1 (Le gouvernement de Monthey (XIIIe s. – 1798)), Nr. 70a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VS_II_2_1/VS_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="155" facs="0275"/>
+      <div>
+        <p><lb/>Vobis illustri domino Sabaudie comiti ex parte religiosorum abbatis et conventus
+<lb/>Sancti Mauricii Agan[ensis] conquerendo demonstratum^a quod cum dicti reli-
+<lb/>giosi / conquesti fuissent de castellano Montheoli super eo quod ipse castellanus
+<lb/>quendam hominem suspensum in loco de Choez, in quo habent / merum impe-
+<lb/>rium dicti religiosi et ubi facta fuit exequutio, sicut fieri consuevit, per officiaros
+<lb/>dictorum religiosorum, removet / et alibi idem castellanus suspendi fecit. Super
+<lb/>qua queremonia commissio facta fu[er]it^b judici vestro Chablasii et quibusdam /
+<lb/>aliis commiss[ar]iis^c, qui informaciones a partibus receperunt. Quare, cum super
+<lb/>informacionibus et dicta queremonia non sit / adhuc aliquid ordinatum, ideo
+<lb/>placeat vobis in vestro consilio recipere dictas informaciones et super / ipsos,
+<lb/>dum in istis partibus residetis, ordinare, prout dominacioni vestre placuerit ordi-
+<lb/>nandum. /
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original : AASM, CHA 23/2/2 (pièce a), papier de 29.5/30 x 13.5/13 cm, troué par endroit. Men-</hi> <hi rend="italic">tions dorsales : Consilium residens cum domino videat informaciones, si complete sint, et de-</hi> <hi rend="italic">claret [de la même main] ; Super jurisdictione de Ch[o]ez [d'une main contemporaine, peut-être</hi> <hi rend="italic">la même] ; 1348. Pro jurisd[ictio]ne de Choez diploma duicis [!] [XVII^e s.]. – Copies : a. AASM,</hi> <hi rend="italic">LIB 0/0/15 : Charléty, Liber actorum, t. I, p. 405 (XVIII^e s. ; d'après l'original). – b. AEV, Rz 13 :</hi> <hi rend="italic">Anne-Joseph de Rivaz, Opera historica, t. 13, p. 245 (XVIII^e s. ; d'après a).</hi> <hi rend="italic">Régiste : AASM, Charles, Inv., t. 1, p. 415.</hi> </p>
+      </div>
+      <div>
+        <p>^a <hi rend="italic">Suppléer fuerit.</hi> ^b <hi rend="italic">Encre effacée à l'endroit de la pliure.</hi> ^c <hi rend="italic">Parchemin troué.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

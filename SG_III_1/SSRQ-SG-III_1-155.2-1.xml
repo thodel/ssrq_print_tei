@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Anstellung des Schweinehirten</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-155.2-1</idno>
+        <idno type="uuid">e4b850da-a62c-4384-8470-8b7fe8dbbd0b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Anstellung des Schweinehirten</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1456-05-28" calendar="julian">28. Mai 1456</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 247), Nr. 155; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="247" facs="0280"/>
+      <div>
+        <p><lb/><persName>Hans Hug</persName> (undervogt ze <placeName>Windeggk</placeName> und in dem Gaster) urkundet auf Geheiß
+<lb/>des <persName>Dietrichs in der Halten</persName>, lantman ze Swytz, obervogt ze Windegg und in
+<lb/>dem Gaster, . . . mit den nün geschwornen richtern ze Schennis in dem dorf an
+<lb/>gewonlicher richtstad ze gericht geseßen, im Rechtsstreit zwischen den gemeinen
+<lb/>dorfliuten desselben dorfs ze Schennis und der äptissin von Schennis, wegen des
+<lb/>Schweinehirten. Die Dorfleute offeneten durch ir erlöpte fürsprecher, wie das es
+<lb/>des selben dorfs ze Schennis recht und alt härkomen sy, wenn die dorfliut ze
+<lb/>Schennis einen swinhirten dingen wend und dingend, daz denn min frow, die
+<lb/>äptissin von Schennis, demselben hirten suly geben züm tag zwei mal, die wil
+<lb/>das jar und die hirte were, und öch ir swin, wie vil dero sy mag, sy im öch für-
+<lb/>schlachen, und sol danen kein lon nit anders geben, denn züm tag zwei mal.
+<lb/>Der Ammann des Stifles macht geltend, die Äbtissin sei solches nicht pflichtig.
+<lb/>Nach Einholung einer Kundschaft ward zu Recht erkannt: dz min frow, die
+<lb/>äptisin oder ir nachkomen, hinfür zu ewigen ziten einem swinhirten ze Schen-
+<lb/>nis, wenn man den dinget, suly geben züm tag zwei mal, und mag ir swin denn
+<lb/>im öch fürschlachen und davon kein lon nit me geben, denn züm tag zwei mal,
+<lb/>es sy denn sach, dz min frow das möge absetzen, wie recht sy, dz sy des nit
+<lb/>schuldig sy ze tün. (Siegelvermerk.)
+<pb facs="0281"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kopie im UB. Fräfel I, S. 170, Mskr. im bischöflichen Archiv zu St.Gallen, Sammlung Fräfel. Fräfel kopierte nach dem (verlorenen) Original im Archiv der Ortsgemeinde Schänis (Pergament mit hängendem Siegel des Hans Hug). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

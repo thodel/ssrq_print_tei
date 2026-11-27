@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Planalp (Brienz). Erblehenbrief</title>
+        <editor>
+          <persName>
+            <forename>Margret</forename>
+            <surname>Graf-Fuchs</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1957-01-01" to-custom="1957-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_6-19-1</idno>
+        <idno type="uuid">355d6bd5-cd6a-4416-b94b-da6b876095a7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Planalp (Brienz). Erblehenbrief</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Neun Männer, genannt die Lötscher auf Planalp, gemeinsam mit ihrem nachgeburn Walter von Grindelwald und dessen Sohn, kaufen</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1306-01-01" to-custom="1306-12-31" calendar="julian">1306</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/6 (Das Recht der Ämter Interlaken und Unterseen, S. 25), Nr. 19; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_6/BE_II_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="24" facs="0096"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="25" facs="0097"/>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Im Urk.inventar des Oberamtes Interlaken und in F. VIII 473 Nr. 1246 irrtümlich nochmals unter falschem Datum. </p>
+      </div>
+      <div>
+        <p>von Ritter <persName>Conrad von Bach</persName>, <persName>Burchard von Meiringen</persName> und dessen Bruder Ulrich Baumgarter um 165 ₛ Kapital und 18 ₛ jährlichen Zins eine Hofstatt zu <placeName>Brienz</placeName> und den Berg Planalp als Erblehen. Sie versprechen, um alle Rechtssachen der Güter wegen vor den Lehens- herren Recht zu nehmen, stellen die Freiheit von Fall und Ehrschatz bei Handänderung und das Recht der freien Übertragung unter ihresgleichen fest und nennen die Fälle, in denen ein Vorkaufsrecht der Lehenherren oder Heimfall eintritt. — Erbetene Siegler: Herr <persName>Peter</persName>, Propst zu Interlaken, und <persName>Herr Peter vom Turm</persName>, unser gne- diger herre und schirmer, na der gewanheit, so die Lötscherrä untz har sint under ime gesin. — Es wird ein Gegenbrief erwähnt mit den Siegeln der Verkäufer, des Propstes und des vogtes <persName>Heinrich</persName> von Baden, der gemein flegger ist in Bürgendon der edlon herren der herzogen. </p>
+      </div>
+      <div>
+        <p>O. (ohne Siegelspuren) im St. Fach Interlaken. Druck: F. IV 269 Nr. 238. Dazu Rennefahrt, Die Freiheit der Landleute im Berner Oberland (1939) p. 49. </p>
+      </div>
+      <div>
+        <p>Bemerkung: Dazu Urk. von 1305, ze usgenden phingsten, durch welche <persName>Philipp von Meiringen</persName> mit Zustimmung seines Herrn, des Freien Walter von <persName>Eschenbach</persName>, ein Drittel der oben genannten Güter an seinen Oheim, den Ritter Conrad von Bach, und seine Brüder Burchard und Ulrich überträgt. F. IV 223 Nr. 191. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

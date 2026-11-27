@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Unrat</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-288-1</idno>
+        <idno type="uuid">b55ff859-ab37-4b84-a7b1-8aaa3f1f3e17</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 60v</idno>
+          </msIdentifier>
+          <head>Unrat</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1424-04-28" calendar="julian">1424 April 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 372–373), Nr. 288; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="372" facs="0449"/>
+      <div>
+        <p><lb/>Wir haben erkent und gebotten by j lib., dz iederman in der statt sol sin mist
+<lb/>inrent xiiij tagen, so er uss dem stall kunt, uss der statt füren, bi der büsse.
+<pb n="373" facs="0450"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 60v (alt 32v): <hi rend="italic">Eintrag</hi> des Heinrich Golz zu feria sexta post Pasca = [1424] April 28. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Am linken Rande statutum. – Registereintrag des Heinrich Golz ebenda fol. 18r: Von mistes wegen. Dort am Rande ebenfalls statutum. </p>
+      </div>
+      <div>
+        <p>2. <hi rend="italic">Gestrichener Eintrag des Heinrich Golz, StALU RP 4 fol. 59v (alt 31v), zu oder nach feria</hi> <hi rend="italic">2^{a} post Judica = [1424] April 10: Für die hundert: Wie man die statt besetze und den miste uss der</hi> <hi rend="italic">statt kome^{1}. – Ein Beschluss, die Strassen mit Steinplatten und Kieselsteinen zu belegen, ist erst</hi> <hi rend="italic">zum 10. November 1427 überliefert.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Zitiert: von Segesser, Rechtsgeschichte 2,401 Anm. 3.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Item recommendacio parrochiani</title>
+        <editor>
+          <persName>
+            <forename>Albert</forename>
+            <surname>Bruckner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1958-01-01" to-custom="1958-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_5-0.2.177-1</idno>
+        <idno type="uuid">077ff0f5-e9a8-4909-a772-6eae48b8aac6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Item recommendacio parrochiani</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1410-01-01" to-custom="1437-12-31" calendar="julian">1410-1437</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/5 (Das Notariatsformularbuch des Ulrich Manot, S. 675–676), Nr. CCLVIII; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_3_5/FR_I_3_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="675" facs="0691"/>
+      <div>
+        <p><lb/>// Universis et singulis ecclesiarum rectoribus, cappelanis, vicariis, <hi rend="italic">fol. 199</hi>
+<lb/>Christi fidelibusque per civitatem et dyocesim Bisuntinam et alibi con-
+<lb/>stitutis presentes litteras visuris Petrus talis, rector ecclesie etc., salutem
+<lb/>in domino caritatem. N. talem parochianum meum, exhibitorem pre-
+<lb/>sentem peregre proficiscentem<note>perficiscentem, Original</note> vobis ratifico harum tenore, virum vite
+<lb/>laudabilis et conversacionis honeste, liberum et absolutum ab omni ex-
+<lb/>communicacionis sententia, prout tam eius conversacione quam con-
+<lb/>fessionis relatu debite fidedigno; vestram exinde caritatem exhortans,
+<lb/>quatenus, cum dictus N. ad vos<note>debiti, Original</note> seu loca vestra venerit transeundo vel
+<lb/>manendo, ei misericordie<note>Folgt getilgt seu</note> operis si placet favorabiliter impendetis, egeno
+<lb/>subveniendo, confessionem eius audiendo, viaticum et cetera sacramenta
+<lb/>ut vero orthodoxo ministretis et ministrari faciatís. Et si apud vos
+<lb/>decesserit et signa in eo patric in extremis apparuerint, corpori eius
+<lb/>obruendum<note>Zweimal im Text; das erstemal ist die Endung korrigiert g Die Lesung obruendum ist nicht völlig sicher</note> tradatis seu tradi faciatís ecclesiastice sepulture. Circa hec
+<lb/>si placet vos benignos habentes quantum admodum velletis vestris litteris
+</p>
+        <p><pb n="676" facs="0692"/><lb/>in similibus vel maioribus me parendum; in quorum testimonium sub-
+<lb/>missorum presentes litteras per notarium subscriptum curie officialatus
+<lb/>Lausannensis juratum scribi et signari feci et sigillo mei vicariatus
+<lb/>officii impressione sigillavi. Datum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>a Vor quator ist wohl ein cum ausgefallen b Folgt getilgt satisfactione</p>
+      </div>
+    </back>
+  </text>
+</TEI>

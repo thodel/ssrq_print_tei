@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Marchen zwischen Biberstein und Auenstein</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1926-01-01" to-custom="1926-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_2-51-1</idno>
+        <idno type="uuid">42a3ef12-594e-419a-8595-d8ebf646377c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Marchen zwischen Biberstein und Auenstein</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1540-08-25" calendar="julian">1540 VIII. 25</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/2 (Die Oberämter Königsfelden, Biberstein und Kasteln, S. 74–75), Nr. 51; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_2/AG_II_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="74" facs="0086"/>
+      <div>
+        <p><lb/>Spruch zwischen <persName>Hans Wilhelm</persName> von Mülinen zu <placeName>Wildenstein</placeName> und
+<lb/>dem Dorfe <placeName>Auenstein</placeName> einerseits und der Gemeinde Biberstein anderer-
+<lb/>seits des Weidgangs wegen: wyl vnd beid parthyen ir feldsart vnd
+<lb/>weydgang alleinig noch ires dwings wyte vnd gelägenheyt der marchen
+<lb/>vben vnd bruchen, soll es dabei verbleiben und der vnderscheyd vnd
+<lb/>die march zwüschen inen ietz vnd hinfür in die ewigkheyt anfachen
+<lb/>gan vnd belyben zů erst vff der Arren im inneren <placeName>Grabenbach</placeName>, der
+<lb/>gegen Biberstein liget, vnd dem selbigen <placeName>Grabenbach</placeName> gerichtigs noch
+<lb/>den rein vff gan biß oben an karrenweg, der von Biberstein gan
+<lb/>Gouwenstein zů gat, an selbigen marchstein, so wir neben an die
+<lb/>straß gesetzt habend, vnd vom selbigen marchstein dem wasserrünsli
+<lb/>noch vff, so durch den Kalchtaller boden gegen diffem marchstein
+</p>
+        <p><pb n="75" facs="0087"/><lb/>herab stuͦst, aller ding der bachtallen noch durch den oberen boden,
+<lb/>gnempt der Appelboden, den berg vff an den marchstein, der da stat
+<lb/>vnd wir gesetzt haben nesend dem weg, der von Biberstein her vff
+<lb/>daselbst in berg gat, vff die oberen acher vnd von dannen aber ge-
+<lb/>richtigs hinuff an den marchstein, so da stat vff der höchi vnd grat
+<lb/>des bergs, genempt die Egg, vnuer von der straß, so von Biberstein
+<lb/>hinüber gan Thalchin zů gat. <hi rend="italic">Daher sind alle andern Briefe unkräftig,</hi>
+<lb/><hi rend="italic">so vorab des Junkers von Mülinen Kundschaftsbrieff, den er ausserhalb</hi>
+<lb/><hi rend="italic">des Gerichts vor einem Notar zu <placeName>Brugg</placeName> aufnehmen ließ und der Sachen</hi>
+<lb/><hi rend="italic">weist, die verschienen und unbewußt sind.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 48/30,5 cm, unterfertigt von <persName>Henman Haberer</persName>, Landschr. zů <placeName>Lentz</placeName>- burg, im StAArgau: Kasteln; das Siegel des Leuzburger <persName>Obervogts</persName> <persName>Heinrich Kammerer</persName> ist eingehängt. Abschrift: Bibersteiner Rechtsame 82–86 daselbst. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

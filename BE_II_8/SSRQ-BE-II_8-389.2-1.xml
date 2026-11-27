@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Holzschlag im Rauchgratwald</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-389.2-1</idno>
+        <idno type="uuid">7b5aa990-2ed2-4bfc-92a4-a40bff7d93ee</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Holzschlag im Rauchgratwald</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1726-01-28" calendar="unknown">1726 Januar 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 678), Nr. 389b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="678" facs="0738"/>
+      <div>
+        <p><lb/>Nutzungsberechtigt sind die Inhaber des <placeName>Niederei</placeName>-Gutes, nicht aber die der
+<lb/>Müncheggalpen bei gleichen Bestimmungen wie unter a.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Abschrift: StABern Signau-Urbar 7 (1685) 887bf. </p>
+      </div>
+      <div>
+        <p>Bemerkung 1747 Februar 13. Bestätigung der obigen Bestimmungen für den Rauchgratwald (RM 193 S.82). <hi rend="sup">1</hi> Gemeint sind die Lehenhöfe in der Wildenei. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

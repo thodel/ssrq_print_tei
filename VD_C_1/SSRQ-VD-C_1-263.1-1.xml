@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le recueil d'ordonnances pour les églises du Pays de Vaud</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-263.1-1</idno>
+        <idno type="uuid">996411e1-2ca2-4683-b4da-9ca8d201bd58</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Bd 37, 1–3</idno>
+          </msIdentifier>
+          <head>Le recueil d'ordonnances pour les églises du Pays de Vaud</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Regroupement d'ordonnances promulguées antérieurement, portant sur le culte, les pasteurs (serment, obligations, surveillance), l'école et l'assistance aux pauvres.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1758-06-01" calendar="unknown">1758 juin 1er</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 706–707), Nr. 263a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="706" facs="0753"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="707" facs="0754"/>
+    </body>
+    <back>
+      <div>
+        <p>Impr. sous forme d'un volume de 140 pages, avec table des matières, AEB gedrM III 42 (4) et VIII 2; ACV Bd 37, 1–3 (3 vol. identiques) et Ba 40. Cité: Henri VUILLEUMIER, Histoire de l'Eglise réformée du Pays de Vaud, IV, p. 84 ss et Georges PANCHAUD, Les écoles vaudoises, p. 44–46. </p>
+      </div>
+      <div>
+        <p>REMARQUE Il semble que le recueil du 1.6.1758 a été peu appliqué<hi rend="sup">1</hi>. Ses dispositions suscitent de nombreuses plaintes de la part des communes et des pasteurs vaudois. Une des prescriptions les plus critiquées est celle qui dénie le droit de nommer des régents à toutes les localités<hi rend="sup">2</hi> et qui constitue de ce fait une lésion des droits acquis de plusieurs villes. Les protestations sont telles que Berne décide d'ef- fectuer une révision, prenant cette fois la précaution de demander au préalable leur avis aux clas- ses des pasteurs vaudois<hi rend="sup">3</hi>. En réponse, un mémoire résumant les critiques formulées dans les classes au sujet du recueil est composé à l'intention de LL.EE.<hi rend="sup">4</hi>. Tenant compte des avis exprimés dans ce texte, Berne édicte une nouvelle version en 1773. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

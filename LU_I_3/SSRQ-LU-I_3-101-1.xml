@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der Torzoll der Bürger</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-101-1</idno>
+        <idno type="uuid">7946fb1a-ef65-4a0a-89ce-203b02f4c1dc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 334v: Eintrag Melchior Russ d. Ä</idno>
+          </msIdentifier>
+          <head>Der Torzoll der Bürger</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1472-03-16" calendar="julian">1472 März 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 116–117), Nr. 101; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="116" facs="0164"/>
+      <div>
+        <p><lb/>Uff mendag vor dem Balmntag <hi rend="sup">1</hi> hand bed rātt sich bekent, dz al burger underen
+<lb/>torenn zollen und sy nit schirmen sol, dz einer eim verspricht, dz gůt für die statt
+<lb/>ze weren. Den weller dz verspricht, der sol den zol geben. Und die zoller sollen
+<lb/>nieman än zol varen lausen. Ob jemann aber mit gewalt den zol entfürenn, das
+</p>
+        <p><pb n="117" facs="0165"/><lb/>sol der zoller by sim eid minen herren old den umgelitteren leiden, die mann dar
+<lb/>umb sträffen sol, als das jn den alten büchern geschrieben städ.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 334v: <hi rend="italic">Eintrag</hi> Melchior Russ d. Ä. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Der Text entspricht ungefähr RQ LU 1/1 Nr. 190, wo mit Bezug auf die zu verhängende Strafe ebenfalls auf eine ältere Bestimmung in einem Buch verwiesen wird (dort auf RQ LU 1/1 Nr. 109). – Vgl. RQ LU 1/2 Nr. 156, oben Nrn. 24 Art. 1, Nr. 42, unten Nr. 168b, Nr. 316 Art. 2. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

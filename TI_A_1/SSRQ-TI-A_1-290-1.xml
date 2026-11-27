@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Incanto del sale</title>
+        <editor>
+          <persName>
+            <forename>Mario Fransioli con Luisa</forename>
+            <surname>Cassina</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Andrea a</forename>
+            <surname>Marca</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2006-01-01" to-custom="2006-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-TI-A_1-290-1</idno>
+        <idno type="uuid">02adf38e-2ed5-4b85-9274-00df0ad4460d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Incanto del sale</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="it"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1759-01-05" calendar="unknown">[1759 gennaio 5]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ TI A 1 (I. Ordini di Dalpe e Prato (1286—1798), S. 114), Nr. 290; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/TI_A_1/TI_A_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="114" facs="0191"/>
+      <div>
+        <p><lb/>L'istesso gorno anio<note>Così nel testo, si intenda hanno.</note> ordinato che il calongei sia obbligato a incantare il sale
+<lb/>secondo l'ordine fato ecetera e questi ordini sono fati per magoranca tutti quaro<note>Così nel testo, si intenda probabilmente quanti.</note>
+<lb/>ecetera esendo console io Govan Batista Sartore fillio del fu Govan Batista
+<lb/>Sartore deto la Vedova et io ò scritto per comisione.<note>Ordine cassato.</note>
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Burgrechtbrief</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1945-01-01" to-custom="1945-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_3-119.1-1</idno>
+        <idno type="uuid">566b25b0-05d2-44d9-b371-196fff39f573</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Burgrechtbrief</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>a) Burgrechtsbrief für den Grafen Wilhelm, Herrn von Valangin. 1401 Juli 4. („sant Ulrichs tag, eines bischoffs“), Bern.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1401-07-04" calendar="julian">4. Juli 1401</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 353), Nr. 119a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="353" facs="0371"/>
+      <div>
+        <p><lb/>Schultheiß, Räte und Burger gemeinlich der Stadt Bern urkunden:
+<lb/>„Als wir vor zitten die edlen, wolgebornen frowe Machen von <persName>Nüwen</persName>-
+<lb/>burg, frowen zü Valensis, <persName>graff Willhelm</persName> und jungfrow Margareth,
+<lb/>ir kinder, an unser statt Louppen zü burger genomen hatten, da ist
+<lb/>ze wüssen, das wir mit gemeinem ratte den vorgenanten graff Wilhelm
+<lb/>von Valensis zü unsrem burger und in unser statt Bern schirm und
+<lb/>burgrecht genomen haben und nemen mit kraft dis briefs, und haben
+<lb/>ime in der selben unser statt Berne üdel und burgrecht verlüchen
+<lb/>umb zwöyhundert gulden uff unsrem kouffhus in unser statt <placeName>Berne</placeName>,
+<lb/>also das wir von dishing inn söllent und wellen schirmen als ander
+<lb/>unser burger, das selb er ouch uns und den unsren getrüwlich tün
+<lb/>sol, ane geverde; mit sölichen gedingen: were, das er mütwillenlich
+<lb/>von dem burgrecht gan wölt oder sich sust davon mütwillig liesse
+<lb/>wisen, ungevarlich, so sol er üns denn fürderlich geben und betzalen
+<lb/>zwöyhundert gütt guldin. Und umb dis alles also stett ze hanne, ver-
+<lb/>binden wir uns und unser nachkommen dem vorgenanten graff Wilhelm,
+<lb/>die wile er lebet und nit fürer vestenlich mit disem brief. Und des
+<lb/>zú urkünd so haben wir unser statt ingesigel gehenket an disen brief“.
+<lb/>Datum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original fehlt. Abschrift St. Bundbuch G 83. Druck: J. Jeanjaquet Traités d'alliance et de combourgeoisie de Neuchâtel (1923) 25 36 Nr. 13. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

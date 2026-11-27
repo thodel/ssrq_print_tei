@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Chavornay</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-0.1.42-1</idno>
+        <idno type="uuid">bb013368-8922-478e-8ddd-719dff48aa32</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Chavornay</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 477–478), Nr. Paragraphe 10; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="477" facs="0513"/>
+      <div>
+        <p><lb/>[1] Les droits d'omnimode juridiction sont reconnus au prieur à l'exclusion de
+<lb/>tout autre à Bursins.
+<lb/>[2] Le prieur doit payer la contrepartie de cette cession à l'autre partie, lors-
+<lb/>que la taxation aura été effectuée ou à défaut en assigner la contrevalleur.
+<lb/>[3] Le prieur ne doit ériger aucune fourche patibulaire ni procéder à aucune
+<lb/>condamnation corporelle dans la seigneurie de <placeName ref="loc011109">Mont</placeName>, sinon à Bursins.
+<lb/>[4] Le prieur doit verser immédiatement en plus des dédommagements déjà
+<lb/>mentionnés trois cents florins d'or.
+<lb/>[5] La délimitation territoriale effectuée est susceptible d'être à nouveau
+<lb/>soumise aux commissaires d'estimation en cas de litige subséquent.
+<lb/>[6] Si les sujets de l'une des parties commettent un délit dans le territoire et
+<lb/>la juridiction de l'autre, cette dernière doit renoncer au profit du seigneur per-
+<lb/>sonnel aux bans et clames.
+<lb/>[7] Toute querelle et tout litige sont abandonnés entre les parties.
+<pb n="478" facs="0514"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC Rolle, no. 421a, B. ZGA 468, <hi rend="font_change">recueil de copies</hi> relatives à la région de Rolle et effectuées sur papier à la fin du XVe siècle, fol. 10v–16v. </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Paragraphe 10: Chavornay</hi> <hi rend="italic">D'origine romaine, le village de Chavornay est propriété dès le IXe siècle des</hi> <hi rend="italic">rois de Bourgogne transjurane qui y résidèrent parfois. Plus tard, Chavornay</hi> <hi rend="italic">devint la propriété de l'église de Lausanne: en 1397, l'évêque y percevait la </hi> <hi rend="italic">dîme, alors que le chapitre avait le patronnat de l'église paroissiale. Chavornay</hi> <hi rend="italic">possédait des franchises^1 qui furent supprimées par les Bernois en 1536.</hi> <hi rend="italic">Bibliographie:</hi> <hi rend="italic">DHS – DHV.</hi> </p>
+      </div>
+      <div>
+        <p>^1 non retrouvées. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fischenz in der Lorze</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_1-406-1</idno>
+        <idno type="uuid">5cf359c3-d8c8-44dc-aa1a-bf76ac88b30e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Fischenz in der Lorze</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Adelheid, die Witwe des verstorbenen Ritters Peter von Hünenberg, verkauft an Heinrich Engelhart, Burger in Zug, ir fach an der Lorentz, zu den Rüschen, und des Kestiners mühl1 und die fischentzen nid dem selben fach, die Lorentz ab, untz in den se.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1390-11-12" calendar="julian">1390 November 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt, S. 233), Nr. 406; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="233" facs="0271"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Or. BAZug Nr. 67. – Druck: Letter, Beiträge, 372; Alph. Iten, Fischereirechte im Zugersee, 46. – Reg.: UBZG Nr. 266. – Zurlauben, MHT I, 186. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Mühle in der Au, zwischen Blickensdorfersteg und Tannblatten B. </p>
+      </div>
+      <div>
+        <p>Or. BAZug Nr. 72. – Reg.: UBZG Nr. 289. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

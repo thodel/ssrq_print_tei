@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bern tritt bei</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1945-01-01" to-custom="1945-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_3-2.3-1</idno>
+        <idno type="uuid">4760c392-1eea-440d-9946-5d2ce9068032</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bern tritt bei</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1389-04-04" calendar="julian">4. April 1389</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 253), Nr. 2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="253" facs="0271"/>
+      <div>
+        <p><lb/>Schultheiß, Rat und Burger gemeinlich der Stadt Bern „loben, den
+<lb/>friden für uns und für alle die, so zu unser stat gehörent, vest, stet
+<lb/>und dangber ze hanne und do wider niemer ze tünde in deheinen
+<lb/>weg nach lut und sag der egenanten herschaft von Österich brief - - -;
+<lb/>und als in dem selben fridbrief beredt und beschrieben ist, das die
+<lb/>von Friburg in Öchtlant gen sant Urban ze tage komen söllent, mit
+<lb/>den selben von Friburg wir tag leisten wellen, als wir von alter har
+<lb/>tage geleist habent“. <hi rend="sup">1)</hi> Siegelvermerk. Datum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: St. Fryburg. Pergament 34 × 14,5 cm. Kleines Wachssiegel der Stadt Bern hängt. Druck: Eidgen. Absch. I 327 Nr. 40 B. Recueil dipl. V 50 Nr. 294. F. X. 528 Nr. 1111. </p>
+      </div>
+      <div>
+        <p>Bemerkung: In ihrem Brief an Schultheiß, Rat und Burger von Bern, vom 21. Juni 1389 (F. X. 541 Nr. 1157) berufen sich Schultheiß, Rat und Burger von <placeName>Fryburg</placeName> darauf, daß „der fridbrief beweist, das yederman das sin haben und niessen soll, denne allein usgenomen und vorbehalten Nidouwa, Bâron und Sibental“. Diese Bestimmung findet sich weder in f 1) (vgl. dort Ziff. 5), noch in g 1) (vgl. dort Ziff. 2). Vgl. dazu k hiennach, mit 30 den Bemerkungen, woraus zu schließen ist, daß die <placeName>Fryburger</placeName> in ihrem Schreiben vom 21. Juni 1389 die Ziff. 2 des Friedebriefs vom 1. April 1389 lediglich auslegten. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ungestümes Reiten</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-318-1</idno>
+        <idno type="uuid">0e0ce100-4ea9-4704-881a-3b5cd8d7f088</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 42v: Eintrag Egloff Etterlins zu 2a post Jubilate 1443 = 1443 Mai 13</idno>
+          </msIdentifier>
+          <head>Ungestümes Reiten</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1443-05-13" calendar="julian">1443 Mai 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 283), Nr. 318; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="283" facs="0333"/>
+      <div>
+        <p><lb/>Ret und hundert sint überein komen, dz nieman sol rennen jn der statt an keinen
+<lb/>enden, by x ß än gnad, als dik es überfaren wirt. Und jst gebotten reten und c by
+<lb/>jr eiden, ze leiden einem schreiber. Und wz frömder knechten ist, die sol man ze
+<lb/>stund pfenden, aber von unsern <persName>burgern</persName> söllent es unser büß ufnemer jn ziehen
+<lb/>als ander büssen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 42v: <hi rend="italic">Eintrag</hi> Egloff Etterlins zu 2<hi rend="sup">a</hi> post Jubilate 1443 = 1443 Mai 13. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Hans Kiel, RP 5B fol. 1r: Das nieman an keinen enden jn der statt, by x ß, rennen sol. 2. An den <hi rend="italic">Eintrag</hi> schliesst auf fol. 42v an (Hand Johannes Etterlins): Jtem Heir. von Hun- wil und sin knecht jetweder x ß. Hand gerönnt. – Jtem Heir. <persName>Hasfurter</persName> x ß. Het gerönnt. 3. Vgl. oben Nr. 211. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

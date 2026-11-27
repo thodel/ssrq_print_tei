@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Grafschaftsbanner und Hauptmann</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-24.2-1</idno>
+        <idno type="uuid">f31c9a75-1ad5-4618-92cf-460ee73d31f6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Grafschaftsbanner und Hauptmann</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1475-03-01" calendar="julian">1475 III. 1</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 196), Nr. 24; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="196" facs="0216"/>
+      <div>
+        <p><lb/>Schultheiß und Rat zu Bern erkennen, das die vnsern in der statt
+<lb/>Lenzburg der graffschaft paner vnd venli in ir <placeName>statt</placeName> haben vnd, so
+<lb/>sich die notdurft begipt, einen vennr, der solichs für oder trag, ord-
+<lb/>nen vnd dár zů einen hauptman in ir statt vs ziehen mögen; des
+<lb/>glich so mögen die vnsern in der graffschaft einen hauptman auch
+<lb/>bestůmen vnd nemmen, die beid als vil als ein man sin vnd sich
+<lb/>gebůrtlich vnd wol mit führen des volks vnd fuß halten sollen, vnd
+<lb/>welicher zit vnser vogt zů Lenzburg in vnser reysen wirt ziehen,
+<lb/>der sol dann obrifter hauptman vnd im dann die andern all gehorsam
+<lb/>sin, alle genůrd vnd widerred vermiten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Druck: Stadtr. v. Lenzburg 241 n° 33. Vgl. Anzeiger f. schweiz. Altsde. n. F. II (1900) 258ff. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

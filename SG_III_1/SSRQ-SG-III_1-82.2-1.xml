@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mandat gegen die Vagabunden</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-82.2-1</idno>
+        <idno type="uuid">ff1e5e4a-1237-4b07-9b40-552f23ec824a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 1a, Nr. 22</idno>
+          </msIdentifier>
+          <head>Mandat gegen die Vagabunden</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1718-04-25" calendar="unknown">25. April 1718</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 162–163), Nr. 82; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="162" facs="0195"/>
+      <div>
+        <p><lb/>Wir landammann und gessner landrat zuo Schweytz tuon kund und zuo
+<lb/>wüssen hiermit mänigklichen: Demeach wir berichted worden, was gestalten an
+<lb/>verschiednen orten und grenzen der grafschaft <placeName>Utznacht</placeName>, der landschaft Gaster
+<lb/>undt selbiger enden, dz unnütze, gwissenlose und räuberische heiden- und
+<lb/>strolchengesind sich aufhülte und von einem ort zuo dem anderen hin- und
+<lb/>widerziehen, von welchem dz landvolk nit allein wegen ihrer grossen anzahl
+<lb/>sehr belestiget, sonderen öfters auch des ihrigen listiger, zuo zeiten auch gwald-
+</p>
+        <p><pb n="163" facs="0196"/><lb/>tätiger weis, beraubt und bestohlen wird, solchem unwesen, besorgendem
+<lb/>schaden und gewaltdtat vätterlich vorzuosorgen, haben wir erkent, gebotten
+<lb/>und befohlen, erkennen und gebieten hiermit, dz wo fern solches räuber- und
+<lb/>heidengesind in besagter grafschaft <placeName>Utznacht</placeName> und in der landschaft Gaster sich
+<lb/>sechen lassen oder aufhalten wurde, solle solch räuber- und heidenvolk ohne
+<lb/>verzoug aus unser pottmässigkeit vertriben, oder selbige ergriffen, zuo oberkeit-
+<lb/>lichen handen und banden gezogen, die bei sich habende wehr und waffen ab-
+<lb/>genommen, die manspersonen auf die galleren<note>Sic.</note> verschickt, die weibspersonen
+<lb/>aber mit ruoten ausgestaupt werden. (<hi rend="italic">Schlußformel.</hi>)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 1a, Nr. 22. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

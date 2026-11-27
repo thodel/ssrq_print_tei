@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Die Zweihundert als Gerichtsbehörde</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1959-01-01" to-custom="1959-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_5-17.3.1-1</idno>
+        <idno type="uuid">29fdec13-3eda-49e1-96da-74ca10a1144c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Die Zweihundert als Gerichtsbehörde</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1400-01-01" to-custom="1499-12-31" calendar="julian">s. d. [15./16. Jh.]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/5 (Das Stadtrecht von Bern V: Verfassung und Verwaltung des Staates Bern, S. 28), Nr. 17cα; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_5/BE_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="28" facs="0060"/>
+      <div>
+        <p><lb/>Sch und R beschließen:
+<lb/>[1.] wan man einen nūwen burger, der vor nie zum burgern gangen,
+<lb/>s erwelt, das man umfragen soll; wann es sich aber am dritten stost, soll
+<lb/>anstan und nit wyter gefragt werden.
+<lb/>[2.] Deren halb, so zů uneren sitzen, ist beslossen, das sy gewarnt und
+<lb/>biß pfingsten die metzen von inen thůend und des ergerlichen läben (!)
+<lb/>müssig gangen, alldan gesatzt; wo nit, abgesatzt. Ist ein satzung darumb
+<lb/>fol. V satzung büch, ostermentags. …<hi rend="sup">1</hi>
+<lb/>[3.] Dermalb, so ir burgrecht uffgäben, ist geraten, das sy die satzung liden.
+<lb/>[4.] Dermalb, so sunst abgestanden und ußbliben, ist beslossen, das sy
+<lb/>am ostermentag vor rāt und burger erschinen und sich erkennen, gevelt ha-
+<lb/>ben; wan sy das thůnd, alldann gesatzt sin und widerumb zum burgern gan.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>RM 213. 70. – ANSHELM V 217. Druck: STECK und TOBLER 393 N 1176. </p>
+      </div>
+      <div>
+        <p>Bemerkungen: 1. Zu Ziff. 2 ist RQ Bern I 190 N 308 und 211 N 333 zu vergleichen. 2. In St III D findet sich zu Art. XX der Handfeste folgende Randbemerkung: Hoc statutum non fuit observatum erga dominum pie memorie von Wingarten, qui propter commissum adulterium e senatu deiectus et post annos tres iterum receptus est et tribunus factus; mortuus est autem dictus W. 1574 ineunte februario. 3. Ausschluß naher Verwandter: RQ II<hi rend="sup">1</hi> 28 N 55; Amtsunfähigkeit wegen Unglaubens: RQ II<hi rend="sup">1</hi> 97 f. N 226 f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

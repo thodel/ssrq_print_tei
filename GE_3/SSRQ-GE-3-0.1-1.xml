@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Table des titres</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-0.1-1</idno>
+        <idno type="uuid">e783c572-45c3-4195-a476-fe5d548e0ad9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Table des titres</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 232–233), Nr. Table des titres; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="232" facs="0256"/>
+      <div>
+        <p><lb/>venir et s'opposer dans six mois à compter du jour de la premiere
+<lb/>publication d'icelles s'ilz sont de la ville, seigneurie d'icelle ou pays
+<lb/>prochain, sauf à ceux qui seront de loingtain pays ou absens, item
+<lb/>les pupilles et veuves qui seront receuz après lesdictz six mois et
+<lb/>6 pendant l'an de la discussion, et non autres.
+<pb n="233" facs="0257"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: perdu. Copies: du XVIe siècle: B, dans <hi rend="italic">Édits</hi> 6, fol. 24–79; C, dans <hi rend="italic">Édits</hi> 7, p. 109–244. Impr.: <hi rend="italic">Édits de la République de Genève</hi>, Genève, 1707, in-4, p. 47–123. Nous avons pris le texte de B, en notant les variantes de l'imprimé de 1707 ayant quelque importance. </p>
+      </div>
+      <div>
+        <p>Table des titres. I. Des ajournements et défauts … 176 II. Des matières possessoires et interdits … 179 III. Des procédures et instructions de procès … 180 IV. De la récusation des juges … 183 V. Des féries … 183 VI. Des appellations premièes et suprêmes … 184 VII. Des griefs … 184 VIII. Des taxes de dépens … 184 IX. Des impétrations de nouveau droit … 184 X. Des exécutions de sentence, emprisonnements, saisies, barres et sequestrations de biens ou possessions pour causes civiles … 185 XI. Des peines, amendes, dommages et intérêts contre les calomnieurs et téméraires litigateurs, banqueroutiers et ceux qui défraudent leurs créanciers … 187 XII. Des causes criminelles et d'injures … 189 XIII. De l'état et qualité des personnes et des tutelles et gouvernement des pupilles et mineurs, et confection d'inventaires de leurs biens … 192 XIV. Des mariages, dots, douaires et accroits … 198 XV. Des sociétés et communautés de biens … 200 XVI. Des lots … 201 XVII. Des louages de maisons et admodiations de biens ou vente de fruits … 202 XVIII. De la réhibition des chevaux vendus et louage desdits chevaux … 203 XIX. Des droits et servitudes réelles des maisons et autres édifices etc. … 204 XX. Des droits d'usufruit, usage et habitation … 206 XXI. Des choses qui sont réputées meubles et de leur suite … 207 XXII. Des criées et subhastations des biens immeubles … 208 XXIII. Des prescriptions … 217 XXIV. Règlement sur le profit et prêt d'argent … 218 XXV. Des notaires … 219 XXVI. Des donations … 220 XXVII. Des testaments, institutions d'héritiers et dispositions de dernière volonté … 221 XXVIII. Des substitutions … 224 XXIX. Des successions ab intestat … 226 XXX. Des héritiers sous bénéfice d'inventaire … 228 XXXI. Des discussions générales et volontaires … 229 XXXII. Des discussions générales des biens vacants … 231 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

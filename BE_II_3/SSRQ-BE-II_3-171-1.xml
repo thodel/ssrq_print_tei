@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>«Lands-Ordnungen-Buch 1788»</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1942-01-01" to-custom="1942-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_3-171-1</idno>
+        <idno type="uuid">377cf743-b212-4f7b-822c-daeb29fd201d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>«Lands-Ordnungen-Buch 1788»</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1744-01-01" to-custom="1744-12-31" calendar="unknown">(1744—1804)</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/3 (Das Statuarrecht der Landschaft Saanen bis 1798, S. 417–418), Nr. 171; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_3/BE_II_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="417" facs="0497"/>
+      <div>
+        <p><lb/>Titelblatt: „Lands-ordnungen-buch, worinnen diejenigen ordnungen
+<lb/>enthalten, so von einer ehrenden landsgemeind zu Sanen von zeit zu
+<lb/>zeit zum allgemeinen besten des landes oder der vier kirchgemeinden
+</p>
+        <p><pb n="418" facs="0498"/><lb/>der teutschen landschaft Sanen, gemacht und je nach bewandtniß der
+<lb/>umständen, abgeändert oder vermehret worden. Zu desto beßerer be-
+<lb/>obachtung derselben ist dem unterzeichneten den 7<hi rend="sup">ten</hi> tag christmonats
+<lb/>1788 von gemelt-ehrender landsgemeinde aufgetragen worden, ält- und
+<lb/>neüere ordnungen in ein neües buch einzutragen, wie solches schon
+<lb/>vor ältern zeiten in übung geweßen, so aber verschiedene meiner amts-
+<lb/>vorfahren fortzusetzen unterlaßen: damit dieses ordnungen- gleich dem
+<lb/>land-rechten-buch, jeweilen bey der gericht-stelle im dorf-Sanen ligen
+<lb/>und erforderlichenfalls eingesehen, auch darnach geurteilet werden
+<lb/>könne; bescheint in <persName>Sanen</persName>, den 20<hi rend="sup">ten</hi> tag christmonats 1788“.
+<lb/>„<persName>Franz Zingre</persName> [Handzeichen] Notarius, junior, pro tempore land-
+<lb/>schreiber zu Sanen“.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Rechtsquellen Saanen. 27 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

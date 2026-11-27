@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Beurkundung von Ratsentscheidungen</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-141-1</idno>
+        <idno type="uuid">f4aa2985-7b1d-45e4-ab2e-dd641fb7a702</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 160r</idno>
+          </msIdentifier>
+          <head>Beurkundung von Ratsentscheidungen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1431-03-14" calendar="julian">1431 März 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 106–107), Nr. 141; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="106" facs="0156"/>
+      <div>
+        <p><lb/>Wir sint in ein komen: Wes wir uns in unserm râte von iemans wegen erkennent,
+<lb/>wer des denn urkund begeret, dem wellen wirs geben.
+<pb n="107" facs="0157"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 160r (alt 131r): <hi rend="italic">Eintrag</hi> des Johannes Fründ zu 4<hi rend="sup">a</hi> post Letare = [1431] März 14. Zitiert: von Segesser, Rechtsgeschichte 2,198 Anm. 1. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Hans Kiel, RP 4 fol. 23v: Dz man yederman vor rât der bekandtüssen urkund geben sol. 2. StALU RP 4 fol. 101r (alt 72r), <hi rend="italic">Eintrag</hi> des Heinrich Golz zu feria sexta post Purificatio- nem = [1427] Februar 7: Für die hundert: Ob man brief den lüten gen well vom rât, des man sich erk[ent]? StALU RP 4 fol. 281v (Anzeigen und Klagen, 2. Hälfte 1431), <hi rend="italic">Eintrag</hi> des Johannes Fründ: Bring für die c, ob man unsre bûcher mit frömder lüten sachen beschissen well oder man den lüten sagen well, dz si der sachn jn denknisse haben, dz si denn br[ieff] darumb nemen, wonn wir wellen unsri bûch damitt unbekünbert lassen. – Vgl. Nr. 243 Art. 3. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

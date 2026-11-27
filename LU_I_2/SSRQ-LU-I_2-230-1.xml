@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Überhöhte Spesenforderungen (für Pferdesättel, Zaunzeug und dgl.)</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-230-1</idno>
+        <idno type="uuid">452a8031-fc49-4d02-a55b-c627a18a3d4d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 43v: Eintrag Johannes Fründs zu 6^{a} post Laurencij = [1435] August 12</idno>
+          </msIdentifier>
+          <head>Überhöhte Spesenforderungen (für Pferdesättel, Zaunzeug und dgl.)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1435-08-12" calendar="julian">1435 August 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 210–211), Nr. 230; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="210" facs="0260"/>
+      <div>
+        <p><lb/>Als ettlich meintent, so si riten soltent in miner herren dienst, dz si denn sattel ald
+<lb/>zöm, stigleder etc. vorhin machen und min herren dz bezalen sölle, etc., dz einr
+<lb/>also bessret und ers villicht bessern müste, so er hin uß kem, etc., hand sich beid
+<lb/>ret erkennnt, dz si semlichs nit bezaln wellint, dz einr vorhin macht oder unbe-
+<lb/>scheidentlich da ussnen besserte. – Und als unser schulth[ei]s<note>Anton Russ.</note> und unser statt-
+<lb/>schreiber, Jost Stutzer<note>Ein Stadtknecht.</note> etc. gen <placeName>Meiland</placeName> geritten sind, etc., wend min herren den
+<lb/>söm sattel bezaln. Wz aber Hensli von A jnen fürer gemacht hett, sol iegklicher
+<lb/>bezaln, dz er im denn gmacht hett.
+<pb n="211" facs="0261"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 43v: <hi rend="italic">Eintrag Johannes Fründs zu 6^{a} post Laurencij = [1435] August 12.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Die im Text erwähnte Gesandtschaftsreise dürfte im Mai/Juni stattgefunden haben. Dabei ging es um das Zollprivileg, das Herzog <persName>Filippo Maria Visconti</persName> am 15. Juni 1435 Luzern und Uri gewährte (Druck: Baserga, Relazioni commerciali S. 57 ff. Nr. 6). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

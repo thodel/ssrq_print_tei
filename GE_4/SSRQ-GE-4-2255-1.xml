@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Doctrine de la grâce</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2255-1</idno>
+        <idno type="uuid">600fb4e0-5d33-4770-a755-200038e40b1a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Doctrine de la grâce</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1669-06-25" calendar="unknown">25 juin 1669</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 363), Nr. 2255; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="363" facs="0403"/>
+      <div>
+        <p><lb/>Arresté que deffanses sont faites aux spectables pasteurs et pro-
+<lb/>fesseurs de ceste <placeName>Eglise</placeName> et Academie d'enseigner ni en public, en
+<lb/>l'eglise et en l'escole, ni en particulier, la doctrine de la grace en
+<lb/>autre maniere qu'elle a esté enseignee cy devant en cette Eglise,
+<lb/>conformément au reglement de la V. <orgName>Compagnie</orgName> fait sur ce sujet et
+<lb/>approuvé par messeigneurs, en telle sorte néanmoins que ce soit sans
+<lb/>disputer et user de refutations contraires; ains se contanteront d'esta-
+<lb/>blir la doctrine receüe, pour eviter toute dispute et contestation, et
+<lb/>maintenir la paix et l'union en cest Estat et en ceste Eglise, à peine
+<lb/>d'estre pourveu à proceder contre les contrevenans ainsi que de raison.
+<lb/>R. C., vol. 169, p. 228.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hasle. Gerichtsstunde</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-501-1</idno>
+        <idno type="uuid">d6e58b06-85ad-4d2b-acfc-3576b0c4deb0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A I 348, 211</idno>
+          </msIdentifier>
+          <head>Hasle. Gerichtsstunde</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1558-02-09" calendar="julian">1558 Februar 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 695–696), Nr. 501; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="695" facs="0804"/>
+      <div>
+        <p><lb/>Vor SchuR sind erschiene deß grichtts zu Haßle by Burgdorff erbare pottschafft
+<lb/>und hatt uns zeerkhânnen gâben, wie sy betrachttett habind die unkhomlichkheit
+<lb/>deß bruchs hallttung halb deß grichtts dasâlbst nach dem imbis; und daruff be-
+</p>
+        <p><pb n="696" facs="0805"/><lb/>gårtt, inenn einn andere stund, daß zehallttten zebestimmen und nachzelassenn,
+<lb/>namlich vor dem morgenbrott, glich nach der predig, das wir inenn vergönnnt und
+<lb/>zûgelassenn habenn und inenn deß dißen schinn gåbenn, unnsenn schultheissen
+<lb/>von Burgdorff [...] bevelchend, daruff zeachtten, daß diße ordnung unzerbro-
+<lb/>chenlich gehallttten und gelåptt werde. Datum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABE, A I 348, 211. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

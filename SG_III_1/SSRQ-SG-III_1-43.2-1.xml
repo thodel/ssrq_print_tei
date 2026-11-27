@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bestätigung und Erläuterung der Freiheiten</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-43.2-1</idno>
+        <idno type="uuid">9fc556c8-07a2-4fff-97e7-df47789be0e0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bestätigung und Erläuterung der Freiheiten</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1652-12-09" calendar="unknown">9. Dezember 1652</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 136–137), Nr. 43; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="136" facs="0169"/>
+      <div>
+        <p><lb/>Landammann und ganz gesöffner Landrat zu Glarus bestätigen Gaster und
+<lb/>Wesen die Freiheitsbriefe von 1572, 1614, 1632 und 1644 sowie die Stadt- und
+<lb/>Landbücher mit folgender Beifügung: Die Rechte der Untertanen sollen so lange
+<lb/>geschützt sein, so lang sej uns, unsern landvögten und gesandten gebührenden
+<lb/>respect erwiesen, treiw verbleiben und dise gnad und milte nit misbruchen,
+<lb/>wie wir ihnen das beste zutrauween, mit der nachrichtlichen erlæuterung, daß
+<lb/>ein gericht allwegen dem landvogt die strafen und buoßen nach alten burger-
+<pb n="137" facs="0170"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Wohl irrtümlich für 12. Dezember 1605; vgl. Anmerkung zum Glarner Brief vom 29. Oktober 1572. <hi rend="sup">2</hi> Loch; ergänzt nach Vidimus. </p>
+      </div>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen. Pergament 49 × 60 cm + 13,5 cm Falz. Siegel in Holzkapsel hängt an Pergamentstreifen. Bestätigung von <placeName>Schwyz</placeName> vom 3. Jänner 1661 (Kopie im Stiftsarchiv Einsiedeln, H OA 3). </p>
+      </div>
+      <div>
+        <p>und landbüecheren, auch freiheitsbriefen, anlegen helfen sollen [!]. Wofer aber ein gericht einem landvogt in obvermelter form die strafund buoßen anlegen zhelfen sich weigern wurdend [!], daß alsdann ein landvogt selbiges wohl für die abgesandten züchen und bringen möge, doch malefiz und ehrberüehrige sachen (darumben ihre stattund landbücher entscheid geben tuend) ußgedingt; anderst aber mit anlegung der strafen und buoßen nit verfahren, auch durch die gesandten anderst nit gestraft werden solle noch möge, dan was durch einen landvogt obgemelter gestalt für sej gezogen wurd, es were dann sach, daß der gleichen fäler, ussert malefiz und ehrberüehrenden sachen (wie die hievor ußgedingt), in zeit, wann die gsandten im land, sich zutragen teten, solle derselbigen abstrafung denselbigen nit benomen sein, darvon aber ihnen, den undertonen, der halbe teil der strafund buoßen, nach abzug gebührenden costens, auch so wohl als von denen, welche sej mit und nebet einem landvogt anlegen werden, zudienen und gehören solle. (Siegelvermerk.) </p>
+      </div>
+    </back>
+  </text>
+</TEI>

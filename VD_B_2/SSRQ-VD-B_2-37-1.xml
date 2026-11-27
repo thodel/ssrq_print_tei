@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le bailli du Chablais, Guillaume de Chantillon, ordonne au châtelain de Chillon de faire restituer les gages pris indûment à Villeneuve, les habitants d'Aigle étant exonérés du péage. La-Tour-de-Peilz</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-37-1</idno>
+        <idno type="uuid">7f366cf1-d5ca-4add-8193-e6a988a16158</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Le bailli du Chablais, Guillaume de Chantillon, ordonne au châtelain de Chillon de faire restituer les gages pris indûment à Villeneuve, les habitants d'Aigle étant exonérés du péage. La-Tour-de-Peilz</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1315-01-25" calendar="julian">1315 janvier 25</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 29–30), Nr. 37; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="29" facs="0065"/>
+      <div>
+        <p><lb/>Guillelmus de <persName>Castellione</persName>, miles, balivus in Chablasio et Gebennis pro illustri
+<lb/>viro domino Amedeo comite Sabaudie, dilecto nostro domino, Iohanni de
+<lb/>Bagnolo militi, nunc castellano Chillionis et qui pro tempore fuerit, salutem et
+<lb/>sinceram dilectionem. Venientes ad nos prohi homines de <placeName>Allyo</placeName> et ad consilium
+<lb/>domini comitis predicti fidem fecerunt de franchesiis quas dictus comes eisdem
+<lb/>concessit, in quibus continetur quod prefatus dominus comes ipsos probos homi-
+<lb/>nes de Allyo affranchiavit de denario de porta, quem levabant illi de Villanova
+<lb/>super illos de Allyo, et ipsum denarium quittavit eisdem. Unde si aliqua pignora
+</p>
+        <p><pb n="30" facs="0066"/><lb/>habent illi de Villanova de probis hominibus de Allyo pro dicto denario, de as-
+<lb/>sensu consilii dicti domini comitis presentis, vobis mando et precipio quatenus
+<lb/>ipsa pignora reddi faciatís nec sustineatis admodo quod illi de Villanova levent
+<lb/>ipsum denarium super illos de <placeName>Allyo</placeName> contra franchesias dicti comitis eisdem de
+<lb/>Allyo concessam^a alias.
+<lb/>Datum apud Turrim Viviaci die sabbati in conversione sancti Pauli anno do-
+<lb/>mini millesimo tercentesimo quinto decimo.
+<lb/>Hec littera sigillata sigillo nostro.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC Aigle, G II 12 H 39, <hi rend="italic">parchemin original, 19,5 x 10 cm, fragment de sceau pendant</hi>. Ed. MDR XXVII, p. 49–50. </p>
+      </div>
+      <div>
+        <p>^a lisez concessas. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

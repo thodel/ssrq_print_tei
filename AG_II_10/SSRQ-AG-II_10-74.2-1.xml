@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Das Wirtshaus in Reußegg, die Taverne in Sins</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_10-74.2-1</idno>
+        <idno type="uuid">1bed89a8-0dab-4150-8631-b3b402f5a3c0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 28, fol. 305v</idno>
+          </msIdentifier>
+          <head>Das Wirtshaus in Reußegg, die Taverne in Sins</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1568-09-09" calendar="julian">1568 September 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/10 (Die Freien Ämter III: Die Ämter Meienberg und Meerenschwand, S. 142–143), Nr. 74b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_10/AG_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="142" facs="0242"/>
+      <div>
+        <p><lb/>Ratsentscheid: Zwischen wirt von Rüissegg, so dann wirt von Syns. Ist erkennnt:
+<lb/>Das der wirt zů Rüissegg söle wirtten wie von alter har, doch solle er kein hochzit
+<lb/>noch grosse mal verdingen, sündter die der tafermen zů lassen. Demnach so soll
+<lb/>der wirt zů Rüissegg das umgelt minen gn. herren gen.
+</p>
+        <p><pb n="143" facs="0243"/><lb/>Und sôllen die wirt schweren, was ungratens für gange zů leiden, namlich wel-
+<lb/>lend min g. herren ghept han, wie das mandat wysett, gar nit spilen lassenn. <note>Betrifft das Mandat vom 6. Oktober 1551 (SSRQ Aargau II/8, Nr. 68, Abs. 2). a–a Durchgestrichen.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU, RP 28, fol. 305v. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

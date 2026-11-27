@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kaufbrief um einen Teil des Schlattholzes und der Thur-Fischenz</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-5.7-1</idno>
+        <idno type="uuid">787ea6a6-46f2-4ad4-89c4-f421cdacffc3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kaufbrief um einen Teil des Schlattholzes und der Thur-Fischenz</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Hans Wipff genant Schüller von Sötzach, zürcherischer Untervogt auf Kiburg, urkundet, dass vor dem Gericht zu Oberwinterthur Hans Röchlinger, burger in der Richenōw, für sich und als ein volmächtiger anwalt . . der ersamen Verena von Grieffen, burgerin daselbst, sins elichen wibs, dem Ritter Felix Schwaramurer, Obervogt auf Kiburg, um die Summe von 29 fl. Rhein. zu kaufen gegeben den dritteil ires holztes genant Schlatt zů Altlykon mit holz, mit velde, mit grund und boden, òch iren drytteil der vischetzen a sic.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1479-02-06" calendar="julian">1479 Februar 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 204), Nr. 5; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="204" facs="0224"/>
+      <div>
+        <p><pb facs="0225"/><lb/>des wassers genant die <placeName>Thur</placeName> ald die Gil, alles zů Altikon im
+<lb/><placeName>Thurgōw</placeName> gelegen, und alle ir rechtung der tagwan und halmhūner
+<lb/>daselbst zů Altikon mit allen Zubehörden.<hi rend="sup">1</hi>
+<lb/>an fambftag nach úner frowen tag zů der liechtmeß 1479.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original, Perg. 28/59 cm. St. A. Z., Urk. Altikon n° 5. Kopie: Kopialband F II<hi rend="sup">a</hi> 5, fol. 64; Kopialbuch Altikon I, 21 ff. </p>
+      </div>
+      <div>
+        <p>Siegel des Untervogts Wipf. Gleichzeitige Dorsualnotiz: Item fürer han ich erkoff von einer frowen von Griefsen und irem elichen mán, sitzind zů <placeName>Horn by Geienhoffen</placeName>, och uff die zit, allß differ brieff geben ist, umb XXXI rinfcher guldin, dan fy hat alf fi gehept an dem holtz und fifchezet als ir fweftren. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Blutbannleihe durch Arnold von Rotberg</title>
+        <editor>
+          <persName>
+            <forename>Charles</forename>
+            <surname>Studer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1949-01-01" to-custom="1949-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SO-I_1-151.8-1</idno>
+        <idno type="uuid">1e97eecc-83a6-4ec9-8c86-fdb2c0a8254f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Blutbannleihe durch Arnold von Rotberg</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Am gleichen Tag erteilt Bischof Arnold dem Claus von Wengi das Recht, als Lehensträger über das Blut zu richten. Wortlau wie e) hievor.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1452-01-08" calendar="julian">1452 Januar 8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SO I/1 (Die Rechtsquellen der Stadt Solothurn von den Anfängen bis 1434, S. 151), Nr. 151h; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SO_I_1/SO_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="470" facs="0498"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="151" facs="0499"/>
+    </body>
+    <back>
+      <div>
+        <p>Original: Pergament, 40 cm × 18 cm (+ 6 cm Umbug), im St. So. Auf dem Umbug: „Wunewaldus“. Siegel: abhänge, wie vor. </p>
+      </div>
+      <div>
+        <p>Bemerkung: 1) Schon vorher hatte <persName>Arnold von Rotberg</persName>, mit Urkunde vom 5. Januar 1452 „mittwoch vor dem zwölften tag, ze latin genant epiphania domini“) im Schloß <placeName>Dels</placeName>- berg dem <persName>Caspar von Stein</persName> „in statt und namen der statt und gantzer gemeind ze Bern den halbentheil der landgräffschafft im Buchgäw usswendig Balstal tal gelegen ... als 5 cinem trager ze gemeiner statt Bern handden und gewalt“ verliehen. Caspar von Stein hatte laut der gleichen Urkunde „gebuldet und geschworn, uns (scil. dem Bihof) truw und hold ze sind, unsern und unsers stifts nutz ze fürden und schaden ze wenn- den, uns gehorsam und gewertig ze sind und alles das ze tünd, was ein mann sinem herren von lehens recht und gewonheit schuldig ist und tån sol, getrüwlich und onge- 10 vürlich ...“ </p>
+      </div>
+      <div>
+        <p>Original: Pergament, 40,5 cm × 28 cm († 7 cm Umbug), im St. Bern, Fach Wangen. Siegel: des Bischofs eingehängt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

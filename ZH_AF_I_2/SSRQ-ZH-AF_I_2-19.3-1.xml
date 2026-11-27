@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzugbrief</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-19.3-1</idno>
+        <idno type="uuid">8e39c1dd-a209-4d7d-9434-f84fe15a8fcf</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH C. V. 3. 9a [früher G. A</idno>
+          </msIdentifier>
+          <head>Einzugbrief</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Das Einzuggeld wird für den zürcherischen Einzüger und den früheren Gemeindeinsassen auf 15, für den nichtzürcherischen Eidgenossen auf 30 ℔ * Sic.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1587-04-19" calendar="unknown">1587 April 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 466), Nr. 19; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="466" facs="0484"/>
+      <div>
+        <p><pb facs="0485"/><lb/>und ebensoviel Schirmgeld an den Obervogt fixiert.<note>Vgl. Art. 59 der Offnung und oben no 14. 2 Vgl. die Besoldungsverordnung vom 27. Dezember 1578, oben no 16. 3 Steuer vom Ertrag der Güter. Vgl. oben S. 148 Anm. 1. 4 Hiezu Ratschlag des Rechenrates, dat. 1587 Februar 14: St. A. Z., A. 99. 1.</note> Bezüglich des Fremden
+<lb/>wird bestimmt:
+<lb/>Wenn auch ein frömder, usserhalb der Eydtgnosschaft erbohren, vor-
+<lb/>gemäelter gstalt zů inen ze züchen begërte, <placeName>fällen</placeName> sy derselben gar keinen
+<lb/>anzünemen gwalt haben, es werde inen dann von uns ald irem vogt in
+<lb/>unserem namen zůgelaffen, alsdann fy mit ime umb den inzug überkommen,
+<lb/>wie fy mögend und nach irem gfallen und güten beduncken. Was und wie-
+<lb/>vil fy aber von einer füllichen person zů inzug nemmen werdin, glych als
+<lb/>vil foll fëlbigc unserm vogt zů Dübendorff zů unseren handen zů schirmgelt
+<lb/>ouch bezalen.
+<lb/>Eigentümlich ist diesem Einzugbrief die folgende Bestimmung:
+<lb/>Und so einer, der in der gmeind gesessen, den halben theil fynes huses
+<lb/>verkouffte, alsdann [soll] den beiden halben hůseren in holtz und veld, wun-
+<lb/>und weid nit meer gerèchtigkeit und anders verfolgen und werden als einem
+<lb/>anderen gantzen hus.
+<lb/>Stadtsiegel an Perg.-streifen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 24/64 cm. St. A. Z., C. V. 3. 9<hi rend="sup">a</hi> [früher G. A. Dübendorf].<hi rend="sup">4</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ort und Zeitpunkt</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.2.3-1</idno>
+        <idno type="uuid">36acec12-2f51-41e3-8f1f-13337b31691d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ort und Zeitpunkt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1625-01-01" to-custom="1625-12-31" calendar="unknown">1625</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 6A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="738" facs="0230"/>
+      <div>
+        <p><lb/>Die landtsgmeindt soll hürigs jars am letzten sontag im aberellen ghalten
+<lb/>werden und zuerst, ob gmeine landtlüth beider religionen uff selben tag
+<lb/>zusammen komend, soll zu erst unsere der evangelischen religion in den <placeName>Erlen</placeName>
+<lb/>zu <placeName>Schwanden</placeName> ghalten werden und soll erstlich brathschlaget werden, wo man
+<lb/>dannethin inskünfftig oder wie man die landtsgmeind halten welle, und nach
+<lb/>dem meiner herren der evangelischen gschefft für überen, soll man in landt-
+<lb/>vogt Strebis hofstatt nach alten brüchen unverschiedenlich zusammen ston und
+<lb/>landträcht miteinanderen schwörenn und die artickhell im landtsbuch abhören.
+<lb/>Es soll auch unsere gmeind bim eidt uff dye 16 järig person verkündt wärden
+<lb/>und sollend auch umb 10 uhren zu Schwanden im Erlen ehrscheinen.
+<lb/>ERP I
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Bemerkungen: Das Protokoll der fraglichen Landsgemeinde fehlt. Der grundlegende Beschluss,</hi> <hi rend="italic">wonach die konfessionellen Landsgemeinden jeweilen am letzten Sonntag im April und die</hi> <hi rend="italic">gemeinsame am ersten Sonntag im Mai stattzufinden habe, ist nirgends verzeichnet.</hi> <hi rend="italic">In der Folge fanden dann aber die ordentlichen ev. Landsgemeinden auch auf der Strebi-Hofstatt,</hi> <hi rend="italic">ausserordentliche häufig in Glarus statt (z. B. im Herbst 1683, vgl. ERP I).</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Künitzbärg</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1967-01-01" to-custom="1967-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_9_1-158.2-1</idno>
+        <idno type="uuid">4eebb8f5-0df1-4eb4-9573-61b3197b2cdb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Künitzbärg</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1569-01-01" to-custom="1569-12-31" calendar="julian">1569</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/9.1 (Das Stadtrecht von Bern IX: Gebiet, Haushalt, Regalien, S. 344–345), Nr. 158b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_9.1/BE_I_9.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="344" facs="0372"/>
+      <div>
+        <p><lb/>Mgh haben die buß deß Khüntzbergs, so zů vil ring geschetzt worden, zů
+<lb/>meerer beschrimumg ires holtz gesteygeret und uf jeden stock, so gemacht
+<lb/>wirt, 3 ℔ buß bestimpt, sölchs auch den kilchgossen zů Küntz und Bim-
+<lb/>plitz anzekünden verschafft; auch angesechen, das disere steygerung durch
+<lb/>üch, herren richtschryber, ingeschrieben, damit hernach die fräfelden der-
+<lb/>selben nach gehalten und gestraft werdt.
+<pb n="345" facs="0373"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>St III G 184. – Vgl. St III B (von Erlach) 201 (fehlerhaft!) und RM 376.276, wonach der Ratsttel den Gerichtsschreiber anwies, daß er den Beschluß in des nachschouwers büch inschrybe; gleichzeitig Befehl an fryweybel zů <placeName>Sternenbergh</placeName>, das er diß ansechen und verpot zů Cüntz und Bimplitz verkünden lasse. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Zusätze, in den späteren Abschriften von 1539 (I 358 Nr 267) nachgetragen. <hi rend="sup">2</hi> In den späteren Abschriften von 1539 (I 354 Nr 255) nachgetragen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

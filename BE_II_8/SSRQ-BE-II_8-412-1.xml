@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kirchenzugehörigkeit des Öschenbachviertels</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-412-1</idno>
+        <idno type="uuid">c696921b-5ac5-43d3-ad99-74572799bd72</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kirchenzugehörigkeit des Öschenbachviertels</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Öschenbach-Dorf mit weiteren 16 Höfen bzw. Hofgruppen ins Gericht Ursenbach (Amt Wangen). Siehe Historische Karte.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1750-08-06" calendar="unknown">1750 August 6--September 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 707–708), Nr. 412; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="707" facs="0767"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="708" facs="0768"/>
+    </body>
+    <back>
+      <div>
+        <p>1750 August 6. An Trachselwald und Wangen. Wegen deß Öschenbach viertels <hi rend="sup">1</hi>, so nach Rohrbach kilchspänig, dermahlen aber der pfruend <placeName>Ursenbach</placeName> einverleibet werden möchte, werden die Parteien um Stellungnahme gebeten (RM 207 S. 192f.). 1750 September 1. Die Umfrage ergab, daß der mehrer theil, ja fast alle bur- ger deß Öschenbach viertel bey ihren alten kirchgäng, so ihre vorelteren infor- mirt haben und eingericht, noch mehr also verbleiben, die übrigen viertel dar- auff erachtet, weilen vast alle burger im Öschenbach viertel bey ihren alten freyheiten verbleiben wollen, so seyen die übrigen viertel deßen wohl zufrieden und wollen es auch darbey laßen bleiben (AB Trachselwald E 886–894). 1750 September 28. Das Geschäft wird zur Untersuchung an S und V überwiesen (RM 207 S. 530), wo es allerdings in den Manualen nicht auftaucht. Der Öschenbachviertel bleibt weiterhin nach Rohrbach pflichtig (StABern Regionenbuch III 421). Literatur: Flatt, Errichtung der bernischen Landeshoheit über den Oberaargau (1969) 114f. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Vom Öschenbachviertel gehörten die Höfe Öschenbach, <placeName>Böschenhübel</placeName>, <placeName>Kleinhaus</placeName>, <placeName>Bruch</placeName>, <placeName>Öschenbachberg</placeName>, <placeName>Rebelberg</placeName>, bei der <placeName>Sage</placeName> zum Gericht Affoltern (Amt Trachselwald), die Siedlung </p>
+      </div>
+    </back>
+  </text>
+</TEI>

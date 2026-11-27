@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lieu où l'on vend les gages aux enchères</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-194-1</idno>
+        <idno type="uuid">6fb58146-5b72-4afe-a76f-f501eb4c4c69</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Lieu où l'on vend les gages aux enchères</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1451-08-17" calendar="julian">17. VIII.1451</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460, S. 394), Nr. 194; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="394" facs="0416"/>
+      <div>
+        <p><lb/>Item libavit <persName>Jaqueto Chambat</persName> et <persName>Jacobo Rogevoz, pavissiatori</persName>-
+<lb/>bus, pro sex teysiis cum dimidia pavimenti, per eos de mandato sindi-
+<lb/>corum facti ad opus dicte communitatis, in carreria publica existente
+<lb/>subtus portalibus existentibus juxta locum in quo expediuntur pig-
+<lb/>nora subastata in civitate Gebenn., videlicet inter domum que fuit
+<lb/><persName>Francisci de Stabulo</persName> et domum vocatam domum Tavellorum, que
+<lb/>nunc est liberorum domini Girardi de Pogniaco, jurisperiti<hi rend="sup">1</hi>; inclusis
+<lb/>duobus solidis pro remocione terre dicti pavimenti, prout continetur
+<lb/>in mandato sindicorum, dato die Martis xvij mensis augusti, anno
+<lb/>Domini millesimo quatercentesimo quinquagesimo primo, quod reddit
+<lb/>cum quictacione dictorum pavissiatorum a tergo ipsius mandati
+<lb/>descripta, xxvij s.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Arch. de Genève: Finances M, n° 4, primus computus, fol. xxij v°. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

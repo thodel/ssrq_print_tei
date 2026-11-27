@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Abzug</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-195-1</idno>
+        <idno type="uuid">7c59cbad-dbc9-4522-9c3d-22cda3d9a917</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Abzug</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1645-01-01" to-custom="1645-12-31" calendar="unknown">1645</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 382–383), Nr. 195; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="382" facs="0402"/>
+      <div>
+        <p><lb/>Schultheiss Räthe vnd Burger der Stadt Zofingen vnd Schultheiss
+<lb/>Räte vnd Burger der Stadt <placeName>Burgdorf</placeName> kommen des Abzugs wegen dahin
+<lb/>überein: das, wo über kurz oder lang einichem vnserem burger etwas
+<lb/>zytlichen güts in der einten oder anderen statt, es sye in hürath,
+<lb/>erbfchaft oder anderen derglychen ocasionen züfiele, derselbige burger
+<lb/>von sölchen ime gesallnen gült vns der herschaft des orts einichen
+<lb/>abzug, weder wenig noch vil, ze geben schuldig, sunder dessen
+</p>
+        <p><pb n="383" facs="0403"/><lb/>allenklichen frey, zügig, quit vnd ledig fyn vnd verbliben fülle, damit
+<lb/>die bißhar gegen vns beiderlyts geüpte güte nachbarliche trüw, frünt-
+<lb/>schaft vnd liebe je mehr vnd mehr züneme vnd fürer continuire.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>35 <hi rend="sup">1</hi> eine in Arburg zu erhebende Abgabe. </p>
+      </div>
+      <div>
+        <p>Original: Perg. 44/31,6 cm im Stadtarchiv Zofingen: Urk. 574. Die Siegel der beiden Städte sind eingehängt. Abschrift: Freiheitenbuch II 167–169. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

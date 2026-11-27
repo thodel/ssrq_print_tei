@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Reconnaissances par des hommes de Malagny en faveur de l'évêque</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-79-1</idno>
+        <idno type="uuid">60c0625d-de81-42c8-a474-fc173a040dda</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Reconnaissances par des hommes de Malagny en faveur de l'évêque</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1357-01-10" calendar="julian">10. I.1357</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460, S. 148–149), Nr. 79; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="148" facs="0170"/>
+      <div>
+        <p><lb/><hi rend="italic">Recognitiones hominum de Malagnier</hi>.
+<lb/>Anno Domini m° ccc° I septimo, indicione decima, die decima
+<lb/>mensis januarii, <persName>Perretus Lathomii</persName>, de Malagnier, Stephanetus de
+</p>
+        <p><pb n="149" facs="0171"/><lb/><persName>Grangia</persName>, de eodem, <persName>Johannes Meignier</persName>, de eodem, confitentur se esse,
+<lb/>velle esse et esse debere homines ligii, censuales domini episcopi
+<lb/>Geben. pro tempore et ecclesie Geben., pro se et suis liberis he-
+<lb/>redibusque et posteritatibus universis. Item <persName>Peronetus Livrau</persName>, de
+<lb/>eodem, et <persName>Girodus Baron</persName>, de <placeName>Malagnier</placeName>, confitentur pro se et posteri-
+<lb/>tatibus suis se esse, velle esse et esse debere homines talliabiles dicti
+<lb/>d. episcopi et ecclesie Geben., ad misericordiam. Et confitentur omnes
+<lb/>predicti se esse, velle esse et esse debere de jurisdictione omnimoda
+<lb/>meroque et mixto imperio dicti d. episcopi et ecclesie supradicte, et
+<lb/>se tenere, videlicet dicti homines censuales in feudum censuale et
+<lb/>dicti homines talliabiles in feudum talliabile, res que inferius per
+<lb/>eorum quemlibet recognoscuntur et particulariter declarantur. Datum
+<lb/>et actum in platea inter duas januas castrì Pineti, presentibus d.
+<lb/><persName>Willelmo de Chesau</persName>, curato <placeName>Sersiaci</placeName>, et Aymone de <persName>Boysingio</persName>, curato
+<lb/>de <placeName>Villa Salacii</placeName>. Promicentes etc. . . .¹
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Suivent les lettres patentes d'Amédée V, du 1er octobre 1285, et celles d'Aimon, du 3 janvier 1380, imprimées ci-dessus, n° 28 et 67 (p. 42 et 125). </p>
+      </div>
+      <div>
+        <p>Original: Grosses de Penev, n° 1 (décrít ci-dessus, n° 76), fol. 84; Arch. de Genève. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

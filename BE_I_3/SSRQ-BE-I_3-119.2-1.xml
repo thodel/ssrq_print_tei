@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gegenbrief</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1945-01-01" to-custom="1945-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_3-119.2-1</idno>
+        <idno type="uuid">30b491ae-278a-4ed3-b196-abb7d3796545</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Gegenbrief</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1401-07-05" calendar="julian">5. Juli 1401</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 353), Nr. 119b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="353" facs="0371"/>
+      <div>
+        <p><lb/>„Ich, gräff Wilhelm von Arberg, herre ze Valensis, tün kunt
+<lb/>menglich mit disem brief: alz die fromen, wisen, der schultheis, die
+<lb/>râte und burger der stat von Berne mich zü irem burger und in ir
+<lb/>stat schirm genomen hand ünd mir ein üdel an irem köffhus umb
+<lb/>zweihundert guldin verlühen, in den worten, wa ich daz selb burg-
+<lb/>recht mütwillig uff gebe, oder mich sust da von liesse wisen unge-
+<lb/>varlich, so sol ich inen umb zweihundert guldin gevallen sin; und
+<lb/>hand mich doch gelobt ze schirmen, alz ander ir burger, alz der brief,
+</p>
+        <p><pb facs="0372"/><lb/>so si mir dar umb geben hand, eigenlich wiset; und harumb so hab
+<lb/>ich och gelobt und gesworn einen eyd lipplich ze got und den heilgen,
+<lb/>die vorgenanten von Berne und alle die iren von dishin, alle die wil
+<lb/>ich ir burger bin, getrûwlich ze beschirmende und inen nach miner
+<lb/>vermugent beholfen und berâten ze sinde âne all geverd, dez ich mich
+<lb/>gegen inen verbind und versprich vestenklich mit kraft dis briefs“.
+<lb/><hi rend="italic">Siegelvermerk. Datum.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Rechtsquellen Bern 23 </p>
+      </div>
+      <div>
+        <p>Original: St. Fach Neuenburg. Pergament 32 × 17/18 cm. Siegel, wohl erhalten, hängt. Druck: J. Jeanjaquet aaO 37 Nr. 13 B, wo weitere Abschriften und Übersetzungen erwähnt sind. </p>
+      </div>
+      <div>
+        <p>Bemerkung: <persName>Wilhelm von Arberg, Herr von Valangin</persName>, schloß am 31. Mai 1403 auch mit der Stadt <placeName>Biel</placeName> einen Burgrechtsvertrag ab, ohne daß darin das Burgrecht mit Bern ausdrücklich vorbehalten worden wäre. Dies erschien wohl nicht als notwendig an- gesichts des ewigen Bundes der Städte Bern und Biel vom 23. Januar 1352 (Nr. 72 hievor). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

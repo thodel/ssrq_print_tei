@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Präsentation des Pfarrers von Oberkirch</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-414-1</idno>
+        <idno type="uuid">38eea54a-9523-49ac-aebd-5ae1070a0f61</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Präsentation des Pfarrers von Oberkirch</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Abt Maurus urkundet, dem Antonius Prosperus Jürgi parochialem vicariam in Oberkirch, monasterio nostro incorporatam et unitam cum suis pertinentiis, juribus parochialibus, emolumentis, redditibus et obventionibus actualiter et canonice übergeben zu haben, ea tamen ratione, quod ipse teneatur in ordine ad curam animarum se praesentare illustrissimi domini domini episcopi Con- stantiensis commissario p[ro]t[empore] existenti etc. Im übrigen enthält der Revers noch folgende Bestimmungen: Et quia omnia prata ac praedia ad hoc beneficium spectantia cum suis emolumentis, redditi- bus etc. eiusdem administrationi ac usui benigne conferuntur, teneatur ipse tanquam villicus fidelis omnem eis culturam studiose impendere eorumque</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1714-05-13" calendar="unknown">13. Mai 1714</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 559–560), Nr. 414; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="559" facs="0592"/>
+      <div>
+        <p><pb n="560" facs="0593"/><lb/>melioramentis pro possibili studere; ea tamen absque nostra licentia nemini
+<lb/>valeat quoquo modo elocare, nec in eis maiores arbores v. g. quercus aut etiam
+<lb/>nuceos excindere, aut sibi appropriare, quod etiam maxime cautum volumus
+<lb/>quoad ligna ipsius sylvae ibi existentis. Quoad aedificia autem et stabula in his
+<lb/>praediis sita, teneatur ipse ea una cum aedibus parochialibus sarta tecta que
+<lb/>conservare, ita, ut quidquid forte caesum aut fractum vel attritum pretio
+<lb/>unius boni floreni aut infra refici ac reparari potest, id absque fraude et dolo
+<lb/>ipsius sumptibus fiat. Si etiam in renovandis canalibus pro fonte v. g. maiores
+<lb/>essent faciendae expensae, is quoque suo modo contribuet und sodann: . . . In-
+<lb/>dulgentes eidem, si velit, capitulum rurale frequentare, non tamen eius vel
+<lb/>cuiusvis alterius iudicis iurisdictioni, praeterquam in iis, quae curam concer-
+<lb/>nunt, se submittere valeat. (Schlußformel, Datum.)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original (Revers) im Archiv der Ortsgemeinde Kaltbrunn, Fasz. XXIX, Nr. 376e. Siegel aufgedrückt. Mppria des Jürgi. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

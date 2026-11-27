@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sautier</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-1843-1</idno>
+        <idno type="uuid">1f3b3d00-7c0a-48e3-9d55-d6ff02b9e6c9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Sautier</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1643-07-10" calendar="unknown">10. VII. 1643</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 172), Nr. 1843; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="172" facs="0212"/>
+      <div>
+        <p><lb/>Les guex de la Seigneurie ont présenté requeste, exposant comme
+<lb/>no. Abraham <persName>Rigot</persName>, sautier, au préjudice de l'ancien ordre establi
+<lb/>entre eux et du reiglement fait en l'an 1635, dispose de l'argent
+<lb/>qu'ils recoivent pour les vins qu'on presente aux estrangers tout à
+<lb/>sa volonté, sans leur en faire que bien petite part, laissans en arriere
+<lb/>les semainiers; supplient partant que, suivant l'ancienne pratique,
+<lb/>il soit dit qu'il se contentera de prendre le double d'un diceux.
+<lb/>Arresté sur ce que led. sautier se contentera de prendre le double
+<lb/>d'un desd. guex en ce que proviendra des vins; et que doresenavant
+<lb/>il n'exigera de chaque cause qui se jugera en supresmes que vingt-
+<lb/>neuf florins.
+<lb/>R. C., vol. 142, p. 234.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

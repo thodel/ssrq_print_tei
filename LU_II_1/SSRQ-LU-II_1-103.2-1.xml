@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Aushändigung zurückbehaltener Urkunden an Weggis</title>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_1-103.2-1</idno>
+        <idno type="uuid">fe8c56f4-5e3a-4726-bcad-07accb2a1f1d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 71, fol. 62v</idno>
+          </msIdentifier>
+          <head>Aushändigung zurückbehaltener Urkunden an Weggis</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1653-05-05" calendar="unknown">1653 Mai 5</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 257), Nr. 103b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="257" facs="0326"/>
+      <div>
+        <p><lb/>Demnach <persName>aman</persName> Lotterbach und übrige verordnete von der gmeind Weggis hüt vor m.g.h.
+<lb/>erschinen, die underthänig m.g.h. umb die wider zu stellung des rotenbüchlin und briefs
+<lb/>mit der grüenen schnuor <note>Schon 1644 September 16 hatte Weggis offenbar vergeblich das einst der Obrigkeit ausgehändigte "Rote Büchlein" samt einer Pergamenturkunde zurückgefordert (StA LU RP 68, fol. 113v). Bemerkung: 1681 Mai 31 bestätigen Schultheiss und Rat von Luzern das "Rote Büchlein" (StA LU RP 79, fol. 54v).</note> bedankhet haben mit anerbietung ihrer gehorsame und under-
+<lb/>thänigen diensten, auch wilten böse buoben allewil versuchen, selbe underthonen von
+<lb/>m.g.h. abwendig zu machen, were gar guot nechst ihr underthäniger demütiger pitt, das
+<lb/>m.g.h. ihnen die begeerte puncten ratificirte und schrifftlich zustelte. Hieimit m.g.h. ihr
+<lb/>bishar gehabte treüw beobachtet und sich deren nach beständig versicheren wollen, dero-
+<lb/>wegen soll es bi dem roten büchlin und brief verblieben, auch die vor disem guotgeheisne
+<lb/>und remoderirte begerens puncten bekrefftiget sin sollen und fürderlich in bester formb
+<lb/>und m.g.h. sigel ihnen selbige zugestelt werde.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StA LU RP 71, fol. 62v </p>
+      </div>
+      <div>
+        <p>Anmerkung:</p>
+      </div>
+    </back>
+  </text>
+</TEI>

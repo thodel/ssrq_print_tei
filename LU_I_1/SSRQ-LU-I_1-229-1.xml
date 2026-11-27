@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid der Bäcker</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-229-1</idno>
+        <idno type="uuid">d312c641-50cb-4692-af62-8bbe8c037a59</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 3 fol. 76v: Eintrag des Heinrich Golz zu feria sexta post Nicolai = [1421] Dezember 12</idno>
+          </msIdentifier>
+          <head>Eid der Bäcker</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1421-12-12" calendar="julian">1421 Dezember 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 320–321), Nr. 229; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="320" facs="0396"/>
+      <div>
+        <p><lb/>Die pfister sond sweren, dz si nit me in eim ofen sond bachen denn ij zem tag.
+<lb/>Und sond vor xi nit führen<note>Folgt gestrichen den ofen ze heitzen.</note>. Von sant Verenen tag<note>September 1.</note> untz ze Ostern sond si nüt
+<lb/>netzen für vij hin; von Ostern untz Verene sond si nüt netzen für x hin. Und
+<lb/>kein glüt nienant hin ze tregen vom ofen, e si erlöscht, denn so vil, alz man an ein
+<lb/>für leit.
+<pb n="321" facs="0397"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 3 fol. 76v: <hi rend="italic">Eintrag</hi> des Heinrich Golz zu feria sexta post Nicolai = [1421] Dezember 12 (Druck). – StALU COD 1245 von 1573, fol. 99v: <hi rend="italic">Abschrift / Paraphrase</hi> Renward Cysats mit der Überschrift Der pfister eyd und ordnung. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

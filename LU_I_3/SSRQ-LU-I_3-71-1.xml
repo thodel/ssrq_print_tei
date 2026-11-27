@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verkauf und Schätzung von Pfändern</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-71-1</idno>
+        <idno type="uuid">03807f0e-93d1-4e7f-8289-73fc5a9a2970</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 263r: Eintrag Melchior Russ d. Ä. zu oder nach mendag, ipsa die Sixti pape = [</idno>
+          </msIdentifier>
+          <head>Verkauf und Schätzung von Pfändern</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1470-08-06" calendar="julian">1470 August 6 oder danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 75), Nr. 71; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="75" facs="0123"/>
+      <div>
+        <p><lb/>Rātt und hundert hant sich bekent von pfanden wegen: So einer eim gibt für
+<lb/>gantze schuld pfand und der dz dann für die schuld nach unser statt recht ver-
+<lb/>koufft, dz das da by bestan sol. Welt aber einer die pfand necher verkouffen dann
+<lb/>umb sin schuld und me pfanden haben welt und der, so die schuld sol, meint, das
+<lb/>einer für sin schuld pfanden gnūg hab, da sond ein richtter und die fürsprechen
+<lb/>die pfand schetzzen, da mitt biderb lūtt nūt alssoumb dz jr gebrācht werden, als
+<lb/>aber bis hår beschechen ist.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 263r: <hi rend="italic">Eintrag Melchior Russ d. Ä. zu oder nach mendag, ipsa die <persName>Sixti</persName> pape =</hi> <hi rend="italic">[1470] August 6.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Mit Zusätzen wiederholt: unten Nr. 339 Art. 55. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

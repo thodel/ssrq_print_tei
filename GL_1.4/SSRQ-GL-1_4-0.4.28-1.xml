@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Nutzung</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_4-0.4.28-1</idno>
+        <idno type="uuid">efbcf748-f731-44c2-a793-757591824b9f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Nutzung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1617-01-01" to-custom="1617-12-31" calendar="unknown">1617</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1661), Nr. 30B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1661" facs="0181"/>
+      <div>
+        <p><lb/>Item uf den 24 tag ougst des 1617 jars hand die tagwenlüt von Netstal einhelig
+<lb/>mit ein andern vür ein tagwen recht uf gnu und ermeret, das keiner kein kü uf
+<lb/>die almein söll thryben, welcher nüt selber huset und rouch. Es sol ouch keiner
+<lb/>mer dan ein hey kü uf die almein thryben. Es sol ouch keiner kein stos enpfan
+<lb/>und keiner keinen an wegion. Welcher einen an weg zlon hat, sönd die thag-
+<lb/>wen lüt eim 2 gl dafür gen. Was die wytfrouwen anthryft, sönd zwo mit ein
+<lb/>andern eyn hey kü thryben, es sy dan, das eine ein eyge ku hety, mag sy die
+</p>
+        <p><pb facs="0182"/><lb/>sälby wol thryben. Wo aber zwo nur eine thrybend, sol man jet weder ein gl
+<lb/>usen gen. Die rütten und die theyl an nus und kryesy lat man inen ouch folgen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Gem. A Netstal ältestes Tagwensbuch S. 7 Bemerkungen: 1689 erhielt der, der keine Kuh auf die Allmende trieb, 29 Batzen als Entschädigung (Tagwenserkanntnusse 3c S. 5), und 1696 waren es 3 Gulden (ebenda S. 11). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

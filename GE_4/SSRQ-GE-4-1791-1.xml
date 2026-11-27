@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Épingliers</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-1791-1</idno>
+        <idno type="uuid">075d85b2-a149-44df-96d5-81df06834012</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Épingliers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1637-03-11" calendar="unknown">11. III. 1637</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 147–148), Nr. 1791; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="147" facs="0187"/>
+      <div>
+        <p><lb/>Par arrest du 11 mars 1637, defences sont faites à toutes per-
+<lb/>sonnes de faire par cy après aucuns crochets, d'en faire ni debiter
+<lb/>aucuns que par un prealable ils n'ayent fait apprentissage dudit estat;
+<lb/>que s'ils en veulent travailler, que ce ne soit que pour les maistres
+<lb/>dudit estat [des espingliers], à peine de vingtcinq florins<note>En marge: dix écus, le tiers aux maistres, le tiers à la boette, et le reste au seigr commis.</note> d'amende
+<lb/>et de confiscation de la ditte marchandise.
+<lb/>Dudit jour 11 mars 1637, par arrest du Conseil, nul ne sera
+<lb/>recou maistre que, après avoir fait son chef d'œuvre, il baillera dix
+<lb/>florins à la boëtte, excepté les fils de maistres de la ville qui ne
+<lb/>payeront que la moitié.
+<lb/>Item que les apprentifs ou apprentisses baileront cinq florins à la
+<lb/>boëtte, exceptés celles ou ceux qu'on tirera de <orgName>l'Hospital</orgName> ou des bourses.
+<lb/>Item que tous compagnons venans de dehors s'étans passés
+</p>
+        <p><pb n="148" facs="0188"/><lb/>habitans, payeront trente sols à la boette, savoir le tiers à <orgName>l'Hospital</orgName>,
+<lb/>le tiers au seigneur commis et l'autre tiers aux jurés.
+<lb/>Sarrazin.
+<lb/>Item est deffendu à tous les maistres de faire ou faire faire
+<lb/>aucune espingle à tête de fer, à peine de vingtceinq florins d'amende.
+<lb/>Recueil de J. De Lacobière, p. 183.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

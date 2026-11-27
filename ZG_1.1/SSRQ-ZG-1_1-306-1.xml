@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kollatur Risch</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_1-306-1</idno>
+        <idno type="uuid">558baa76-345a-4378-946e-8846eecf2ca0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kollatur Risch</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1534-06-24" calendar="julian">1534 Juni 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt), Nr. 306; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="152" facs="0190"/>
+      <div>
+        <p><lb/><persName>Kaspar von Hallwil</persName>, gesessen zu Hallwil, <persName>Hans von Hunwil</persName>, seßhaft
+<lb/>zu Elgg, Bernhard Segysser, Schultheiß zu Mellingen, Anton von Er-
+<lb/><persName>lach</persName> und Batt Feer, des Rats zu Luzern, befinden im Streit zwischen
+<lb/>Christoph Sunnenberg, des Rats zu Luzern, Landvogt im Thurgau und
+<lb/>Vogt des Benedikt von <persName>Hertenstein, und Frau Anna</persName>, geborene von Hall-
+<lb/>wil und Witwe des Altschultheißen <persName ref="per005737">Jakob von Hertenstein</persName>, einerseits,
+<lb/>sowie <persName>Leodegar</persName> von Hertenstein, gesessen zu Hertenstein, anderseits.
+<lb/>Der Streit hat sich wegen des Todes des Pfrundinhabers erhoben. Leode-
+<lb/>gar beruft sich auf den Besitz des Schlosses <placeName>Hertenstein</placeName>. Spruch: 1.
+<lb/>Leodegar behält auf Lebenszeit die Lehenschaft der Pfarr- und der
+<lb/>Kaplaneipfründen zu <placeName>Risch</placeName>. 2. Nach seinem Tode geht die Lehen-
+<lb/>schaft an Benedikt über, falls er noch lebt. 3. Nach dem Tode beider
+<lb/>Brüder wechselt die Lehenschaft an den ältesten Erben der beiden. 4.
+<lb/>Für das an sich genommene Erbgut des verstorbenen Pfrundherrn be-
+<lb/>zahlt <persName>Leodegar</persName> seinem Bruder Benedikt 40 Gulden. 5. Alle übrigen An-
+<lb/>sprüche Leodegars betreffend das väterliche Erbe sind getilgt. Es siegeln
+<lb/>alle fünf Schiedsleute, ebenso Sunnenberg und Leodegar von Herten-
+<lb/>stein.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>KAZug, Buenas Nr.14; Lib. Notat. B fol. 36; C fol. 81v. – Reg.: Gfd 33, 286. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

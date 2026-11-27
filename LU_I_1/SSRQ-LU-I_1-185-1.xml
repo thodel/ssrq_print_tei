@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Vererbung des Harnisch</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-185-1</idno>
+        <idno type="uuid">c7f96583-1504-417b-84c7-68920cd3973c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 3 fol. 62r: Gestrichener Eintrag des Heinrich Golz zu Consules, centenarii, feria 4^{a</idno>
+          </msIdentifier>
+          <head>Vererbung des Harnisch</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1419-09-20" calendar="julian">1419 September 20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 280–281), Nr. 185; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="280" facs="0356"/>
+      <div>
+        <p><lb/>Decretum: Wenn ein man harnesch
+<lb/>het und stirbt, lât er sin sun, der sol den
+<lb/>harnesch erben. Lât er aber kein kind
+<lb/>und jnn ein frow erbt, die erbt den har-
+<lb/>nesch.
+<lb/>Wenn ein man harnesch het und der
+<lb/>stirbt, lât der sin sun hinder im, der sol
+<lb/>den harnesch erben. Lât er aber kein
+<lb/>kind und jnn ein frow erbt, die erbt
+<lb/>ouch den harnesch.
+<pb n="281" facs="0357"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 3 fol. 62r: <hi rend="italic">Gestrichener Eintrag des Heinrich Golz zu Consules, centenarii, feria 4^{a} ante</hi> Mathei = [1419] September 20 (Druck, linke Spalte). – StALU RP 1 fol. 308v (alt 1B fol. ccxij): <hi rend="italic">Eintrag des Heinrich Golz (Druck, rechte Spalte). – StALU COD 1245 von 1573, fol. 85v:</hi> <hi rend="italic">Abschrift / Paraphrase Renward Cysats nach RP 1 (im Anschluss an die Nr. 174).</hi> Zitiert: von Segesser, Rechtsgeschichte 2,411 Anm. 2, aus RP 3. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG In RP 1 ist der Eintrag an die Nr. 174 angefügt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

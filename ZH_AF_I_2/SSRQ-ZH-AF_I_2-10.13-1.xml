@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzugbrief</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-10.13-1</idno>
+        <idno type="uuid">23202751-3a7c-419e-83e3-7c300e0aba54</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH A. 99. 1</idno>
+          </msIdentifier>
+          <head>Einzugbrief</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1661-12-23" calendar="unknown">1661 Dezember 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten), Nr. 10; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="508" facs="0526"/>
+      <div>
+        <p><lb/>B.M. und R. der Stadt Zürich erhöhen der Gemeinde Unter-Dürnten
+<lb/>das Einzuggeld für einen zürcherischen Angehörigen auf 25 fl. Im weiteren
+<lb/>wird bestimmt: Wellicher aber frömbd, userthalb unseren herrligkeiten und
+<lb/>doch in einer Eidtgnoschafft erbornen also harkombt und zu ihnen ze zühen
+<lb/>begehrte, denselben sollen sy ohne vorwissen unsers vogts zu Grüeningen nit
+<lb/>annemmen nach by ihnen wohnen lassen, und so einer userthalb der Eidt-
+<lb/>gnoschafft erbornen, sich by ihnen ze setzen begehrte, alsdann [sollen] sy
+<lb/>für sich selbs mit demselben nit handlen, sonders darumbé unserer vergünstigung
+<lb/>erwarten, und da ihnen einen uslendifchen, der syge innert ald usert einer
+</p>
+        <p><pb facs="0527"/><lb/>Eidtgnoschafft har, inher ze sitzen verwilliget wirt, follind sy sich mit demselben
+<lb/>in bylyn unsers vogts zu Grüeningen und nit hinderuggs desselben umb den
+<lb/>ynzug gebührender massen nach gstalt der sachen verglichen.
+<lb/>Ausser dem Einzuggeld hat der Fremde ein Schirmgeld im nämlichen
+<lb/>Betrug zu entrichten.<hi rend="sup">1</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kanzleiabschrift: St. A. Z., A. 99. 1. </p>
+      </div>
+      <div>
+        <p>^a Sic. ^1 Der Einzugbrief selbst liegt im Wortlaut nicht vor ^2 Hiezu oben n^o 8. ^3 Das Gesuch wurde am 5. April 1643 von B.M. und R. an den Rechenrat gewiesen (UM. 1643 I.). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

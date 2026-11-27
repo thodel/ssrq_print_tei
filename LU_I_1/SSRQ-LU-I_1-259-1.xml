@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eidesleistung des Gerichtsweibels</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-259-1</idno>
+        <idno type="uuid">e66e327c-c22b-40cb-8d53-728b926cba72</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 39r</idno>
+          </msIdentifier>
+          <head>Eidesleistung des Gerichtsweibels</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1423-06-26" calendar="julian">1423 Juni 26–28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 346–347), Nr. 259; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="346" facs="0423"/>
+      <div>
+        <p><lb/>Jtem des gerichtz weibel sol nit me swerenn ze sant Johans tag ze sün gicht in der
+<lb/>Cappell als bishar. Wann wenn man<note>Über der Zeile nachgetragen.</note> ander empter besetzen sol, denn sol er swer-
+<lb/>renn – ist, dz man jnn setzt.
+<pb n="347" facs="0424"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 39r (alt xj): <hi rend="italic">Eintrag</hi> des Heinrich Golz zu oder nach samstag nach sant Johans tag = [1423] Juni 26, vor oder zu feria 2<hi rend="sup">a</hi> post Johannis = [1423] Juni 28. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Heinrich Golz, StALU RP 4 fol. 16v: Von des gerichtz weibels wegen. – Weiter oben auf fol. 39r des RP 4: Jtem an samstag nach sant Johans tag haben wir die empter besetzt, alz im büch stât<hi rend="sup">1</hi>. 2. Die Funktion des Gerichtsweibels erscheint seit 1397/8 auf den Listen der „Vögte und Äm- ter“, die jeweils an oder kurz nach dem Tag Johannes des Täufers erneuert wurden (StALU RP 1 fol. 154r, alt 1A fol. cxxxij, und passim). Sie war von 1411–1412, 1414–1426 mit <persName>Anthönie Kreb</persName>- singer besetzt. Dieser gehörte nicht dem Rat an, sondern war – wie die Verzeichnisse von 1421 und 1422 zeigen (StALU RP 1 fol. 418r, 420v, alt 1B fol. lxvij, lxx') – ein Mitglied der Hundert (als Vertreter der kleinen Stadt). </p>
+      </div>
+      <div>
+        <p>1 Die Ämterliste von 1423 (StALU RP 1 fol. 327r, alt 1B fol. cxvij). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

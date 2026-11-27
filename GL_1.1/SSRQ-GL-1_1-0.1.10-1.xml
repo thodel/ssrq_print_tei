@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>An Friedrich von Hunwil</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1983-01-01" to-custom="1983-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_1-0.1.10-1</idno>
+        <idno type="uuid">14b9dc0a-5ccf-40df-a6a1-710b7ab8cae0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>An Friedrich von Hunwil</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>C Herzog Rudolf legt dem Friedrich von Hunwyl1 vier Mark Silber als jährliches Burglehen uf unsern stüre des ampts ze Glarus, je für ein march fünf guldin. 1359 Wien</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1359-01-01" to-custom="1359-12-31" calendar="julian">1359</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.1 (Urkunden, Vereinbarungen und Gerichtsordnungen), Nr. 22C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.1/GL_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="36" facs="0088"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Wien, zeitgenössische Kopie. Druck: Blumer I Nr. 77. Reg.: Thommen I Nr. 640. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Die Hunwil waren ein bedeutendes Ministerialengeschlecht, das vor allem in <placeName>Luzern</placeName> und <placeName>Unterwalden</placeName> grosses Ansehen genoss und im 14. Jh. in <placeName>Obwalden</placeName> einige Landammänner stellte. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

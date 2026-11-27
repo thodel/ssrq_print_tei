@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ollon</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-0.1.49-1</idno>
+        <idno type="uuid">f57e5ff2-cd9e-4dc1-ae34-677edce022e0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ollon</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 501), Nr. Paragraphe 17; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="501" facs="0537"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Dépendant pour partie de l'abbaye de Saint-Maurice, le village d'Ollon relève de plusieurs coseigneuries. A côté du vidomnat, tenu d'abord par la famille valaisanne de La Tour, puis exercé après de nombreuses difficultés concurremment par l'abbé de Saint-Maurice et le comte de Savoie, on trouve notamment les seigneuries de La Roche et de Saint-Triphon où ont lieu des foires célèbres jusqu'en Lombardie. Les archives ne comportent guère de documents susceptibles de fournir des renseignements sur le statut des habitants en tant que sujets. Seuls les statuts personnels sont connus, notamment par la «Grosse d'Aiguebelle» conservée pour une part aux Archives de l'Etat de Fribourg et pour le reste aux Archives cantonales vaudoises. Il en ressort notamment que de nombreux habitants étaient taillables et certains durent attendre le XVI<hi rend="sup">e</hi> siècle pour être mis au bénéfice d'un affranchissement. S'étendant sur un vaste territoire, la communauté d'Ollon est subdivisée en dizains, six de plaine, six de montagne. C'est avec la domination bernoise, dès 1476 seulement, que l'organisation municipale prendra vraiment corps. En re- vanche, on connaît plusieurs procédures mettant aux prises les habitants d'Ollon et ceux des communautés voisines, toujours pour des questions de pâturages, de bois et rivières. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

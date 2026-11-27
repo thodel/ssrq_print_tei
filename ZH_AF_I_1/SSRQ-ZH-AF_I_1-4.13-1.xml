@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Spruch betr. die Wiesenwässerung</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-4.13-1</idno>
+        <idno type="uuid">6a9fd9f8-b9c9-4bd2-9b40-dd03295c46a9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH B. V 4, fol. 8–9</idno>
+          </msIdentifier>
+          <head>Spruch betr. die Wiesenwässerung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1528-03-12" calendar="julian">1528 März 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 404), Nr. 4; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="404" facs="0424"/>
+      <div>
+        <p><lb/><hi rend="italic">BM. und R. erkennen in einem Wasserrechtsstreit zwischen <persName>Hug</persName> Müller</hi>
+<lb/><hi rend="italic">5 von Basserdorf mit <persName>Peter Stådeli</persName>,</hi>
+<lb/>das Peter Stådeli hinfür sin <placeName>Rütewysen</placeName>, zwüschent Hug
+<lb/>Müllers ober und nidern mülinen zü Basserstorff gelägen, nit mer
+<lb/>wesseren und namlichen dhein gerechtigkeit, dieselb wisen zü wesseren,
+<lb/>nit haben, sonders Hug Müllern mit dem wasser zü den beiden
+<lb/>mülinen thün, handlen und schaffen lassen, wie er getrüw, des ze
+<lb/>geniessen, es sige dann sach, das Stådeli an im, Hug Müllern,
+<lb/>der wesseri halb in der güttigkeit etwas witeres gehabt.
+<lb/>donntag vor dem sontag Oculi in der vasten anno etc.
+<lb/>XXVIII.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Ratsurkunden, St. A. Z., B. V 4, fol. 8–9. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

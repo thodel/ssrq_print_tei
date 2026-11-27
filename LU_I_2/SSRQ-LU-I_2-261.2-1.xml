@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Unter der zweiten Ratshälfte</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-261.2-1</idno>
+        <idno type="uuid">e68637fe-ca36-4e97-8a32-a07893761d27</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 112v: Eintrag Egloff Etterlins mit der Überschrift Bed ret zu 2^{a} post Mathe</idno>
+          </msIdentifier>
+          <head>Unter der zweiten Ratshälfte</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1437-09-23" calendar="julian">1437 September 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 240), Nr. 261b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="240" facs="0290"/>
+      <div>
+        <p><lb/>[1] Wir sint überein komen, wenn man jnn rat gebüt, dz man denn sol jnn rat gan,
+<lb/>als bald die glogg wirt usgelüt. Welher aber dar nach kem, so iij fragen für ke-
+<lb/>ment, der sôlt iij hlr. geben. Welher aber nit har kem, der sol j ß hlr<note>– der by der statt were–a, der sol iegklicher j ß hlra. gen. Gieng ouch deheiner enweg, der her keme, e dz ein rât uff stünd, der sol ouch j ß hlr. geben. 2. Vgl. oben Nrn. 128, 175, Nr. 186 Art. 2, Nr. 246 Art. 1.</note>. geben, einer
+<lb/>môg sich denn versprechen. Welher ouch her kem und enweg giengi, e dz der rat
+<lb/>uff stünd, der sol ouch j ß hlr. geben.
+<lb/>[2] Und sol ein schreiber den weîblen all tag die<note>Davor gestrichen den weîble.</note> jn schrift geben. Und sôllent
+<lb/>es denn die weîbel jnzien und die lüt ze stund pfenden, die dz gelt nit gebent, etc.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 112v: <hi rend="italic">Eintrag Egloff Etterlins mit der Überschrift Bed ret zu 2^{a} post Mathei apo-</hi> <hi rend="italic">stoli = [1437] September 23.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. In RP 5A unmittelbar davor, gestrichen (ebenfalls von der Hand Egloff Etterlins, zum gleichen Datum): Jtem wir sint verkommen: Welher ratzherr kumpt jnn rât und iij fragen für komen sint, der sol iegklicher iij hlr. geben. Kem aber einer nit her,</p>
+      </div>
+      <div>
+        <p>a, a–a Über der Zeile nachgetragen (Hand Egloff Etterlins).</p>
+      </div>
+    </back>
+  </text>
+</TEI>

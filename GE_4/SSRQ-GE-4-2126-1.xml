@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment des capitaines de la garnison</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2126-1</idno>
+        <idno type="uuid">2d6c7711-d8b8-4459-b34e-94b3cf9fa235</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment des capitaines de la garnison</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1660-04-06" calendar="unknown">6. IV. 1660</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 287–288), Nr. 2126; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="287" facs="0327"/>
+      <div>
+        <p><lb/>Arresté qu'outre les articles contenus au formulaire cy devant
+<lb/>presté [par les capitaines], on y adjouste ceux qui ont esté proposés
+<lb/>au mois de mars dernier<note>R. C., vol. 160, fol. 32 v°. 35</note>, et qu'avant que les obliger à prester le
+<lb/>serment, lesd. articles leur soyent communiqués par escrit pour y
+<lb/>adviser, scavoir:
+<lb/>D'obliger leurs soldats à faire leur fonction de jour et de nuict
+<lb/>en personne.
+<lb/>De n'en recevoir aucun, en place des malades ou ayant cause
+<lb/>legitime d'absence, qui n'ait presté serment entre mains du seigr
+<lb/>syndic de la garde.
+</p>
+        <p><pb n="288" facs="0328"/><lb/>De n'occuper point leurs soldats le jour de leur garde en leurs
+<lb/>affaires particulieres.
+<lb/>De respondre au sergent major faisant la ronde de nuict, lors
+<lb/>qu'il s'enquerra s'ils sont en la garde.
+<lb/>De ne faire aucunes levées de soldats, directement ou indirecte-
+<lb/>ment, pour le service d'aucun prince ou estat estranger.
+<lb/>Et finalement arresté qu'on ordonne auxd. capitaines de faire
+<lb/>faire l'exercice à leurs compagnies de temps en temps.
+<lb/>R. C., vol. 160, fol. 50 v°.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

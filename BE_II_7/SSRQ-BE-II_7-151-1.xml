@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hasle. Gasthausordnung</title>
+        <editor>
+          <persName>
+            <forename>Josef</forename>
+            <surname>Brülisauer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_7-151-1</idno>
+        <idno type="uuid">f7eeff2f-5cca-4bee-bfd8-643e5bbb66e5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Hasle. Gasthausordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1628-02-27" calendar="unknown">1628 [Februar 27]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/7 (Das Recht des Amtes Oberhasli), Nr. 151; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_7/BE_II_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="234" facs="0278"/>
+      <div>
+        <p><lb/>Der wirts- und winhüseren uffem landt anno 1628 angesechne außgeschribne
+<lb/>undt bißhar observirte undt manutenierte inzilung undt mäßigung [- - -]:
+<lb/>undt damit den leüten zù uberflüssigem essen und trincken teglichen pußen und
+<lb/>praßen wie auch darauss volgenden lasterhafttem üppigem wesen und allerhand
+<lb/>leichtfertigkeiten desto minder anlas und anreitzung geben werde, habend wir die
+<lb/>weinschencken und wihrtshüser in unserem teütschen land volgender gstalt geregu-
+<lb/>lirt gemesiget einzihlet oder abgestelt [- - -]: Hasle im Weyßland.
+<lb/>Meyringen: in dem hauptdorff Meyringen söllen fürohin nit mehr sein dan zwen
+<lb/>wihrt.
+<lb/>Im thal Gadmen undd Güten Tann ist an jetwederem ort 1 wihrt ja nur sommers-
+<lb/>zeit erforderlich. [- - -]
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABern, Mandatenbuch 7. 715 und 731. Druck: RQ Bern VIII/1. 209 N 113 (ohne die Angaben über die Zahl der Wirtshäuser an den einzelnen Orten). </p>
+      </div>
+      <div>
+        <p>Bemerkungen: 1. 1622 Januar 9. SchuR bestätigen eine unbekannte Wirtshausordnung für das Haslital. «Es habindt min gnädig herren inen seyn verordnung der offnen tavernen gefallen laßen, sölle allso gutte pollicey inn denselben halten» (StABern RM 43.9). 2. 1636 Februar 22. Mandat an alle deutschen und welschen Ämter wegen der Wirte. Es wird verboten, über zehn Schilling für Speise und Trank zu borgen. Wenn die Parteien auf Gerichtsverhandlungen warten müssen, sind vierzig Schilling erlaubt. Für Oberhasle speziell wird den Wirten verboten, Wein auf Borg zu kaufen und zu verkaufen, ausgenommen an Kranke, Bettlagerige und Kindsbetteinnerinnen (Mandatenbuch 6.93). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

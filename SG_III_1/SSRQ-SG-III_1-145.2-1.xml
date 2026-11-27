@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Milchkauf, Mandatenrat</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-145.2-1</idno>
+        <idno type="uuid">47e9ddb8-f404-4254-9753-709d5b94ff6b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 7, Nr. 5</idno>
+          </msIdentifier>
+          <head>Milchkauf, Mandatenrat</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1796-05-07" calendar="unknown">7. Mai 1796</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 241), Nr. 145; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="241" facs="0274"/>
+      <div>
+        <p><lb/><placeName>Über</placeName> die von einigen unsern landleuten wegen geheitem milchkauß im
+<lb/>Gaster eingekommenen klagen, haben unsre guädige herren und oberen, land-
+<lb/>amman und rat, in kraft gesessnen landrats erkannt: Daß es zwar nicht die
+<lb/>willensmeinung der hoheit seie, die getreue liebe untergebene landeschaft Gaster
+<lb/>in ihren polizeiverordnungen zu hindern, jedoch daß sie dem herrn amtsunter-
+<lb/>vogt <persName>Gmür</persName> zu <placeName>Schänis</placeName> zu handen gedachter landschaft die weisung geben
+<lb/>lassen, dahin zu veranstalten, daß unsre gesiete<hi rend="sup">1</hi> landleut in ankauf von milch
+<lb/>und andern fahrnissen keineswegs gehemt, sondern ihnen derselbe frei ge-
+<lb/>stattet, danne aber im gegenteil die unsrige sich denen übrigen polizeior-
+<lb/>dungen im Gaster zu unterziehen wissen werden.
+<lb/>In betreff der von dem gewöhnlichen mandatenrat alle zwei jahr zu ma-
+<lb/>chende allgemeine verordnungen für die samtliche landschaft, stehet man in
+<lb/>der zuversicht, daß dagegen von einzeln gemeinden keine widrige verfügungen
+<lb/>ertriffen werden. (Datum.)
+<lb/>Dom. <persName>Anton Ulrich</persName>, landschreiber.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 7, Nr. 5. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

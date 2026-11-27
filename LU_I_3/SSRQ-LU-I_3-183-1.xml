@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Durchsetzung der Verordnung für das Frauenhaus</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-183-1</idno>
+        <idno type="uuid">d44c2540-f6e3-452b-9c2a-724e8e1236db</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 496r: Eintrag Petermann Etterlins zu oder nach mentag nach sant Jacobs tag = [</idno>
+          </msIdentifier>
+          <head>Durchsetzung der Verordnung für das Frauenhaus</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1479-07-26" calendar="julian">1479 Juli 26 — August 5</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 204–205), Nr. 183; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="204" facs="0252"/>
+      <div>
+        <p><lb/>Jtem es sol der rätzrichtter träffenlich mitt der fröwen wirttin und den fröwen
+<lb/>jmm fröwen hus – dz miner heren meining sye, dz sy der ordnung gestracks
+<lb/>nachgangen, so sy von minen heren händ, und nieman witter schelcken noch
+<lb/>bekünnbren, weder lützel noch vil. – Des glichen sol er mit jn<note>n korr. aus a.</note> reden von Hansen
+<lb/>Muris wegen.
+<pb n="205" facs="0253"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 496r: <hi rend="italic">Eintrag Petermann Etterlins zu oder nach mentag nach sant Jacobs tag =</hi> <hi rend="italic">[1479] Juli 26, vor sant <persName>Oswaltz</persName> tag = [1479] August 5.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Bei der im Text erwähnten Verordnung handelte es sich wohl kaum um eine der überlieferten Satzungen, welche das Frauenhaus betreffen (Nr. 47, Nr. 120 Art. 2, Nr. 141). Eher käme der Eid des </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Frauenwirts in Frage. Dieser ist zwar erst als Nachtrag in das Eidbuch (Nr. 338) eingefügt worden</hi> <hi rend="italic">(dort Art. 100), doch ist anzunehmen, dass er schon vor der Entstehungszeit dieses Nachtrags</hi> <hi rend="italic">existierte (möglicherweise in einer älteren Fassung).</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

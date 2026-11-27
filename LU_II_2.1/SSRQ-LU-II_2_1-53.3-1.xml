@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Aus dem Zinsrodel des Grosskelleramtes des Klosters St. Urban</title>
+        <editor>
+          <persName>
+            <forename>August</forename>
+            <surname>Bickel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2002-01-01" to-custom="2002-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_2_1-53.3-1</idno>
+        <idno type="uuid">bde54a0f-ae91-4ef5-9e91-736d3701e8bc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU COD KU 599, 14v</idno>
+          </msIdentifier>
+          <head>Aus dem Zinsrodel des Grosskelleramtes des Klosters St. Urban</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1510-01-01" to-custom="1510-12-31" calendar="julian">1510 bis 1511</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.1 (Vogtei Willisau 1407-1798. Erster Halbband: Freiamt, Grafschaft, Landvogtei
+    Willisau, S. 207–208), Nr. 53c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.1/LU_II_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="207" facs="0226"/>
+      <div>
+        <p><lb/>1510 Jtem Hans Mangold tenetur presentj iij ß minus xj dn. und vjj fiertel spel-
+<lb/>ten; ferner ist er noch von alten Zinsen 5 Pfund 18 Schilling 2 Denar und
+<lb/>7 Viertel Spelten schuldig.
+<lb/>Jtem Ülly Grenj tenetur presentj j ß xvij dn., vj fiertel spelten; ferner ist
+<lb/>er noch von alten Zinsen 4 Pfund 6 Schilling schuldig.
+<lb/>Jtem Clewj Grenj tenetur presentj vomm obren hoff iij ß ij dn., vij fiertel
+<lb/>spelten; ferner ist er noch von alten Zinsen 15 Pfund 4 Schilling 10 Denar
+<lb/>und 6 Mütt Spelten schuldig.
+<lb/>1511 Beim Eintrag von 1511 sind Zinsen und Zinszahler die gleichen, nur die
+<lb/>Beträge der alten Schulden haben sich verändert.
+<pb n="208" facs="0227"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Eintrag im Zins- und Rechnungsbuch des Grosskelleramtes von 1510–1511: StALU, COD KU</hi> <hi rend="italic">599, 14v (1510; danach der Druck), 63r (1511). Abkürzungen bei den Naturalabgaben (fl. und</hi> <hi rend="italic">spltn.) wurden aufgelöst, nicht aber bei den Geldsorten (dn. und ß).</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Feueralarm</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-246.2-1</idno>
+        <idno type="uuid">f4ccce98-89da-4ed6-b5bb-61c51336a390</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 3 fol. 82r: Eintrag des Heinrich Golz zu oder nach Consules, centenarii, feria 4a post</idno>
+          </msIdentifier>
+          <head>Feueralarm</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1422-11-18" calendar="julian">1422 November 18 oder danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 336–337), Nr. 246b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="336" facs="0412"/>
+      <div>
+        <p><lb/>[1] Jtem man sol besorgen: Wenn für usgät, dz man im <placeName>Hof</placeName> stürme mit der
+<lb/>grossen gloggen.
+<lb/>[2] Jtem Heinr. von Mos, <persName>Dierikon</persName>, <persName>Meggen</persName>, <persName>Hunwil</persName>, <persName>Scherer</persName>, <persName>Michelman</persName>,
+<lb/><persName>Hensli Smit</persName>, <persName>Krebsinger</persName> und der schultheis sint darüber gesetzt: Wenn für us
+<lb/>gät, die sōnd besorgen die tor und stürmen und ander ding, als si notdürftig
+<lb/>dunkt.
+<pb n="337" facs="0413"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 3 fol. 82r: <hi rend="italic">Eintrag</hi> des <persName>Heinrich</persName> Golz zu oder nach Consules, centenarii, feria 4<hi rend="sup">a</hi> post Othmari = [1422] November 18 (Druck). – StALU COD 1245 von 1573, fol. 104r: Verkürzte <hi rend="italic">Ab-</hi> <hi rend="italic">schrift</hi> Renward Cysats (anschliessend an die Nr. 246a) </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Abzug</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1899-01-01" to-custom="1899-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_2_1-257-1</idno>
+        <idno type="uuid">c06b3e61-6de7-4490-b2f4-934ddcc2ede1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Abzug</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1601-01-01" to-custom="1601-12-31" calendar="unknown">1601-07-07</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/2.1 (Das Stadtrecht von Baden, S. 260–261), Nr. 257; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_2.1/AG_I_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="260" facs="0284"/>
+      <div>
+        <p><lb/>Während der Jahresrechnung treffen Schultheis Hans Rudolf
+<lb/><persName>Sager</persName>, <persName>David Tscharner, des Rates</persName> von Bern, vnd <persName>Anton von Erlach</persName>,
+<lb/>im Namen <placeName>Berns</placeName>, vnd <persName>Ulrich Dorer</persName>, <persName>Hans Leupold von Egeri</persName>, der
+</p>
+        <p><pb n="261" facs="0285"/><lb/>alte und der neue Schultheiss von Baden, und <persName>Anton Peyer im Hof</persName>,
+<lb/>des Rates zu Baden, im Namen der Stadt Baden, folgendes Überein-
+<lb/>kommen:
+<lb/>Das alle die, so von der <placeName>statt Bern</placeName> ein erbsahl alhie zu Baden
+<lb/>hinweg ziehen wellend, vom hundert fünf guldin ze abzug geben
+<lb/>föllend, desselichen föllend die vnsern, so in der statt Bern etwas
+<lb/>ererven möchten, auch ghalten werden.
+<lb/>StABaden: Ordnungen und Satzungen fol. 25.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^1 die Stunde fehlt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

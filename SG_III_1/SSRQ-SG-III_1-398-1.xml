@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Appellationsgulden</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-398-1</idno>
+        <idno type="uuid">acda7980-2aa0-4569-8338-1794d6681dd1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Appellationsgulden</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1684-07-11" calendar="unknown">11. Heumonat 1684</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 543), Nr. 398; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="543" facs="0576"/>
+      <div>
+        <p><lb/><hi rend="italic">Kundschaftsaufnahme:</hi> Herr amen, lantzfänderich <persName>Joseph</persName> Kleger ret bei
+<lb/>seinem ambtseid, so er dem gotshus geschworen, noch deme an ine gezüget ist
+<lb/>worden, daß ihme noch woll in wüßen, daß uf ein zit herr kanzler zuo gewonter
+<lb/>zit die noch altem bruch geübte meyengmeind gehalten und alhier an offent-
+<lb/>licher gmeind geret, daß wan einer ein stritsach appellieren wolle, soll allwägen
+<lb/>der begärende den appellationsguldý den sällbigen dag alsobald erlegen einem
+<lb/>jewilligen ambtsman, zue vermidung witeren und mereren stritigkeit. So es
+<lb/>der begärende übersächen wurde, solle er der appallation [!] nit mer fähäig [!],
+<lb/>sonderen für das sällbig mol darvon abgewisen sin, und das us befälich ihro
+<lb/>hochfürstlich gnaden.
+<pb facs="0577"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Diese Kundschaftsaussage bestätigt auch Hafrichter Jakob Achermann.</hi> <hi rend="italic">Original</hi> im Stiftsarchiv Einsiedeln, H·MA 8. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

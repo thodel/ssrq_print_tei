@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tarif des châtelains et curiaux</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1029-1</idno>
+        <idno type="uuid">8ab468d9-2952-4a7d-b3f7-dc9414416cbe</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Tarif des châtelains et curiaux</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1563-01-15" calendar="julian">15. I. 1563</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 135–136), Nr. 1029; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="135" facs="0159"/>
+      <div>
+        <p><lb/>Chastellains et curiaux ont esté apelés pour prester serment
+<lb/>d'observer le taux de leurs exactions, selon qu'il a esté reformé; le-
+<lb/>quel ayans veu, ils ont accepté et juré d'observer.
+<lb/>Icy mesmes lesd. chastellains ont requis de commander aux cu-
+<lb/>riaux de ne point expedier d'actes qu'elles ne soient selles. Arresté
+</p>
+        <p><pb n="136" facs="0160"/><lb/>que lesd. curiaux n'expedient rien portant seau qu'il ne soit sellé ou
+<lb/>le seau payé au chastelain.
+<lb/>R. C., vol. 57, fol. 185 v°.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Cette crie a esté faite le même jour; la peine est de 60 solz (R. publ. 2, fol. 196 v<hi rend="sup">o</hi>). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

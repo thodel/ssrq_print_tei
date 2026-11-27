@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Reckweg und Wuhrpflicht längs der Linth</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-135.2-1</idno>
+        <idno type="uuid">e5d02745-6620-4d99-8490-b5da15d96217</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 4, Nr. 4</idno>
+          </msIdentifier>
+          <head>Reckweg und Wuhrpflicht längs der Linth</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1788-05-13" calendar="unknown">13. Mai 1788</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 233), Nr. 135; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="233" facs="0266"/>
+      <div>
+        <p><lb/>Da laut der anzeig der herren deputierten der ehrsamen landschaft Gaster die
+<lb/>reckwege in sehr großem zerfahl sind, wordurch sie die benöthigten wuhrungen
+<lb/>nicht wohl erhalten können, umb ihr land vor gefahr und schaden bestmöglich
+<lb/>zu versichern; mithin umb hochobrigkeitliche hilfshand gebetten, damit die
+<lb/>schiffmeisterei zu erfüllung ihrer pflichten angehalten werde; hingegen die
+<lb/>schiffmeistere über nachlässigkeit in erstellung der wuhren gegen die landschaft
+<lb/>Gaster sich geklagt haben, als haben meine gnädige herren und obere befunden,
+<lb/>daß dieses geschäft auf beiden seiten betrachtet von sehr großer wichtig-
+<lb/>keit, und gefahr in längerem verzug sei. Dahero wird vor unser ort hiermit er-
+<lb/>kant, daß herr landvogt <persName>Burger</persName> fürdersamst auf den augenschein kehren und
+<lb/>sowohlen das schiffamt als die vorgesetzten der landschaft Gaster hierzu avi-
+<lb/>sieren und selbigen von stuck zu stuck, wo es nöthig ist, anzeigen und befehlen
+<lb/>solle, wo sie die wuhr und reckweg zu verbessern haben, damit beide theil ihre
+<lb/>schuldigkeit unverzüglich befolgen. (Datum.)
+<lb/>Landschreiber <persName>Kubli</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 4, Nr. 4. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

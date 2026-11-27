@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Nomination du métral de Daillens</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-588-1</idno>
+        <idno type="uuid">36623931-b20d-437e-b43f-b708d4a9dab3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C V a 1885</idno>
+          </msIdentifier>
+          <head>Nomination du métral de Daillens</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1429-01-01" to-custom="1429-12-31" calendar="julian">15 IV 1429</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 588; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="801" facs="0833"/>
+      <div>
+        <p><lb/>Nos... canonici ecclesie Lausanne notum facimus universis... quod
+<lb/>nos... de industria, legalitate et probitate dilecti nostri Petri <persName>Gabet</persName> civis
+<lb/>Lausanne informati et confidentes, eundem Petrum presentem constitu-
+<lb/>mus, creamus, facimus et ordinamus mistralem et iudicem secularem in
+<lb/>dicto loco de Dalliens pro nobis, preposito et capitulo ac prebendariis pre-
+<lb/>dictis, dantes eidem plenam potestatem et mandatum speciale et generale
+<lb/>huiusmodi mistralie officium exercendi in dicto loco de Dalliens et alibi
+<lb/>ubi expe[ct]iens fuerit citandi, barrandi, saisinandī, pignorandi, iudicandi,
+<lb/>reapportandi et exequendi ac generaliter omnia alia et singula faciendi et
+<lb/>exercendi que circa huiusmodi officium fieri debent et exerceri...
+<lb/>Recepto prius ab eodem Petro... iuramento quod huiusmodi mistralie
+<lb/>officium bene et fideliter exercebit, quoque bonum et iustum iudicium de
+<lb/>causis coram ipso ventilandis inter quascunque personas faciet et reddet
+<lb/>secundum lausanensem et loci consuetudinem, neutram partem dictorum
+<lb/>litigantium favendo, omni amore, favore, affinitate, consanguinitate, odio
+<lb/>obmissis et reiectis... Datum et actum in capitulo dicte ecclesie propter
+<lb/>suprascripta convocato die decima quinta mensis aprilis, anno Domini
+<lb/>millesimo quatercentesimo vicesimo nono.
+<pb facs="0834"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C V a 1885 (Parchemin original) </p>
+      </div>
+      <div>
+        <p>Sceau manquant de l'official. </p>
+      </div>
+      <div>
+        <p>51 801 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Morgengabe und Kram</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-28-1</idno>
+        <idno type="uuid">c7f6d573-380a-4579-81ad-903b3c798fa6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 1 fol. 298r</idno>
+          </msIdentifier>
+          <head>Morgengabe und Kram</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1427-02-12" calendar="julian">1427 Februar 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 22), Nr. 28; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="22" facs="0072"/>
+      <div>
+        <p><lb/>[1] Unser herren schulth[ei]s, ret und hundert hant sich geoinbert, das ye ein mor-
+<lb/>gengab in alle weg fry ist und sin sol.
+<lb/>a–Ret und hundert hant diss gesterkt sexta ante Galli anno etc. mccccxxxix<hi rend="sup">0–a 1</hi>.
+<lb/>[2] Aber umb ein krän: Wenn ein man sin frowen ein krän globt und er ir den
+<lb/>slät uff ein stuk oder ligend güt oder uf ein stuk varentz gütz, daran sol denn die
+<lb/>frow habend sin vor mengklichemm, also das si kuntschaft denn hab umb den
+<lb/>krän, wie vil des<note>Davor gestrichenes s.</note> sy.
+<lb/>[3] Wo aber ein man sim wib für iren krän insetzt und den slät uff alles sin güt,
+<lb/>was er het oder yemer gewünt, wenn denn der man abgät, so sint sin gelten sin
+<lb/>erben. Die sond denn vor dem krän gän. Und wenn den gelten vergulden wirt,
+<lb/>denn mag ein frow wol mit ir hand den krän behan åne kuntschaft.
+<lb/>Actum die Mercurii ante <persName>Valentinii</persName> anno mccccxxvij<hi rend="sup">0</hi>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 1 fol. 298r (alt 1B fol. ccij): <hi rend="font_change">Eintrag</hi> wohl des Heinrich Golz. Zitiert: von Segesser, Rechtsgeschichte 2,449 Anm. 1 (Art. 2, 3). </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Der Text schliesst in RP 1 an RQ LU 1/1 Nr. 184b (mit verwandtem Inhalt) an. – Art. 2 und 3 entsprechen RQ LU 1/1 Nr. 249a, b. 2. StALU RP 4 fol. 101r (alt 72r), gestrichener Eintrag des Heinrich Golz zu feria sexa post Purificationem = [1427] Februar 7: Für die hundert: Ob ein krän vorgän sôlt oder ein gebott, so ein man gestirbt. </p>
+      </div>
+      <div>
+        <p>a–a Nachtrag Egloff Etterlins.</p>
+      </div>
+      <div>
+        <p>1 1439 Oktober 9. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der Eid der Bäcker</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-10.1-1</idno>
+        <idno type="uuid">8aa59007-3c02-403a-a17d-392a9c0a1bc9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 93v</idno>
+          </msIdentifier>
+          <head>Der Eid der Bäcker</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1426-07-24" calendar="julian">1426 Juli 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 7), Nr. 10a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="7" facs="0057"/>
+      <div>
+        <p><lb/>Phister.
+<lb/>Die phister all sond swerren, dz si nit frūger ufstān sōllent ze bachen, denn^a so
+<lb/>man zen Brüdern metti lūt. Und sond zem tag und zer nacht nit me bachen denn
+<lb/>ij, jnen wurd denn ze Wiennacht fūrer erloubt von eim schulth[eis] oder amann.
+<lb/>Von Ostern untz ze sant <persName>Verenen</persName> tag^1 so sōnd si für x hin tags nit an fān ze ba-
+<lb/>chen. Und von sant Verenen tag^1 für echtive hin sond si nit an fān bachen. – Und
+<lb/>wenn einr gebacht, wz glūt einr denn maht, die sol er lān ligen ein tag und nacht,
+<lb/>ee ers yenanthin trag. Und weler mit sprüwern heitzt, wenn denn einr die velsch
+<lb/>usziet, dz sol er ze stund lōschen mit wasser.
+<pb facs="0058"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 93v (alt 64v): <hi rend="italic">Eintrag</hi> des Heinrich Golz mit dem Hinweis Consules, centenarii zu feria quarta post^b Margrete^2 = [1426] Juli 24. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Am linken Rande von der Hand von Golz phister. – Registereintrag des Heinrich Golz, RP 4 fol. 19v: Wie die phister sweren sollent. Dort ebenfalls von Golz am Rande phister. 2. Ältere Version des Eides: RQ LU 1/1 Nr. 229. </p>
+      </div>
+      <div>
+        <p>a Davor gestrichen s. b Über der Zeile für gestrichenes ante. </p>
+      </div>
+      <div>
+        <p>1 September 1. 2 Zum Margaretentag (in Luzern am 20. Juli) vgl. RQ LU 1/1 Nr. 292 Anm. 1. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

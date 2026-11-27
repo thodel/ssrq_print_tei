@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzugbrief</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-24.2-1</idno>
+        <idno type="uuid">dc303275-26b6-4e10-8b02-d56b6c96d903</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH C. V. 3. 9^a [früher G. A</idno>
+          </msIdentifier>
+          <head>Einzugbrief</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1600-05-14" calendar="unknown">1600 Mai 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten), Nr. 24; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="475" facs="0493"/>
+      <div>
+        <p><lb/>Auf Bitten der Gemeinde Dübendorf erhöhen BM. &amp; R. von <placeName>Zürich</placeName>
+<lb/>das Einzugsgeld für den zürcherischen Einzüger und den früheren Gemeinde-
+<lb/>insassen auf 30 fl., für den nichtzürcherischen Eidgenossen auf 60 fl. und
+<lb/>ebensoviel dem Obervogt als Schirmgeld. Die Vorschriften betreffend den
+<lb/>Landesfremden bleiben unverändert, ebenso die Bestimmung wegen der Weid-
+<lb/>und Holzgerechtigkeit eines halben Hausanteils.<hi rend="sup">1</hi> Gemeindeinsassen, die aus
+<lb/>irgend einem Grunde genötigt sind, huf und heim zu verkaufen, sollen in
+<lb/>der Gemeinde geduldet werden, aber ir grechtigkeit in holtz und veld, wunn
+<lb/>und weid verwurckt und an der gmeind weder zu meeren noch zu minderen
+<lb/>haben so lang, biß sy in der gmeind widerumb eigen und erb erkouffend und
+<lb/>überkommend, auch soveer das sy zevor dheim andern schirm ald dorffrecht an
+<lb/>sich genomen, sonder unverrugkt in der gmeind verbliben, ir dorffrecht uff
+<lb/>ein ntuws mit fünffzehen pfunden erkouffen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 28/65 cm. St. A. Z., C. V. 3. 9^a [früher G. A. Dübendorf]. Konzept ebend. A. 99. 1. — Kopie auf Bl. 47–49 der Hs. D der Offnung. </p>
+      </div>
+      <div>
+        <p>Siegelfragment am Perg.-streifen. Dorsualnotiz: Inzugbrief der gmeind zu Dübendorff anno 1600. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

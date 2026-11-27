@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Restriction des titres de noblesse employés dans les écritures de LL.EE. – Ordre de constituer un Nobiliaire du Pays de Vaud</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-220.1-1</idno>
+        <idno type="uuid">5ea3e529-3ad8-412e-a27a-f749a1785284</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Restriction des titres de noblesse employés dans les écritures de LL.EE. – Ordre de constituer un Nobiliaire du Pays de Vaud</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1731-01-13" calendar="unknown">1731 janvier 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 633), Nr. 220a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="633" facs="0680"/>
+      <div>
+        <p><lb/><note>p. 629vo, al. 1</note>Erkantnuß ansehend die titulatür welttschen lands.
+<lb/>Über meiner gnädigen herren befehl vom 9ten januarij ansehend die titulatür
+<lb/>welttschen lands, haben meine gnädigen herren welttsch sekelmeister und ven-
+<lb/>ner für einmahl erkent, es solle in vorfallenden occasionen und expeditionen, so
+<lb/>unter dem nahmen meiner gnädigen herren zu stehen kommen, den adenlichen
+<lb/>titul niemand geben werden, als denenjenigen geschlechtern deren adel vor mei-
+<lb/>nen gnädigen herren und oberen, rät und burgern examiniert und admittiert wor-
+<lb/>den. Damit dann das anbefohlne systema außgearbeitet werden könne, solle in
+<lb/>dem <orgName>obercommissariat</orgName> die confection des vorhabenen nobiliarij soweit möglich
+<lb/>beforderet werden.
+<lb/>Actum den 13 januarij 1731.
+<lb/><hi rend="italic">ACV Ba 2, 1, fol. 269vo.</hi>
+</p>
+        <p><lb/><hi rend="italic">Arrêt de la Chambre des bannerets, sur ordre du Conseil. Dans les écritures ex-</hi>
+<lb/><hi rend="italic">pédiées au nom de LL.EE., il est interdit de donner le titre de noble à d'autres</hi>
+<lb/><hi rend="italic">familles vaudoises que celles dont la noblesse est reconnue par le Conseil des</hi>
+<lb/><hi rend="italic">deux cents. Ordre au <orgName>Commissariat général</orgName> de confectionner un Nobiliaire du</hi>
+<lb/><hi rend="italic">Pays de Vaud.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">REMARQUE</hi> <hi rend="italic">Un Nobiliaire du Pays de Vaud est conservé aux Archives cantonales vaudoises à Lausanne</hi><hi rend="sup">6</hi>. In-* <hi rend="italic">complet, ce registre fait à peine état d'une dizaine de familles</hi><hi rend="sup">7</hi>. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Charges des habitants de Vernay au profit d'Humbert de Thoire et Villars</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-439-1</idno>
+        <idno type="uuid">0fae1093-1605-4df6-aa1a-18958ded30bf</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C VII a 195, p archemin original, 20 x 15,5 cm</idno>
+          </msIdentifier>
+          <head>Charges des habitants de Vernay au profit d'Humbert de Thoire et Villars</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1290-02-14" calendar="julian">1290 février 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 517–519), Nr. 439; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="517" facs="0553"/>
+      <div>
+        <p><lb/>Nos vir illustris Humbertus dominus de Thory et de Villars notum facimus uni-
+<lb/>versis presentes litteras inspectoris quod cum homines seu habitatores, ville dicte
+<lb/>de Verney site subtus villam de <placeName>Brussins</placeName> tenerentur nobis et heredibus nostris
+<lb/>facere et solvere unum giestum singulis annis, quod nos ex certa scientia nostra
+<lb/>quittavimus et quittamus et solvimus in perpetuum pro nobis et successoribus
+<lb/>nostris habitatoribus dicte ville de Verney et eorum heredibus dictum giestum et
+<lb/>quicquid iuris aut alterius racionis quod vel quam exigere poteramus ab habita-
+<lb/>toribus dicte ville de Verney racione giesti supradicti pro duodecim denariis
+<lb/>monete bone Gebennarum nobis vel mandato nostro solvendis et reddendis an-
+<lb/>nuatim in festo omnium sanctorum pro quolibet casali in quo focus seu ignis te-
+<lb/>neretur.
+<lb/>Promittentes per iuramentum a nobis corporaliter prestitum super sancta dei
+<lb/>evangelia contra istam quittacionem giesti aut contra istud instrumentum in fu-
+<lb/>turum ullatenus non venire nec alicui contravenire volenti in aliquo consentire.
+<lb/>Qui duodecim denarii qui debent nobis solvi annuatim pro quolibet casali in
+<lb/>quo ignis teneretur in dicta villa de Verney debent ab habitatoribus dicte ville de
+<lb/>Verney vel a mandato ipsorum solvi et reddi apud Albonam annuatim termino
+<lb/>supradicto.
+</p>
+        <p><pb n="518" facs="0554"/><lb/>In cuius rei robur et testimonium habitatoribus dicte ville de Verney tradidimus
+<lb/>presentes litteras sigilli nostri munimine sigillatas.
+<lb/>Actum mense februarii anno domini millesimo ducentesimo nonagesimo in
+<lb/>festo beati Valentini.
+</p>
+        <p><pb n="519" facs="0555"/><lb/>ADDENDA
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">ACV, C VII a 195, p</hi> <hi rend="font_change">archemin original</hi>, <hi rend="italic">20 x 15,5 cm, sceau manquant de Humbert de Thoire et</hi> <hi rend="italic">Villars.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

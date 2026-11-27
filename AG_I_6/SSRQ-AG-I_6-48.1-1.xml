@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Spruch in einem Einzelfall</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_6-48.1-1</idno>
+        <idno type="uuid">b25aaa72-cd1c-40f0-bbd0-f6a8191bbee5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Spruch in einem Einzelfall</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>a) Spruch in einem Einzelfall vom 16. VI. 1483: Die Ratsboten der Eidgenossen entscheiden den Streit zwischen der Stadt Mellingen und Vlrich Aman dem müller auf die Klage der Stadt, wie das fy die höffe vsweendig ir statt hievor vmb ein mercklich summ geltes zu ir stat handten dorumb koufft hetten, das man fy än</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1483-06-16" calendar="julian">1483 VI. 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 322–323), Nr. 48a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="322" facs="0348"/>
+      <div>
+        <p><pb n="323" facs="0349"/><lb/>dem end rüwig lassen vnd nieman inen vff die selben höffe vnd hoff-
+<lb/>stet bůwen, dem nach sy getrůweten, V̄<persName>lrich Aman</persName> sy ouch an dem
+<lb/>end mit sim buw, den er jetz vnderstůnde ze tůnd, vmbekumbret
+<lb/>lauffen sölte, nach Anhören der Antwort des Beklagten, er hette in den
+<lb/>selben höffen eigengůtter vnd stuck, die nůt der von Mellingen werend;
+<lb/>wie wol er inen die verzinfen můste, dawider er nit wär, hoffte er
+<lb/>doch, das er nůtdestminder sin behůsung vnd anders zů siner not-
+<lb/>tůrfft bůwen möchte, in der Weise, dz V̄lrich Aman sin behůsung
+<lb/>vnd den bůw, so er angefangen hätt, an den enden wol vff das sin
+<lb/>bůwen nůtzen vnd niessen mág, doch vnwůstlich denen von Mellingen
+<lb/>in ir effe vnd dem iren an den selben höffen vnd alsso das V̄lrich
+<lb/>Aman inen nůtdesterminder iren jārlichen zimß wie bißhär von den
+<lb/>selben gůttern vnd hoffstätten gebén sol vnd das ouch beid teyl ir
+<lb/>veldfert <placeName>weidgáng</placeName> vnd sachen gůttlich vnd frůntlich gegen einandern
+<lb/>brůchen söllend, wie sy das bißhär getan hand. — Geben vff mentag
+<lb/>nach Viti vnd Modesti 1483.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^a sie! ^b so ist beim Umbrechen der Zeile wiederholt. </p>
+      </div>
+      <div>
+        <p>Original: Perg. 30/19 cm im Stadtarchiv Mellingen: Urk. 65. Das Siegel Hans <persName>Spillers</persName>, Vogts zu Baden, ist eingehängt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

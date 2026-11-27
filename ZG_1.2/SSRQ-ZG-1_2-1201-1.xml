@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Banholz zu Walterten Risch</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1972-01-01" to-custom="1972-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_2-1201-1</idno>
+        <idno type="uuid">985e6c98-852c-4966-b702-7136bf09e70f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Banholz zu Walterten Risch</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1511-05-28" calendar="julian">vor 1511 Mai 28<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt), Nr. 1201; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="634" facs="0084"/>
+      <div>
+        <p><lb/>gelegen, genempt im Lo, hand min herren ußgangen und gemar-
+<lb/>chet, und vad an die march und stost das selb holtz ze einer siten
+<lb/>an das gült, genant den Geringlotten stein, das <persName>Heini Asper</persName> ze disen
+<lb/>zitten innehat, und da dennen uff an dero von Hünnerberg holtz,
+<lb/>an den marchstein; vad von dem selben margstein an die Renneg-
+<lb/>gerten an den margstein und da dennen den marchsteinen nach den
+<lb/>Hollen weg immer me an die marchen untz an die Leingrüben, wie
+<lb/>das jetzt gemarchet ist, und da dennen dem graben und marchen
+<lb/>nach bis an Stumpen tannen, und da dennen den rein nider bis an
+<lb/>des Aspers rein, und da für sich ushin untz an der Bücheren bifang,
+<lb/>und da dennen wider an den Geringlotten stein.
+<lb/>[4] Item so ist dis das Nider holtz, stost einhalb an Uelis Tweren-
+<lb/>boltz hußmatten, anderhalb an <persName>Henslis</persName> Twerenboltz matli, und
+<lb/>von dem mâtlin an Bücheren mütter biffang, und von dem selben
+<lb/>den weg durch nider an die sträß bis widerumb an Uelis Tweren-
+<lb/>boltz hußmatten.
+</p>
+        <p><lb/>(Vor 1511 Mai 28.)<note>Geschrieben von der Hand des Hans Seiler, gestorben zu Anfang des 16. Jh. 2 Fürsee (Zugersee). 3 Rufibach Wv.</note>
+<lb/>1201. Rat und Burger von Zug kaufen vom Gotteshause <placeName>Muri</placeName> das <placeName>Bannholz</placeName>
+<lb/>zu Walterten R.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>BAZug, Bürgerbuch I fol. 17. – Druck: UBZG Nr. 1746. </p>
+      </div>
+      <div>
+        <p>BAZug, Bürgerbuch I fol. 18. – Druck: UBZG Nr. 2506 (1971 a). </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Das Bannholz wird im Markungsbrief vom 28. Mai 1511 genannt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zinsrodel Fraumünster</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_1-15-1</idno>
+        <idno type="uuid">f4179ff7-d590-4991-aeac-de5444bd0f9a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zinsrodel Fraumünster</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1278-01-01" to-custom="1278-12-31" calendar="julian">(1278 ff)</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt), Nr. 15; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="48" facs="0086"/>
+      <div>
+        <p><lb/>[I] Ar. et H. fratres a dem Büle de Niderunkamo<note>Niedercham Ch. 2 Frauenthal Ch.</note> annuatim dimi-
+<lb/>dium lib. cere et 1 d.
+<lb/>Adelh. relictca Uol. ab dem Büle de Niderunkamo I fertonem cere.
+<lb/>Item sorores de Vröwuntal<note>Nr. 79 a. – Druck: QW II, 2, S. 250 f.</note> 15 s de decimis circa Chama. Item 2 den.
+<lb/>de bonis … filie sororis H. de Curia, militis, sitis in Hedingen<note>ZH.</note> et in
+<lb/>Berchein<note>Berikon AG.</note>.
+<lb/>[II] Villicus de Capella<note>Meierskappel LU.</note> solvit annuo 9 mod. tritici et 15 seracia
+<lb/>quotlibet valens 4 s. Item 30 pisces chambalche. Item 28 d de
+<lb/>Chienbön<note>Chie- men (Meierskappel LU).</note>. Item 4 s de Waltrât<note>Walterten R.</note>. Item 2 mod. nucum. Item 1 mod.
+<lb/>milii et 1 mod. fabarum et notetur, quod de quolibet seracio annua-
+<lb/>tim dantur 2 d adducenti.
+</p>
+        <p><lb/>(Um 1300)
+<lb/>16. Wachszins-Rodel des Fraumünsters
+</p>
+        <p><lb/>Min fröwe von Fröwental gebent von dem güte ze Nidrun Kame
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Or. StAZürich, Urk. Fraumünsterarchei C II</p>
+      </div>
+    </back>
+  </text>
+</TEI>

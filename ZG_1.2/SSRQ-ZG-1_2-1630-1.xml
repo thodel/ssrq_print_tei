@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Dorfrecht</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1972-01-01" to-custom="1972-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_2-1630-1</idno>
+        <idno type="uuid">eda1265f-57fe-4eb0-add5-17db5572cf33</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Dorfrecht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1472-11-18" calendar="julian">1472 November 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt, S. 905), Nr. 1630; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="905" facs="0355"/>
+      <div>
+        <p><lb/>Ein in Zug versammeltes Schiedsgericht bereinigt den Streit des Martin
+<lb/><persName>Schneider</persName>, wohnhaft in der Bolzergarten, außerhalb des Dorfs Stein-
+<lb/>hausen, mit den Dörfern Blickensdorf B und <placeName>Üerzlikon</placeName> (Kappel ZH).
+<lb/>Schneider, der das Dorferecht in Steinhausen gekauft hat und sein Gut
+<lb/>dort versteuert, beansprucht eine Gerechtigkeit im Gemeinwerch. Ent-
+<lb/>scheid: (1) Die beiden früheren Spruchbriefe vom 15. November 1430
+<lb/>und vom 11. Juni 1451 bleiben in Kraft. (2) Schneider darf eine Ge-
+<lb/>rechtigkeit im Gemeinwerch, dem <placeName>Schmaltholz</placeName>, nutzen. (3) Die alten
+<lb/>Rechte der drei Dörfer werden nicht beeinträchtigt. (4) Jede Partei
+</p>
+        <p><pb facs="0356"/><lb/>trägt die eigenen Gerichtskosten. (5) Das Schiedsgericht bleibt für künf-
+<lb/>tige Streitigkeiten zuständig.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Or. Perg. (sehr beschädigt) Genossenschaftsarch. Steinhausen. – Kop. Pap. (17. Jh) im BAZug Nr. 286. – Reg.: UBZG Nr. 1160. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

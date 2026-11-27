@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Laufenburg geht als Pfandschaft an Burgund über</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_6-127-1</idno>
+        <idno type="uuid">f0dded72-16bf-4412-b671-15e0cf49e3bb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Laufenburg geht als Pfandschaft an Burgund über</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Herzog Sigmund von Österreich verpfändet dem Herzog Karl von Burgund und Brabant eine Reihe Städte und Burgen (urbes, castra et opida), die zum Teil der Graschaft Burgund benachbart sind und die er propter insolentiam et rebellionem Switzerorum et eorum adherentium, inimicorum nostrorum, nicht pacifice uti konnte, um 50,000 Gl. rh., näm- lich die Landgraschaft im Elsass und die Graschaft Pfirt und im einzelnen je mit ihren Zugehörden castrum et dominium Ortenberg, opi- dum Berkeheim, castrum et opidum Ensisheim, castrum Ysenheim, ca- strum Landfer, castrum opidum et dominium Pheretorum, castrum opidum et dominium Altkirch, castrum opidum et advocatiam de Thann, opidum Sennheim cum villagio Steinbach, opidum Masmünster, opidum Rotenberg cum loco in quo fuit castrum, castrum opidum et dominium Blumberg, castrum opidum et dominium Beffort, locum castri cum do- minio et officiis de Rosenuels, castrum opidum et dominium Thatten- ried, locum et opidum in quo erat castrum Rinnelden nomine Lapis cum</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1469-01-01" to-custom="1469-12-31" calendar="julian">1469-05-09</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 122–123), Nr. 127; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="122" facs="0148"/>
+      <div>
+        <p><pb n="123" facs="0149"/><lb/>dominiis et attinenciis citra et vltra Renum, opidum <placeName>Rinellden</placeName>, opi-
+<lb/>dum Sekchingen, opidum castrum et dominium <placeName>Lauffenberg</placeName>, opidum
+<lb/>Waltshut et castrum Hawenstain cum burgo et comitatu Nemoris.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. in den Archives départementales de la Côte-d'Or B 1049. Drucke: Schweiz. Museum für hist. Wissenschaften II 299–304; L. Stouff, Les 5 origines de l'annexion de la Haute-Alsace à la Bourgogne, 1901, II 99–103, FRAustr. Dipl. II 223 ff (nach einer Abschrift). Vgl. Witte, H. Zur Geschichte der Entstehung des Burgunderkriegs. Hagenau 1885. S. 5 ff. Durch Vertrag vom selben Tage gestattete Herzog Sigmund, dass Karl der Kühne auch die auf den genannten Städten und Burgen hastenden Pfandschaften einlöse. Stouff a. a. O. II 104–107. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

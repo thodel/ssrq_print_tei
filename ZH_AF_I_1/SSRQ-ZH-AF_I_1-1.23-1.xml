@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kundschaft betr. die Vogtei</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-1.23-1</idno>
+        <idno type="uuid">351b2b28-05ab-49e9-9687-c97531ddcdfc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kundschaft betr. die Vogtei</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1331-10-18" calendar="julian">1331 Oktober 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 434), Nr. 1; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="434" facs="0454"/>
+      <div>
+        <p><lb/>Wir her <persName>Jacob von Warte</persName>, ain vrier herre, ritter,<hi rend="sup">1</hi> kündin allen,
+<lb/>die disen brief sehent oder hörent lesen, und sprechin bi unserm ||
+<lb/>aide, das wir wissen, das dü vogtdie ze Benkon reht lehen ist von
+<lb/>dem gozhüse ze Rinowa und das wir si von dem selben gozhüse ||
+<lb/>ze rehtem lehen hatton und wir si bischof <persName>Rüdolfe</persName> seligen von
+<lb/>Costenz<hi rend="sup">2</hi> gaben und das bischof Rüdolf selige sprach, er wolte
+<lb/>dem || selben gozhüse ze Rinowe da wider geben ze Rorbos<hi rend="sup">3</hi> und tat
+<lb/>das nit und wart dem gozhüse von Rinowe nüzemit da wider und
+<lb/>swa man uns des von dis briefes wegen nit gelouben wil, da wellin
+<lb/>wir ze den hailigen ainen gelernten ait sweren, das wir wissen, das
+<lb/>die selbe vogteie ze Benkon von dem gozhüse ze Rinowe reht
+<lb/>lehen ist, und des ze ainem offnen urkünde, so henken wir unser
+<lb/>insigel offenlich an disen brief, der wart gegeben ze Neftenbach, do
+<lb/>man zalte von gottes gebürte drüzehenhundert driffig iar, dar
+<lb/>nach in dem ersten iare, an dem nehsten vritage nach sant
+<lb/>Gallen tult.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original, Perg. 6/24 cm. St. A. Z., Urk. Rheinau n° 38 [alte Bez. W IV. 4]. Regest: Cartellieri, Reg. 4280. </p>
+      </div>
+      <div>
+        <p>Keine Spur von Besiegelung. Dorsualnotiz: Von der vogty ze Benken. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

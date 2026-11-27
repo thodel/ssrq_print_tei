@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pierre d'Oron, coseigneur de Vevey, complète les franchises de la ville</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-269-1</idno>
+        <idno type="uuid">767cdc65-cdf1-4951-b1e3-cac9dbe4fe57</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Pierre d'Oron, coseigneur de Vevey, complète les franchises de la ville</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1290-05-01" to-custom="1290-05-31" calendar="julian">1290 mai</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 289–290), Nr. 269; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="289" facs="0325"/>
+      <div>
+        <p><lb/>Notum sit omnibus tam presentibus quam futuris quod <persName>Petrus de Orons</persName> condo-
+<lb/>minus de <placeName>Viviaco</placeName> [...] instituit villam novam liberam in territorio des Cumunauz
+<lb/>[...] et hec sunt iura et forma libertatis dicte nove ville libere:
+<lb/><hi rend="italic">Suivent les 28 articles inchangés des franchises de 1240 (AC Vevey, E Bleu</hi>
+<lb/><hi rend="italic">3, publiés sous no. 268 supra).</hi>
+<lb/><hi rend="italic">S'y ajoutent les dispositions suivantes:</hi>
+<lb/>[29] Casalia ab anteriori parte teisata debent domino pro qualibet teisa XII
+<lb/>denarios in festo Beati Nicolai.
+<lb/>[30] Quilibet burgensis potest vendere domum seu casale suum cui voluerit
+<lb/>exceptis forciolibus et potentioribus personis domino dicte ville in quibus domi-
+<lb/>nus posset ius suum amittere et burgenses ville sua usagia consueta.
+<lb/>[31] Quilibet burgensis domum suam in quantum voluerit levare potest
+<lb/>excepto hoc quod merlos<note>lisez muros.</note>, fossata, ustensilia prop[e lacum] a parte ville non
+<lb/>faciat contra dominum et burgenses ali[quos]<note>effacé.</note>.
+<lb/>Ad hanc institutionem testes fuerunt [...].
+<lb/>Datum et actum mense maii anno domini millesimo ducentesimo quadra-
+<lb/>sino.
+<pb n="290" facs="0326"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC Vevey, E Bleu 1, <hi rend="italic">parchemin original</hi>, abîmé par l’humidité, 35 x 39 cm, sceaux manquants de Pierre d’Oron, de Girard d’Oron, chantre, et de Burcard de Fontaine. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

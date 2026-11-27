@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Metzger</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-248-1</idno>
+        <idno type="uuid">6869ce3b-9f27-4e8d-995a-53d06cd617e8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Metzger</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1461-01-01" to-custom="1461-12-31" calendar="julian">1461 VI 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 232), Nr. 248; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="232" facs="0256"/>
+      <div>
+        <p><lb/>Statutum est et ordinatum per aduocatum, consules et communi-
+<lb/>tatem ville Mureti, quod omnes carnifices ipsius ville Mureti non
+<lb/>debeant vendere quem pro castrone, quinysso teneantur et debeant
+<lb/>vendendo castronem dimittere in quolibet quarto castronis vnam partem
+<lb/>de la pibla, vt possit eminere ementibus, quod sit de castrone. Quod
+<lb/>si secus siat, committunt bannum XX<hi rend="sup">ti</hi> solidorum bone monete lauf.,
+<lb/>totienscunque de contrario scisse reperientur. Datum vicesima octaua
+<lb/>die mensis iunii anno domini millesimo CCCC LX primo. Quodquidem
+<lb/>statutum debet cridari, publicari, nunciari, sedente nobili Othonino
+<lb/>de Lauignyaco, aduocato.
+<lb/>Satungen VII S. 41.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

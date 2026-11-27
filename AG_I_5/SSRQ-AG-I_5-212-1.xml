@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fertigung auswärts gelegener Liegenschaften</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-212-1</idno>
+        <idno type="uuid">f073373a-283c-47dd-9574-38b078077cce</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Brugg-Buch A 447</idno>
+          </msIdentifier>
+          <head>Fertigung auswärts gelegener Liegenschaften</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1697-01-01" to-custom="1697-12-31" calendar="unknown">1697</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 396–397), Nr. 212; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="396" facs="0416"/>
+      <div>
+        <p><lb/>Wolgeachte ehrenvelte fromme fürnemme fürsichtige wolweise
+<lb/>insonders hochgeehrte herren [von <placeName>Brugg</placeName>].
+<lb/>Dieselben haben wir auf dero fründliches anlüchen in geneigter
+<lb/>antwort berichten wollen, daß die vürtigungen vmb verkaufte ligende
+<lb/>güeter zwüschen unseren burgeren und vßeren benachbenarten<note>sic!</note> aus
+</p>
+        <p><pb n="397" facs="0417"/><lb/>dem ampt Arburg, graffschaft Lenzburg und herrschaft Lucern nach
+<lb/>inhalt der von uralter zeit hero aufgerichteter verträgen also gehalten
+<lb/>worden, daß ein jeder kauf umb ligende güeter an dem ort, da der
+<lb/>verkäufer gerichtsgehörig, gefertiget werden müssen, gestalten wan
+<lb/>ein burger von dem anderen, oder auch ein vßerer von einem burger s
+<lb/>ein stuck erdriech, selbiges seye gleichwol innen oder vßer vnserm
+<lb/>statt twing gelegen, erkaufte, solches vor unserem statt gericht; wann
+<lb/>aber ein burger ein stuck erdriech von einem vßerern erhandelte, als-
+<lb/>dann solcher kauf allda, wo der verkäufer gerichtsgehörig, zu fertigen
+<lb/>gepührt, welches also kurzlich dasjenige, was wir dißfahls vnsere
+<lb/>hochgeehrte herren und nachbaren zu berichten wissen, selbige hiemit
+<lb/>nechst unserem fründlichen grüß dem schutz gottes zu allem wohlergehen
+<lb/>wol empfehlend und verbleibend
+<lb/>Unserer hochgeehrten herren und nachbarn jederzeit
+<lb/>dienstbereitwilligste
+<lb/>Schultheiß und rhat zu Zofingen.
+<lb/>Datum den 20. 9bris 1697.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>a sic! das Stiftbuch II 175 hat nach.</p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> vgl. hierüber oben S. 219<hi rend="sup">27</hi>; die Hälfte dieser Gült sollte für die Armen, die andere Hälfte für der Stadt Bau verwendet werden; so kam es, daß z. B. die ringmaur beyden stadt-weyeren nach anstatt vorher da gestandenen pallisades in dieser statt kosten allein hat müssen netiw gemacht werden a<hi rend="sup">o</hi>. 1668. Stiftbuch I 163. </p>
+      </div>
+      <div>
+        <p>Staatsarchiv Argau: Brugg-Buch A 447. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

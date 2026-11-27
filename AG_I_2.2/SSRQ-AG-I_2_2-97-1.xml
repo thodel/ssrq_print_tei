@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Geleitsordnung</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1899-01-01" to-custom="1899-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_2_2-97-1</idno>
+        <idno type="uuid">8f58d718-0337-4668-9cc4-e8719dccd4e5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Geleitsordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1536-01-01" to-custom="1536-12-31" calendar="julian">1536, 1. VIII</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/2.2 (Das Stadtrecht von Brugg, S. 175–176), Nr. 97; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_2.2/AG_I_2.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="175" facs="0189"/>
+      <div>
+        <p><lb/>Der gleitzrodel dess gleitz zů Brugg, vs dem alten rodel ernüwert
+<lb/>durch min gnedig herren schultheiss vnd rhaͤt der statt <placeName>Bern</placeName> am
+<lb/>ersten tag Augsten im xve drilig vnd sechsten jar.
+<lb/>Inhalt (im wesentlichen auf der Zollordnung von ca. 1460, oben
+<lb/>n. 18, beruhend):
+<lb/>Eyd der gleitslüten,
+<lb/>Eins verren eyd zů <placeName>Wildenstein</placeName> oder in der Ous, der das gleit
+<lb/>vsnimpt,
+<lb/>Was yetlich gült zů gleit geben sol:
+<lb/>Von wägnen,
+<lb/>Vom tuch,
+<lb/>Von schöffin leder,
+<lb/>Von ysen vnd metall,
+<lb/>Von korn vnd vassmuß,
+<lb/>Von win,
+</p>
+        <p><pb n="176" facs="0190"/><lb/>Vom vich,
+<lb/>Von wachs, öl, honig, farw,
+<lb/>Von anken, kës, ziger, vnschlitt,
+<lb/>Von falz,
+<lb/>Von vischen,
+<lb/>Von spezery vnd ander krämer züg,
+<lb/>Vom buchs.
+<lb/>Von sünderung des zoll vnd gleitz,
+<lb/><placeName>Zurzacher</placeName> Marktschiffe,
+<lb/>Amptlessen in der <placeName>herrschaft Schenkenberg</placeName> vnd die im Eygen,
+<lb/>Ingesessne burger der statt Bern,
+<lb/>Wie Solothurner in zoll vnd gleit gehalten söllen werden,
+<lb/><placeName>Lenzburg</placeName>.
+<lb/>Bestätigung durch Schultheiß und Rat zu <placeName>Bern</placeName> d. d. vff dem
+<lb/>andern tag Augstens 1536.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Pergamentlibell im StABr.: Urk. m 14; das <orgName>Berner</orgName> Sekretsiegel (mit ver- kehrtem S) hängt in hölzerner Kapsel. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

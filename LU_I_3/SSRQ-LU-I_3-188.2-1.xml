@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Revision der Neuregelung</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-188.2-1</idno>
+        <idno type="uuid">c4495c8d-93d3-47df-8556-17fda3299be2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 346v: Eintrag Melchior Russ d. Ä. zu oder nach sexta post Asscensionem anno et</idno>
+          </msIdentifier>
+          <head>Revision der Neuregelung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1480-05-12" calendar="julian">1480 Mai 12 — Juni 7</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 209), Nr. 188b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="209" facs="0257"/>
+      <div>
+        <p><lb/>Vonn der vischer ordnung wegen.
+<lb/>Rått und hundert hant sich bekent, gesetzt und geordnet vonn der vischeren
+<lb/>wegen, dz es bliben sol by der ordnung, als sy dz geschworen hant, doch jst jnen
+<lb/>abgelåssen, als^a nit me dann zwen visch köffer sin und dz die übrigen vischer
+<lb/>deheinen visch kouffen nach sag der ordnung, jst jnen gonnen und erloubt, dz die
+<lb/>vischer al visch kouffen mogen wie vor, doch usserthalb den ortten und zillen
+<lb/>nach sag der ordnung, doch dz sy die visch an Vischmerckt tragen und da veil
+<lb/>haben sollen. Und ob einer sprech, „ich han nit me dann die visch,“ so er dann
+<lb/>an merckt getragen hett, oder dz einer ein vischer fragt, „Hast nüt der oder dera
+<lb/>vischen?“ und ein vischer dz verseitte und sprech, „jch han kein visch“ oder „jch
+<lb/>han der ley vischen nit,“ so mag einer ein weibell jn^b die schiff laussen und
+<lb/>heissen gann, dz so geschöwen. Und vint der weibell, dz der vischer unrecht ge-
+<lb/>seit hatt, so sol der weibell dem vischer die visch nemen, so er verseit hatt. Und
+<lb/>dz sollen die weibell by jren eiden tün.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StALU RP 5B fol. 346v: Eintrag Melchior Russ d. Ä. zu oder nach sexta post Asscensionem</hi> <hi rend="italic">anno etc. lxxx^o = 1480 Mai 12, vor mitwochen nach Corporis Christi anno etc. lxxx^o = 1480</hi> <hi rend="italic">Juni 7.</hi> </p>
+      </div>
+      <div>
+        <p>^a <hi rend="italic">Davor gestrichen a.</hi> ^b <hi rend="italic">Davor gestrichen heissen.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

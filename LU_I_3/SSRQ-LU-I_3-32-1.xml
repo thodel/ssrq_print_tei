@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Preise für das Walken</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-32-1</idno>
+        <idno type="uuid">e9804abb-6b2f-4799-b056-0f702f82acdc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 222r: Eintrag Johannes Friinds</idno>
+          </msIdentifier>
+          <head>Preise für das Walken</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1464-04-16" calendar="julian">1464 April 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 44), Nr. 32; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="44" facs="0092"/>
+      <div>
+        <p><lb/>Mentag nach M[isericord]ia domini 1464
+<lb/>hand sich min herren die rât erkent von dera wegen, die da tûch hie walchen
+<lb/>wellent, das die den lon da von geben sôllent, als die ordnung<note>Nicht überliefert.</note> wyst, wie vil
+<lb/>die eln und<note>Davor gestrichen gi.</note> dz mess git, so sy den walcheren dz genth<note>Das t wohl nachgetragen, darüber gestrichenes g sowie d oder a. c Über der Zeile nachgetragen (von Russ d. Ä.). d Irrtümlich wiederholt.</note> jn ir hûser oder in die
+<lb/>walchen antwurtent und bevelhent, die es ouch dann eins wegs messen sond.
+<pb facs="0093"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 222r: <hi rend="italic">Eintrag Johannes Friinds.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. StALU RP 5B fol. 220r, <hi rend="italic">Eintrag Melchior Russ d. Ä.</hi> zu oder nach secunda post <persName>Pauli</persName> conversionem = [1464] Januar 30, vor 6<hi rend="sup">a</hi> post Appolonie = [1464] Februar 10: Jtem man sol<hi rend="sup">c</hi> allen walkeren<hi rend="sup">d</hi> verbietten, das niemann me walchen sôl, untz an min herren, usgenann die zwen tûchmacher, die mogen jr tûch, so sy selb machen, wol walken und sust deheis anders. 2. Eine mit einem Hammerwerk ausgerüstete Walke, welche sich bei den Mühlen in der Reuss befand, wurde ungefähr zur Zeit dieses Erlasses in Betrieb genommen (Glauser, in: Spreuer- brücke S. 20 f.). – Nicht viel später scheint die Stadt eine neue Mange errichtet zu haben (unten Nr. 48). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

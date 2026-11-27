@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Burgwerk</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-5.2-1</idno>
+        <idno type="uuid">c653b6af-1c86-4712-95fe-0654cff3238b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Burgwerk</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1387-01-01" to-custom="1388-12-31" calendar="julian">1387-1388</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 160), Nr. 5; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="160" facs="0180"/>
+      <div>
+        <p><lb/>a) Herzog <persName>Albrecht</persName> befehit dem <persName>Landvogt Heinrich</persName> Geßler, das du
+<lb/>schaffelt mit allen ämpteren, dörfern vnd lüten, so zu Lentzburg ge-
+<lb/>hörent vnd die ir hab in krieg hinin füren vnd flöchent oder die
+<lb/>derselben <placeName>statt</placeName> meinent ze genüßen, wenn sy die egenenten vnser
+<lb/>burger zu Lentzburg vorderen zu irem graben vßzewersen vnd ze
+<lb/>machen, daß sy in dan vff der statt dartzu helfen vnd raten vnd diß
+<lb/>nit lassen, also daß der selb grab volbracht werd. 1387 II. 25.
+</p>
+        <p><lb/>b) Herzog Leopold ersucht <persName>Rudolf</persName> von Halwil, daß du mit dynen
+<lb/>lüten, die du vnd dim bruder vnd vetteren in vnserem amt ze Lentz-
+<lb/>burg habent, schaffelt vnd vnsern willen dartzu haltest, das sy vnsern
+<lb/>burgern in vnser statt ze Lentzburg geholfen sin, den graben ze
+<lb/>flößen vnd ze rumen vnd auch mit fürung; doch bescheidenlich vnd
+<lb/>zu den zytien, das in nit vast schädlich sy. 1388 IV. 3.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>10 Druck: Stadtr. v. Lenzburg 216 n° 15. </p>
+      </div>
+      <div>
+        <p>Druck: das. 216 n° 16. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

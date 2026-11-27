@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid der Rotweinschenken, Schätzung des Rotweins</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-224-1</idno>
+        <idno type="uuid">6baf3ce1-35a4-4477-ba05-56ed9f4d4c09</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 32r: Eintrag Egloff Etterlins zu sexta post Reminiscere = [1435] März 18</idno>
+          </msIdentifier>
+          <head>Eid der Rotweinschenken, Schätzung des Rotweins</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1435-03-18" calendar="julian">1435 März 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 207–208), Nr. 224; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="207" facs="0257"/>
+      <div>
+        <p><lb/>Rot win.
+<lb/>[1] Ret und c sint jn ein komen, dz nieman me kein roten win schenke, er habe
+<lb/>denn vor geschworn als ander wirt.
+<lb/>[2] Und dz nieman kein anstechen oder uftûn sol, er sye denn vor geschetzt,
+<lb/>wan man sol jnn hin für schetzen als den wissen, doch sol er nit den bösen d. ge-
+<lb/>ben.
+<pb n="208" facs="0258"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StALU RP 5A fol. 32r:</hi> <hi rend="italic">Eintrag Egloff Etterlins zu sexta post Reminiscere = [1435] März 18.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. <hi rend="italic">StALU RP 5A fol. 29r, gestrichener Eintrag Egloff Etterlins zu oder nach 4^{a} ante Mathie</hi> <hi rend="italic">apostoli = [1435] Februar 23: Jtem ouch von rotz wins wegen.</hi> 2. <hi rend="italic">Vgl. Nr. 120. Zum letzten Teil des Art. 2 vgl. auch RQ LU 1/1 Nr. 89.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

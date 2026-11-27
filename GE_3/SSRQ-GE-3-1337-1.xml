@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Revision des sentences suprêmes en CC</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1337-1</idno>
+        <idno type="uuid">5b698030-d7d1-4f39-9085-4cfe798225be</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Revision des sentences suprêmes en CC</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1605-04-05" calendar="unknown">5. IV. 1605</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 498–499), Nr. 1337; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="498" facs="0522"/>
+      <div>
+        <p><lb/>A esté arresté que ceux qui seront condamnez sur obligations,
+<lb/>cedules recognues on autres actes probants et authentiques, seront
+<lb/>tenus de consigner les sommes dont sera question, suyyant les editz,
+<lb/>avant qu'estre ouis en leur requeste de revision. Et quant aux autres
+<lb/>qui pretendront avoir esté jugez contre les editz, se pourvoyent de-
+<lb/>vant nos seigneurs par requeste, afin d'estre procédé à la revision
+<lb/>dans la quinzaine à compter dès la prononciation de la sentence su-
+<lb/>preme, et de là, en cas d'appel devant le magnifique Conseil des Deux
+<lb/>Cens, dans l'autre quinzaine; tellement que tout soit vuidé, tant en Petit
+<lb/>que Grand Conseil, dans le mois; passé lesquels termes nul ne sera
+<lb/>recéu devant le Petit ou Grand Conseil, ains sera forclos de demander
+<lb/>revision; et avec declaration que la consignation des dix escus portée
+<lb/>par led. arrest du 24^e d'aoust [1604] s'entend lorsque partie provoc-
+<lb/>quera au magnifique Conseil des Deux Cens, et sauf à nos seigneurs
+</p>
+        <p><pb n="499" facs="0523"/><lb/>du Petit Conseil de pouvoir faire bailler caution de l'adjudgé, aux
+<lb/>habitans et estrangers.
+<lb/>R. C., vol. 101, fol. 69.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

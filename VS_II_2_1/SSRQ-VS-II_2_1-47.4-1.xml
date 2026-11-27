@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Assignation par l’abbé de Saint-Maurice d’une rente annuelle sur le personnat de Collombey</title>
+        <editor>
+          <persName>
+            <forename>Gregor</forename>
+            <surname>Zenhäusern</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2017-01-01" to-custom="2017-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VS-II_2_1-47.4-1</idno>
+        <idno type="uuid">9825358f-d27d-4fb8-abdd-80de46b0a564</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Assignation par l’abbé de Saint-Maurice d’une rente annuelle sur le personnat de Collombey</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>L'abbé Barthélemy [de Bartholomeis] et son couvent de Saint-Maurice assi- gnent au prébendier Jean Ocelli de Suse, pour son vestiaire, 30 sous mauricois à percevoir chaque année sur le personnat de Collombey jusqu'à ce qu'il soit pourvu d'un bénéfice suffisamment doté et à condition qu'il demeure entre-temps dans la ville de Saint-Maurice portant l'habit clerical et sans être marie.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1317-05-21" calendar="julian">1317 mai 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VS II/2/1 (Le gouvernement de Monthey (XIIIe s. – 1798)), Nr. 47d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VS_II_2_1/VS_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="102" facs="0222"/>
+      <div>
+        <p><lb/>a-Litera Jo[hannis] Ocelli de Secusia<note>En marge, à gauche a ; Johannis de Secusia, clericus et mon[achus?] encadré en marge, à droite b.</note>
+<lb/>Nos B[artholomeus], abbas monasterii Sancti Mauricii b-Agaun[ensis], ac eius-
+<lb/>dem loci<note>et b.</note> conventus notum / c-facimus universis presentes literas inspectoris<note>et cetera b.</note>
+<lb/>quod nos damus et concedimus dilecto preben/dario nostro Johanni Ocelli<note>Ocelli b.</note> de
+<lb/>Secusia, pro vestiaro suo, xxx solidos maur[iciensium] percipie/ndos per dic-
+<lb/>tum Johannem annis singulis in personagio nostro de Columberio, dum / idem
+<lb/>Johannes moram contraet in villa Sancti Mauricii in habitu clericali nec fuerit /
+<lb/>uxoratus, donec prefato Jo[hanni] de beneficio sufficienti provisum fuerit, quod
+<lb/>duxerit / acceptandum. Datum in capitulo dicti monasterii c-cum appositione
+<lb/>siggillorum<note>Pour sigillorum.</note> nostrorum<note>Omis b.</note>, / xii kalendas junii, anno domini m° ccc° xvii° /
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original : perdu, jadis scellé. – Copies : a. AASM, CHL 0/0/2 : Minutarium minus, p. 16, n° 46</hi> <hi rend="italic">(XIII/XIV^{e} s. ; texte édité en confrontation avec b). – b. Ib., CHL 0/0/2 : Minutarium minus, p. 21,</hi> <hi rend="italic">n° 54 (XIII/XIV^{e} s.).</hi> <hi rend="italic">Régeste : AASM, Charles, Inv., t. 2, p. 1144.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

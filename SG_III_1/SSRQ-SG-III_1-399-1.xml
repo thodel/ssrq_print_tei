@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zehntenabgabe</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-399-1</idno>
+        <idno type="uuid">91578037-6780-4c7e-bbcb-7bdde91510f2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zehntenabgabe</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1685-01-01" to-custom="1685-12-31" calendar="unknown">1685</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen), Nr. 399; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="544" facs="0577"/>
+      <div>
+        <p><lb/>Einleitung des Zehntenrodel: [Zehnten,] so man lut abkomnuß schuldig ist
+<lb/>zuo bezalen dem fürstlich gotshaus <placeName>Einsidlen</placeName>, für den kleinen und grosen, jähr-
+<lb/>lich auf sant Martins tag, ohne des gotshaus, auch eines jemaligen pfarherrn
+<lb/>zuo Oberkirch costen und schaden, an barem gält ein hundert und zächen
+<lb/>münz guldí drei und trisig schilling zwen angster erlegt werden sollen; darvon
+<lb/>gehört dem pfarherren vierzig guot guldí, so alzeit bis dato einem pfarherrn
+<lb/>durch die amtslütt in seinem haus ingliffert worden. Nach bruch und alter
+<lb/>übung ein pfarherr den tragern ein ehrennachtmahl vortragen lasen. Der
+<lb/>überrest eines gotshaus amen zuo handen genommen, und dem gotshaus hier-
+<lb/>umben rechnung gäben.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Zehntenrodel im Stiftsarchiv Einsiedeln, H·YA 3, Papierheft, geschrieben durch Hofschreiber <persName>Sebastian</persName> Steiner zu Kaltbrunnen. Nach diesem Zehntenrodel war der Zehnten auf die einzelnen Liegenschaften in Geld verlegt. (Nach J. Füh, «Kaltbrunn kommt an das Gotteshaus Einsiedeln», in Heimatkunde vom Linth- gebiet 1934, S. 37, hatte Abt Joachim Eichhorn 1568 die Ablösung des Zehntens durch Geld ge- stattet.) Vgl. auch Füh, Grundwirtschaftliche Entwicklung, S. 217. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

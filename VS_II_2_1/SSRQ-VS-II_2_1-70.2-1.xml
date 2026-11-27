@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mandement du comte à son conseil</title>
+        <editor>
+          <persName>
+            <forename>Gregor</forename>
+            <surname>Zenhäusern</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2017-01-01" to-custom="2017-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VS-II_2_1-70.2-1</idno>
+        <idno type="uuid">cff7ee99-c271-486b-9930-bd043b4c5c26</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Mandement du comte à son conseil</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1348-01-27" calendar="julian">1348 janvier 27</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VS II/2/1 (Le gouvernement de Monthey (XIIIe s. – 1798)), Nr. 70b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VS_II_2_1/VS_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="155" facs="0275"/>
+      <div>
+        <p><lb/>Amedeus, comes Sabaudie, dilecto nostro nobiscum residenti consilio salutem.
+<lb/>Mandamus vobis committendo, quatenus informaciones de / quibus fit mencio in
+<lb/>supplicatione hic annexa, si complete fuerint videatis et super eis vocatis evocan-
+<lb/>dis, sicut justum / fuerit declaretis. Dat[um] Chillonis, die xxvii mensis januarii,
+<lb/>anno domini m^o ccc^o xl octavo. Redd[antur] litt[ere] port[itori]. /
+<lb/><hi rend="italic">Plus bas : Per dominos in consilio.</hi>
+<lb/><hi rend="italic">A droite, signé : ^a-G. D.-^a, ^1</hi>
+<pb facs="0276"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original : AASM, CHA 23/2/2 (pièce b), papier de 30 x 9.5/9 cm, jadis scellé en placart (sceau de</hi> <hi rend="italic">cire rouge, dont des traces subsistent). – Copies : a. AASM, LIB 0/0/15 : Charléty, Liber actorum,</hi> </p>
+      </div>
+      <div>
+        <p>155 </p>
+      </div>
+      <div>
+        <p>t. I, p. 405 (XVIIIe s. ; d'après l'original). – b. AEV, Rz 13 : Anne-Joseph de Rivaz, Opera historica, t. 13, p. 245 (XVIIIe s. ; d'après a). Régeste : AASM, Charles, Inv., t. 1, p. 415. </p>
+      </div>
+      <div>
+        <p>a–a Lecture incertaine. </p>
+      </div>
+      <div>
+        <p>1 Les initiales proposées laissent penser à <persName>Girard d'Estrées</persName>, chancelier (1362–1391), attesté dans plusieurs documents contemporains, cf. Guido CASTELNUOVO, Girard d'Estrées, chancelier des comtes de Savoie, 1362–1391, dans: Guido CASTELNUOVO et Guido MAT- TÉONI (dir.), « De part et d'autre des Alpes » (II): chancelleries et chanceliers des princes à la fin du Moyen âge. Actes de la table ronde de Chambéry, 5 et 6 octobre 2006 (Sociétés, Religions, Politiques, 19), Chambéry 2011, p. 215–230. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

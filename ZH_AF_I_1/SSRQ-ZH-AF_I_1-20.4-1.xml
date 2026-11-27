@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzugbrief</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-20.4-1</idno>
+        <idno type="uuid">50e2152a-364f-43e8-9e1b-2f41aaf570f3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Einzugbrief</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1630-08-16" calendar="unknown">1630 August 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 518), Nr. 20; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="517" facs="0537"/>
+      <div>
+        <p><lb/>Das Einzugsgeld wird für den zürcherischen Einzüger und den früheren
+<lb/>Einsassen auf 40, für den nichtzürcherischen Eidgenossen auf 80 fl. und
+<lb/>ebensoviel dem Vogt auf Kyburg zu Schuz- und Schirmgeld erhöht.<note>Vgl. die vom 29. Juli 1630 datierte Eingabe des Landvogtes Hans Rudolf Rahn 35 und den Ratschlag des Rechenrates vom 12. August (St. A. Z., A. 99. 1), dem das Begehren am 2. August zur Begutachtung überwiesen worden (St. M. 1630 II).</note>
+<lb/>Art. 1<hi rend="sup">a</hi> (oben n<hi rend="sup">o</hi> 16) erhält die nachstehende Fassung:
+<lb/>Das sy fürhin keinen, er syge heimbisch ald frömbd, weder huß
+<lb/>noch heimb by inen erkauffen lassend, der ald dieselben könnind
+<lb/>dann — nach vermögen unsers hievor im truck usgangnen mandats —
+<lb/>iro, der gmeind, ald züvordrift unserm vogt zü Kyburg gnügsamlich
+<lb/>anzeigen und bewysen, das er den kauffschilling zü bezahlen und
+<lb/>daby mittel habe, sich sambt den synigen uszbringen und zü erhalten,
+<lb/>uns und iro, der gmeind zü Berg; unserer clösteren halber und sontst
+<lb/>in alweg ohne schaden.
+</p>
+        <p><pb n="518" facs="0538"/><lb/>Im übrigen werden die Bestimmungen der Einzugbriefe von 1575 und
+<lb/>1592 (oben n° 14 und 16) erneuert.
+<lb/>Es siegeln BM. und R. von Zürich.
+<lb/>montags den fechszehenden tag augstmonats 1630.
+<lb/>Siegel abgefallen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original, Perg. 32/62 cm. C.-G. A. Berg. Konzept: St. A. Z., A. 99. 1. 20 </p>
+      </div>
+      <div>
+        <p>1 Wegen der Lage vgl. oben S. 473 Anm. 4. 2 Zum Inhalt vgl. no 10 und 17.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

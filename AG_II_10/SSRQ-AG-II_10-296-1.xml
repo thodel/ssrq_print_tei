@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rickenbach. Das Fahr wird ein Lehen der Stadt Luzern; Fährtarif</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_10-296-1</idno>
+        <idno type="uuid">bc6abf69-56b1-4bad-810a-dcbac1e190af</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 50, fol. 356r</idno>
+          </msIdentifier>
+          <head>Rickenbach. Das Fahr wird ein Lehen der Stadt Luzern; Fährtarif</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1608-06-10" calendar="unknown">1608 Juni 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/10 (Die Freien Ämter III: Die Ämter Meienberg und Meerenschwand, S. 517–518), Nr. 296; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_10/AG_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="517" facs="0617"/>
+      <div>
+        <p><lb/>Ratsentscheid: Ist erkent, daβ fürhin daβ faar zü Rickenbach m. g. h. lächen syn
+<lb/>und inen zü verlächnen stahn sölle. Und wyl dann m. g. h. bericht, daβ Hanß
+<lb/><persName>Käppelin</persName> hierzü der tauglicher sye, wöllent sy ime diß faar syn leben lang ge-
+<lb/>lychen habe[n], doch daβ er dasselbig flyssig und unklagbarlich versehe.
+<lb/>Und soll er ze lohn nemmen, wie volget: Namlich von einer person 3 angster,
+<lb/>von einem mütt roggen 9 angster, von einem mallter korn 15 angster und von
+</p>
+        <p><pb n="518" facs="0618"/><lb/>einem schwyn 3 angster. Er [soll] m. g. h. 50 kronen inn die stüben geben und
+<lb/>der kosten zwischen inen uff gehebt syn.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU, RP 50, fol. 356r. Druck: SSRQ Aargau II/9, Nr. 245. Literatur: H. Müller, Der Reussübergang Merenschwand–Obfelden, 1982. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

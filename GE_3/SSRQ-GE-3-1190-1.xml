@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Potiers d'étain</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1190-1</idno>
+        <idno type="uuid">36ecb8f1-212e-42ff-8b4a-e5325617b9b3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Potiers d'étain</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1577-10-01" calendar="julian">1. X. 1577</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 351–352), Nr. 1190; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="351" facs="0375"/>
+      <div>
+        <p><lb/>Sur la requeste des potiers d'estaing contre ceulx qui, au mes-
+<lb/>pris de l'ordonnance passée le 24° de juin 1557<note>Cette ordonnance ne se retrouve pas.</note> et de l'arrest du 27°<note>Lisez 26°; voir ci-dessus, p. 43, n° 918. 35</note>
+<lb/>de juillet dudit an, apportent et vendent en ceste cité de l'estaing
+<lb/>faulx ou soit excessivement chargé de plomb, au grand prejudice
+<lb/>tant d'eulx, maistres potiers, — qui se reiglent jouxte lad. ordon-
+<lb/>nance, qui ne permet de charger l'estaing commun plus de huict à
+<lb/>neuf livres de plomb pour quintal, sinon en quelques petites besoignes
+<lb/>qui n'excederont la pesanteur de trois ou quatre onces, et porte que
+<lb/>le millesime dudt an 1557 soit mis à toutes besoignes pour cognoistre
+<lb/>la bonté dudict estaing commun, — que au dommage du peuple qui
+<lb/>est trompé, pensant acheter de l'estaing et ilz achètent du plomb,
+</p>
+        <p><pb n="352" facs="0376"/><lb/>comme ilz ont monstré certaines escuelles et assietes qu'ilz ont dict
+<lb/>tenir plus de quarante cincq livres de plomb pour quintal; — qui
+<lb/>est aussy en deshonneur de ceste cité. — Estant iceulx ouys en la
+<lb/>chambre et visités lesdictz arrestz, a esté arresté qu'on se tient à
+<lb/>iceulx; et soient punis les contrevenans à vingt cincq florins d'amende
+<lb/>et confiscation de la marchandise, et en outre selon l'exigence du
+<lb/>cas. Et sont commis, pour tenir main à lad° ordonnance et faire la
+<lb/>visite tous les ans deux fois pour le moings, le sg^r <persName>Dance</persName>, conseillier,
+<lb/>maistres <persName>Pierre de la Fontaine</persName> et Michel Leeson, potiers, qui pour
+<lb/>leurs peines auront le quart desdictes amendes, à repartir entre eulx
+<lb/>egalement et dont seront faictes cries publiques. N'entendant toutes-
+<lb/>fois que les particuliers qui auront de tel estaing ne le puissent
+<lb/>vendre, ains seulement les potiers revendeurs et faisant traffique
+<lb/>d'estaing.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>R. C., vol. 72, fol. 131 v°. — Impr.: Ernest Nef, L'étain et le livre des potiers d'étain genevois, Genève, 1920, in-4, p. 99. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

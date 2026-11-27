@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jahrmärkte</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-80-1</idno>
+        <idno type="uuid">049c82f4-1a92-44ef-ae67-504731080506</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Jahrmärkte</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1766-05-10" calendar="unknown">1766 V. 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 105), Nr. 80; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="105" facs="0125"/>
+      <div>
+        <p><lb/>Bern an den Obervogt zu Arburg: dem demütigen Begehren der
+<lb/>Gemeinde Arburg, zu den bereits habenden vier jahrmärkten ihre
+<lb/>einen neuen auf st. Georg oder allwegen am dritten montag im aprill,
+<lb/>also acht bis zechen tag vor dem Oltner meymarkt zu gestatten, an-
+<lb/>bey zu bewilligen, ihren jahrmarkt, welcher auf Marya geburt oder
+<lb/>8ten sept. sich haltet, abzuendern und auf Gallentag oder 16ten octob.
+<lb/>versetzen zu dörffen auß grund, weilen selbiger sonst wegen der
+<lb/>herbst-saatzeit von denen landleüten nicht ohne unbequemlichkeit
+<lb/>besucht werden könne, werde in Gnaden entsprochen, da nicht die ge-
+<lb/>ringsten Oppositionen vorwalten, insbesondere die benachbarten <placeName>Städte</placeName>
+<lb/><placeName>Zofingen</placeName>, <placeName>Aarau</placeName> und Lenzburg einverstanden seien.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Abschrift: Gemeind-Buch von 1702 Bl. 85 im Gemeindearchiv Arburg. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

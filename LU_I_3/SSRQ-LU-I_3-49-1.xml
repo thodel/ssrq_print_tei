@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Steuererhebung in der Stadt</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-49-1</idno>
+        <idno type="uuid">52063d3c-fa70-4f0c-ac0f-a0ed03aa1930</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 170v: Eintrag Johannes Schillings</idno>
+          </msIdentifier>
+          <head>Steuererhebung in der Stadt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1469-05-08" calendar="julian">1469 Mai 8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 58), Nr. 49; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="58" facs="0106"/>
+      <div>
+        <p><lb/>Uff mendag vor der Uffart <note>[1469] Mai 8.</note> hand sich myn herrn bekent, dz der statt rechner
+<lb/>söllend übersitzen und den reißcosten überslagen, wz der bringe, und denn dz
+<lb/>wider an min <note>Mit überzähligem Schaft.</note> herrn bringen, umb dz man jn der statt ein bescheiden stür könne
+<lb/>anlegen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 170v: <hi rend="italic">Eintrag Johannes Schillings.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">BEMERKUNGEN</hi> 1. StALU RP 5A fol. 167v, <hi rend="italic">Gestrichener Eintrag Johannes Schillings zu oder nach fritag vor</hi> <hi rend="italic">dem meytag anno etc. lxi x^{o} = 1469 April 28:</hi> Sol man an min herrn rete und hundert bringen, ob man jn der statt ein bescheiden stür anleite, damit die uff dem land dester williger würden, ob man ouch ein stür uff si anleite. – <hi rend="italic">Dazu am linken Rande (ebenfalls von Schilling):</hi> An die c. 2. Der definitive Beschluss, eine Steuer zu erheben, wurde erst 1471 gefasst (Nr. 93, Nr. 97b Art. 15 ff.; vgl. Nrn. 103, 109, 206; Körner, Staatsfinanzen 167, 171 ff.). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

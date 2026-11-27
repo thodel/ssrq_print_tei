@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Satzungen für das Jahrgericht</title>
+        <editor>
+          <persName>
+            <forename>Peter</forename>
+            <surname>Erni</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Magdalen</forename>
+            <surname>Bless-Grabher</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-I_2_3-82-1</idno>
+        <idno type="uuid">20d12766-c7af-419a-a5ed-281021256e52</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH BX 105.6 Nr. 485, fol. 355</idno>
+          </msIdentifier>
+          <head>Satzungen für das Jahrgericht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1478-06-26" calendar="julian">1478 Juni 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/3 (Die Rechtsquellen der Stadt Wil, S. 178–179), Nr. 82; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_3/SG_I_2_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="178" facs="0227"/>
+      <div>
+        <p><lb/>Zù vermercken sige, als dann vorhar an den jargerichten zù Wyl in der statt ge-
+<lb/>halten ain gantze gemaind daselbs über erb und aigen geurtailt und recht gespro-
+<lb/>chen haut, das aber gar unordentlich zùganggen, och nit gepürlich gewesen ist
+<lb/>etc., sollichs zùverkomen, das hinfür an semlichen iargrichten ordentlicher und
+<lb/>stattlicher, och mit vernünffte über erb und aigen gericht und geurtailt werd, so
+<lb/>haben der hochwirdig fürst und herr, her <persName>Ulrich</persName>, abbt des würdigen gottshus
+<lb/>Santtgallen, min gnädiger herr, och die ersamen, wysen schulthais, raut und die
+<lb/>drissig an statt ainer gemaind der statt Wyl dem yetzgenanten gottzhüs zùgehô-
+<lb/>rig, sich mit raut und güter zittlicher vorbetrachtung für sich und ir nachkomen
+<lb/>mitenandern geaint und ain satzung, die hinfür allweg ze halten, darüber gemacht
+<lb/>und gesetzzt, also dz hinfür allweg an allen iargerichten, so zù Wyl in der statt
+<lb/>gehalten werden und sind, allain schulthais, raut und die geswornen richter, so
+</p>
+        <p><pb n="179" facs="0228"/><lb/>desselben iärs zů <placeName>Wyl</placeName> gesezt und erwelt sind, über erb und aigen richten und ur-
+<lb/>tail sprechen söllen, und sunst niemand anderer, doch das die selben raut und
+<lb/>richtere all erb und aigen hie zů Wyl habint, dann allhie zů Wyl an den iärgerich-
+<lb/>ten niemant über erb und aigen sprechen sol, er habe dann erb und aigen hie zů
+<lb/>Wyl, als denn das von alter harkomen ist.
+<lb/>Datum in die Johannis et Paulj anno domini etc. lxx octavo.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Bucheintrag: StadtAWil, Bd. 350 (1. Stadtbuch), S. 88.</hi> <hi rend="italic">Klosterdruck: Z. B. StadtAWil, Bd. 409, S. 92; und StAZH BX 105.6 Nr. 485, fol. 355.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

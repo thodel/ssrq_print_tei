@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Holzausfuhr</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-258-1</idno>
+        <idno type="uuid">292192f4-1e40-4505-ac4c-d9348163812c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 98r: Eintrag Egloff Etterlins</idno>
+          </msIdentifier>
+          <head>Holzausfuhr</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1436-12-26" calendar="julian">1436 Dezember 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 233–234), Nr. 258; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="233" facs="0283"/>
+      <div>
+        <p><lb/>Ret und c sint jn ein komen, dz man offenlich sol verbieten hie und jn unsern
+<lb/>emptern, dz nieman der unsern kein holtz verkouffe, dz usser unsern emptern
+<lb/>gange, ^a–a unser urlob^a, by j lib. von iegklichem holtz. Und söllent die vögt lei-
+<lb/>der setzten, die es jnen leident by jrn eiden, etc. Act[um] jpsa die Steffani anno
+<lb/>domini jncipiente mccccxxxvj<hi rend="sup">mo</hi> 1.
+<pb n="234" facs="0284"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 98r: <hi rend="italic">Eintrag Egloff Etterlins.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Inhaltlich verwandte Bestimmungen bereits RQ LU 1/1 Nr. 9 Art. 23, Nrn. 87, 278. – Vgl. unten Nr. 317 Art. 2, 3. 2. StALU RP 5A fol. 110v, gestrichener Eintrag Egloff Etterlins zu oder nach 4^a post Bartholomei = [1437] August 28: Für die c: Ob man den fromen von <placeName>Rathusen</placeName> well gönnen, windbrüchig holtz und sust bresthaft holtz well gönnen ze verkouffen, etc. – StALU RP 5A fol. 111r, Eintrag Egloff Etterlins mit der Überschrift Ret und hundert zu 2^a post Nativitatem Marie = [1437] Sep- tember 9: Wir hant den von <placeName>Rathusen</placeName> gönnen, wintbrüchig holtz und holtz, dz gebresthaftig ist und nit gestän mag, ze sagen und ze verköffen, also dz sis uns oder den unsern des ersten feil bietent, und wölt es der unsern nieman kouffen, so mögent si es wol nitsich verkouffen und ouch also, dz si kein frisch holtz verkoffen noch ab hoven, etc., und ouch dz ein vogt von <placeName>Rotenburg</placeName> da by sye, wenn si holtz ab hoven wellent, umb dz si kein frisch, gesunt holtz howent. </p>
+      </div>
+      <div>
+        <p>^a–a Von Egloff Etterlin über der Zeile nachgetragen, es folgt gestrichen und. </p>
+      </div>
+      <div>
+        <p>1 Weihnachtsjahreswechsel. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

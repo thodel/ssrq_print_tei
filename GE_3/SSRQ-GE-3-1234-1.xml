@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Orfèvres</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1234-1</idno>
+        <idno type="uuid">105c7957-729f-4f6d-8d97-25e7d9df106c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Orfèvres</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1584-03-23" calendar="unknown">23. III. 1584</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 396), Nr. 1234; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="396" facs="0420"/>
+      <div>
+        <p><lb/>Les orfebres ont presenté requeste tendant à ce que ceulx qui
+<lb/>ont esté passés maistres et faict leur chef d'œuvre payent les deux
+<lb/>escus portés par l'ordonance (sauf les citoyens qui en seront exemptz
+<lb/>par leurs franchises), et que le clerc de l'estat soit salarié de cinq
+<lb/>solz pour chacune vacation. A esté arresté que lesd. precedens maistres
+<lb/>ayent à payer ung escu pour homme pour le passé, pour les fins
+<lb/>suppliées, assavoir pour avoir les touches, trousseaux, fourneaux,
+<lb/>charbon et autres utensilles, et pour soulager les necessiteux passans.
+<lb/>Et quant aux deux escus pour la maistrise, que les citoyens en soient
+<lb/>exemptz, comme dict est. Et que le clerc soit salarié desd. cinq
+<lb/>solz, comment est requis.
+<lb/>R. C., vol. 79, fol. 44.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

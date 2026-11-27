@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Holzordnung</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-2.7-1</idno>
+        <idno type="uuid">ac7dcc1b-7da9-404f-bdf0-eaf450991ff2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH B. V. 11, fol. 186v/187</idno>
+          </msIdentifier>
+          <head>Holzordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1555-03-18" calendar="julian">1555 März 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 94), Nr. 2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="94" facs="0114"/>
+      <div>
+        <p><lb/>B. M. und R. erkennen bezüglich des Holzhaus, nach Anhörung des von
+<lb/>einigen auf den Augenschein verordneten Ratsmitgliedern erstatteten Berichte:
+<lb/>[1.] Das die gemeind zů Ober- und Under-Affholteron die
+<lb/>hōw in iren hōlzteren jeder zyt uͦgebein, wa sy vermeinen am aller
+<lb/>nutzlichsten, auch aller gröst und meyst thūr holtz vorhanden und
+<lb/>es am aller unschädlichsten sin moge, und nit ein how noch dem
+<lb/>andren uͦfgebein und das selbig wider umb inzeschlachen verbunden
+<lb/>sin, wie dann Cūnrat, auch Larentz die Bader<hi rend="sup">1</hi> und ire mithafften
+<lb/>obgenant vorhabens sigen, sonder sollen sy die hōw uͦsteylen und
+<lb/>holtz howen, wie es bishar by inen in bruch und übung gewesen,
+<lb/>und damit gar dhein nūwerens anfachen noch fürnehmen, und es
+<lb/>also by irem alten bruch gentzlich beston und belyben.
+<lb/>[2.] Und diewyl wir dann hieby auch verstanden, das sy etlich
+<lb/>thannen in iren hōlzern nit zu rechter zyt stückint und damit gar
+<lb/>zů nūte und verderben richtind, wellend wir, das sy, die gemeind, in
+<lb/>irer gemeind hōlzern hinsürö dheine thannen mer stückind, sonder
+<lb/>desselben gar abstandind und sich des müssigind, mit heytern anhang:
+<lb/>Wellicher harinn ungehorsam sin, das ir jeder, so dick das be-
+<lb/>schicht, uns ein pfund und fünff schilling zů straff und bůß geben,
+<lb/>auch söllich bůßen von unsern vögten zů <placeName>Regenstorff</placeName>, wer die jeder
+<lb/>zyt find, ingezogen und daran niemandt nützit nachgelassen werden.
+<lb/>montags den achtzehenden tag mertzens 1555.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Ratsurkunden, St. A. Z., B. V. 11, fol. 186<hi rend="sup">v</hi>/187. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

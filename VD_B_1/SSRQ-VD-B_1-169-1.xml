@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sentence fixant les limites de la juridiction du sire d'Oron</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-169-1</idno>
+        <idno type="uuid">ab7021dd-9099-4aa2-a95b-adbb21bbe154</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C IV 436</idno>
+          </msIdentifier>
+          <head>Sentence fixant les limites de la juridiction du sire d'Oron</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Un litige opposait l'évêque de Lausanne, Guillaume de Monthonay, et le seigneur d'Oron sur l'étendue de leurs droits de juridiction respectifs. On avait apporté la peau d'un cheval, mort dans la rivière du « Gravet », — endroit dont les deux parties revendiquaient la souveraineté — dans la maison de Pierre Destrax, où le sergent du châtelain d'Oron, accom- pagné de plusieurs personnes, était venu la prendre. Le lieutenant du bailli de Lausanne avait demandé à trois reprises la restitution de la dépouille, prétendant qu'elle avait été prise en un lieu relevant de la souveraineté épiscopale. Après enquête, le châtelain d'Oron adjuge au procureur du sire d'Oron sa requête et fixe les limites de sa juridiction, donnant tort à l'évêque de Lausanne et à ses représentants, qui font d'ailleurs défaut à l'audience.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1396-01-01" to-custom="1396-12-31" calendar="julian">I 1396</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 169; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="177" facs="0209"/>
+      <div>
+        <p><lb/>/1-72/
+<lb/>Qua cognitione sic facta, ego dictus Petrus de <persName>Boctens</persName> domicellus,
+<lb/>castellanus de Orons, dedi et adiudicavi Guillermo, procuratorio nomine
+<lb/>et ad opus dicti domini de Orons contra dominum /73/ episcopum Lausanne,
+<lb/>eius ballivum et locumtenentem passamentum precisum et eiam declaro
+<lb/>iuridicionem domini de Orons esse et debere esse ... versus Lausanam usque
+<lb/>ad planchiam totam de Spina de la Dousa et totam planchiam esse de dicta
+</p>
+        <p><pb facs="0210"/><lb/>iuridicione et dictum corium de quo agitur dicto domino de <placeName>Orons</placeName> /74/
+<lb/>pertinere ...
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C IV 436 (Parchemin original) </p>
+      </div>
+      <div>
+        <p>12 177 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

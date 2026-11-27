@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Chapeliers</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2102-1</idno>
+        <idno type="uuid">b154c22d-be03-4c47-954f-f0536b94d3c8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Chapeliers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1658-02-27" calendar="unknown">27. II. 1658</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 281), Nr. 2102; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="281" facs="0321"/>
+      <div>
+        <p><lb/>Sur la requeste présentée par les maistres chapeliers, arresté
+<lb/>qu'en conformité de l'art. 13 des ordonnances sur l'estat des chapeliers,
+<lb/>tous les chapeaux que les marchands estrangers feront venir ou
+<lb/>apporteront en cette cité, pour estre vendus en gros ou en detail,
+<lb/>ne pourront estre vendus sans avoir esté premierement visitez aux
+<lb/>hasles par les maistres jurez, à peine de 25 florins d'amende; man-
+<lb/>dant aux fermiers des hasles ou à leurs commis de ne laisser sortir
+<lb/>des hasles aucuns desd. chapeaux estrangers sans l'avoir auparavant
+<lb/>fait scavoir auxd. maistres jurez sur l'estat pour les visiter, et que
+<lb/>la visite ait esté deument faite.
+<lb/>R. C., vol. 158, p. 65.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

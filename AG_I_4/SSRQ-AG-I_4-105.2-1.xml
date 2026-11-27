@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rechnungsablage</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1909-01-01" to-custom="1909-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_4-105.2-1</idno>
+        <idno type="uuid">38ca9573-63fd-4632-96fd-d4516e62cf92</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Rechnungsablage</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1733-01-01" to-custom="1733-12-31" calendar="unknown">1733</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg, S. 360–361), Nr. 105; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_4/AG_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="360" facs="0378"/>
+      <div>
+        <p><lb/>Schultheiß und rath der statt Bern, vnser gruss bevor, ehrfahme
+<lb/>liebe und getreüwe.
+<lb/>Nachdeme wir über das demüthige nachwerben beydes eüwers
+<lb/>schreibens und eüwer ausgeschossenen, so dahin gehet, daß hinkünftig
+<lb/>ihr die rechnungen von der statt einkommen nicht mehr in beyseyn
+<lb/>eines jwesenden amtsmanns auf Lenzburg ablegen und passieren
+<lb/>müsset, die gebührende reflectionen walten lassen, habend wir eüch
+<lb/>darin willfahrt und hiemit vergünstigen wollen, hinkünftig eüwere
+<lb/>rechnungen ohne zuthun unsers amtsmanns zu Lenzburg abnehmen
+<lb/>zu können, alles jedenosch mit dem heiteren anhang und vorbehalt,
+<lb/>daß solches nur in solang währen soll, als es uns gefällig seyn wird
+<lb/>und wir zu anderwährtigere verordnung keinen anlaß haben werden,
+</p>
+        <p><pb n="361" facs="0379"/><lb/>welchem nach ihr euch künftighin zu richten wüssen werdet. Gott
+<lb/>mit euch. Datum den 12. May 1733.
+<lb/>Addresse: Den ehrfahnen vnseren lieben und getreüwen
+<lb/>schultheiß und raht zu Lenzburg.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> S. oben S. 271 n<hi rend="sup">o</hi> 68. <hi rend="sup">2</hi> Vgl. oben S. 357<hi rend="sup">18</hi>. </p>
+      </div>
+      <div>
+        <p>Original: Papier ohne Wasserzeichen im Stadtarchiv Lenzburg: Urk. 141. Das zum 5 Verschluß aufgedrückt gewesene Siegel ist abgefallen, liegt aber bei. Abschrift: Handveste I 49. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Aubonne</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-0.1.4-1</idno>
+        <idno type="uuid">b2eae98e-3f1b-4480-993b-2b816b8c1704</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Aubonne</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 42), Nr. Chapitre 2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="42" facs="0078"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>phe III. L'une des branches de la famille reçut en héritage la partie de la seigneurie où était installée une petite communauté urbaine. Au XIIIe siècle, la ville d'Aubonne bénéficie des différends répétés entre ses coseigneurs et c'est à l'occasion d'un accord entre Guerric, Jacques et Pierre Putou que la ville reçoit ses premières franchises en 1234. En 1242, à l'instar d'autres seigneurs vaudois, Jacques, fils du Jacques Putou de 1234, remet à Pierre de Savoie sa part du château d'Aubonne et de la ville, pour la reprendre immédiatement en fief. Le comte Philippe concéda l'hommage des lieux à la famille de Villars avec laquelle les descendants de Jacques Putou parviennent à s'entendre en 1319 pour établir un bourg neuf. Attirée par le prestige de Genève, la petite cité devait passer acte de combourgeoisie avec elle. Si le traité d'origine semble perdu, différents documents confirment l'existence de l'accord. Ainsi un tarif des droits de pontenage sur l'Arve du début du XIVe siècle traite de manière identique les bourgeois de Genève et ceux d'Aubonne<hi rend="sup">1</hi>. De même, il ressort des registres du Conseil de Genè- ve<hi rend="sup">2</hi> que les franchises de Genève valent pour les habitants d'Aubonne. Enfin, dès le XVIe siècle, plus d'un document mentionne expressément «nostre ancienne union et franchise»<hi rend="sup">3</hi>. Les sires d'Aubonne exercent également des droits à Alla- man et Yens. </p>
+      </div>
+      <div>
+        <p>Bibliographie: ROGER-VILLARD DE THOIRE, étude sur la combourgeoisie qui unit Aubonne à Genève du XIVe au XVIIe siècle. Genève 1937. – L. de CHARRIÈRE, «Les dynastes d'Aubonne», MDR XXVI, p. 137 et s. 1 Tarif éd. in MDG IX, E. MALLET, «Aymon du Quart et Genève pendant son épiscopat». 2 RCG, vol. 1508–1511, fol. 125, 18 juin 1510. 3 AEG, pièces historiques, no. 1435, anno 1549; no. 2569, anno 1619. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

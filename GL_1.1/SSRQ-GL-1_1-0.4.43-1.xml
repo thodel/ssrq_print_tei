@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Loskauf von Zehnten</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1983-01-01" to-custom="1983-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_1-0.4.43-1</idno>
+        <idno type="uuid">c2b996c0-1104-4942-8e97-3bdc36ed8bb0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Loskauf von Zehnten</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Unter dem gleichen Datum erfolgte gemäss einer zweiten Urkunde die Ablösung der Zehnten in der von Niderurnen hüben ob der Wolffhalden gelegenen Gütern umb achtendt halben und fünftzig gulden in münz, dero uns jetzge- melte inhaber der gütern gentzlich vernüegt und abbezahlt habend.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1541-01-24" calendar="julian">1541 Januar 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.1 (Urkunden, Vereinbarungen und Gerichtsordnungen), Nr. 140A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.1/GL_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="362" facs="0414"/>
+      <div>
+        <p><lb/><hi rend="italic">Äbtissin und Chorfrauen von Schänis urkunden, dass sie mit rat und gunst</hi>
+<lb/><hi rend="italic">unser getrüwen lieben schirmherren und castvögten beider <placeName>orten Schwytz</placeName> und</hi>
+<lb/><hi rend="italic">Glarus – – – fryis willens verkouft und ze kouffen geben habend allen zechenden</hi>
+<lb/><hi rend="italic">klein und groß mit aller zugehört ze der Artzathus^{1} im land Glarus gelegen,</hi>
+<lb/><hi rend="italic">stost abwert an <placeName>Letziggraben</placeName> ufwert an die Wolffgass^{2}, von allem boden, so</hi>
+<lb/><hi rend="italic">entzwüschend ligt, usgenomen zwei güter <placeName>Stalden</placeName> genant – – –, welche nit ze</hi>
+<lb/><hi rend="italic">diesem zechenden gehörend, den ersamen lüten allen denen so in jetz gemelten</hi>
+<lb/><hi rend="italic">zilen güter inhabend – – –. Und ist diser kouff beschechen umb achtendthalben</hi>
+<lb/><hi rend="italic">und zweintzig guldin in münz, dero uns die selben inhaber der güter gentzlich</hi>
+<lb/><hi rend="italic">vernüegt und abbetzalt habend – – –.</hi>
+<pb facs="0415"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Gem A. Niederurnen, Orig. Perg. Beide Urkunden mit den zwei Siegeln. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Arzethausen heissen Liegenschaften nördlich des Dorfes. In einer Urkunde von 1471 kommen z. B. die Leute von <placeName>Bülten</placeName>, <placeName ref="loc010558">Mülibach</placeName> und Arzethus vor (vgl. Nr. 102 C). <hi rend="sup">2</hi> Der Ortsname Wolfhalden kann heute nicht mehr lokalisiert werden (vgl. J. Elmer Beiträge zur Geschichte der Gemeinde Niederurnen 1974 S. 38). Wolfhalden dürfte auf alle Fälle südlich von Arzethausen gelegen haben. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

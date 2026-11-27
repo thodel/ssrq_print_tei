@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schuldbrief</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-147.3-1</idno>
+        <idno type="uuid">65fdb36a-65f1-4c1e-b68b-db6bd3fee85b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH B XI Niederglatt 356 S. 48</idno>
+          </msIdentifier>
+          <head>Schuldbrief</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1754-11-11" calendar="unknown">1754 November 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 331), Nr. 147c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="331" facs="0359"/>
+      <div>
+        <p><lb/>Hans Koch zu Raath soll 100 fl. tit. frauw landtschr[eiber] Elisabetha Wolffin in
+<lb/>Zürich, solche 6 jahr lang auf Martinj zu verzinsen, hernach sammethafft zu lö-
+<lb/>sen. Zu kräfften gestelt auf volgendes underpfand: Die so er erkauft, vid. supra
+<lb/>p. 47 mit nammen, anstößen, grundzinsen und anhang zu finden.
+<lb/>Briefts datum Martini anno 1754. Siglet hh rahts- und berg herr Joh. Conradt
+<lb/><persName>Heidegger</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Konzept:</hi> StAZH B XI Niederglatt 356 S. 48. </p>
+      </div>
+      <div>
+        <p><hi rend="italic">BEMERKUNG</hi> Der nach dem Konkurs der Einwohner von Raat angelegte Band enthält weitere derartige Verkäu- fe. Grössere Güterkomplexe wurden von Auswärtigen gekauft (StAZH B XI Niederglatt 356 S. 90 ff. und 111 ff.). </p>
+      </div>
+      <div>
+        <p>a Wohl verschrieben für gefallen. </p>
+      </div>
+      <div>
+        <p>1 Der Kaufvertrag wurde der Kanzlei später eingegeben als der im Zusammenhang damit errichtete Schuldbrief. 2 Gemeint Zugbrief Nr. 10 in StAZH B XI Niederglatt 11 S. 41 ff. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

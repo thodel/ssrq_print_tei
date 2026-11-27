@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Erste allgemeine Abzugsordnung</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1967-01-01" to-custom="1967-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_9_2-295-1</idno>
+        <idno type="uuid">d277e075-3d85-4ba3-b7da-9408b8ddaa6e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Erste allgemeine Abzugsordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1527-01-01" to-custom="1527-12-31" calendar="julian">1527</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/9.2 (Das Stadtrecht von Bern IX: Gebiet, Haushalt, Regalien, S. 762–763), Nr. 295; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_9.2/BE_I_9.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="762" facs="0290"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="763" facs="0291"/>
+    </body>
+    <back>
+      <div>
+        <p>Druck: Ziffer 49 der Zollordnung vom 2. Mai 1534 usw., Nr 270a (hievor S. 698). </p>
+      </div>
+      <div>
+        <p>Bemerkungen 1. 1567 April 17: SchuR erkennen die Abzugsfreiheit der Burger und Einwohner von Bern und <placeName>Murten</placeName> für Vermögen, das von der einen in die andere Stadt gebracht werde (Ob. Spruchb. WW 951; RQ Murten 404 Nr 325; B VII 1 Zollbuch von 1540, S. 111f). 2. Thun, das noch 1654 mit seiner Schwesterstadt Burgdorf vereinbart hatte, daß Ver- mögen, das ihre Burger oder Burgerinnen aus der einen in die andere Stadt verbringen, von jedem abzug befreit seien. (C. HUBER, in Die Urkunden der historischen Abteilung des Stadt- archivs Thun [1931] 596), meinte, es sei zufolge der Zusicherung des Grafen von Kiburg von 1277 (wonach es durch die jährliche Abgabe von 50 % von allen anderen Steuern und Be- schwerden befreit wurde; vgl. F III 773 Nr 18), auch vom Abzug frei; Bern erklärte jedoch Thun der allgemeinen Abzugsordnung unterworfen durch Entscheid der Vennerkammer, das sölche freyheit nicht so weit gehe (Zollbuch von 1540 S. 81). 3. 1665 Februar 10: RuB entscheiden, daß die praedicanten, die nit burger sint, von dem hinwegziehenden gut den abzug zu entrichten haben, wenn sie heurat- und erbgüter auß der statt wegziehend (Zollbuch von 1540 S. 80). </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Datum der Mitteilung, die SchuR den <placeName ref="loc008438">Städten Basel</placeName> und Zürich machten und unter- richtung der abzügen (RM 214.219). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

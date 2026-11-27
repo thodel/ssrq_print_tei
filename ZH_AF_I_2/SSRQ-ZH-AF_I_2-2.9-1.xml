@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zehntenbezirk</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-2.9-1</idno>
+        <idno type="uuid">7817762f-be65-4f31-86b1-ba1fa3f5875e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH Urb. des st. blasischen Amtes Stampfenbach F II a 39 b, S. 229</idno>
+          </msIdentifier>
+          <head>Zehntenbezirk</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1543-01-01" to-custom="1543-12-31" calendar="julian">1543</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 186), Nr. 2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="186" facs="0204"/>
+      <div>
+        <p><lb/>Tägerfcher zenden.
+<lb/>Item Tägerfcher zenden ftost erftlich an die müli in der Ou w,<note>Aumühle, im Reppischthal. Vgl. oben S. 102 Anm. 5.</note> zum
+<lb/>anderen an Gamlicher güter,<note>Gamlikon, südlich von Stallikon im Reppischthal. Topogr. Atl. Bl. 174.</note> zum dritten an Büchennegger güter, zum
+<lb/>vierten an Borfecker güter,<note>Borsikon. Vgl. Bd. I, S. 52.</note> dadannen an die von Hedingen, zum fechsten
+<lb/>an die von Bonstetten und darnach wider an die müli in der Ou w.
+<lb/>Büchennegger zenden.
+<lb/>Item Büchennegger zenden ftost erftlich an Breittenmatter güter,
+<lb/>zum andern an Borfecker güter,<note>Breilmatt. Vgl. Bd. I, S. 52.</note> dadannen an Tägerfcher güter, darnach
+</p>
+        <p><pb facs="0205"/><lb/>an Gamlicker güter, dadannen an <placeName>Adlischwiler</placeName> güter,¹ demnach ans
+<lb/>brüderhuß² an schneefchmiltzy, dadannen an das Jungholtz auch an die schnee-
+<lb/>schmeltze, wyter an das <placeName>Bruggenmoß</placeName>,³ dadannen widerumb an die Breitten-
+<lb/>matter güter.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>St. A. Z., Urb. des st. blasischen Amtes Stampfenbach F II <hi rend="sup">a</hi> 39 b, S. 229. Eine Abschrift von ca. 1660 ebend. A. 109. </p>
+      </div>
+      <div>
+        <p>1 Über ihn vgl. Bd. I, S. 264 Anm 1; 286.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

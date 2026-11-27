@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lederhaus</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_5-93-1</idno>
+        <idno type="uuid">07d149cc-5b49-447d-85f0-1c843812bbc5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Lederhaus</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Johan Franciscus Zwyer von Efenbach, der zeit fürst: bisch: Const: obervogt zu Clingnow vnd Zurzach, vermittelt einen Vergleich zwischen dem ersamen rothgerber handtwerckh der statt Biel vnd den ge- schwornen vnd räthen in namen gantzer gmeindt Zurzach . . . an- trefsende das läderhauß oder vndern boden im rathauß daselbsten. Die von Biel hatten vor vilen vber menschen gedechklichen jaren das Lederhaus zu ewigen zeiten iärlichen vf beede Zurzacher märckht . . . gelichen, es etliche Jahre genutzet, dann aber Handelsleuten von Genf überlassen, erst mit Zustimmung der Gemeinde, dann ohne diese, wo- durch nun der Vertrag gentzlichen verwürckt sei. Peter Hans Haaß</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1637-12-03" calendar="unknown">1637 XII. 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/5 (Grafschaft Baden. Äussere Ämter, S. 156–157), Nr. 93; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_5/AG_II_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="156" facs="0170"/>
+      <div>
+        <p><pb n="157" facs="0171"/><lb/>vnd <persName>Hans Caspar Frei</persName>, beede burger zu <placeName>Biel</placeName>, vnd <persName>Hans</persName> Jacob Atten-
+<lb/>hoffer vnd <persName>Hans Caspar Weltin</persName>, beede der geschwornen zu Zurch,
+<lb/>bereden nun mit dem Vogt folgendes Abkommen: 1. die Rotgerber erhal-
+<lb/>ten einen blatz in dem läderhaus von der behnsung zur sonnen an,
+<lb/>darinnen das ein thor vnd zwen bögen begriffen; 2. die Gemeinde soll
+<lb/>follichen blatz mit einer rigelwand in ihrem costen vnderschlagen,
+<lb/>die von <placeName>Biel</placeName> geben dazu 12 Gl.; 3. foll der vfzug vf das <placeName>scheidhuß</placeName>
+<lb/>vnuerpert sein vnd an die mur vnd schwynbogen vor vffen khaine
+<lb/>schuomacher noch andere krämer von beeden theilen angenommen
+<lb/>noch geduldet werden; 4. die Rotgerber sollen den blatz famt der
+<lb/>cammer oben im hauß nun hinfüro alle vnd jede märckht . . . ze
+<lb/>nutzen vnd ze brauchen gewalt haben vnd haben, sie benützen ihn oder
+<lb/>nicht, 7½ Pfund zu bezahlen; besuchen sie den Markt nicht, darf die Ge-
+<lb/>meinde den Platz verleihen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Unterfertigung: <persName>Jacobus Schies</persName> Gerichtschreiber 15 zu Zurtzach mppria. Original: Perg. 38,3/38,8 cm (inbegr. 4,3 cm Falz) im Gemeindearchiv Zurch: Urk. 76; das Siegel des Vogts ist wohl erhalten eingehängt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

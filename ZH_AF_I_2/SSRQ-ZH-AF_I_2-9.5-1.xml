@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzugbrief</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-9.5-1</idno>
+        <idno type="uuid">39dea2bc-50be-419f-b6e4-e693b41c7eaf</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Einzugbrief</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Das Einzuggeld wird für Angehörige der Stadt Zürich und für ehe- malige inteißen, die sich von neuem in der Gemeinde niederlassen, auf 30 fl erhöht; nichtzürcherische Eidgenoffen bezahlen fortan 60 fl Einzug und eben- soviel Schirmgeld dem Vogt auf Regensberg. Neu ist die Bestimmung:</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1644-06-24" calendar="unknown">1644 Juni 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten), Nr. 9; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="210" facs="0228"/>
+      <div>
+        <p><lb/>Es sollen auch die gmeindsgnossen nit befügt fyn oder gwalt
+<lb/>haben jemanden, so usserhalb der gmeind geseffen und nit burger
+<lb/>ist, weder under dem fürwand der hürathen nach sonst uf ein halb
+<lb/>huß ynhin ze nemen und die gmeind mit demselben zu beschweren,
+<lb/>sonder ihnen ein sölliches allenklich abkendt syn und niemandem ge-
+<lb/>stattet werden, es were dann sach, dass einer oder eine nothalben ein
+<lb/>halbe hussgerechtigkeit verkaufen müsste und in der gmeind keiner
+<lb/>were, der ihnen sölliches, was es wört syn möchte, uf gefahr hin
+<lb/>nit darumb gebe, alsdann foll jederzyt nach gestalt der sachen ver-
+<lb/>fahren werden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 40/65 cm. G. A. Buchs. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

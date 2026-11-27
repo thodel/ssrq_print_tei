@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Monnaie</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1047-1</idno>
+        <idno type="uuid">ecfebc93-91a6-4044-8993-23250bdd21b0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Monnaie</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1564-03-31" calendar="julian">31. III. 1564</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 154), Nr. 1047; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="154" facs="0178"/>
+      <div>
+        <p><lb/>Sur ce que dernièrement fust arresté avant que de bailler deux
+<lb/>octaves au maistre de monnoye sur les escus, de faire l'essay d'iceux
+<lb/>avec ceux <placeName>d'Italie</placeName>, les seigneurs commis en la <orgName>Chambre des Comptes</orgName>
+<lb/>ont raporté avoir trouvé le rolle de l'ancien essay qu'en a esté fait,
+<lb/>par lequel noz pistoletz se treuvent meilleurs que ceux d'Italie et de
+<lb/>l'Empereur, hormis les vieux de Venise et ceux qui se font à <placeName>Zurich</placeName>.
+<lb/>Et partant seroyent d'avis qu'on acordast aud. maistre ces deux
+<lb/>octaves. — Nonobstant cela, affin que nostre monoye ne soit amoindrie
+<lb/>et par ce moyen decreée, arresté qu'on se tient à l'ordonnance ancienne.
+<lb/>R. G., vol. 59, fol. 27 v°.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

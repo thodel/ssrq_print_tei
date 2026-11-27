@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gemeindegut</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-9.8-1</idno>
+        <idno type="uuid">34f94dca-cff8-45db-8ec3-5998f21302ca</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH A. 99. 1.1</idno>
+          </msIdentifier>
+          <head>Gemeindegut</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1675-01-01" to-custom="1675-12-31" calendar="unknown">1675</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten), Nr. 9; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="345" facs="0363"/>
+      <div>
+        <p><lb/>Gmeindgrächigkeit.
+<lb/>Erstlich dass ein jeder inwohner derselben sovil veech, als er
+<lb/>vermögenlich, uff die alment gmeinen weidgangs zu schlachen besücht,
+<lb/>welliche von gwaltiger wyte und erthragenlicher nutzbarkeit.
+<lb/>[2.] Sodenne dass jeder derselben von iran habenden gmeinen
+<lb/>hölzteren sich zu fatlammer notwendingkeit beholzen könne.
+<lb/>[3.] Dan habend sy auch gmeine stuck madten, die sy jerlichen
+<lb/>umb einen gwüssen pfennig ußlychend und der empfacher derselben
+<lb/>sich auch eines fynen nutzens zu genießen.
+</p>
+        <p><pb facs="0364"/><lb/>[4.] Habend fy auch ir gemein erspartes güttli, fo zwaren nicht
+<lb/>groß, daruß fy die notwendingkeit iren gmeinen ußgaben fergen
+<lb/>könnend.
+<lb/>[5.] Im übrigen dan von acheren oder pündten als gmeinen feld
+<lb/>habend fy nichts, ußert daß fy vor jaren ein ftuck, im Grüth¹ ge-
+<lb/>nandt, fo acherfeld gweißen, zu holzwachs ligen laßen, fo ein nam-
+<lb/>haftes ftuck von fchönem uffwachs jungen dannen, defen sich dan
+<lb/><placeName>rych</placeName> und arm inskünfttig auch zu genießen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>St. A. Z., A. 99. 1.<hi rend="sup">1</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Bericht des Landvogtes <persName>Hans Rudolf</persName> Steiner auf Regensberg, dat. 1675 April 2. Vgl. St. M. 1675 I. März 24. und die folgende n° 10. 35 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

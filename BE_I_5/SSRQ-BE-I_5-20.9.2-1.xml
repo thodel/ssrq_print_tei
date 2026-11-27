@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Udelzinse</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1959-01-01" to-custom="1959-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_5-20.9.2-1</idno>
+        <idno type="uuid">e8f0457c-0f50-4af1-93e7-3262dd84e43d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Udelzinse</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1483-01-01" to-custom="1483-12-31" calendar="julian">1483</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/5 (Das Stadtrecht von Bern V: Verfassung und Verwaltung des Staates Bern, S. 60), Nr. 20iβ; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_5/BE_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="60" facs="0092"/>
+      <div>
+        <p><lb/>Sch und R schreiben an alle Schultheißen, Vögte, Tschachtlane, Freiweibel
+<lb/>und andere Amtleute: das uns warlich anlangt, wie dann die unsern by üch
+<lb/>den üdelzinß, so si uß kraft irs geschwornen burggrechten jārlich zū bezalen
+<lb/>schuldig sind, nit abtragen und solichen dem weibel uff unserm rathus
+<lb/>vorhalten, das uns mißvallt. Und als wir nū deßhalb umb fürdrung er-
+<lb/>sūcht werden, so ist an üch --- unser ernstlich bevelhen, mit den unsern
+<lb/>by irn geschwornen eyden und verlieren irs burggrechten zū verschaffen,
+<lb/>zöigern dis briefs all und jechlich vervallen usständig üdelzins, wievil dero
+<lb/>sind, mit barem gelt oder pfanden zūbezalen und darinn wytern uffenthalt
+<lb/>und verzug nit bruchen. --- Dann sölt solichs nit beschechen und wyter
+<lb/>ersūchen und vertigung gebrucht, so müst sölches in irm kosten beschen,
+<lb/>und darzū unser straff und ungnad uff si gesetzt werden. Darnach wuß
+<lb/>sich menclich zū richten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Abschrift oder Entwurf: T. Miss. E 374a. </p>
+      </div>
+      <div>
+        <p>Bemerkungen: 1. Vgl. das Telloder Udelbuch von 1395. Druck: E. BLÖSCH, Die geschichtl. Entwicklung der Stadt Bern zum Staate Bern, Beilage (Festschrift 1891 91ff.). Ferner Verzeichnis der Udelzinse von 1468 in RQ II<hi rend="sup">9</hi> 153 N 216. – BEAT FREY, Ausburger und Udel im Gebiet des alten Bern, 1950. Über die Einnahmen der Stadt an Burgergelt und für die Aufgabe des Burgrechts vgl. die bestätgl. Einträge in den von FR. E. WELTI herausgegebenen Stadtrechnungen von Bern 1375 bis 1384 (1896). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

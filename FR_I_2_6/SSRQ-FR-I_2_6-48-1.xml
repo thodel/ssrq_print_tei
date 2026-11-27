@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance pour les lépreux</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-48-1</idno>
+        <idno type="uuid">8326dbda-3424-4d3e-b413-74b1785e0e10</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordonnance pour les lépreux</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1371-11-16" calendar="julian">1371 novembre 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 46), Nr. 48; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="46" facs="0059"/>
+      <div>
+        <p><lb/>Por les mesel
+<lb/><note>fol. 15</note>
+<lb/>Remembrance que li borgeis hont ordoney que nyon mesel non haut in taverna,
+<lb/>in masel ne in bastuba<note>Suivi de ne dessous les teit biffé.</note>, <hi rend="italic">per charreire maysque per la charreyri ou li chers vant</hi>,
+<lb/>atot lo carquavel. Et li quez qui lour vent nulle chose maisque a lour messages
+<lb/>ou les resostale de jor ou de noyt, est chascone foy por X s. laus. Et li bastubarre
+<lb/>que les layseroyt bastubeir est chascone foy por XX s. laus. <hi rend="italic">Donei le XVI die no-</hi>
+<lb/><hi rend="italic">vembris anno LXXI°.</hi> ‘<hi rend="italic">A recovrei per lu burgermeister</hi>’.<note>Addition de la même main à la fin de l’acte, mais d’une encre plus claire. Cette addition est suite d’un signe de renvoi à l’ordonnance n° 51. – Dans la marge gauche, de la même main mais d’une encre plus claire que celle du texte: Pour les mesel. B. – Acte cancellé.</note>
+<lb/><hi rend="italic">Ed.: R.D., n° 244.</hi>
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

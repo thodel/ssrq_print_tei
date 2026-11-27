@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Imprimeurs</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1010-1</idno>
+        <idno type="uuid">2dbed91b-ae43-4952-a7ae-e88682458270</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Imprimeurs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1562-01-27" calendar="julian">27. I. 1562</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 127–128), Nr. 1010; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="127" facs="0151"/>
+      <div>
+        <p><lb/>Suivant l'advis des commis, arresté qu'il sera expedient qu'aucuns
+<lb/>soient deboutés de la faculté de pouver imprimer, asçavoir ceux qui
+<lb/>se seront ingerés contre les ordonnances expresses de la Seigneurie
+<lb/>et sans leur congé; et aussi mesmes ceux qui s'estans ingerés de de-
+<lb/>mander congé ne se sont pas fidelement acquittés de leur devoir et
+<lb/>sont convaincus d'ignorance et insuffisance.
+<lb/>Au reste quand aux aultres qui demeureront imprimeurs, leur
+<lb/>soit donné quelque bride de ne pas lever plus de presses que leur
+<lb/>sera ordonné, affin qu'ilz n'entreprene point tant de besongne à
+<lb/>la volée pour s'en acquiter mal, car de là procede une partie de la
+<lb/>confusion, tant aux ouvrages qu'aux compagnons; à cest effect, que
+<lb/>les commis les appellent d'un par ung pour entendre leurs facultés
+<lb/>et leur ordonner le nombre des presses.
+<lb/>Et que nul ne soit imprimeur ny face imprimer qu'il ne soit
+<lb/>bourgeois, admis et examiné.
+</p>
+        <p><pb n="128" facs="0152"/><lb/>Item aussi que les maistres ne puissent recepvoir aucuns compagnons
+<lb/>sortans d'une aultre imprimerie sans s'estre premierement enquis com-
+<lb/>ment et en quelle sorte lesd. compagnons se sont departis d'avec leurs
+<lb/>premiers maistres, pour les causes amplement contenues aud. advis.
+<lb/>R. C., vol. 56, fol. 300 v°.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

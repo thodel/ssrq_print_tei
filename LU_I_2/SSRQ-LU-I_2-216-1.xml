@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weinhandel</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-216-1</idno>
+        <idno type="uuid">f03337b8-963d-454a-9256-b3fb4fcc1060</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 1 fol. 382r</idno>
+          </msIdentifier>
+          <head>Weinhandel</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1434-10-20" calendar="julian">1434 Oktober 20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 185–186), Nr. 216; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="185" facs="0235"/>
+      <div>
+        <p><lb/>4 post Galli 1434.
+<lb/>Ret und hundert sint ouch überein komen, dz nieman dem andern kein win
+<lb/>kouffen noch senden sol, by j lib. än gnad.
+<lb/>Jtem es sol ouch nieman gegen den winfürern louffen weder für dz tor nach
+<lb/>an die herberg, denn dz si sölleint den win kouffen amm Vischmergkt, by j lib. än
+<lb/>gnad, als dik dz übersehen wirt. Und sölleint der sinner, winsticher und weibel dz
+<lb/>eim ratzrichter leiden. Der sol si denn ze stund heissen pfenden. Überfüre<note>Davor gestrichen actum.</note> es ein
+<lb/>gast, der sol die büß geben.
+<lb/>Und dar zů: Weler <persName>burger</persName> den win umb den dn. wil, dem sol er jnn lassen.
+<pb n="186" facs="0236"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 1 fol. 382r (alt 1B fol. clxxxvii): <hi rend="italic">Eintrag Egloff Etterlins (Druck). – StALU COD 1245</hi> <hi rend="italic">von 1573, fol. 81r–v: Abschrift Renward Cysats (nach den Abschriften von RQ LU 1/1 Nr. 131 und</hi> <hi rend="italic">von oben Nr. 184).</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Der Eintrag schliesst in RP 1 mit Verweiszeichen an den Text der Nr. 184 (auf fol. 381v) an. 2. StALU RP 5A fol. 29r, gestrichener Eintrag Egloff Etterlins zu oder nach 4<hi rend="sup">a</hi> ante Mathie apostoli = [1435] Februar 23: Jtem für die c, dz die karrer bitten, die schatzung des wins ab ze lassen, etc. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

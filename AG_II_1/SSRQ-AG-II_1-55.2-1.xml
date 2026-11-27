@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Landrecht</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-55.2-1</idno>
+        <idno type="uuid">1e8144e1-fe3f-42f2-8754-c7d0eb1d58b0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Landrecht</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Gleichzeitig mit der Abfassung des großen Urbars fand auch eine Aufzeichnung der Satzungen und Ordnungen statt, die als Landrecht von 1539 bezeichnet wird; sie umfasst: 1) die Frevelordnung vom 20. II. 1471, oben S. 189 n° 23, 2) das alte Landrecht vom 21. XI. 1519, oben S. 220 n° 38, 3) das neue Landrecht vom 20. IV. 1537, oben 235 n° 46, 4) den Einzugbrief vom 16. V. 1530, oben S. 229 n° 41, 5) den Einzugbrief vom 7. V. 1535, oben S. 232, n° 44.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1539-01-01" to-custom="1539-12-31" calendar="julian">1539</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 252–253), Nr. 55; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="252" facs="0272"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="253" facs="0273"/>
+    </body>
+    <back>
+      <div>
+        <p>StAArgau. <hi rend="sup">1</hi> vgl. oben S. 213 n° 34. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

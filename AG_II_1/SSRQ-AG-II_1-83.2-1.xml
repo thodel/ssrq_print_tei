@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Darlehen</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-83.2-1</idno>
+        <idno type="uuid">5b5033a5-9b15-4473-88fa-2a657da84f27</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Darlehen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1648-03-23" calendar="unknown">1648 III. 23./IV. 2</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 326–327), Nr. 83; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="326" facs="0346"/>
+      <div>
+        <p><lb/>Extract auf dem mandat sub dato 23. martii a. 1648.
+<lb/>Ein jeder möge sein summa wohl ziehen luth habender brief
+<lb/>vnd siglen, hiemit allein die vermüglichen vnd weliche durch kein
+<lb/>augenscheinliche noth vnd wachsenden schaden zu bezeichnung der
+<lb/>mit bürgen vnd vnderpfenderen gnugsam versichereten hauptgüteren
+<lb/>genöthiget werden, zue weitheren beit vnd entlidentlichen gestündung
+<lb/>ermant vnd gewisen, vnd dem sollen die verehrungen (versteht sich
+<lb/>wegen der beithagen) verboten sein.
+<lb/>Die leistung bnossen der 20 lb aufgehebt.
+<lb/>Der geltausslicher mag 5 pro 100 inbehalten oder abzichen, doch
+<lb/>das dem entlehner das bahre gelt, das ist 95 für hundert, vnd keine
+<lb/>andere pfandwerts als roß vech getritt^b etc. dargeschossen werde, bey
+<lb/>confiscation des 3^ten pf[ennigs] vom h[aup]tguth.
+<lb/>Von den dingskeüssen mag man den zins nemen von dem ter-
+<lb/>min an, wan die summa verfallen, vnd mag man auch verschreibungen
+<lb/>vorderen vnd geben mit bürgen, aber keine liggende vnderpfender.
+<pb n="327" facs="0347"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Landrecht der Graschaft Lenzburg 1560/64 Bl. 106 (Pergamenthandschrift) im StAArgau. </p>
+      </div>
+      <div>
+        <p>^b B hat 10. tag! ^b sic! statt getreit. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le serment des commissaires du Pays romand</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-245-1</idno>
+        <idno type="uuid">d12110a7-8c99-4255-a968-e6eb882d0926</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 25, 10, p. 176–177</idno>
+          </msIdentifier>
+          <head>Le serment des commissaires du Pays romand</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Les commissaires du Pays romand sont obligés de prêter serment. Cette règle concerne tous les commissaires, qu'ils travaillent pour LL.EE. ou pour des vas- saux. Formule du serment. 1 Lettre du commissariat général du 30.4.1746 adressée au bailli de Romainmôtier, lui deman- dant d’imposer le serment à deux commissaires. 2 Note confirmant que le serment fut prêté en présence du bailli.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1746-04-30" calendar="unknown">1746 avril 30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 676–677), Nr. 245; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="676" facs="0723"/>
+      <div>
+        <p><lb/>[... ]<hi rend="sup">1</hi>
+<lb/>Serment que devront prêter les commissaires de LL.EE.
+<lb/><note>p. 176, al. 17</note>
+<lb/>d'être fidelles et loyaux sujets de LL.EE. de la ville et republique de Berne,
+<lb/>nos souverains seigneurs, de procurer leur avantage et profit et d'éviter leur perte
+<lb/>et dommage, autant qu'en leur pouvoir sera. De travailler aux renovations et
+<lb/>ouvrages qui leur seront confiés avec toute la fidélité et exactitude requise, à quel
+<lb/>effet ils feront toutes les operations necessaires / et toutes les parties de leur
+<lb/>ouvrage suivant les regles de l'art commissariat en gens d'honneur et de probité
+<lb/><note>p. 177, al. 1</note>
+<lb/>relativement aux instructions qui leur seront données, sans support, distinction
+<lb/>ny exception de personne, le tout en conformité des droits qui leur seront remis,
+<lb/>rendront des ouvrages nets et finis dans l'ordre requis.
+<lb/>Ils auront soin des droits et titres qui leur seront confiés, pour les rendre à la
+<lb/>fin de l'ouvrage, desquels ils ne donneront copie ny extrait à personne sans due
+<lb/>permission.
+<lb/>[... ]<hi rend="sup">2</hi>
+<lb/>8 may 1746.
+<pb n="677" facs="0724"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 25, 10, p. 176–177 (fr). Vers. all. dans ACV Ba 2, 1, fol. 614–615vo. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

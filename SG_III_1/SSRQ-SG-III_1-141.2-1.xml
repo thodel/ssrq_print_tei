@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weggeld</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-141.2-1</idno>
+        <idno type="uuid">a340dc99-b207-4164-b278-a39191efe7e3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 15</idno>
+          </msIdentifier>
+          <head>Weggeld</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Die Gasterländer beschweren sich, daß das Gotteshaus St.Gallen, die Landschaft Toggenburg und auch ihre Nachbarn der Landschaft Uznach die gegenseitige Auf- hebung der Weggelder ablehnen; Landammann und Rat des gemeinen Standes Glarus verfügen demnach: . . . daß gedacht unscre getreuen lieben angehörgc der landschaft Gaster gegen alldiejenigen ort, wo sie weggelt bezahlen müßen, ein gleichmäßiges weggelt bezeichnen können, so lang sie die angeregte straß in gutem stand unterhalten, und beide loblichen stände Schwitz und Glarus keine abänderung zu machen erforderlich finden werden. (Schlußformel.) Landammann und gesöffner Landrat zu Schwyz stimmen unter 1793 Winter- monat 20. zu mit folgendem Zusatz: Wobey wir aber verordnen, daß die land- straßen in gutem, ohnklagbarem stande erhalten, zudeme uns nebst dem lieben stand Glarus unsre landesherrliche rechte feyerlich verwahret, auch nach unserm gutbefinden diese weggeldsverwilligung zu mindern, mehrn oder gar wieder abzutun vorbehalten haben wollen. (Schlußformel.)</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1793-08-23" calendar="unknown">23. August 1793 usf</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 237), Nr. 141; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="237" facs="0270"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.<placeName>Gallen</placeName>, Gaster, Fasz. 15; Papier. Siegel aufgedrückt, unter Papierdecke. </p>
+      </div>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 15; Papicr. Siegel aufgedrückt, unter Papierdecke. </p>
+      </div>
+      <div>
+        <p>Unter dem 21. März 1793 schrieb <placeName>Schwyz</placeName> an Glarus, im Toggenburg und in den fürstlichen sanktgallischen Landen sei neulich ein Weggeld errichtet worden, dem auch die Angehörigen der Landschaft Gaster unterworfen seien. Man sollte daher an den Fürsten von St.Gallen schreiben um Befreiung der Gasterländer. (Kopie im Staatsarchiv St.Gallen.) Den beiden Rezessen ist zu entnehmen, daß um 1793 durch das Gasterland eine neue Straße gebaut wurde. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

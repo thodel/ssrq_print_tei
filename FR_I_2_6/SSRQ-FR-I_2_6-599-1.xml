@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Interdiction de luger dans la ville</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-599-1</idno>
+        <idno type="uuid">a686b0ce-f238-46bf-a7ba-26234dc59a0d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc001060" xml:lang="de">Fribourg</settlement>
+            <repository xml:lang="de">Staatsarchiv Freiburg</repository>
+            <idno xml:lang="de">StAFR Manual, 2, fol. 45. B¹: AEF, Législation et variétés 5 a</idno>
+          </msIdentifier>
+          <head>Interdiction de luger dans la ville</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1450-12-29" calendar="julian">1450 décembre 29</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 463–464), Nr. 599; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="463" facs="0476"/>
+      <div>
+        <p><lb/>Ordonnance pour les lioges
+<lb/>Remembrance que le XXIX<hi rend="sup">e</hi> jour de decembre, l'an mil CCCCL <hi rend="italic">pris</hi> scelun le
+<lb/>stile de la court de <placeName>Lausanne</placeName>, est ordonné per <hi rend="italic">messeignieurs</hi> l'avoyé, <hi rend="italic">consel</hi>, LX<hi rend="sup">ta</hi>
+<lb/>et II<hi rend="sup">c</hi> que, considerant les inconveniant et escandre que mantes fois sont avenu^z
+<lb/>per les liouges, hont ensi ordonné que le quel que dixoravant liogeroit parmeye
+<lb/>ville, quelle personne qu'i soit, tantès fois quantes fois qu'il aventeroit, soit
+<lb/>enchisue ou ban de X s. et la lioge <hi rend="italic">perdue</hi>, a <hi rend="italic">recouvrer</hi> per le <hi rend="italic">burgermeister com-</hi>
+<lb/>ment les aultres eynons. <note>Cancellé.</note>
+<pb n="464" facs="0477"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Minute: AEF, Manual, 2, fol. 45. B¹: AEF, Législation et variétés 5 a (dite 1ère collection des lois), fol. 165v, n° 599. </p>
+      </div>
+      <div>
+        <p>1 La minute semble renvoyer à un acte écrit en latin du 29 janvier 1451 plutôt que du 29 décem5 bre 1450. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

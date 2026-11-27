@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jean Ier de Prangins concède aux habitants d'Oujon le droit de vendre et acheter des marchandises librement à Nyon sans être astreints au paiement des vendes. Prangins</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-434-1</idno>
+        <idno type="uuid">2ae29913-ec40-4662-ba81-51b2ba251eef</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ad 16, fol. 29v–31, Cartulaire de la chartreuse d'Oujon. Ed. MDR XII/1, no. 43, p. 60–62</idno>
+          </msIdentifier>
+          <head>Jean Ier de Prangins concède aux habitants d'Oujon le droit de vendre et acheter des marchandises librement à Nyon sans être astreints au paiement des vendes. Prangins</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Le village fit partie de la seigneurie de Vulliens jusqu'en 1327, date à laquelle il fut détaché de la seigneurie, pour devenir l'apanage d'un cadet de la famille. Il passa ensuite en 1354 aux Bonvillars, en 1405 aux Fernex, en 1419 aux Glane, puis progressivement dès le milieu du XVI^{e} siècle aux Sordet et enfin au début du XVII^{e} siècle aux Clavel qui affranchirent de tous droits les bourgeois de Ropraz en 1796 contre un paiement de 8000 francs. Les habitants de Ropraz avaient cependant déjà obtenu en 1234 divers droits d'usage dans les forêts du Jorat de Guillaume de Goumoëns, qui possédait en fief de l'évêque de Lausanne une grande partie du Jorat^{1}.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1211-05-16" calendar="julian">1211 mai 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 512), Nr. 434; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="512" facs="0548"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">ACV, Ad 16, fol. 29v–31, Cartulaire de la chartreuse d'Oujon.</hi> <hi rend="italic">Ed. MDR XII/1, no. 43, p. 60–62.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Bibliographie:</hi> <hi rend="italic">DHV – DHS.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">cf. doc. 435.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

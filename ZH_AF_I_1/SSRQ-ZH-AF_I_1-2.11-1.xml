@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lehenbrief um die Vogtei</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-2.11-1</idno>
+        <idno type="uuid">f811b385-a6ab-47e2-9f6b-424a58494a8e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH Urk. St. und L. n° 2886</idno>
+          </msIdentifier>
+          <head>Lehenbrief um die Vogtei</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1396-10-19" calendar="julian">1396 Oktober 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon), Nr. 2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="265" facs="0285"/>
+      <div>
+        <p><lb/>Wir Leupolt von gots gnaden hertzog ze Österreich, ze
+<lb/><placeName>Steyr</placeName>, ze Kernden und ze <placeName>Krain</placeName>, graf ze <placeName>Tirol</placeName> || etc. tun kunt,
+<lb/>als wir von der ordenung wegen unser lande, so wir und unser lieber
+<lb/>bruder hertzog || Wilhelm <note>Söhne des bei Sempach gefallenen Herzogs Leopold III.</note> nach unsers lieben vetteren hertzog Albrechts
+<lb/>seligen tode überein worden sein, die lehen der land || unser ver-
+<lb/>wesung von newn dingen verleihen, also haben wir den beschaiden
+<lb/><persName>Eberharten</persName> Stagel, <persName>Fritzmann</persName> sinem brüder und iren erben die
+<lb/>nachgeschrieben güter mit irn zugehörungen, des ersten die vogtey
+<lb/>ze Obern Altstetten und ze Nidern Altstetten, item ainen hof-
+<lb/>stat, haisset des hertogen hofstat, item drey viertail kern gelts, ge-
+<lb/>legen ze <placeName>Emmrach</placeName>, <note>Embrach, Ober- und Unter-Embrach, südöstlich von Bülach. Topogr. All. Bl. 41. Vgl. Bd. II.</note> verliehen und leihen auch mit dem brief, was
+<lb/>wir in ze rechte daran lehen sullen und mügen, die fürbasser von uns,
+<lb/>unsern brüdern, unserm vetter und erben in lehens weizz innezehaben
+<lb/>und ze niellen nach ir brief sag, als lehens und lands recht ist, doch
+<lb/>also, daz sy uns davon tun als lehensmanne irn lehenherren gepunden
+<lb/>sein ungevürlich mit urkund ditz briefs. Geben ze Prugg in
+<lb/>Ergow an dornstag nach Galli anno domini millesimo tre-
+<lb/>centesimo nonagesimo sexto.
+<pb facs="0286"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original, Perg. 17|31 cm. St. A. Z., Urk. St. und L. <hi rend="sup">n°</hi> 2886 Kopie: Werdmüller, Corp. dipl. XXI, fol. 247. </p>
+      </div>
+      <div>
+        <p>Siegel wohl erhalten. Dorsualnotiz: Der Stageln lechenbrief umb die vogty ze Altstetten vom hertzog von Österrich 1396. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

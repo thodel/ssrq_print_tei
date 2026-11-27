@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serments des officiers à l'amodiataire de l'évêché</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-260-1</idno>
+        <idno type="uuid">46858852-60a3-48b4-8297-b344283fd8aa</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serments des officiers à l'amodiataire de l'évêché</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1483-01-01" to-custom="1483-12-31" calendar="julian">11 X 1483</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 260; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="462" facs="0494"/>
+      <div>
+        <p><lb/>Die... undecima mensis octobris... anno Domini millesimo quadrin-
+<lb/>gentesimo octuagesimo tertio in curia ballivatus Lausanne fuit admissus
+<lb/>in ballivum seu vicesgerentem ballivi Lausanne providus et discretus vir
+<lb/><persName>Nicodus Chambaz</persName> de Corsaul domicellus qui iuravit ut moris est... Qui-
+<lb/>quidem iuraverunt providi viri <persName ref="per028094">Humbertus</persName> de Mediavilla ad officium iudicis
+<lb/>et commissarii appellationum emanantium a predicto domino baillo,
+</p>
+        <p><pb facs="0495"/><lb/>Guiller mus <persName>Chauron</persName> vicemaier et <persName ref="per012433">Girardus Daux</persName> vicesalterius in forma et
+<lb/>sciendum est quod predicti iudex causarum [appellationum], vicemaier et
+<lb/>salterius iuraverunt de novo exeo quia reverendus dominus noster Lau-
+<lb/>sanne modernus episcopatum suum admodiavit venerabili domino Iohanni
+<lb/>Balistarii decano sedunensi, qui, ut asserabatur, dominus remiserat posse
+<lb/>suum in spiritualibus et temporalibus per tenorem admodiacionis eiusdem.
+<lb/>Quod post modum fuit <persName>aliter</persName> repertum inter ipsum dominum et sub-
+<lb/>ditos videlicet numquam intellexisse huiusmodi potestatem dicto admodia-
+<lb/>tori dedisse, videlicet creandi et constituendi temporales et quod non fuit
+<lb/>unquam per eum revocatus nobilis <persName>Henricus Matter</persName> sed ipsum tenebat pro
+<lb/>vero bailivo donec constituto de alio et hec dicta sint inter ipsum domi-
+<lb/>num Lausanne et consilium ville die lune sequente in claustro ecclesie
+<lb/>cathedralis Lausanne.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AVL E 8, f. 283 </p>
+      </div>
+      <div>
+        <p>462 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Saltarescia</title>
+        <editor>
+          <persName>
+            <forename>Mario Fransioli con Luisa</forename>
+            <surname>Cassina</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Andrea a</forename>
+            <surname>Marca</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2006-01-01" to-custom="2006-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-TI-A_1-215-1</idno>
+        <idno type="uuid">32163f8d-9c65-4128-9426-1e605d8ec8fb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Saltarescia</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="it"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1650-12-31" to-custom="1749-12-31" calendar="unknown">[fine XVII-inizio XVIII sec.] dicembre 31<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ TI A 1 (I. Ordini di Dalpe e Prato (1286—1798), S. 69), Nr. 215; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/TI_A_1/TI_A_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="69" facs="0146"/>
+      <div>
+        <p><lb/><note>li. 1, f. 29r</note>A’ di 31 decembre \<hi rend="italic">\</hi>\<hi rend="italic">\</hi><note>Indicazione dell’anno omessa.</note> essendo cho[n]sole Charlo Gianela si è ordinato che
+<lb/>per l’avenire che chi tocharà a far la saltaresia che uno scusi chonsole per saltaro
+<lb/>et dopo che il saltaro à giurato che il chonsole sia obligato servir per saltaro ciovè
+<lb/>a chasa et in Piumogna che sia obligato il saltaro et non il chonsole.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>a Nella datazione è stato omesso l’anno, tuttavia la medesima grafia e il tipo di inchiostro impiegato si ritrovano in ordini datati tra la fine del XVII e i primi anni del XVIII secolo.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

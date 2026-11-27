@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Appel</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2867-1</idno>
+        <idno type="uuid">10bbd117-bb1e-4894-94d8-929cc5e008f8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Appel</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>(Resumé.)</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1698-03-07" calendar="unknown">7. et 8. III. 1698</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 635–636), Nr. 2867; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="635" facs="0675"/>
+      <div>
+        <p><lb/>Par arrêt du M. C. des 200, pouvoir a été donné au lieutenant
+<lb/>de juger dans ses audiences publiques jusques à la somme de 60
+<lb/>florins, sans y comprendre les dépens, et jusques à la somme de cent
+</p>
+        <p><pb n="636" facs="0676"/><lb/>florins dans les conférences et jugements à pièces vues; desquelles
+<lb/>ordonnances ne seront reçus aucuns appels, sous quelque prétexte
+<lb/>que ce soit.
+<lb/>Par le même arrêt a été dit qu'on donne pouvoir aux seigneurs
+<lb/>des appellations de juger souverainement jusques à la somme de 150
+<lb/>florins; et qu'aucun recours ne sera admis en CC des sentences du
+<lb/>Petit Conseil, quand il ne s'agira pas de plus de 1000 florins en capital.
+<lb/>R. C., vol. 198, p. 129 et 130. — Voir Edits, 1707, in-4, p. 134 n.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

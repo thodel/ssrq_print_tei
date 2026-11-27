@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kurzwarenhandel</title>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_1-120.1-1</idno>
+        <idno type="uuid">cdaa4cb1-91b8-434c-9e55-f98abfd8679c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 94, fol. 190r</idno>
+          </msIdentifier>
+          <head>Kurzwarenhandel</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1727-06-09" calendar="unknown">1727 Juni 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 302), Nr. 120a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="302" facs="0371"/>
+      <div>
+        <p><lb/>Auf gehorsammen vortrag der außgeschoßenen der gemeind Weggis, aman Fischlin,
+<lb/>amptsfendrich <persName>Hurter</persName> und gerichtschreiber Hoffman, das die alda sitzende Krämer villoeicht
+<lb/>auß eigenem antrib villoeicht auß zumutung der zumft beim Saffran denen durch Weggis
+<lb/>passierenden drukkenträgern, so schnür, bändelin, häftlin und dergleichen kurcze wahr
+<lb/>verbieten wollen, solche jhre drucken zu öfnen und denen einwohnern feil zu bieten,
+<lb/>welches wider jhre alt hargebrachte freyheit, bräuch und gewohnheit seye, bey welchen
+<lb/>sie von ugh. biß herr gnädig geschützt und geschirmt worden. Auch hofen und bitten
+<lb/>sie, jhnen auch noch weiters gnädigen schutz wollen angedeyen laßen.
+<lb/>Haben ugh. und obrn sich hierüber erkent, daß solchen durchpaßierenden krämern
+<lb/>oder trukkenträgern, so mit dergleichen kurzen wahren handlen, erlaubt sein solle, solche
+<lb/>jhr wahr feilzubieten, um so vill mehr, weiln das ampt Weggis noch mit jahr- noch mit
+<lb/>wochen- oder andern marchten begnadet seye.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StA LU RP 94, fol. 190r Kopie/Ausfertigung für Weggis: KoA Weggis, Mappe 1, Papier. – Kopie: KoA Weggis, "Weisses Buch", S. 345 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

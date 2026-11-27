@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Form des (Zivil-) Gerichtes (auf Davos)</title>
+        <editor>
+          <persName>
+            <forename>Elisabeth Meyer-Marthaler unter Mitarbeit von Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Evelyn</forename>
+            <surname>Ingold</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2008-01-01" to-custom="2008-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GR-B_II_2-551-1</idno>
+        <idno type="uuid">74d1aad3-b7a2-4bb9-b6cb-9e4f4646e18a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000007" xml:lang="de">Chur</settlement>
+            <repository xml:lang="de">Staatsarchiv Graubünden</repository>
+            <idno xml:lang="de">StAGR B 102, S. 143–149</idno>
+          </msIdentifier>
+          <head>Form des (Zivil-) Gerichtes (auf Davos)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1652-01-01" to-custom="1652-12-31" calendar="unknown">[1652]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GR B II/2 (Landesherrschaft und Bundesrecht, S. 939), Nr. 551; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GR_B_II_2/GR_B_II_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="939" facs="1067"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Abschriften: (B<hi rend="sup">1</hi>) LB Davos, Hs. Bibliothek von Sprecher, Maienfeld, S. 335–350. – (B<hi rend="sup">2</hi>) LB Da- vos, Hs. StAGR, B 102, S. 143–149. – (B<hi rend="sup">3</hi>) LB Davos, Hs. StAGR, B 103, S. 295–302. B<hi rend="sup">1</hi> errichtet nach 1695, von einziger Hd. (vgl. W/S, RQGR I, S. 74 = Hs. D<hi rend="sup">1</hi>). B<hi rend="sup">2</hi> errichtet Anf. 18. Jh. (vgl. W/S, RQGR I, S. 74 = Hs. D<hi rend="sup">3</hi>). B<hi rend="sup">3</hi> LB Text beglaubigt 29. Oktober 1654 durch Landschreiber <persName>Simon</persName> Sprecher, die Gerichtsform in Kopie nach 1695 (vgl. W/S, RQGR I, S. 74 = Hs. D<hi rend="sup">2</hi>). Der Text der undatierten Form des Zivilgerichts wird in allen Hss. im Zusammenhang mit der Valerschen Malefizordnung überliefert. Aus diesem und formellen Gründen ist sie ebenfalls Jakob von <persName>Valer</persName> zuzuschreiben und lag wie erstere, was sich aus Nr. 551 ergibt, den Gerichten zur An- nahme vor. Druck: W/S, RQGR I, S. 166 Nr. VII nach B<hi rend="sup">1</hi>. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

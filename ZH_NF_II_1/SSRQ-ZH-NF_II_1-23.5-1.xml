@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schuldbrief</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-23.5-1</idno>
+        <idno type="uuid">6bf33ba2-3452-4e39-b9eb-221a9e155971</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH B XI Niederglatt 199 S. 12 f., Grundprotokoll</idno>
+          </msIdentifier>
+          <head>Schuldbrief</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1768-02-02" calendar="unknown">1768 Februar 2</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 84), Nr. 23e; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="84" facs="0112"/>
+      <div>
+        <p><lb/><persName>Pancratz Pfister</persName>, Hans Heinrichen sel. sohn, seidenwäber gnt., von Endhörj soll
+<lb/>100 fl. herrn stattschreiber <persName>Hans Conrad</persName> Volkhardt zu Bülach jährlich auf
+<lb/>Liechtmeß zu verzinsen und jährlich nebst dem gebührenden zinß an das capital
+<lb/>10 fl. abzuführen und zu bezahlen.
+<lb/>Underpfand: 1/2 hauß und hofstatt, halb kraut- und baumgärtli zu Küchelhörj
+<lb/>gelegen, stostt innen an [...], und aussen an [...] , nebet an [...]
+<lb/>1/2 vierlig hanffeld bey dem hauß aus <persName>Hans Maurers, Hans</persName> Heinrichen sel.
+<lb/>sohns von Oberhörj güterenn , mit welchen Maurischen güterenn dann selbige auch
+<lb/>verschrieben, stostt innen an [...]
+<lb/>Zinst jährlich: 2 vrlg. kernen [und] 3 1/2 heller gelt zum Engel in <placeName>Zürich</placeName>;
+<lb/>2 1/2 eyer und 8 heller gelt ins <placeName>Reütj Amt</placeName> zun Augustinernen, sonsten das hauß
+<lb/>betr[effend] für ledig und eigen bis an den gewohnl. zehenden, dann das selbiges
+<lb/>mit <persName>Hans</persName> Örtli, wagner sel. sohns, seiner brüderen und vetteren und anderen dar-
+<lb/>von getheilten und verkaufften güterenn um den mehreren grundzinß und darauf
+<lb/>stehende versatzungen, sonderheitlich um 50 fl. herr <persName>Heinrich Bodmer</persName>, dem pfi-
+<lb/>ster, 100 fl. der gemeind Affolteren, 125 fl. jkr. <persName>Hans Geörg</persName> Escher als vogt Hans
+<lb/><persName>Heinrich Hausers</persName> hafft und verschrieben.
+<lb/>Datirt Liechtmeß 1768, siglet junker herr rathsherr Escher.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAZH B XI Niederglatt 199 S. 12 f., <hi rend="italic">Grundprotokoll</hi>. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schweinehaltung in der Stadt</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-50-1</idno>
+        <idno type="uuid">bf1d6a03-3463-45d1-abf5-0365e3e498c2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 176r: Eintrag Melchior Russ d. Ä. zu oder nach fritag vor Pfingstenn = [1469]</idno>
+          </msIdentifier>
+          <head>Schweinehaltung in der Stadt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1469-05-19" calendar="julian">1469 Mai 19-26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 58–59), Nr. 50; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="58" facs="0106"/>
+      <div>
+        <p><lb/>Jtem min <note>Mit überzähligem Schaft.</note> herrenn hant verbottenn allen den, so lossen jn der stat hant, dz sy
+<lb/>die ab den gassen tügen, by j lib., dann so dick dz beschicht, sollen die weibell
+</p>
+        <p><pb n="59" facs="0107"/><lb/>leidenn. Und ob ouch jeman kein schad von den lossen zů gefügt wurd, dz wil
+<lb/>mann an denen<note>Davor gestrichen jn.</note>, so die swin hant, zů komen, als ob sy es selb getann hetten, und
+<lb/>dar umb alssso richttenn.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 176r: <hi rend="italic">Eintrag Melchior Russ d. Ä. zu oder nach fritag vor Pfingstenn = [1469]</hi> <hi rend="italic"> Mai 19, vor oder zu fritag nach dem helgen Pfingstag anno domini lxi x jar = 1469 Mai 26.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. RQ LU 1/1 Nrn. 167, 234, RQ LU 1/2 Nr. 183 Art. 3, Nr. 320 und unten Nr. 123 Art. 2, 3, Nrn. 133, 186, 260. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

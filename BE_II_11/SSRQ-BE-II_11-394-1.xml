@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Stocken. Burglehen der Herzoge von Österreich</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_11-394-1</idno>
+        <idno type="uuid">e3fb2e8a-f7dd-4e2a-a5a7-406bea5b5ed4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Stocken. Burglehen der Herzoge von Österreich</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1363-01-01" to-custom="1363-12-31" calendar="julian">[1363]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen), Nr. 394; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="720" facs="0823"/>
+      <div>
+        <p><lb/>Diz sint die lehen, die ich, Heinrich von Anseltingen, Berchtolts seligen son,
+<lb/>edelknechtes<note>Über der Zeile eingeflickt.</note>, empfangen han von minem gnedigen herren, dem hertzogen von
+<lb/>Österreich, mit namen minen teil der burg ze <placeName>Stoken</placeName> und dû güter, als min êni und
+<lb/>min vatter si hatten für iren teil und minen dritteil am holtz und am graben und
+<lb/>am twinge und banne.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: StABE, F. Thun, Papier 23 x 5,5 cm, ohne Siegel oder Unterschrift. Druck: Fontes VIII 537 Nr. 1373. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. [Vor 1331]. Berchtold von <persName>Amsoldingen</persName> ist Inhaber der Burg <placeName>Stocken</placeName> (s. Nr. 387, Ziff. 7). 2. [Um 1361]. Item es hât empfangen Heinrich von Anseltingen des ersten j vesty ze Sto- k[en]; item 20 lb. d. gelts, die do zû horent. Item es hat empfangen Heinrich von Ansoltingen des ersten einen teil der burg ze Stoken; item sinen teil der güter; item sinen dritten teil an den holtzern und am graben; item an dem twing und bann (R. Maag, Das Habsburgische Urbar, Bd. II.1, 464 und 472). </p>
+      </div>
+      <div>
+        <p>1 Lehnübertragung der vestij ze Stok[en] an Heinrich von Amsoldingen im österreichischen Güterrodel von 1363 (Fontes VIII 536 Nr. 1372).</p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fuoco</title>
+        <editor>
+          <persName>
+            <forename>Mario Fransioli con Luisa</forename>
+            <surname>Cassina</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Andrea a</forename>
+            <surname>Marca</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2006-01-01" to-custom="2006-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-TI-A_1-28-1</idno>
+        <idno type="uuid">be6fe8de-f983-48c7-ba8c-623d95ea6ce1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Fuoco</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="it"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1627-01-01" calendar="unknown">1627 gennaio 1</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ TI A 1 (I. Ordini di Dalpe e Prato (1286—1798), S. 9), Nr. 28; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/TI_A_1/TI_A_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="9" facs="0086"/>
+      <div>
+        <p><lb/><note>li. 1, f. 38r;</note>1627 a’ dì primo di genaro ordini delli vicini per cau[s]a del focco. Prima ànno
+<lb/><note>li. 1.1, f. 61r</note>ordinatto che nisuno possi farre pane né mettere focco in forno dopo l’avemaria
+<lb/>sotto di pena de lire 6 soldi – et a contrafacenti siano obiligati a stare alli danni et
+<lb/>che onniunno che sia denio di fede possi acusarli.
+<lb/>La medesima penna ànno messo a chi porta focco con ticoni per la terra et se
+<lb/>contrafarano stia sotto li danni.
+<lb/>La medesima penna ànno messo a chi portarà lume per li techi masime fare
+<lb/>g[i]ù lino.<hi rend="sup">a b</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">a</hi> <hi rend="italic">Ordine cassato.</hi> <hi rend="sup">b</hi> <hi rend="italic">In li. 1.1 il medesimo ordine figura nella forma seguente: 1627 li vicinii ànno ordinato che</hi> <hi rend="italic">nisuna persona possi mettere focco in forno dopo l’avemaria sotto penna de lire 6 et che</hi> <hi rend="italic">facendo dano siano obligati a stare alli danni intendendosi però che non si posa tenir foco in</hi> <hi rend="italic">forno dopo l’avemaria dela sera. Et la medesima penna ànno messo a chi porta focco con ticoni</hi> <hi rend="italic">per la terra et se contrafarano stiano sotto alli danni et chi farà giù lino in casa con lume o foco.</hi> <hi rend="italic">La medesima penna ànno messo a chi porta lumme nelli tetti per farre g[i]ù linno. Dove</hi> <hi rend="italic">intendendosi però che non si posa tenir foco in forno dopo l’avemaria dela sera e et chi farà</hi> <hi rend="italic">giù lino in casa con lume o foco sono stati aggiunti posteriormente da altra mano.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schutz der Eichen auf dem Gütsch</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-211-1</idno>
+        <idno type="uuid">a213ffff-9d8e-484e-99da-1180d8b093c1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 554v: Eintrag Melchior Russ d. Ä. zu oder nach mitwochen nach Jeorij anno etc</idno>
+          </msIdentifier>
+          <head>Schutz der Eichen auf dem Gütsch</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1482-04-24" calendar="julian">1482 April 24 oder danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 231), Nr. 211; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="231" facs="0279"/>
+      <div>
+        <p><lb/><hi rend="sup">a–a</hi>Eichen jm <placeName>Gütsch</placeName><hi rend="sup">–a</hi>.
+<lb/>Mann sol ein rüff<note>Davor gestrichen r.</note> jn der kilchen tûn, dz nieman kein eichen uffem Gütsch
+<lb/>hõwen sol by j lib. bûs. Und sol je einer den andren lieden<note>So RP 5A.</note> by dem eid, etc.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 554v: <hi rend="italic">Eintrag Melchior Russ d. Ä. zu oder nach mitwochen nach Jeorij anno etc.</hi> <hi rend="italic">lxxxij^{o} = 1482 April 24.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Bestimmungen zum Schutze der Eichen finden sich auch in RQ LU 1/1 Nr. 9 Art. 94, RQ LU 1/2 Nrn. 61, 332, oben Nrn. 43, 162, unten Nr. 310b. </p>
+      </div>
+      <div>
+        <p>a–a Die Überschrift von der Hand Johannes Schillings, wohl nachgetragen.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Übergriffe der Stadt im Bannwald der Stiftskirche</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-26-1</idno>
+        <idno type="uuid">9b24caa3-cdee-4f44-943c-1fb278ebe4ea</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Übergriffe der Stadt im Bannwald der Stiftskirche</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1340-02-01" calendar="julian">[1340/41] II. 1.<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 50–51), Nr. 26; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="50" facs="0070"/>
+      <div>
+        <p><lb/>Wir Albr[echt] von gots gnaden hertzog ze Öster[rich] ze Steyr
+<lb/>vnd ze Kernden enb[ieten] | vnsm^a getriwen .. dem schulthaissen ..
+<lb/>dem rat vnd .. den purgern gemaynlich ze | Zouingen vnser gnad
+<lb/>vnd allez güt. Vns habent di erbern leut der probst | vnd daz
+<lb/>chapitel ze Zouingen geschlagt, daz ir si irrent vnd bechunbern an |
+<lb/>ir holtz, daz man nemmet^a der <placeName>Ban</placeName>,^1 daz ir vnd ir gotzhaus aygen
+<lb/>si, daz vns | nicht billich dunchet. Da von gebieten wir ev vnd
+<lb/>wellen, daz ir si für-|baz an demselben holtz vngelret lasset vnd
+<lb/>si beliben lasset by dem rechten, | als si daz von alter her bracht
+<lb/>habent. Teten ir des nicht, haben wir enphol-|hen vnserm getriwen
+<lb/>Hainr[ichen] von <persName>Eysenburch</persName>, vnserm hauptman vnd lantvogt in |
+<lb/><placeName>Swaben</placeName> vnd in <placeName>Elsazze</placeName>, daz ev der des von vnsern wegen vnder-
+<lb/><placeName>weysen</placeName> sol. Ge-|ben ze Wien an vnser frowen abend ze der liecht-
+<lb/>mezze.
+<lb/>Addresse: Vnsern getriwen .. dem schulthaissen .. dem |
+<lb/>rat vnd .. den purgern gemainlich ze | Zouingen.
+<pb n="51" facs="0071"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>25 Original: Papier 21,2/11,5 cm im Staatsarchiv Argau: Zofingen Stift 29. Das zum Verschluß aufgedrückte Siegel ist abgefallen, Spuren roten Wachses sind vorhanden. Abschrift: Kopialbuch Z 72 daselbst. Das Mandat ist von <persName>Samuel Zimmerli</persName> auf seiner Abschrift im Stadtarchiv Zofingen (Akten Stift) zu 1357 angesetzt worden, ohne ersichtlichen Grund. Nach gef. Mit- 30 teilung von Hrn. Prof. Dr. Oswald Redlich in Wien bietet weder der Ausstellort noch die Schrift Anhaltspunkte zur genauern Datierung; Heinrich von Eisenberg, Haupt- mann und Landvogt in <placeName>Schwaben</placeName>, komme in zwei Urkunden Albrechts II. von 1340 1.20. und 1341 I. 31. (Lichnowsky IV Reg. 1228^b und 1261^b) vor. Demgemäß ist es oben datiert worden. 35 * sic! </p>
+      </div>
+      <div>
+        <p>^1 jetzt Baan östlich von Zofingen (Top. Karte Bl. 166). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

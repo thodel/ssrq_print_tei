@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Antrag des Standes Schwyz</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1976-01-01" to-custom="1976-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_8-90.1-1</idno>
+        <idno type="uuid">69621068-760a-42fb-a5ad-50df45f4a2cb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Antrag des Standes Schwyz</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Tagsatzung gemeiner Eidgenossen vom 25.–29. Februar</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1580-02-29" calendar="julian">1580 Februar 29</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/8 (Die Freien Ämter I: die Landvogteiverwaltung bis 1712, S. 260), Nr. 90a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_8/AG_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="260" facs="0268"/>
+      <div>
+        <p><lb/>Aus dem Abschied:
+<lb/>Die Vertreter des Standes Schwyz (Landammann <persName>Schorno</persName> und Landvogt
+<lb/><persName>Kennel</persName>) haben vorgebracht: Demnach allenthalben vil starckher bettler und
+<lb/>landtfarer im land umbstrychen und aber in Freyen Emptren und derselbi-
+<lb/>gen landtvogthey kein gefenkhnus, sonder müessen, so etliche gfangen, mit
+<lb/>grossen costen, so unsern herren darauf gath, gen Brembgarten<note>Art. 13; Protokollnotiz in StAG 4278 Bad. Tags. Man. 1571–1583. Regest: Eidg. Absch. IV Abt. 2 B 1128 Art. 129 zu Abschied Nr 582 k.</note> gfüert wer-
+<lb/>den, dardurch dann oftermals die schuldigen ledig und nit zu inen von
+<lb/>wegen wyte des wegs griffen werde. Derhalben säche ire herren für gut an,
+<lb/>das man ein ordt in Freyen Ämptren ußgangen hette, dahin man ein ge-
+<lb/>fengkhnus gebuwen, sölches wurde sölichen bösen huben und landstry-
+<lb/>chern vil schreckhens bringen.
+<lb/>Da die Boten nicht instruiert sind, wird die Angelegenheit in den Ab-
+<lb/>schied genommen. Die Luzerner Boten sollen ihren Landvogt in Freien Ämtern
+<lb/>beauftragen, einen geeigneten Ort zu suchen und an der nächsten Tagsatzung
+<lb/>Bericht zu erstatten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAG 2294 Nr</p>
+      </div>
+      <div>
+        <p>Bemerkung Anlässlich der am 12. Juni 1580 beginnenden Jahrrechnungs-Tagsatzung zu Baden weitete sich das Projekt auf die Errichtung eines Landvogteisitzes in Freien Ämtern aus und verdichtete sich auf Muri<hi rend="sup">2</hi>, in der Meinung, das dortige beherbergungspflichtige Kloster sei reich genug, einen solchen Sitz mit zugehörigem Gefängnis auf eigene Kosten zu errichten. Mit dieser Ver- koppelung war das Gefängnisprojekt zum scheitern verurteilt, denn die fünf katholischen Orte begehrten im Grunde genommen keinen residierenden Landvogt, sodaß es dem Abt von Muri ein leichtes war, die Zumutung abzuwehren (siehe Nr 64 b). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

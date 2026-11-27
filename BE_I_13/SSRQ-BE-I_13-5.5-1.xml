@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Erneuerung auf zehn Jahre</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-5.5-1</idno>
+        <idno type="uuid">5a4d5ec3-4cb6-4957-a868-6410cc8498d7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Erneuerung auf zehn Jahre</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1344-02-01" to-custom="1344-02-29" calendar="julian">1344 Februar</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 4–5), Nr. 5e; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="4" facs="0043"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="5" facs="0044"/>
+    </body>
+    <back>
+      <div>
+        <p>Bieler Doppel: StdtA Biel, CCI 43. <hi rend="italic">Original</hi>. Perg. 28/29 x 28/25.5, Bug 3. Siegel: 1. der Stadt Bern, 2. der Stadt Biel (besch.), hängen. Dorsualvermerk: Bernn pünndt annorum 1344 (16. Jh.). Berner Doppel: StA Bern, F Nidau. <hi rend="italic">Original</hi>. Perg. 29 x 26, Bug 2.5/3. Siegel: 1. der Stadt Biel, 2. der Stadt Bern (beide stark besch.), hängen. Dorsualvermerke: Der bunt von Bielle; 1344; MMM.4. (15. Jh.?). </p>
+      </div>
+      <div>
+        <p>Druck: FRB VII, 12 Nr. 14 nach Berner Doppel. Regest: RQ Bern III, 139 Nr. 64; Tr. III, 821; EA I (2. Aufl.), 418 Nr. 209. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG 1352 Jan. 23. Erneuerung auf unbeschränkte Zeit (s. Nr. 35). Literatur: Hans Nabholz, Der Zusammenhang der eidgenössischen Bünde mit der gleichzeitigen deutschen Bündnispolitik, in: Festgabe für Gerold Meyer von Knonau, Zürich 1913, 261–284. Ders., Die Bundesbriefe von Bern, Freiburg und Murten des 13. Jahrhunderts, in: Aus Geschichte und Kunst. Zweihunddreissig Aufsätze Robert Durrer zur Vollendung seines sechzigsten Lebensjahres dargeboten, Stans 1928, 104–125. Rennefahrt, Schiedsgerichtswesen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

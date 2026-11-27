@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Service de garde</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2846-1</idno>
+        <idno type="uuid">7e8a10ba-1678-46df-a4df-e993285e860c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Service de garde</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1697-04-27" calendar="unknown">27. IV. 1697</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 621–622), Nr. 2846; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="621" facs="0661"/>
+      <div>
+        <p><lb/>Mons<hi rend="sup">r</hi> le syndic de la garde a rapporté que les seig<hi rend="sup">rs</hi> commis pour
+<lb/>les affaires de la garde s'estans assemblés pour examiner la manière
+<lb/>dont on executera les arrests ci-devant rendus pour faire monter les
+<lb/>compagnies de la garnison par détachemens, avoient trouvé de la
+<lb/>difficulté à faire ces détachemens de toutes les compagnies, surtout
+</p>
+        <p><pb n="622" facs="0662"/><lb/>dans ce temps que l'on a de la peine à trouver des soldats; de sorte
+<lb/>qu'ils estimoient, sous le bon plaisir du Conseil, qu'il suffiroit pour
+<lb/>le present de faire chaque soir, sous la halle de la Maison de ville,
+<lb/>le détachement des trois compagnies seulement qui montent la garde
+<lb/>et de celle encore qui est de patrouille, en les partageant et les
+<lb/>meslant ensemble; après quoy on tireroit au sort les portes où les
+<lb/>capitaines et les sergens devroient aller avec les dittes trois com-
+<lb/>pagnies ainsi meslées. Sur quoy aiant esté délibéré le dit avis a esté
+<lb/>approuvé, sous cette condition neant-moins que cet establissement
+<lb/>n'aura lieu que jusques à ce que l'on ait veu par l'experience si l'on
+<lb/>pourra faire le détachement en question de toutes les compagnies,
+<lb/>ainsi qu'il avoit esté proposé.
+<lb/>R. C., vol. 197, p. 143.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Ces conditions sont: au 28 aoust, que le professeur en droit aura voix délibérative dans les assemblées académiques, comme élections de professeurs et de régents, juge- mens et distributions de prix, et autres de cette nature; au 26 novembre, que le pro- fesseur en droit n'aura pas droit d'assister aux élections des professeurs en théologie et en langues orientales. 35 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

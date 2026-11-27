@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Suchy</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-0.1.54-1</idno>
+        <idno type="uuid">60d3281e-63b0-4e68-99d7-78f842a7fe5c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV P Goumoëns 5, copie non vidimée sur</idno>
+          </msIdentifier>
+          <head>Suchy</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 513), Nr. Paragraphe 22; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="513" facs="0549"/>
+      <div>
+        <p><lb/>fol. 1 [...] Notum sit omnibus tam presentibus quam futuris quod ego <persName>Vulliernus Rufus</persName>
+<lb/>miles de <placeName>Gumoenis</placeName> [...] dedi et concessi omnibus hominibus qui sunt apud Ros-
+<lb/>praz et qui manebunt ibi usque in finem seculi, super dominum Vulliernum et
+<lb/>Giraldum fratrem eius et super heredes ipsorum, usum infra <placeName>Iorat</placeName> ita ut quisque
+<lb/>fol. 1v eorum qui habitabant apud Rospraz si voluerit / bene poterit libere scindere et
+<lb/>vendere de <placeName>Iorat</placeName> et passionare porcos suos si habeat et etiam omnibus modis
+<lb/>suam facere voluntatem.
+<lb/>Quod ut firmum teneatur, presentem paginam sigillo domini Henrici de
+<lb/><placeName>Chanvent</placeName> feci corroborari.
+<lb/>Datum anno domini millesimo ducentesimo tricesimo quarto.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV, P Goumoëns 5, <hi rend="italic">copie</hi> non vidimée sur papier du 12 août 1584. </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Paragraphe 22: Suchy</hi> <hi rend="italic">D'origine romaine, le village de Suchy a été donné en 885 par l'empereur Char-</hi> <hi rend="italic">les-le-Gros à Vodelgise, qui le donne en 888 à l'église de Lausanne. Au XII^{e}</hi> <hi rend="italic">siècle, Suchy fait partie de la seigneurie de Bavois, qui appartient aux sires de</hi> <hi rend="italic">Joux, puis à Aymon de Faucigny, Pierre de Savoie, et aux seigneurs de Thoire et</hi> <hi rend="italic">Villars. Au XIV^{e} siècle, le village passa aux Grandson, qui affranchirent les</hi> <hi rend="italic">habitants de diverses charges</hi><hi rend="sup">1</hi>. <hi rend="italic">Ces droits ayant été menacés, Amédée VIII les</hi> <hi rend="italic">reconfirmera en 1432</hi><hi rend="sup">2</hi>. </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Bibliographie:</hi> Marc HENRIOUD, <hi rend="italic">La communauté et les gens de Suchy jusqu'au XVIII^{e} siècle. Lausanne 1905.</hi> <hi rend="sup">1</hi> cf. doc. 436. <hi rend="sup">2</hi> cf. doc. 437. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Harnischschau</title>
+        <editor>
+          <persName>
+            <forename>Charles</forename>
+            <surname>Studer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1987-01-01" to-custom="1987-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SO-I_2-198-1</idno>
+        <idno type="uuid">08422794-d49d-48a8-91c5-ba68e7bcd43b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Harnischschau</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>mit harnisch und gewohr in den baumgarten ziehen</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1540-01-01" to-custom="1540-12-31" calendar="julian">1540-01-28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SO I/2 (Mandate, Verordnungen, Satzungen des Standes Solothurn von 1435 bis 1604, S. 285–286), Nr. 198; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SO_I_2/SO_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="285" facs="0293"/>
+      <div>
+        <p><lb/>Alls dann min herrn hievor uff alle zünffte by gesatzter büsse verkün-
+<lb/>den lassen, darmitt jederman mitt harnasch unnd geweren gerüstt ware, dan
+<lb/>man sollichs besichtigen wolte, also sind si haruff rattig worden, dasselb
+<lb/>bif sonntage nach der allten faknachte zu erstaten, namlich von allen
+<lb/>zunfften in den boumgarten zu den Barfüssen mit sollichen harnasch
+</p>
+        <p><pb n="286" facs="0294"/><lb/>unnd geweren ze zuchen. Unnd sol sich jederman daruff rüsten unnd
+<lb/>versächen by verlürste sines bürgkerechten unnd zunftte. Darby so ist
+<lb/>gedachtten miner herren will unnd meynunge, das niemande deheinen
+<lb/>harnasch noch geweren hinwage lyche noch entlechné, by derselben miner
+<lb/>herren schwären straffen und büsse; darnach mag sich ein jeder wüssen
+<lb/>zeschicken und zehalten.
+</p>
+        <p><lb/>II
+</p>
+        <p><lb/>Der Rat fasste am 21. April 1540 (mittwochen vor Georgi) folgenden Be-
+<lb/>schluss:
+<lb/>Es ist angesächen, von sntag uber acht tagen den harnasch in den
+<lb/>untern vogtyen ze besichtigen:
+<lb/>die von Göffgen gan <placeName>Lostorff</placeName>
+<lb/>Bechburg zü <placeName>Oberbuchsiten</placeName>
+<lb/>Falkenstein gan Balstal.
+<lb/>All umb den imbis daselbe zu beschinen.
+<lb/>Die von Wert enenthalb der <placeName>Aar</placeName> miteinander über die brugge zu <placeName>Olten</placeName>
+<lb/>zuchen, es sye hinuber ouch wider heim.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>MB I S. 307. Druck: WFVG 1846 S. 22 Nr. 67. </p>
+      </div>
+      <div>
+        <p>RM A1, 31, 1540 S. 120. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

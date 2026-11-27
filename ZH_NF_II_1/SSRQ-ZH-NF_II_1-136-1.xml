@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Heinrich von Rümlang verkauft seine Rechte zu Oberhasli</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-136-1</idno>
+        <idno type="uuid">ef1753bd-390a-456d-9703-322c8b282efd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH B VI 306 fol. 218 v</idno>
+          </msIdentifier>
+          <head>Heinrich von Rümlang verkauft seine Rechte zu Oberhasli</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1465-06-13" calendar="julian">1465 Juni 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 309), Nr. 136; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="309" facs="0337"/>
+      <div>
+        <p><lb/>Das für uns kam der vest <persName>Heinrich von Rümlang</persName> der junger, des vesten Ülrichs
+<lb/>von <persName>Rümlangs</persName> seligen elicher sune, mit dem strengen und vesten herren Diettri-
+<lb/>chen von Rümlang, ritter, sinem vetter, und offenbärt und verjach, wie dz er mit
+<lb/>des genanten sines vatters und vogtz hand, gunst, wissen und willen, durch sines
+<lb/>nutzes und notturfft willen eins rechten, stätten, ewigen koffs für sich und sin
+<lb/>erben verkofft und ze koffen geben hette ünserm burger <persName>Ulrichen Swegler</persName> und
+<lb/>sinen erben alle sin gerechtikeit, so er hette an dem dorff zü Oberhassle mit ge-
+<lb/>richten, zwingen, bennen, zinsen, gülten und aller zügehörtt, wie sin vordern und
+<lb/>er dz bißhar genutzet und genossen hettend. Und der koff were beschechen
+<lb/>umb fünffzig und fünff güt rinsch guldin, dero er von dem genanten Ülrichen
+<lb/>Swegler genzlich gewert und bezahlt were, hette auch die jn sinen güten nutz
+<lb/>geben und bekert, des er vor uns mit dem herren Diettrichen von Rümlang, ritter,
+<lb/>sinem vetter und vogt, vor uns offtgenanten verjach. <hi rend="italic">Währschafts- und Ver-</hi>
+<lb/><hi rend="italic">zichtleistung, Siegelvermerk.</hi> Der geben ist uff ünsern herren Fronlichnams tag
+<lb/>1465.
+<lb/>Presentibus: Herr [Schwarz]Murer, <persName>Heinrich Hegnower</persName>. <note>Jakob Schwarzmurer war Bürgermeister des Natalrates 1465, Heinrich Hegnower war Rats- mitglied.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Konzept: StAZH B VI 306 fol. 218 v. Randvermerk: Ingrossiert.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

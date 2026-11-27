@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Findlinge</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-68.2-1</idno>
+        <idno type="uuid">b8aa7cb0-0f7f-466b-a56e-09ba227c28b1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fass. 6, Nr. 5</idno>
+          </msIdentifier>
+          <head>Findlinge</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1693-10-24" calendar="unknown">24. Oktober 1693</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 153–154), Nr. 68; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="153" facs="0186"/>
+      <div>
+        <p><lb/>Erkenntnis des geseßnen Rats zu <placeName>Schwyz</placeName>: Demenach herr landvogt Joseph
+<lb/>Franz Ehrler angezeigt, wasmaßen ein gewüßses kind in Wesen gefunden wor-
+<lb/>den, deswegen er umb rat, wie er sich zue verhalten hette, gebetten; alß haben
+</p>
+        <p><pb n="154" facs="0187"/><lb/>sie¹ erkent, daß weilen es alzeit den hohen oberkeiten obgelegen, solcher
+<lb/>fünfelkindern halber ein disposition zue machen, alß solle herr landvogt des-
+<lb/>halber in namen beider oberkeiten gedietem kind die gebühr verschaffen und
+<lb/>hochoberkeitlich wol entschuldiget sein. (Datum.)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Art. 98. 40 </p>
+      </div>
+      <div>
+        <p>Jo. Diethelm Schorno, landschr. Original im Staatsarchiv St. Gallen, Gaster, Fass. 6, Nr. 5; Papier. Rückseite: Wegen des im spittal sich befindenden gefunden kind. Kopie ebendort. Anmerkung: Vgl. Urkunde von 1699, Juli 10., Schwyz, hiernach. Der Unterhaltspflicht der Schirmorte steht ihr Erbrecht gegenüber, Landbuch Art. 72. Darauf verweisen die Gasterländer in einer Eingabe nach <placeName>Glarus</placeName>; vgl. den Glarner Rezeß von 1748, Mai 14./25., im Staats- archiv St. Gallen, Gaster, Fass. 6, Nr. 5. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

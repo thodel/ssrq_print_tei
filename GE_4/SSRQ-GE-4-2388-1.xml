@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Vin</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2388-1</idno>
+        <idno type="uuid">7f48f0b7-4988-4b79-a20d-87de99b7f0ed</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Vin</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1674-09-18" calendar="unknown">18. et 19. IX. 1674</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 417), Nr. 2388; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="417" facs="0457"/>
+      <div>
+        <p><lb/>Arresté qu'en deschargeant les sp. pasteurs, professeurs et regens
+<lb/>de l'impost d'un florin par setier, on demeure au surplus de l'arrest
+<lb/>portant qu'ils ne pourront uzer d'autre vin que du creu des citoyens
+<lb/>et bourgeois, habitants et sujets de la Seigneurie, lequel ils devront
+<lb/>venir declarer en la Chambre.
+<lb/>R. C., vol. 174, p. 294.
+</p>
+        <p><lb/>C. O., 19 septembre 1674.
+</p>
+        <p><lb/>Sur la difficulté proposée si le vin procedant du cru des femmes
+<lb/>et filles de bourgeois mariées à des estrangers sera sujet à gabelle,
+<lb/>eu esgard à leurs mariages et separation de biens d'avec leurs maris; -
+<lb/>arresté qu'elles ne pourront vendre le vin procedé de leurs fonds
+<lb/>comme de bourgeois, durant la vie de leurs maris, quoy que separées
+<lb/>de biens.
+<lb/>Ibidem, p. 296.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

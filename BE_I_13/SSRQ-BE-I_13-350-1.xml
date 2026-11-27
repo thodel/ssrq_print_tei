@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bieler Masse</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-350-1</idno>
+        <idno type="uuid">eeaebb2e-2da3-42c5-a103-db6c0de9d099</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bieler Masse</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1795-01-01" to-custom="1795-12-31" calendar="unknown">Um 1795</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 892), Nr. 350; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="892" facs="0933"/>
+      <div>
+        <p><lb/>Das kornmäts von Biel verhältet sich zum bernmäts wie 9950 zu 10'000, und ist
+<lb/>also um 1/2 pro cento kleiner.<note>Ausgehend von einem Bernmäts von 14 Litern (Robert Tuor, Mass und Gewicht im alten Bern, Bern 1976) sind das 13,93 Liter.</note>
+<lb/>Die wein maas von Biel verhältet sich zur bernmaas wie 11'570 zu 11'924 oder
+<lb/>wie 9861 zu 10'000, und ist also um 1,4 pro cento<note>Vorlage: 14 pro cento.</note> kleiner.<note>1,62 oder 1,65 Liter.</note>
+<lb/>Die Biel ell haltet 20 zoll 2 linien Pariser fuß; sie verhältet sich zur bernell [wie]
+<lb/>100'722 zu 100'000, und [ist] also um etwas mehr als 3/4 pro cento größer.<note>54,6 cm.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StdtA Biel, RP 49, 594. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

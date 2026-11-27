@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weidgang</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-252-1</idno>
+        <idno type="uuid">941423ce-ee30-4824-be62-ed5aeabbd30f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weidgang</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>von Oesterreich vom 31. X. 1352 (Stadtr. v. Lenzburg 207 5) verlesen und gestützt darauf die Weidfahrt in das im Twing Lenzburg gelegene Asp von der Stadt allein in Anspruch genommen und von Staufen, das diesen Brief bisher nicht gekannt, zugestanden worden, dahin: der Weid- gang auf den Oberrein soll so geteilt werden, daß die weid, so vnder dem Kulmer oder Seoner weg, welliher die march ist, bis zum Aa- bach abhin, der Stadt gehören, diejenige oberhalb des Weges bis zum Hölzli Birch der Gemeinde Staufen heimdienen soll. Folgen Bestimmungen über das Hagen, den Einung und die Kosten.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1622-07-01" calendar="unknown">1622 VII. 1./11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 595–596), Nr. 252; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="595" facs="0615"/>
+      <div>
+        <p><lb/>Spruch zwischen der Stadt Lenzburg und der Gemeinde Staufen
+<lb/>wegen der Weidfahrt in das Höslis Asp und den oberen Rein, nachdem
+<lb/>auf Begehren der Stadt der wörtlich inserierte Brief des Herzogs Albrecht
+<pb n="596" facs="0616"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. im Stadtarchiv Lenzburg: Urk. 124; das Siegel des Landvogts <persName>Michael Fröndenyh</persName> hängt. Abschriften: Handveste <hi rend="sup">1</hi> 15<hi rend="sup">v</hi>, II 346 daselbst. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

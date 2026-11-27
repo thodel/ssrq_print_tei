@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lettre du pape Innocent IV a l'abbé d'Aulps, concernant la prochaine élection de l'évêque de Genève</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-21-1</idno>
+        <idno type="uuid">e86caa2c-d0e3-4570-bffd-9ded21d46a88</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Lettre du pape Innocent IV a l'abbé d'Aulps, concernant la prochaine élection de l'évêque de Genève</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1253-07-31" calendar="julian">31. VII.1253</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460, S. 32), Nr. 21; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="32" facs="0054"/>
+      <div>
+        <p><lb/>[<persName>Innocentius</persName> episcopus, servus servorum Dei, dilecto filio . . . .]
+<lb/>abbati de Alpibus, salutem et apostolicam benedictionem. Discretioni
+<lb/>tue presentium auctoritate mandamus quatenus, si contigerit ecclesiam
+<lb/>Gebenensem pastore vacare, capitulo ipsius ecclesie auctoritate nostra
+<lb/>expresse studeas inhibere ut ad electionem vel postulationem in
+<lb/>prefata ecclesia faciendam aliquatenus non procedant, concessa tibi
+<lb/>a nobis potestate providendi eidem ecclesie in episcopum et pastorem
+<lb/>de persona idonea, que tanto congruat oneri et honori, nec non et
+<lb/>contradictores per censuram ecclesiasticam, appellatione postposita,
+<lb/>compescendi, non obstante si aliquibus a sede apostolica est indultum,
+<lb/>quod interdicí, suspendi etc. usque mentionem. Datum Asisii, ij kal.
+<lb/>augusti, [pontificatus nostri] anno xi°
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: perdu. Copie: B, Arch. du Vatican, Reg. Vat, vol. 28, fol. 7 v°, n° 72. Impr.: M. D. G., t. XVI, p. 174; — Acta pontificum Helvetica, t. I, n° 599; — tous deux d'après B. Regeste: Potthast, n° 15075; — R. G., n° 859<hi rend="sup">112</hi>. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

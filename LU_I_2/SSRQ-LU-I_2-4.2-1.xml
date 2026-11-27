@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weitere Einsetzung</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-4.2-1</idno>
+        <idno type="uuid">efdb324d-0d89-4286-9909-7e092bc9ea66</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 12v: Undatierter Eintrag Johannes Fründs</idno>
+          </msIdentifier>
+          <head>Weitere Einsetzung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1427-09-01" to-custom="1427-09-30" calendar="julian">[nicht vor 1427 September]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 4–5), Nr. 4b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="4" facs="0054"/>
+      <div>
+        <p><lb/>Heimlicher.
+<lb/>Werner Keller, Hanns Hofstetter, <persName>Pentelly Meder</persName> und <persName>Ůlrich Gyr</persName> – disen
+<lb/>vieren<note>Erstes e korr.</note> ist by jrn eyden gepotten, vier ander heimlicher ze nemen, da nieman
+<lb/>wusse, wer sy syen, denn sy vier und ein schriber. Und dieselben heimlicher<note>Zeichen für er nicht eindeutig zu erkennen.</note>
+<lb/>söllent denn allen sachen nach gän. Und wz sy notdürftig dunkt sin, söllent sy
+<lb/>bringen für ein schriber; der sol denn ir meynung für ein rät oder für die hun-
+<lb/>dert –, nach dem, alz jm denn bevohlen wirt von den heimlichern.
+<pb n="5" facs="0055"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 12v: Undatierter <hi rend="italic">Eintrag</hi> Johannes Fründs. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Von den vier Heimlichern vertraten der erste und der zweite je eine der beiden Ratshälften, der dritte und der vierte wohl die Hundert. 2. Datierung: Einziger Anhaltspunkt ist die Zeit von <persName>Frunds</persName> Eintritt in die Kanzlei. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

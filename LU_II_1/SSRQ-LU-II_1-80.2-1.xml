@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Holzordnung</title>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_1-80.2-1</idno>
+        <idno type="uuid">efb76864-8bf7-4a30-bf64-ed564c6b0b20</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU XE 1/1, fol. 125v</idno>
+          </msIdentifier>
+          <head>Holzordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1664-01-07" calendar="unknown">1664 Januar 7</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 203–204), Nr. 80b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="203" facs="0272"/>
+      <div>
+        <p><lb/>Es ist uff hüt dato von einem eersamen gricht [von Weggis] von wegen des holzess im
+<lb/><placeName>Wäggisberberg</placeName> geordnet worden:
+<lb/>[1] Dass mann keine gantze dötzt soll abben lahn in die güether, auch keins in den
+<lb/>güetheren spalten soll, sonder wo möglich im walld spalten solle etc.
+<lb/>[2] Undt solle mann auch nit von eim zug in anderen fahren, sondern mann solle
+<lb/>jederzyth eim zug nachfahren, biß ahn seew, undt der vorderist soll allzyth dem hinderen
+<lb/>den zug ruhen undt vor dännen fahren etc.
+</p>
+        <p><pb n="204" facs="0273"/><lb/>[3] Deßglichen soll mann auch mit den studen uß dem walld, undt keini in den
+<lb/>güetheren hauwen, deßglichen auch nit darin schytten oder mann mags im walld hauwen
+<lb/>undt schytten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Vorbeimerkung: 1655 Januar 11: <persName>Amtsamman Hans</persName> Waldis erkennt auf die Klage des <persName>Melcher</persName> Zimmermann von Vitznau, es werde durch seine Güter auf Wilen ungebührlich geholzt, dass man mit allem Holz wenn immer möglich dem rechten Holzweg nachfahren solle. Das über anderthalb Schuh dicke Holz sei zu spalten. Würden beim Holzen Bäume oder Zweige von andern beschädigt, so solle der Schaden abge- tragen werden (StA LU XE 1/1, fol. 78r). </p>
+      </div>
+      <div>
+        <p>StA LU XE 1/1, fol. 125v </p>
+      </div>
+    </back>
+  </text>
+</TEI>

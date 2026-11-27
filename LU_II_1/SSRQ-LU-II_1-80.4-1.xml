@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Holzmandat</title>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_1-80.4-1</idno>
+        <idno type="uuid">5bdec550-0817-4348-bd08-5444b57a9605</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU Akten 11/— Landvogtei Weggis, Staatswirtschaft, Gemeindegüter, Sch. 597</idno>
+          </msIdentifier>
+          <head>Holzmandat</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1699-04-10" calendar="unknown">1699 April 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 205), Nr. 80d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="205" facs="0274"/>
+      <div>
+        <p><lb/>Unsere g.hh. undt obern der statt Lucern haben befohlen nachvolgenden rueff zue-
+<lb/>thuen.
+<lb/>Nachdemme u.g.hh. der sichern nachricht einkommen, wie das der gemeindwald in
+<lb/>dem ampt Wäggis mit schädlichem holzten gantz ohnentbunden zue vast ohnwiderbring-
+<lb/>lichem der gmeind schaden undt nachtheil erödet undt undertryben werde, damit nun
+<lb/>solcher gmeindwald undt bevorderst der junge aufschoss föröhin besser geschirmet undt
+<lb/>zue guetem der nachkhomenschafft gerhatsamet werde, als wollent hochernant u.g.hh.
+<lb/>undt obren allermencklichen in krafft dieses ruefs hiemit verpotten haben, das niemandt
+<lb/>bey der hohen straff undt ungnad weder mit bielern noch gertlen fürhin in obbemelten.
+<lb/>wald sich begeben solen, gestalten, wo jemand wider dieses obrigkeitlich verpott handlen
+<lb/>undt mit bemelten bielern oder gertlen betreten würde, der oder die sollen jhrem ver-
+<lb/>dienen nach abgestrafft werden. Wüsse hiernach ein jeder sich zue verhalten undt jhmme
+<lb/>selbsten vor schaden zue sein.
+<lb/>Gebe aus dem rhatt den 10. April 1699.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kopie: StA LU Akten 11/— Landvogtei Weggis, Staatswirtschaft, Gemeindegüter, Sch. 597 </p>
+      </div>
+      <div>
+        <p>Bemerkung: Nicht ganz zufällig fiel das Mandat zeitlich mit einem gleichentags erlassenen Ratsurteil zusammen, wonach das Begehren von Armen zu Weggis abgeschlagen wurde, von den aus einem wald gezogenen und aus bevelch m.g.hh. in gmeind sekell gelegten gelt von 3000 gl., 1000 gl. zu steuwurung ihrer noht, wie sie es schon gemehret, anzugreifen. Dagegen sollten lediglich drey zins entlehnt und solche under die gmeins grossen ausgetheilt werden, danne die drey nechste iahr nichts (StA LU RP 85, S. 130). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

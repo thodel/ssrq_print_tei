@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance sur la vente du blé</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-482-1</idno>
+        <idno type="uuid">595ca11e-f0ea-436c-b957-30ef1ea49731</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordonnance sur la vente du blé</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1481-01-01" to-custom="1481-12-31" calendar="julian">9 VIII 1481</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 482; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="707" facs="0739"/>
+      <div>
+        <p><lb/>AVL D 2, pp. 356-357
+<lb/>1. Quod debeat fieri in quolibet dictorum locorum crida sub auto-
+<lb/>ritate domini cuiuslibet loci predicti et in Sancto Prothasio videlicet quod
+<lb/>infra proxime futurum festum ascensionis beate Marie virginis, nullus debeat
+<lb/>emere vel vendere bladum nisi die fori in platea communi ad hoc in quolibet
+<lb/>dictorum locorum deputata, nec in ressortis locorum.
+<lb/>2. Item quod pendente dicto termino nullus sibi emere vel cumulare
+<lb/>bladum debeat nisi solum et duntaxat pro victu et provisione domus sue
+<lb/>pro quindecim diebus uno semel... sub banno sexaginta solidorum et con-
+</p>
+        <p><pb facs="0740"/><lb/>fiscatione mercantie applicandorum pro medietate domini loci et pro alia
+<lb/>medietate communitati penes quam committetur bannum.
+<lb/>3. Item quod in adjudicatione banni et confiscatione mercantie pro-
+<lb/>cedat et procedere debeat instantia communitatis loci sive eius ad hoc
+<lb/>deputati aut deputandorum.
+<lb/>4. Item quod ille qui revelat delinquentem in premissis percipiat
+<lb/>super banno pro pena et diligentia suis tres solidos.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Cf. dans le même sens AVL D 6, p. 1940, 1535 décembre 16 (Publié in <hi rend="italic">MDR</hi> XXXVI, p. 195). </p>
+      </div>
+      <div>
+        <p>707 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

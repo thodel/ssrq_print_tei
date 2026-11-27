@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Accord entre l'évêque Guillaume de Conflans et Amédée, comte de Genève, sur les droits de rivage et de pêche</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-35-1</idno>
+        <idno type="uuid">5546206a-2981-4bf5-95b2-ae548d32bd4c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Accord entre l'évêque Guillaume de Conflans et Amédée, comte de Genève, sur les droits de rivage et de pêche</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Dans cette transaction, le comte reconnaît que ses demandes relatives soit aux droits de justice sur Ambilly, soit au rivage et à</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1291-04-13" calendar="julian">13. IV.1291</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460, S. 58–59), Nr. 35; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="58" facs="0080"/>
+      <div>
+        <p><pb n="59" facs="0081"/><lb/>la pêche du Rhône, depuis le pont de Genève jusqu'au nouveau pont
+<lb/>de la Corbière sous <placeName>Challex</placeName>, ne sont pas fondées et que ces droits
+<lb/>appartiennent à l'évêque. Celui-ci, de son côté, cède au comte, en
+<lb/>augmentation du fief qu'il tient de l'église de Genève, le droit de
+<lb/>rivage et la pêche du Rhône dès ledit pont de la Corbière jusqu'à
+<lb/>la <placeName>Cluse</placeName>. — L'acte est dressé par Jean de <persName>Russin</persName>, notaire. — «Datum
+<lb/>apud prioratum S. Victoris Gebenn., die Veneris ante Dominicam in
+<lb/>Ramis palmarum, anno Domini mccxc» (v. st.)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: perdu. Copies: B, XIV^e s., dans le <hi rend="italic">Registrum ecclesiae Gebennensis</hi>; Arch. d'État à Turin, 10 Genève, catégorie I, paquet 3, n° 1, vol. I, fol. 11 v°; — C, XIV^e s.; Arch. de Genève, Thiez, n° 1, sous la rubrique <hi rend="italic">Hec sunt littere et instrumenta que spectant ad castellaniam de Jussey</hi>, n° 1. Impr.: M. D. G., t. I, part. 2, p. 124, d'après la copie incomplète C, et t. VIII, p. 198 note, où se trouve la fin de l'acte d'après B. Régeste: R. G., n° 1833. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

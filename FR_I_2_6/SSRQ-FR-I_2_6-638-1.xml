@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Interdiction de tailler du bois dans diverses forêts</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-638-1</idno>
+        <idno type="uuid">6e730e5e-2b75-470e-b533-166235973711</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc001060" xml:lang="de">Fribourg</settlement>
+            <repository xml:lang="de">Staatsarchiv Freiburg</repository>
+            <idno xml:lang="de">StAFR Législation et variétés 5 a</idno>
+          </msIdentifier>
+          <head>Interdiction de tailler du bois dans diverses forêts</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Ordonnance pour la conservation dez boix du Tann, du Schoe- nenberg, de Wardilliod, de Mura et de la Faye</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1465-02-15" calendar="julian">[1465 février 15]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 493–494), Nr. 638; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="493" facs="0506"/>
+      <div>
+        <p><lb/>Item, havons maix ordonné pour la conservation dez boix du Tam, du Schoenen-
+<lb/>berg, de Wardilliod, de Mura et de la Faye, les quelx boix deivent estre et sont
+</p>
+        <p><pb n="494" facs="0507"/><lb/>pour seccourir la ville en cas de necessité, que personne quelconque tant de la
+<lb/>ville coment de nostre seigniorie ne talloit es dit boix sans la licence de noz,
+<lb/>l'avoyer, conseil, banderés et LX<hi rend="sup">ta</hi> soubs la poine de X lib. pour chaschune plante
+<lb/>devoir a recover per nostre burgemeister per clamme ou per notesce, reservez
+<lb/>toutes fois lez maisonnemans de la ville et non aultrez pour les quelz lez ouvriés
+<lb/>de la ville y porrent tallier per le sachten et licence de nostre advoyer et de nostre
+<lb/>borsier et non pas aultrement, la quelle ordonnance a esté crie en la ville et no-
+<lb/>tiffié per escript per les parroches de la seigniorie. <note>Dans la marge gauche: f. f.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>B<hi rend="sup">1</hi>: AEF, Législation et variétés 5 a (dite 1<hi rend="sup">ère</hi> collection des lois), fol. 176, n° 638. – B<hi rend="sup">2</hi>: AEF, Législation et variétés 6 (dite 2<hi rend="sup">ème</hi> collection des lois), fol. 97. – B<hi rend="sup">3</hi>: AEF, Législation et variétés 21, fol. 23v (résumé). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

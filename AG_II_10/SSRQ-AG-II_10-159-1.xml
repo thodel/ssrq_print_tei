@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Amt Meienberg. Einheitliches Ellenmaß und Gewicht im ganzen Amt</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_10-159-1</idno>
+        <idno type="uuid">1459f3f1-2dce-4981-8f9f-bd392dccf128</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG AA/2334, Nr. 2, Art. 35</idno>
+          </msIdentifier>
+          <head>Amt Meienberg. Einheitliches Ellenmaß und Gewicht im ganzen Amt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1722-07-06" calendar="unknown">1722 Juli 6–18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/10 (Die Freien Ämter III: Die Ämter Meienberg und Meerenschwand, S. 281), Nr. 159; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_10/AG_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="281" facs="0381"/>
+      <div>
+        <p><lb/>Aus dem Jahrechnungs-Tagsatzungs-Abschied: [...] 35. Uns zeigte auch fehr-
+<lb/>ners an besagt unser landvogt der Oberen Freyen Ämteren, daß in dem amt
+<lb/>Meyenberg nach eigentlichem bericht der geschwornen eine fast lebenlängliche
+<lb/>und solche unordnung in der gewicht und ellenmaß seye, daß es auf disen fuß
+<lb/>ohne remedur in die länge nicht subsistieren könnte, und vorstellend, weilen in
+<lb/>anderen mäßen als korn das Zuger und wein das <placeName>Bremgartner</placeName> maß ganz ordent-
+<lb/>lich eingericht und gebraucht werde, ob nit hierinfahls eine solche ordnung an-
+<lb/>zuschaffen wäre, uns aber um gnädige verordnung gebetten haben wollen.
+<lb/>Nach welchem wir unserem landvogt sich bey dem ältesten ald wozu den
+<lb/>füeglichsten diser gewicht und ellenmaß halber zu erkundigen und fahls die alte
+<lb/>gewicht und ellenmaß halber erfragt werden möchten, disere sachen noch selber
+<lb/>einzurichten befohlen. Mithin und so deßentwegen nichts erkundiget werden
+<lb/>möchte, haben wir unserem landvogt eine durchgehend gleiche ellen und gleiche
+<lb/>gewicht in dem ganzen amt Meyenberg zu verordnen überlaßen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAAG, AA/2334, Nr. 2, Art. 35. Regest: EA 7/1, S. 953, Art. 92. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

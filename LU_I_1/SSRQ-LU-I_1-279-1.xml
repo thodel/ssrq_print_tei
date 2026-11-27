@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bürgerrecht</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-279-1</idno>
+        <idno type="uuid">6b0d5927-81d7-4420-90eb-36d045bb71cd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 52v</idno>
+          </msIdentifier>
+          <head>Bürgerrecht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1424-01-21" calendar="julian">1424 Januar 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 366), Nr. 279; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="366" facs="0443"/>
+      <div>
+        <p><lb/>[1] Wir haben erkent: Wer in unser statt iar und tag ist gesessen und nit burger
+<lb/>ist, der sol in eim monot burger werden<note>e korr. aus o (von zweiter Hand?).</note>.
+<lb/>[2] Und wer ein gewirb in unser statt tribet und nit burger ist, der sol burger
+<lb/>werden. Und sōnd die hantwerk nieman lān werben, einr werd denn burger und
+<lb/>habe sin harnesch, nach dem als einr denn gūt het.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 52v (alt 24v): <hi rend="italic">Eintrag</hi> des Heinrich Golz mit dem Hinweis Consules, centenarii zu feria sexta post Antonii = [1424] Januar 21. </p>
+      </div>
+      <div>
+        <p>Zitiert: von Segesser, Rechtsgeschichte 2,183 Anm. 2; 2,364 Anm. 1 (nur Art. 1); 2,368 Anm. 2. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Heinrich Golz, StALU RP 4 fol. 17v: Wie gewirbig lūt burger werden, und harnesch. Dort von Golz am Rande statutum. 2. StALU RP 4 fol. 51v (alt 23v) zu oder nach feria 4<hi rend="sup">a</hi> ante Epiphaniam = [1424] Januar 5: Für bed ret: Das vil lüten in unser statt ist und sich bewerbet und aber nit burger sint. – Vgl. die Nr. 233. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

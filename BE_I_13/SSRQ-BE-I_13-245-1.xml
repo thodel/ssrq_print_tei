@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bestätigungsbrief Bischof Johann Konrads von Roggenbach</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-245-1</idno>
+        <idno type="uuid">76f967be-49f2-4031-a35a-ac459efe3d63</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bestätigungsbrief Bischof Johann Konrads von Roggenbach</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1657-01-12" calendar="unknown">1657 Januar 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 622–623), Nr. 245; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="622" facs="0663"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="623" facs="0664"/>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Wortlaut mutatis mutandis wie im Badener Vertrag (Nr. 236a), Art. 3.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">StdtA Biel, CIX 47. </hi><hi rend="italic">Original.</hi> Pergament. 36 x 15, Bug 6. Unter dem Bug, rechts: Joh. Andreas* <hi rend="italic"><persName>Schütz</persName> [Handzeichen], cantzler. Siegel: 1. des Electus, rot, 2. des Domkapitels, beide in Holzkap-</hi> <hi rend="italic">seln (Decke von 2 fehlt), hängen.</hi> <hi rend="font_change">Abschrift:</hi> <hi rend="italic">StdtA Biel, CCXLVIII 5 (DokB Blösch), 371–373 (18. Jh.).</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">BEMERKUNG</hi> <hi rend="italic">Die Huldigung fand 1657 Januar 12 (Januar 22 n. St.) gemeinsam mit dem Erguel und <placeName>Orvin</placeName> in der</hi> <hi rend="italic">Stadtkirche statt. Es seindt aber vorderist herr landtvogt <persName>Lerber</persName> von Nidauw undt andere bernische</hi> <hi rend="italic">herren, so dem actui zusehen wollen, von herrn burgermeister Wittenbach auß der kirchen fortge-</hi> </p>
+      </div>
+      <div>
+        <p>Literatur: Membrez, Huldigungen, bes. S. 72. </p>
+      </div>
+      <div>
+        <p>wießen worden. Warbey zumercken, daß zwar die praedicanten auß Erguel vermaint, man sölte sie absönderlich schwören lassen, wie schon zweymahl under vorgehenden herren beschehen, sie haben aber deßen ohngeachtet mit undt neben andern underthanen huldigen müessen. (AAEB, B 185/2. Beschreibung der Huldigungsreie des Bischofs.) </p>
+      </div>
+    </back>
+  </text>
+</TEI>

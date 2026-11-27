@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Totengräberamt und Friedhof</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-31-1</idno>
+        <idno type="uuid">a283a7eb-7be9-4f23-9888-c71359c40b11</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 102r</idno>
+          </msIdentifier>
+          <head>Totengräberamt und Friedhof</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1427-02-28" calendar="julian">1427 Februar 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 23–24), Nr. 31; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="23" facs="0073"/>
+      <div>
+        <p><lb/>Her Heinrich Walker, custer, hat Winzenbach das toten grebel ampte gelihen und
+<lb/>meint, dz er im sōlt davon dienen und lüten. Alssso meinen wir nit, dz dehein gre-
+</p>
+        <p><pb n="24" facs="0074"/><lb/>bel jm ǔt davon lǔten noch tǔn sol – het er aber im ǎn dz ǔt verheissenn, dem sol
+<lb/>er gnǔg tǔn –, wann der kilchhof gemein ist und sin sol und iederman da mag be-
+<lb/>graben. Wir meinen öch nit, dz der custer den kilchhof lihen sôll.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 102r (alt 73r): <hi rend="italic">Eintrag des Heinrich Golz zu feria sexta ante Carnisprivium =</hi> <hi rend="italic">[1427] Februar 28.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. <hi rend="italic">Registereintrag des Hans Kiel, RP 4 fol. 20r: Des töttengrebers halb.</hi> 2. <hi rend="italic">Vgl. RQ LU 1/1 Nr. 11h und unten Nr. 281. – StALU RP 4 fol. 146v (alt 117v), Eintrag</hi> <hi rend="italic">Johannes Fründs zu jpsa die Othmari = [1429] November 16: Her <persName>Heinrich Walker, custer</persName>, und</hi> <hi rend="italic"><persName>Wintzenbach</persName> sin vor beiden reten miteinandern früntlich verkomen, dz Wintzenbach jm lǔten</hi> <hi rend="italic">sol, diewil er by dem kilchhof ist, alle jar umb viij lib., doch sol Wintzenbach keiner lich uß lǔten.</hi> <hi rend="italic">Diss haben wir verhengt nit darumb, dz Wintzenbach jm von des kilchhofs wegen ǔtset verbunden</hi> <hi rend="italic">sy, sunder darumb, wonnt Wintzenbach sich darzǔ erbot und nit mer vordert und sin gǔter wille</hi> <hi rend="italic">was. – Registereintrag des Hans Kiel, RP 4 fol. 22v: Her <persName>Heinrich Walkers</persName> und Wintzenbachs</hi> <hi rend="italic">halb.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

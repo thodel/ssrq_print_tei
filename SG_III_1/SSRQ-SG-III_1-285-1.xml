@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>König Alb recht erklärt die Schwestern von Wesen für steuerfrei</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-285-1</idno>
+        <idno type="uuid">db9771ad-bc01-42c0-88d0-5f72e102cdda</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>König Alb recht erklärt die Schwestern von Wesen für steuerfrei</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1300-03-31" calendar="julian">31. März 1300</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 399), Nr. 285; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="399" facs="0432"/>
+      <div>
+        <p><lb/>Nos Albertus, dei gratia Romanorum rex semper augustus, ad universorum
+<lb/>sacri Romani imperii fidelium noticiam cupimus pervenire, quod nos pauper-
+<lb/>tatem devotarum sororum de <placeName>Widon</placeName> apud Wesen deo famulant[i^um^1] gra-
+<lb/>ciosis oculis intuentes ipsis de benignitate regia hanc gratiam duximus facien-
+<lb/>dam, quod cedem sorores ab omni exactione, sturis et precariis, nobis per eas
+<lb/>solvendis, sint solute, libere et immunes. Concedentes et dantes in huius gratie
+<lb/>nostre testimonium has litteras maiestatis nostre sigillo signatas. Datum apud
+<lb/>Turegum II. kal. aprilis anno domini M^oCCC^o indictione XIII, regni vero nostri
+<lb/>anno secundo.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Archiv des Klosters Wesen. Pergament: 10 × 22 cm + 3 cm Falz. Siegel: Bruchstück hängt. Druck: Herrgott Geneal. Habab. III 582. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

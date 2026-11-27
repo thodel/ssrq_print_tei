@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lateinisches Original</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-1.1-1</idno>
+        <idno type="uuid">24de3c60-4be5-449d-b35a-032ebce307af</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A I 143–145 Übersetzung von 1766 mit Glossar</idno>
+          </msIdentifier>
+          <head>Lateinisches Original</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>3. 1322 November 8. Graf Eberhard von Kiburg bestätigt die Freiheiten der Stadt Burgdorf, vermehrt sie um zwei neue Satzungen und erweitert die Stadt durch Einbezug des alten Marktes: 4. 1322 Dezember 7. Handfeste D: Graf Eberhard von Kiburg bestätigt der Stadt Burgdorf ihre Handfeste von 1273, erweitert sie durch neue Satzungen und dehnt sie aus auf die neuen Stadtteile Holzbrunnen und Altmarkt (Original: BAB, Perg. 69,5 x 76,5 cm, erste Zeile mit Zierinitialen her- ausgehoben, ohne Rand, ohne Spuren einer Besiegelung; Druck: Fontes V 306 Nr. 259). 5. 1326 Januar 16. Gräfin Anastasia von Kiburg bestätigt im Einverständnis mit Graf Eberhard die der Stadtgemeinde Burgdorf gewährten Rechte und Freiheiten (Original: BAB, Perg. 29 x 22 cm, Falz 1,5 cm, Siegel Gräfin Anastasias (1) und Graf Eberhards von Kiburg (2) angehängt, (2) beschädigt; Abschrift: BAB, F 15, 56; Druck: Fontes V 488 Nr. 445).</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1273-09-29" calendar="julian">1273 September 29</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 1–2), Nr. 1a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1" facs="0110"/>
+      <div>
+        <p><pb n="2" facs="0111"/><lb/>Wir haben och den alten marigt ze Burgdorf gegeben und geleit in alle die rechte und vriheit,
+<lb/>so dú stat von Burgdorf hat (Original: BAB, Perg. 21,5 x 17,5 cm, eingehängtes kleines Siegel Graf
+<lb/>Eberhards fehlt; Abschrift: BAB, F 15, 63; Druck: Fontes V 303 Nr. 257).
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>EINLEITUNG: ÜBERLIEFERUNG UND DRUCK Original (lat.): BAB, 3 durch die Siegelschnur aneinandergeheftete Pergamentstücke, 49 x 63 cm, Rand 3 cm, Siegel Graf Eberhards I von <persName>Habsburg</persName> an roter Seidenschnur; zweispaltig beschriebe- nes Pergament, erste Zeile Majuskel-Auszeichnungsschrift rubriziert, rubrizierte Artikelsanfänge und -enden. Dorsal Aufschrift des 17. Jhs.: Hanndt vesti A. Drucke (lat.): 1. W. Boss, F. Häusler, Die Handfeste der Stadt Burgdorf vom 29. September 1273, in: Festschrift zum 75jährigen Bestehen des Gymnasiums und der Mädchensekundarschule Burg- dorf, Burgdorf 1948, dazu simultan nhdt. Übersetzung von Fritz Häusler; 2. Fontes III 48 Nr. 58. Die alten Drucke basieren auf der ersten Bestätigung der Handfeste durch Hartmann II von Kiburg von 1300 Juni 20 (als Handfeste B bezeichnet): 1. Johann Carl Henrich Dreyer, Beiträge zur Literatur und Geschichte des Deutschen Rechts, Lübeck 1783; 2. Gottlieb Walther, Geschichte des bernischen Stadtrechts I, Bern 1794; 3. Ernst Theodor Gaupp, Deutsche Stadtrechte des Mit- telalters, Breslau 1851/52. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN ZU DEN HANDFESTEN B BIS D UND WEITEREN FREIHEITEN 1. 1300 Juni 20. Handfeste B: Graf Hartmann von Kiburg erteilt den Bürgern der alten und der neuen Stadt Burgdorf, diese <placeName>Holzbrunnen</placeName> genannt, im wesentlichen die gleichen Freiheiten und Rechte, die ihnen Graf Eberhard von Habsburg und <persName>Gräfin Anna von Kiburg</persName> am 29. September 1273 erteilt hatten (Original: BAB, Perg. 72,5 x 75 cm, Rand 5,5 cm, Siegel Graf Hartmanns an grüner Seidenschnur, erste Zeile in ähnlicher Auszeichnungsschrift wie Handfeste A, jedoch ohne Rubrizierung; Druck: Fontes IV 25 Nr. 21. – Zur Datierung der Urkunde: In den Fontes wird das Dt mit 1300 Juni 20 aufgelöst, spätere Bearbeiter (Boß und Häusler, Die Handfeste der Stadt Burg- dorf, 1948 bzw. Schibler, 1973) datieren auf 1312 Juli 1. Das Problem liegt in der verwirrllichen Datumszeile: anno domini millesimo CCC° XII° kal. julii. Wird kal. mit kalendas aufgelöst, ergibt sich das Datum 1312 Juli 1, wird dagegen kalendis genommen, betrifft die Zahl XII nicht das Jahr, sondern den Monat, also 1300 Juni 20. Die Zeugenliste hilft weiter: Von den 4 aufgeführten welt- lichen Zeugen ist um 1312 nur noch einer (<persName>Hartmann Senn</persName>) am Leben; damit kommt nur das Datum 1300 in Betracht (frdl. Auskunft von Dr. Hermann Specker, Bern). 2. 1316 März 23. Handfeste C: Die Brüder <persName>Eberhard von Kiburg, Propst in Amsoldingen</persName>, und <persName>Hartmann</persName>, Landgraf in Burgund, bestätigen den Bürgern von Alt- und Neu-Burgdorf, dieses Holz- brunnen genannt, ihre Rechte und Freiheiten nach der Handfeste von 1273 (Original: BAB, Perg. 53 x 69 cm, Rand 4,5 cm, von den zwei Siegeln an roten Seidenschnüren hängt nur noch beschädigt dasjenige Graf Hartmanns von Kiburg, erste Zeile in ähnlicher Auszeichnungsschrift wie A und B, rubriziert; Abschriften: StABE, I. A I 145 (Vidimus durch Stadtschreiber Samuel von Rüthi vom 12. Okt. 1765; dito in BAB, F 3 bis F 5; 2. A I 143 <persName>Rüthis</persName> Vidimus mit gleichzeitiger Übersetzung </p>
+      </div>
+      <div>
+        <p>zweispaltig; Übersetzungen: BAB, F 15 (Dokumentenbuch, 17. Jh.) fol. 1–49v; ebenso F 14 und 14c.– StABE, A I 143–145 Übersetzung von 1766 mit Glossar; Druck: Fontes IV 675 Nr. 660). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

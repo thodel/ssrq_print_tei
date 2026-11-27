@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sumiswald. Korrektion des Grünenlaufs</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-367.1-1</idno>
+        <idno type="uuid">d9346ae0-87ba-4ce6-8172-892dbebcd709</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Sumiswald. Korrektion des Grünenlaufs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1704-11-27" calendar="unknown">1704 November 27</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 643), Nr. 367a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="643" facs="0703"/>
+      <div>
+        <p><lb/>An Sumiswald. Über sein schreiben verstehind mgh sich dahin, daß dem
+<lb/>bach der Grünen, so weit möglich, ein grader runs gegeben und dieselbe nicht
+<lb/>enger, als sie sich bey der schloßbrugg befindet, eingeschloßen, alle schupff-
+<lb/>schwellinen verboten und endtlichen die jenigen, so sich dem überguß deme
+<lb/>zwider gehandlet, ernsthaft zur verender- und anderwärtiger einrichtung auf
+<lb/>obigem fuß, die aber, so über vorgangenes wahrnen und züsprechen nicht ge-
+<lb/>hochen wurden, durch abstraffung darzu angehalten werden sollind [...]
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Vorbemerkung Am 24. Juli 1704 gewähren Sch und R wegen des durch den überguß des gewässers widerfahrenen schadens den Untertanen zu Sumiswald zu widereinrichtung der schwellinen bis in dreißig stöck [...] aus dem Toppelwaldt (RM 16 S. 289). </p>
+      </div>
+      <div>
+        <p>RM 17 S. 262. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

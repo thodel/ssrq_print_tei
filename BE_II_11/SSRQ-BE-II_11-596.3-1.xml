@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bern drängt auf Übergabe der Strättliger Urkunden</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_11-596.3-1</idno>
+        <idno type="uuid">6974c744-1172-4ef2-9c6a-3111f5280a60</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A II 298, 392</idno>
+          </msIdentifier>
+          <head>Bern drängt auf Übergabe der Strättliger Urkunden</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1594-05-17" calendar="unknown">1594 Mai 17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 1021), Nr. 596c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1021" facs="1124"/>
+      <div>
+        <p><lb/>Vor SchuR von Bern. Questor Sager und tribuni söllend den Meyenn die brieff
+<lb/>und gwarsammen umb die herschafft Strättlingen, Thierachern und anderen her
+<lb/>Wolffgang Meyen angeschlagner güteren abnemmen, die umb Strättlingen be-
+<lb/>hallten, die andren<note>Bei dieser Transaktion um die „Herrschaft“ Strättligen wurde allein das Gericht Strättligen, nicht aber das zur Herrschaft gehörende Gericht Thierachern an Bern verkauft.</note> aber gemeltem junker Wolffgang Meyen uff ein inventarium
+<lb/>übergeben.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABE, A II 298, 392. Druck: RQ Bern IV, 786 Nr. 191 s. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Eine ausdrückliche Unterstellung der neu erworbenen „Herrschaft“ (Gericht) Strättligen unter die Amtsverwaltung des Schultheißen von Thun durch die bernische Obrigkeit fehlt. Offenbar war dies dem Rat von Bern im vorherein klar, wie der schon vor dem Kauf gefallene Hinweis, dass Strättligen dem schloß Thun wol gelegen sei (siehe a.), ahnen lässt. Es war auch die Amtsverwaltung Thun, die den Kauf zu finanzieren hatte (siehe b.). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

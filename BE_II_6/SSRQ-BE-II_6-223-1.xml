@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Brienz. Einungsbrief um die Alpen</title>
+        <editor>
+          <persName>
+            <forename>Margret</forename>
+            <surname>Graf-Fuchs</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1957-01-01" to-custom="1957-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_6-223-1</idno>
+        <idno type="uuid">fdd0ccb8-8a0a-4fab-bee8-75d894e05c7b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Brienz. Einungsbrief um die Alpen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1562-01-01" to-custom="1562-12-31" calendar="julian">1562</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/6 (Das Recht der Ämter Interlaken und Unterseen, S. 445), Nr. 223; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_6/BE_II_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="445" facs="0517"/>
+      <div>
+        <p><lb/><hi rend="italic">Statthalter und gemeine Kirchgenossen der Kirchhöre Brienz</hi>
+<lb/><hi rend="italic">haben folgende Einung gemacht:</hi>
+<lb/>1. An allen ihren Alpen, nämlich Oltsscheren, Hinterburg, Axalp,
+<lb/>Tschingelfeld, Rotschalp, Planalp, Gibelegg, Gummen, Vogtaelgäu
+<lb/>und Oberberg, soll hinfür ein Kuhberg nicht teurer verliehen und
+</p>
+        <p><pb facs="0518"/><lb/>empfangen werden als um 4 ß Zins, bei Strafe von 3 ℔ unablässiger
+<lb/>Buße, je vom Verleiher und vom Empfänger zu beziehen, wovon
+<lb/>1/3 dem Landvogt zu Interlaken, 1/3 gemeinen Kirchgenossen und
+<lb/>1/3 den Armen der Spend Brienz zukommen soll.
+<lb/>2. Wer Berg zu verleihen hat, soll ihn den Kirchgenossen an-
+<lb/>bieten und nicht aus der Kirchhore hinaus verleihen, bei nach-
+<lb/>stehender Buße.
+<lb/>3. Es soll keiner eine Winterkuh außerhalb der Kirchhore zu
+<lb/>Winter stellen und dann wieder in der Kirchhore sömmern, bei
+<lb/>nachstehender Buße.
+<lb/>4. Es soll kein Kirchgenosse von Anfang März bis St. Gallentag
+<lb/>außerhalb der Herrschaft Interlaken, Unterseen und der Landschaft
+<lb/>Hasle Vieh kaufen, weder Schaf, Roß noch Rind, noch solches pfand-
+<lb/>weise nehmen und hineintreiben ohne Vorwissen und Bewilligung
+<lb/>einer Ehrbarkeit des Gerichts.
+<lb/>5. Wer dies übertreten und dawider handeln würde, soll für
+<lb/>jeden übertretenen Artikel um 6 ℔ Strafe verfallen sein, die wie
+<lb/>oben zu teilen sind.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>O. (Perg., besiegelt durch <persName>Ludwig Archer</persName>, Burger zu Bern und derzeit Landvogt zu Interlaken, und unterschrieben von J. <persName>Zingtenberg</persName>, Notar) im Kir- chenarchiv Brienz. Das S. ist abgefallen. Photokopie bei Herrn E. Buri, Schwanden. Abschrift Int. Ae. B. L 453. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

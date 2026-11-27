@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid der Weinfuhrleute</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-214.1-1</idno>
+        <idno type="uuid">54a3927e-3f1c-418f-bd43-cb2e0e13914b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 3 fol. 70v: Eintrag des Heinrich Golz zu oder nach Consules^{b}, feria sexta^{c} ante</idno>
+          </msIdentifier>
+          <head>Eid der Weinfuhrleute</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1421-01-10" calendar="julian">1421 Januar 10 oder danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 306–307), Nr. 214a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="306" facs="0382"/>
+      <div>
+        <p><lb/>[1] Unser herren sint überein kon, dz der sinner und der winsticher all karrer, so
+<lb/>win har füren, in eid nemen söllent, dz si kein win schrenken noch vermischen,
+<lb/>denn wie si den<note>Davor gestrichen jnn. b Folgt gestrichen centenarii. c Irrtümlich wiederholt.</note> win ze erst ladent, dz si jmn also bliben lassent und kein andern
+<lb/>win darin schuttent.
+<lb/>[2] Was wins öch unser wirt köffent, den sond si achttag lassen ligen, dz er
+<lb/>gerüw und luter werde.
+<pb n="307" facs="0383"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StALU RP 3 fol. 70v: Eintrag des Heinrich Golz zu oder nach Consules^{b}, feria sexta^{c} ante Hilarij</hi> <hi rend="italic">= [1421] Januar 10 (Druck). – StALU COD 1245 von 1573, fol. 96r: Abschrift Renward Cysats</hi> <hi rend="italic">mit den Überschriften Wynführer ordnung (Art. 1), Wirten ordnung (Art. 2).</hi> <hi rend="italic">Zitiert: von Segesser, Rechtsgeschichte 2,301 Anm. 2.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG <hi rend="italic">Der Art. 1 entspricht inhaltlich dem Art. 3 der Nr. 131.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

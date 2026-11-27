@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wahl des Ammanns</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2012-01-01" to-custom="2012-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_4-7.6-1</idno>
+        <idno type="uuid">8b4439a5-4739-4767-96fe-863bee43cbed</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 60 fol. 41r: Eintrag zu 1625 montags vor Mariae opfferung = November 17. StALU RP 59 f</idno>
+          </msIdentifier>
+          <head>Wahl des Ammanns</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1625-11-17" calendar="unknown">1625 November 17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/4 (Stadt und Territorialstaat Luzern. Geschworener Brief, Eidbücher (16.–18. Jh.)), Nr. 7f; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_4/LU_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="132" facs="0178"/>
+      <div>
+        <p><lb/>Uff hüten ist erckent, dz fürter der amansatz von einer ersamen burgerschafft uff
+<lb/>dem rahthus blatz uff der nüwen gallerj, der an m. g. h. nüwen muren ist<note>Über der Zeile nachgetragen.</note>, erwelt
+<lb/>werden und dz bschechen, öb m. g. h. räht und hundert in s. Peters kappellen
+<lb/>züchen, danen alle burger und hindersäßen ghorsamlich in gedachte kappellen
+<lb/>verfeuögen söllen, daselbsten ieder sin schuldige huldigung thun, welcher aber
+<lb/>unghorsam, nach m. g. h. ansechen die ungnad wartent sin.
+<lb/>Uff gedachter gallerj wie auch in der hr. Barfeuöberen kilchen wegen gelt-
+<lb/>schulden und derglichen daselbsten die reuöff auch bschechen.
+<lb/>Die mallefitzische vergichten söllen nachmoln uf dem fychbanck an Fysch-
+<lb/>mercht und nienen anderstwo verlesen werden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 60 fol. 41r: Eintrag zu 1625 montags vor Mariae opfferung = November 17. StALU RP 59 fol. 397r, Eintrag zu 1625 zinstags den 24. brachmonet uff s. Ioannes baptistae: Uff hüten ist ansechen, dz fürter alle neuöff, die vormallen in kilchen bschechen, syen glich uffäle, mandaten und derglichen, uff dem niw erbauten ergel der niw ufgefeuörten muren am rahthus blatz bschechen, wie auch, so mans ins künftig gut findt, der burgeren amansatz. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

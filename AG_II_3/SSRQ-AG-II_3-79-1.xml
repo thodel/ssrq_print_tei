@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ebenso zu Villigen</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_3-79-1</idno>
+        <idno type="uuid">6bfa0e35-82cd-4b86-951e-b1a6312ff478</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ebenso zu Villigen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1540-01-01" to-custom="1540-12-31" calendar="julian">um 1540<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/3 (Das Oberamt Schenkenberg, S. 159), Nr. 79; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_3/AG_II_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="159" facs="0169"/>
+      <div>
+        <p><lb/>Zu Villigen hat die herschafft dwing vnd ban, hoch vnd nidere
+<lb/>gericht. Da ist ein <placeName ref="loc012687">meyerhof</placeName>, hat ein meyer, so den hof besitzt, ze
+<lb/>richten vnd ze gebieten biß vf die achtzechen schillig, vnd giltet
+<lb/>jerlichs zinfes funf müt kernen, vier müt rossen; vier müt haber vnd
+<lb/>funf schillig schwingelt.
+<lb/>Zu Villigen git jetlichs hus ierlich ein vierlig haber, nempt man
+<lb/>den singhaber, darumb das ein litprister zu Rein all wuchen zu
+<lb/>Viligen ein meß solt halten; darauf wirt von dem rutyzins, so der
+<lb/>herschafft züstat, geben, das es acht müt werden, vnd die acht müt
+<lb/>haber nimpt ein litprister zu Rein, vnd bringt der rutzhaber jerlich
+<lb/>zechen müt ein fiertel vierthalben vierlig.
+<lb/>Schenkenberger Urbar I Bl. 140 und 164 im StAArgau.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

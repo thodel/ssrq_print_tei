@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rechtsstellung der Edelleute</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1909-01-01" to-custom="1909-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_4-8-1</idno>
+        <idno type="uuid">0a9c8775-7d22-47a8-80bd-7da9da89e398</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Rechtsstellung der Edelleute</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1302-01-01" to-custom="1302-12-31" calendar="julian">1302</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg, S. 35–36), Nr. 8; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_4/AG_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="35" facs="0053"/>
+      <div>
+        <p><lb/>Allen dien, die difen brief sehent oder hōrent lesen, künden wir . .
+<lb/>der rāt . . der schultheise vnd dī gemeinde | der burgerron ze Brem-
+<lb/>garton, de wir snfer lieben burgerrin die frowe von <orgName>Genadental</orgName>, die
+<lb/>meistrin vnd den samen|nvneh wellen vnd svn han in der liebi, alf
+<lb/>wir eidellvte, die snfer burgerre fint, an aller rectunge hein, de si
+<lb/>nicht stüre | geben, noch mit snf wachen, noch zol, noch verschatz,
+<lb/>noch imi an ir chōfe geben, noch einheiner slachthe<note>Original schlachthe, c und h nach l sind aber unterpungiert.</note> dienest tvgen, |
+<lb/>wan alf eidellvte tūnt, die snfer burgerre fint. Œch sol nieman in
+<lb/>ir hvse fürbas verbiestan chien ding, dien in eif eidelsmannef<note>vor diesem Worte eine Rasur, der erste Buchstabe mit hellerer Tinte nachgetragen.</note> | hvse
+<lb/>chiner solti ald möchti verbieten. Vnd swc rechtunge eidellvte an
+<lb/>schirme, an gvte vnd libe bi snf vnd mit snf | hein, des selben
+<lb/>rechtes vnd der selbvn liebi tūn wir si mit difem briefe sicher. Vnd
+<lb/>de diz stete vnd ane allen wang | belibe, so heinken wir snfer in-
+<lb/>gesigele an difen brief. Diz beschag ze Bremgarton do man zalte
+<lb/>von gottel | gebürte m<hi rend="sup">o</hi>.c<hi rend="sup">o</hi>.c<hi rend="sup">o</hi>.c<hi rend="sup">o</hi>. vnd zwei jar an der xv. indic[tion].
+<pb n="36" facs="0054"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 27/13,5 cm (inbegr. 2 cm Falz) im Staatsarchiv Argau: <orgName>Gnadental</orgName>. An zwei Pergamentstreifen, wovon der eine zerrissen ist, ist das Stadtsiegel von Brem- garten, stark beschädigt, eingehängt. Rückaufschrift (fast gleichzeitige): vber die vriheid ze Bremgarten. Druck: Argovia II 189 n<hi rend="sup">o</hi> 11 (fehlerhaft). </p>
+      </div>
+      <div>
+        <p>1 R III drifftund. 2 R III fügt bei: vnd das also lassen anstan vncz uff Johannis.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

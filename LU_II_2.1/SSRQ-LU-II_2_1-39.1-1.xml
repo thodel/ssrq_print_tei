@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Urkunde Luzerns</title>
+        <editor>
+          <persName>
+            <forename>August</forename>
+            <surname>Bickel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2002-01-01" to-custom="2002-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_2_1-39.1-1</idno>
+        <idno type="uuid">54f77069-8168-4147-9be5-259fe0a3bd94</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU URK 157/2278</idno>
+          </msIdentifier>
+          <head>Urkunde Luzerns</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1430-05-08" calendar="julian">1430 Mai 8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.1 (Vogtei Willisau 1407-1798. Erster Halbband: Freiamt, Grafschaft, Landvogtei
+    Willisau, S. 137), Nr. 39a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.1/LU_II_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="137" facs="0156"/>
+      <div>
+        <p><lb/>Schultheiss und Rat der Stadt Luzern urkunden, dass Rudolf von Baldegg als
+<lb/>österreichisches Pfand 18 Pfund jährlicher Steuer auf den freien Leuten in dem
+<lb/>freien Amt der Grafschaft Willisau besessen habe, die sie nun um 180 Gulden an
+<lb/>sich gelöst hätten, wozu die Herrschaft Österreich oder wer denn die herschaft
+<lb/>Willisow oder das frij ampt daselbs jnne hette berechtigt sei nach wisung der
+<lb/>pfandbriefen, und das wir da angesehen haben nützlich, getrûw und fûrnâme
+<lb/>dienste, die uns die frijen lut jn dem frijen ampte ze Willisow, unser lieben ge-
+<lb/>trûwen, offt und vil getân habent und noch hin für wol tûn mögent, und haben die
+<lb/>vorgenanten xviiij lib. jerlicher stûr jnen zugefügt und umb clxxx güter rinischer
+<lb/>guldinr, darumb wir sy erlöst hattent, die sij uns darumb bar usgericht und bezalt
+<lb/>hant, ouch ze lösen geben und zû jrn handen komen lassen mit allem rechte, so
+<lb/>wir daran hatten oder noch hinfür daran gehabt möchten, von sundern gnaden
+<lb/>und liebe, die wir zû jnen haben, doch unter dem Vorbehalt, dass die freien Leute
+<lb/>ihnen die Wiederlösung der 18 Pfund mit 180 Gulden versprechen für den Fall,
+<lb/>dass sie ihrerseits von König Sigmund oder seinen Nachkommen zur Lösung des
+<lb/>Pfandes gedrängt würden. Siegelankündigung. Actum secunda post Jubilate etc.
+<lb/>anno xxx<hi rend="sup">o</hi>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Entwurf: StALU, URK 157/2278. Papierheft, S. 9f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

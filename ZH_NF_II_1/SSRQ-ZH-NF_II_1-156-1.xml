@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bestellung eines Dorfmeiers</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-156-1</idno>
+        <idno type="uuid">8312c52c-5b98-47e2-abfc-03ccfc5de2f0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bestellung eines Dorfmeiers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1785-06-06" calendar="unknown">1785 Juni 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 339–340), Nr. 156; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="339" facs="0367"/>
+      <div>
+        <p><lb/>Da den hherrn obervögten hinterbracht worden, daß zu Schüpfen kein dorf-
+<lb/>meyer bestellt seye, so ist dem <persName>amtsrichter Rudolf Hueber</persName> daselbst aufgetragen,
+<lb/>die veranstaltung zu treffen, daß von der ganzen gemeind daselbst ein dorfmeier
+<lb/>erwählt werden solle, der dann die jederzeit vorfallende gemeinds sachen ver-
+<lb/>walten und besorgen [solle], indeme [?] auch von jedermann darinn gebührenden
+<lb/>gehorsam geleistet werden solle.
+</p>
+        <p><pb n="340" facs="0368"/><lb/>XVII. Stadel
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAZH B VII 28.18 S. 100 Ziff. 24, Urteilsprotokoll. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

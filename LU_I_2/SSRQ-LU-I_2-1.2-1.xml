@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Entschädigung der Wechsler</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-1.2-1</idno>
+        <idno type="uuid">3f1fe7b1-1197-4612-90c1-9b6c5f6960fa</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 92v</idno>
+          </msIdentifier>
+          <head>Entschädigung der Wechsler</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1426-06-28" calendar="julian">1426 Juni 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 2), Nr. 1b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="2" facs="0052"/>
+      <div>
+        <p><lb/>Unser herren hant den wechsleren ein lon geschöpft, x lib. zem iar.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 92v (alt 63v): <hi rend="italic">Eintrag</hi> des Heinrich Golz zu feria sexta post Johannis = [1426] Juni 28. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Heinrich Golz, RP 4 fol. 19v: Wie den wechslern x lb. ze lon geschöpft ist. 2. Der Eintrag entstand offenbar bei der Abrechnung der Wechsler über das erste Halbjahr 1426. Vgl. StALU COD 6855, „Rechnungsbuch Vogteien und Ämter, 1408–1479“, pag. 173 (Hand des Heinrich Golz): Der wechssell. Peter Goltsmut und Heinr. <persName>Hasfurter</persName> sind einhalb iare wechsler gesin und hant gantz rechnung getann. Des ersten hant sy unser herren gelt undem henden gehebt von der von <persName>Lütishofen</persName> cij gl. angolt und c mark silbers. Die hant si geben umb tusig phunt hallern minus ix lb. Summ xij^c lib. hallern minus vj lib. Davon hant si usgen in der statt nutz und dienst I lib. hallern minus iiij ß. – Und x lb. jnen zelon unser müntz. So hant si gewunnenn in dem halben jar cc lb. hallern minus viij lib. über zerung und kosten. Alssso hant sy nu nochdenn am wechssel xijj^c lib. hallern und xxviiiij lib. hallern. Actum post Johannis baptiste anno mcccccxvj^o <hi rend="sup">1</hi>. An diser rechnung het ret und hundert wolbenügt. 3. Vgl. Nr. 144c. 1 1426 nach Juni 24. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

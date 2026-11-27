@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Amt Oberhofen. Patent für den Amtsschreiber</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_11-641-1</idno>
+        <idno type="uuid">53a750a0-cb3a-4799-b543-94049a083030</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Amt Oberhofen. Patent für den Amtsschreiber</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1792-07-10" calendar="unknown">1792 Juli 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 1086–1089), Nr. 641; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1086" facs="1189"/>
+      <div>
+        <p><lb/>SchuR der Stadt und Republik vergeben auf den doppelten Vorschlag des Amts-
+<lb/>manns von Oberhofen die allda in verledigung gerathene amtschreiberstelle [...]
+</p>
+        <p><pb n="641" facs="1190"/><lb/>an unsern lieben und getreüen angehörigen <persName>Johannes</persName> Immer, notarius und gericht-
+<lb/>säß, zu welchem end wir demselben gegenwärtige patent erheilt <hi rend="italic">haben</hi>, damit er
+<lb/>in daherige function nicht nur eingesezt, sondern auch der dießörtigen beneficien
+<lb/>genos werde [...] <hi rend="italic">Datum</hi>.
+<pb facs="1191"/><pb n="1089" facs="1192"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABE, A I 447, 198 f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

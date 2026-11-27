@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lettres reversales d'Amédée VIII, comte de Savoie</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-131-1</idno>
+        <idno type="uuid">f6038922-1324-4874-a9c9-42a1546f7ce8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Lettres reversales d'Amédée VIII, comte de Savoie</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1414-08-29" calendar="julian">29. VIII.1414</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460, S. 275), Nr. 131; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="275" facs="0297"/>
+      <div>
+        <p><lb/>Nos <persName>Amedeus comes Sabandie</persName> et Gebennensis notum facimus
+<lb/>universis et singulis presentes inspecturis quod, cum nos intendamus
+<lb/>in civitate Gebennensi seu ejus suburbiis aliquamdiu residere, et prop-
+<lb/>terea ad nostram requisicionem reverendus in Christo pater dominus
+<lb/>Johannes, episcopus Gebenn., nobis licenciam et territorium exercendi
+<lb/>jurisdictionem nostram in subditos nostros infra predictam civitatem
+<lb/>ac ejus suburbia liberaliter concessit, nos actestamur et volumus per
+<lb/>presentes quod hujusmodi licencia et territorii concessio ac exerciciium
+<lb/>nostre jurisdictionis dicto episcopo ac sue ecclesie Gebenn. eorumque
+<lb/>jurisdictioni nullum imposterum possint prejudicium quomodolibet
+<lb/>generare. Datum in prioratu <persName>Sancti Victoris</persName> extra muros dicte civi-
+<lb/>tatis, die vicesimanona mensis augusti, anno Domini millesimo cccc^mo
+<lb/>decimoquarto. — Per dominum, relatione d. G. <persName>Marchiandi</persName>, cancel-
+<lb/>larii. — <persName>Boubat</persName>^1.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: A, parch. 13.9 × 21 cm; Arch. de Genève, P. H., n° 413. Sceau: du comte, cire rouge sur simple queue. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

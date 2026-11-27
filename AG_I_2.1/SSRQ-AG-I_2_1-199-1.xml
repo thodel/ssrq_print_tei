@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Forster</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1899-01-01" to-custom="1899-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_2_1-199-1</idno>
+        <idno type="uuid">68a75cab-07e7-459d-948a-46aa5db861a1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Forster</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1544-01-01" to-custom="1544-12-31" calendar="julian">Um 1544</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/2.1 (Das Stadtrecht von Baden, S. 235), Nr. 199; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_2.1/AG_I_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="235" facs="0259"/>
+      <div>
+        <p><lb/>Min herren schulthes vnd rät habent des forsters halb angesechen
+<lb/>vnd geordnet also, das fy nun hinfür solich forsterampt vff mitfasten
+<lb/>wie von alterhar wollen verlyhen, mit der lütrung, das das jar alweg <hi rend="sup">5</hi>
+<lb/>vff sant Johanns tag im summer an vnd vfgan sölle, der gfalt so
+<lb/>min herren einem das forster ampt verlyhen, das er das von eim
+<lb/>sant Johanns tag zum andren versähen vnd ouch die nutzung in
+<lb/>demselben jar innemen moge. So aber einer in der zit stürbe oder
+<lb/>sult von dem forster ampt keme, so solle derselbig nüt dester minder 10
+<lb/>den wücher vnd den eber das jar vß in sinem costen erhalten bis wider
+<lb/>vs Johanni, vnd foll dann dem, so das forsterampt in der fasten
+<lb/>verlyhen worden, die nutzung in selbigem jar gesallen, versolgen
+<lb/>vnd werden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABaden: Ordnungen und Satzungen fol. 18. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

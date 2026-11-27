@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fischenz, Säge und Mühle Baar</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_1-413-1</idno>
+        <idno type="uuid">14294937-e3c4-4c88-8d42-b1e9d94770c9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Fischenz, Säge und Mühle Baar</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1405-08-18" calendar="julian">1405 August 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt, S. 235), Nr. 413; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="235" facs="0273"/>
+      <div>
+        <p><lb/>413. Ein Gericht, bestehend aus dem Ammann von <placeName>Zug</placeName> und zwei Burgern
+<lb/>der Stadt, fällt im Streit zwischen <orgName>Kappel</orgName> und <placeName>Baar</placeName> den folgenden
+<lb/>Spruch: (1) Die Gemeinde soll die Fischenz bei der Säße aufgeben. (2)
+<lb/>Sie besitzt keinen Twing über die Säße. (3) Jedermann darf im freien
+<lb/>Wasser mit Reusen und Schnüren fischen. (4) Die Gemeinde verbleibt
+<lb/>bei ihrer Bleue und Säße. (5) Sie soll Kappel an Mühle, Bleue, Säße
+<lb/>und Fischenz nicht mit neuen Aufsätzen kümmern.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAZürich F II a 58 (Zinsurbar von Kappel von 1540) fol. 24r. – Druck: ZNB 1937, 19. – Kopie: Privatarch. der Gebr. Hotz in Baar (unauffindbar). – Reg.: UBZG Nr 398. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

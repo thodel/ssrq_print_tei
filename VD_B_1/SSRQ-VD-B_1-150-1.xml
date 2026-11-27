@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Partage des revenus du four de Pully entre l'évêque et Hugues de Genève</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-150-1</idno>
+        <idno type="uuid">5719ea4b-989e-4960-9541-71dd63d71c79</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C IV 349</idno>
+          </msIdentifier>
+          <head>Partage des revenus du four de Pully entre l'évêque et Hugues de Genève</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1363-01-01" to-custom="1363-12-31" calendar="julian">9 VIII 1363</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 150; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="156" facs="0188"/>
+      <div>
+        <p><lb/>Nos Aymo de Cossonay Dei et apostolice sedis gracia lausanensis
+<lb/>episcopus ex una parte et Hugo de Gebenis miles ex altera parte notum
+</p>
+        <p><pb facs="0189"/><lb/>facimus per presentes quod cum nos habeamus infra <placeName>villam</placeName> de <placeName>Pullie</placeName> prope
+<lb/>Lausanam duos furnos, quilibet unum, nos, considerata utilitate nostra,
+<lb/>successorum et heredum nostrorum, concordavimus inter nos et pactum
+<lb/>fecimus quod redditus, proventus et exitus dictorum duorum furnorum seu
+<lb/>alterius ipsorum ex nunc et imperpetuum communiter recuperentur per nun-
+<lb/>cios nostros et quod indiviso dividantur, taliter quod nos dictus episcopus
+<lb/>et successores nostri habeamus medietatem, et ego Hugo aut heredes mei
+<lb/>aliam medietatem fructuum, censuum, reddituum et proventuum predicto-
+<lb/>rum habeam singulis annis duorum furnorum antedictorum.
+<lb/>Promicentes ...
+<lb/>In cuius rei testimonium rogavimus et apponi fecimus huic scripto
+<lb/>sigillum curie lausaniensis. ... Datum quo ad receptionem dicte littere ... in
+<lb/>aula domus episcopalis Lausanne die nona mensis augusti anno domini mil-
+<lb/>lesimo trecentesimo sexagesimo tercio.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C IV 349 (Double levé par le commissaire de l'évêque en 1391) </p>
+      </div>
+      <div>
+        <p>156 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

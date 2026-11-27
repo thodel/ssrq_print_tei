@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzugsordnung</title>
+        <editor>
+          <persName>
+            <forename>Max</forename>
+            <surname>Gmür</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1903-01-01" to-custom="1903-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-I_2_4_1-11.2-1</idno>
+        <idno type="uuid">b5f96371-3cba-4539-b71a-109914b04499</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Stiftsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StiASG Tom. 74, S. 1085 ff</idno>
+          </msIdentifier>
+          <head>Einzugsordnung</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Beinahe wörtlich gleichlautend wie diejenige von Untereggen, siehe dasselbst Nr. 3. Abweichend ist nur der zweitletzte Passus:</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1560-01-01" to-custom="1560-12-31" calendar="julian">1560</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/4.1 (Dorfrechte der Alten Landschaft. Alte Landschaft, S. 173–174), Nr. 11; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_4.1/SG_I_2_4.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="173" facs="0204"/>
+      <div>
+        <p><lb/>Und hiemit soll der inzug, so bishar lut der offnung zu Steinach
+<lb/>mit ainem pfund pfening gebrucht worden, tod und ab sin und nüt
+<lb/>mer gelten, doch sonst der offnung in allen andern artickeln unver-
+<lb/>griffen und one schaden.
+<pb n="174" facs="0205"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Ortsverwaltungsarchiv Steinach, Pergament. Abgedruckt: Stiftsarchiv St. Gallen, Tom. 74, S. 1085 ff; ferner Tom. 1272, etc. </p>
+      </div>
+      <div>
+        <p>¹ Dorsalinschrift: „Dieser brief cost 2 gulden.“ ² 18. Dezember. ³ Rechtspruch der 4 Schirmorte zu Rapperswil zwischen Abt Diethelm und Rorschach, sowie weiteren stiftischen Gemeinden. ⁴ Überschrift: „Einzug zu Oberund Niedersteinach, auch Thromersrieth.“ Hier mag auch erwähnt werden: Rechtspruch von 1675 betr. die mit der Nutzung der gemeinen Mark verbundenen Lasten, Stiftsarchiv St. Gallen, Tom. 1097, Fol. 274. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

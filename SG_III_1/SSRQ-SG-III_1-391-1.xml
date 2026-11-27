@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Treueid der fremden Pfarrer</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-391-1</idno>
+        <idno type="uuid">a24fb93a-a857-4bbb-9238-80378fe33ec2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Treueid der fremden Pfarrer</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1655-01-01" to-custom="1655-12-31" calendar="unknown">um 1655<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen), Nr. 391; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="538" facs="0571"/>
+      <div>
+        <p><lb/>Forma reversalium (potius juramenti fidelitatis), welche die
+<lb/>fremde pfarrer, die <placeName>Einsiedlen einsetzt</placeName>, von sich geben müssen.
+<lb/>Ego N. parochus in N. reverendissimo et illustrissimo principi ac domino
+<lb/>abbati Einsidlensi, tamquam huius ecclesiae, beneficii, parochiae et loci ordi-
+<lb/>nario, promitto fidelitatem, obedientiam et reverentiam eiusque et conven-
+<lb/>tus monasterii Einsidlensis ac illorum officialium, vicesgerentium et delega-
+<lb/>torum, quamdiu eidem parochiae et ecclesiae praefuero et deserviero, fideliter
+<lb/>parebo mandatis, illorum utilitatem et commodum promovebo, damnum vero
+<lb/>et incommodum avertam. Jura, privilegia, libertates et exemptiones eiusdem
+<lb/>monasterii ecclesiarumque et parochiarum ipsi incorporatarum vel alio quovis
+<lb/>modo subjectarum ac praesertim istius ecclesiae et parochiae meae pro viribus
+<lb/>defendam et, si ipsis a quoquam contraveniri cognovero, illud eidem reveren-
+<lb/>dissimo domino abbati, eiusve officialibus aut vicesgerentibus absque morâ
+<lb/>revelabo ac denique hoc dicto reverendissimo domino abbati et ordinario meo
+<lb/>ea omnia praestabo, quae quilibet fidelis beneficiatus et subditus ordinario suo
+<lb/>praestare tenetur. Sic me deus adjuvet.
+<lb/>Stiftsarchiv <placeName>Einsiedeln</placeName>, H-K 21.
+<lb/>Rückseite: Circa annum [!] 1655. Ist des fürst <persName>Placidus</persName> seine handschrift.
+<lb/>Konzept des Abtes Placidus Reymann ebendort.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

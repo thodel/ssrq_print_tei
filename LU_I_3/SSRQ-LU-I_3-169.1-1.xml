@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schaffleisch</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-169.1-1</idno>
+        <idno type="uuid">43f287ea-57ce-4f11-aca1-59fa2c4b0174</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 325r: Eintrag Johannes Schillings</idno>
+          </msIdentifier>
+          <head>Schaffleisch</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1478-07-01" calendar="julian">1478 Juli 1</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 190–191), Nr. 169a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="190" facs="0238"/>
+      <div>
+        <p><lb/>Umb schäffin fleisch.
+<lb/>Râte und hundert hand bitz uff ir widerrüffen den metzgern erloupt, dz sy gût
+<lb/>usbündig scheffins fleisch ein pfund umb viij haller geben mögend, doch dz es
+<lb/>so gût und jnmas sye, dz es die schetzer darfür schetzent. Dz übrig, es syend alte
+<lb/>schaff, ramchen oder ander fleisch, sõnd sy geben, als dz geschetzt wirt und die
+<lb/>ordnung<note>Nr. 108.</note> wiset. Sy sõnd ouch by iren eyden dheinerley fleisch houwen oder ver-
+<lb/>kouffen, es werde jnen dann vorhin durch die geswornen schetzer geschetzt.
+<lb/>Act[um] mitwuchen vor<note>Über der Zeile (Hand Schillings) für gestrichen nach.</note> <persName>Ülricj</persName> anno etc. lxxviijo.
+<pb n="191" facs="0239"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 325r: <hi rend="italic">Eintrag Johannes Schillings.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. RQ LU 1/2 Nr. 17, oben Nr. 108 Art. 2–4, 18, unten Nr. 182b. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

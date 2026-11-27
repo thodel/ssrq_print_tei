@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Allmende, Entlöhnung des Hirten</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-262-1</idno>
+        <idno type="uuid">b1d5da89-d075-4211-a7c3-5e0d659319c4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 103v: Eintrag Johannes Friinds zu ipsa die Filippi et Jacobi = [1437] Mai 1</idno>
+          </msIdentifier>
+          <head>Allmende, Entlöhnung des Hirten</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1437-05-01" calendar="julian">1437 Mai 1</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 240–241), Nr. 262; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="240" facs="0290"/>
+      <div>
+        <p><lb/>Man sol am kantzel verkünden: Wer der ist, er sige jn der statt ald vor der statt
+<lb/>gesessen, der vich uff die alment slât<note>Gestrichen.</note> b – tags oder nachtz –<note>Mit anderer Tinte am Rande nachgetragen (wohl von Fründ).</note> für den hirtten, es sige
+<lb/>küg ald swin, dz der dem hirtten alwuchen geben sol sin lon, als<note>s korr. aus anderem Zeichen.</note> die ordnung<note>Vielleicht RQ LU I/1 Nr. 232 (jedenfalls wohl die Verordnung, welche auch unten in Nr. 342b Art. 2 erwähnt ist).</note>
+<lb/>wist. Wer aber den lon dem hirtten nit also usrichte, wonn dz ein lon den andern
+<lb/>berürte, âne des hirtten willen, den jegklichen sol man pfenden umb v ß. Und sol
+<lb/>der hirt dz von jegklichem leiden by sim eid.
+<pb n="241" facs="0291"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 103v: <hi rend="italic">Eintrag Johannes Friinds zu ipsa die Filippi et Jacobi = [1437] Mai 1.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. oben Nrn. 33 Art. 1, Nr. 173b. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

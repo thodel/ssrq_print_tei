@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzug der städtischen Guthaben</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-94-1</idno>
+        <idno type="uuid">8391cd8e-a5c1-40ac-8a7d-3f99a6f0d962</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 315r: Eintrag Johannes Schillings</idno>
+          </msIdentifier>
+          <head>Einzug der städtischen Guthaben</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1471-09-09" calendar="julian">1471 September 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 101), Nr. 94; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="101" facs="0149"/>
+      <div>
+        <p><lb/>Der statt schuld.
+<lb/>[1] Uff mendag nach Nativitatem Marie<note>[1471] September 9.</note> hand sich rete und hundert bekennnt,
+<lb/>dz alle vögt und amptlüte, die uns gelten söllend, uns hie zwüschend und sant
+<lb/><persName>Martis</persName> tag<note>November 11.</note> bezalen söllend.
+<lb/>[2] Und sol man jnen dz by jren eiden gebieten, doch also, ob jeman jn der
+<lb/>statt oder jn unsern emptern jnen von solicher schuld und vogtye wegen ettzw
+<lb/>schuldig ist, dz si oder die nüwen vögte den selben ouch by jren eiden gebieten
+<lb/>söllend, dz si die vögte bitz sant Michels tag<note>September 29.</note> ouch bezalen söllend.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 315r: <hi rend="italic">Eintrag Johannes Schillings</hi>. Zitiert: von Segesser, <hi rend="italic">Rechtsgeschichte</hi> 2,231 Anm. 4; 2,353 Anm. 1. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. oben Nr. 26, unten Nr. 103 und Nr. 109 Bemerkung 3.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

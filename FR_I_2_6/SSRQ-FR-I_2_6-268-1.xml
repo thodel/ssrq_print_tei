@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Enquête sur les jardins du Grabensaal</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-268-1</idno>
+        <idno type="uuid">22c43d2e-f527-4f94-974c-ce3a60697363</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Enquête sur les jardins du Grabensaal</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1416-09-06" calendar="julian">[1416 septembre 6]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 206), Nr. 268; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="206" facs="0219"/>
+      <div>
+        <p><lb/>Por les curtil de Grabinczells derreir les maison, que l'on se in-
+<lb/>formeit dehuemant <hi rend="italic">per devant lo consel comment</hi> lour les
+<lb/>tiegniont
+<lb/>Remembrance que <hi rend="italic">ou</hi> jor et en l'an quel desus, <hi rend="italic">per les quels desus</hi>, concordable-
+<lb/>ment est ordinei que on se enformeit <hi rend="italic">per devant les consel</hi> de tot cillour qui
+<lb/>tiegniont curtil en Grabinczelles, dehuemant coment lour les tiegniont et <hi rend="italic">per quel</hi>
+<lb/>titre. Et cil qui dehuemant et justemant porra enformeï <hi rend="italic">ou</hi> regar de la plus grant
+<lb/>partie dou consel, que il en joie ensi que son curtil et sa closon dou quel <hi rend="italic">ou</hi> regar
+<lb/>dou consel il hauraz dehuemant informeï et qui^a remanir lei porra que il la retraise
+<lb/>desos les bornel de la ville.
+<lb/>En après, que tui cillour qui dehuemant <hi rend="italic">ou</hi> regar dou consel non porront in-
+<lb/>formeï <hi rend="italic">per que</hi> les curtil qu'i tiegniont lour degent remanir, <hi rend="italic">que</hi> cillour curtil se
+<lb/>presentaent <hi rend="italic">communelmant</hi> a un chascon derreir et a l'endroit de sa maison desos
+<lb/>les bornel por un certain cens qui se ordenera devoir a paié a la ville.^b
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Reg.: R.D., 7, p. 248.</hi> ^a Suivi de li biffé. ^b Acte cancellé. – Au-dessus du titre, main de F. Gurnel: Garten in Grabenzal. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

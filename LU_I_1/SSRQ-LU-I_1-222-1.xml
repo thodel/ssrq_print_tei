@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ausfuhrzoll für Betten (bzw. Bettzeug)</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-222-1</idno>
+        <idno type="uuid">a710cd8e-2ec8-4a1f-9189-6dfb886fd05c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 3 fol. 74v: Eintrag des Heinrich Golz zu Consules, centenarii, feria 4 post Verene = [</idno>
+          </msIdentifier>
+          <head>Ausfuhrzoll für Betten (bzw. Bettzeug)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1421-09-03" calendar="julian">1421 September 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 314–315), Nr. 222; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="314" facs="0390"/>
+      <div>
+        <p><lb/>Decretum: Wer hie bette kouft uf gewün und die wider verköffen wil und von
+<lb/>unser statt die füren wil, der sol von ieklichem zopf v ß zoll gen. Weler aber hie
+<lb/>gessen ist und bett hie kouft und die gebrucht het und hiehinann zien und sine
+<lb/>bette fürer bruchen wil, der sol zien ungezollet, war er wil, wann der zug in unser
+<lb/>statt und drus fri ist, also sin wir von alter her kon, usgenon der alt zoll.
+<pb n="315" facs="0391"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 3 fol. 74v: <hi rend="italic">Eintrag</hi> des Heinrich Golz zu Consules, centenarii, feria 4 post Verene = [1421] September 3 (Druck). – StALU COD 1245 von 1573, fol. 98r: <hi rend="italic">Abschrift</hi> Renward Cysats mit der Überschrift Zols halb von bethgwand. Zitiert: von Segesser, <hi rend="italic">Rechtsgeschichte</hi> 2, 299 Anm. 2. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. Glauser, <hi rend="italic">Kaufhaus</hi> 25 f. – Zum Recht auf freien Abzug Nr. 8 Art. 14. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

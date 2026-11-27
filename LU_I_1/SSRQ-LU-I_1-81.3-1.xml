@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wucher, Wechsel</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-81.3-1</idno>
+        <idno type="uuid">edaa8123-a780-4174-8506-60e1b8f9b6fd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU „Ratsprotokollfragment I“ in COD 1240 fol. 23v: Eintrag Johannes Rechers</idno>
+          </msIdentifier>
+          <head>Wucher, Wechsel</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1408-07-14" calendar="julian">1408 Juli 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 178), Nr. 81c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="178" facs="0253"/>
+      <div>
+        <p><lb/>[1] Die^a râte, nüwe und alt, und die hundert sint uber ein komen: Das nieman sol
+<lb/>lichen gelt umb gelt ze wücher denn ein Gauwertschi^b.
+<lb/>[2] Jtem das nieman sol köffen oder verköffen, das er nüt hatt, noch das selb
+<lb/>oder ander ding ze wücher wider köffen.
+<lb/>[3] Jtem aber sol nieman gulden^c köffen oder verköffen denne umb bar
+<lb/>pheningen usser einre hand jn die ander.
+<lb/>Actum sabbato ante Divisionem^d apostolorum anno predicto.
+<lb/>[4] ^e-Wer die vorgen. stuk uber für, dz man des jnnen wurde, den wil man
+<lb/>sträfen nach gelegenhet der sache, als den der wücher oder das unrecht an jm sel-
+<lb/>ber ist^e.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU „Ratsprotokollfragment I“ in COD 1240 fol. 23v: <hi rend="italic">Eintrag Johannes Rechers (Druck).</hi> – StALU COD 1245 von 1573, fol. 58v–59r: <hi rend="italic">Abschrift Renward Cysats mit den Überschriften Von</hi> <hi rend="italic">gelltt uss lychen, 1408 (Art. 1), Von güllt kouffen, 1408 (Art. 3), Von fürkouff (Art. 2).</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Zu Art. 1 vgl. die Nr. 175, zu Art. 2 den Art. 1 der Nr. 71, zu Art. 3 die Nr. 223c. </p>
+      </div>
+      <div>
+        <p>a Davor Kapitelzeichen. b Gawertschy oder wächßler Cysat (COD 1245). c gülltt Cysat (COD 1245). d Davor gestrichen d'nö. e-e Nachtrag Rechers mit hellerer Tinte und in kleinerer Schrift. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Steffisburg</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1959-01-01" to-custom="1959-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_5-0.1.57-1</idno>
+        <idno type="uuid">5ebe78b2-c911-4e02-8654-b341fb8efa38</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Steffisburg</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/5 (Das Stadtrecht von Bern V: Verfassung und Verwaltung des Staates Bern, S. 63), Nr. 20k.1α; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_5/BE_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="63" facs="0095"/>
+      <div>
+        <p><lb/>kõnd ich utz getân, dz ûch lieb und dienstber wer, wie ich doch mines burgrechte uff gib,
+<lb/>so wolt ich gerne tûn, wz uch lieb were all zitt, wo ich dz mit ere künde getân. Geben ze
+<lb/>Tonons under min uff getruket ingesigel uff dem nechst mitwochen nach sant Mathye tag
+<lb/>in der vaste des jares, do man zalt von gottes geburte thusent vierhundert und zechen jar.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>(St, Unn. Papiere 36; Papier 28,6 × 21 cm. mit aufgedrücktem Siegel). Über die Herrschaft Oltingen vgl. RQ III 448 ff. N 130. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

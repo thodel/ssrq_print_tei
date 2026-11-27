@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Arbeitsdienst</title>
+        <editor>
+          <persName>
+            <forename>Pascale</forename>
+            <surname>Sutter</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2007-01-01" to-custom="2007-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-II_2_1-280.3-1</idno>
+        <idno type="uuid">c90adae4-2503-42f5-b661-a72087d29e33</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Arbeitsdienst</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1740-07-23" calendar="unknown">1740 Juli 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG II/2/1 (Rechtsquellen der Stadt und Herrschaft Rapperswil (mit den Höfen Busskirch/Jona, Kempraten
+    und Wagen), S. 747–748), Nr. 280c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_II_2_1/SG_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="747" facs="0821"/>
+      <div>
+        <p><lb/>Daß der so genannte <persName>Melcherlis buob</persName> sich erfrechet, auf ofendtlichen gaßen die
+<lb/>bettler kindteren zue blündteren und immerhin sich deß stellens zu bedienen, ist
+<lb/>erkhendt, daß er von 11 uhr von hier von dem bettelvogt abgeholt und in den
+<lb/>spithal geführt werde, allwo er braf abgebiüetz werden und hernach j halb iahr
+<lb/>dorten mit einer fuoßschällen sambt einem halß bandt verbleiben und eintwederß
+<lb/>auf dem blatz ietten oder aber anderer arbeith obligen solle.
+<pb n="748" facs="0822"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Ratsprotokolle: StadtARap, Bd. B 36, S. 49, Pap. 20,5 x 33,5 cm. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Vgl. auch Ratsprotokolle: StadtARap, Bd. B 44, S. 638. 2. 1778 Juli 16. Rapperswil: <persName>Joseph Antonj Hürliman</persName> von Steffon auß dem Kählhoff gebürtig [...] ohngefahr 21 oder 22 jahr alt, ledigen standts, doch sich vorgebend, verheürathet zu seyn mit Katharina Hirschhorn, gebürtig auß der <placeName>Auw</placeName> ohn weit <placeName>Fischingen</placeName>, [...] wird wegen mehrfachen Diebstahls nicht nur für 101 Jahre verbannt, sondern zusätzlich zu 10 jahr zur galeren condemnirt. Er wird vom Galeerenkommandant als dienstuntauglich befunden und in <placeName>Preisach</placeName> für 3 Monate in ein Zuchthaus gesperrt (Diverse Akten unter StadtARap, A XXXIIb 3 23. Zum Urteil vgl. Stadt- ARap, Bd. B 46, S. 88–89, 91, 103–104, 111). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

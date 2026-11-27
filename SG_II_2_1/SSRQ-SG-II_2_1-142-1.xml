@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Spitalordnung</title>
+        <editor>
+          <persName>
+            <forename>Pascale</forename>
+            <surname>Sutter</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2007-01-01" to-custom="2007-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-II_2_1-142-1</idno>
+        <idno type="uuid">b49170a8-010c-4830-b4c7-ff710729206b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Spitalordnung</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>VORBEMERKUNG 1520 August 30 (die tricesima mensis augusti). Konstanz: Bischof Hugo von Konstanz erlaubt dem Rat der Stadt Rapperswil 12 Eimer Wein, Milch und andere Lebensmittel, die für die Armen des Spitals vergabt worden waren, sowie den Wein von gewissen Rebbergen des Siechenhauses an der Fluh und sechs Mütt Kernen jährlich für den Bau des Spitals zu verwenden, solange er dies für nötig befindet (Original des Notars Leonardus Altweger: StadtARap, C IIa 2 17, Latein, Perg. 36,5 x 17 cm, 5,5 cm Falz; Siegel: des Bischofs Hugo von Konstanz, Wachs in wächsener Schüssel, spitzoval, bruchstückhaft, angehängt an Pergamentstreifen).</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1545-01-13" calendar="julian">1545 Januar 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG II/2/1 (Rechtsquellen der Stadt und Herrschaft Rapperswil (mit den Höfen Busskirch/Jona, Kempraten
+    und Wagen), S. 405–406), Nr. 142; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_II_2_1/SG_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="405" facs="0479"/>
+      <div>
+        <p><lb/>Ordnung der brudern jm spital sol gehalten werden, wie von altem hår:
+<lb/>Jtem der kranken halb rat und pfleg thun, gebürlicher netturfft [!] erhalten
+<lb/>und versechen, biß dz sy wider wandlen mögen.<hi rend="sup">1</hi>
+<lb/>Jtem welicher vor der vesper kompt, sol man heissen fur strichen, jn sonders
+<lb/>die starchen jungen und sol man nit mer dann j nacht beherb[ergen] und nit wit-
+<lb/>ter.<hi rend="sup">2</hi> Und sond die bruder mutter und jr man gut fursorg han, damit söllichem
+<lb/>nachk[ommen].
+<lb/>Deßglichen sölend sy versuchen, dz sy nit dempffen und trincken jm spital,
+<lb/>dz sy ouch abstellen unnd verhuten, wie es dann vor ouch geschechen und ver-
+<lb/>poten ist etc.<hi rend="sup">3</hi>
+</p>
+        <p><pb n="406" facs="0480"/><lb/>Witter was man der bruder mutter an haffen oder geschir hinder hin git, darum
+<lb/>sol sy rechnung gen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Rats-, Gerichtsprotokolle: StadtARap, Bd. B 1, fol. 71r, Pap. 21,5/22 x 32 cm.</hi> </p>
+      </div>
+      <div>
+        <p>Vgl. auch Nr. 143. Vgl. auch Nr. 128. Zum Verbot des Rauchens vgl. Nr. 137 und Mandate: <hi rend="italic">StadtARap, Bd. B 95, Nr. 89</hi>. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

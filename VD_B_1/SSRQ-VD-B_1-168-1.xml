@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Enquête sur les limites des seigneuries de l'évêque et d'Oron</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-168-1</idno>
+        <idno type="uuid">3e58ff46-d62b-4988-bd92-51f4b93fff60</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C IV 430</idno>
+          </msIdentifier>
+          <head>Enquête sur les limites des seigneuries de l'évêque et d'Oron</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1396-01-01" to-custom="1396-12-31" calendar="julian">7 IV 1396</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 168; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="176" facs="0208"/>
+      <div>
+        <p><pb facs="0209"/><lb/>/f. 1/ ... Item deposuit dictus Perodus testis quod dominium domini
+<lb/>lausannensis /f. 1 v./ episcopi se extendit usque ad <placeName ref="loc008528">Broyam</placeName> totam videlicet
+<lb/>a ruale veniente a villa de <placeName>Orons</placeName> intrante Broyam ; que Broya superius con-
+<lb/>finat dominia predicta. ...
+<lb/>/f. 2/ ... [<persName>Perretus Poudraul</persName>] dicit quod dominium domini episcopi
+<lb/>lausannensis se extendit a ponte de <placeName>Chastilliens</placeName> prout Broya insuper desi-
+<lb/>gnat a valle Lustriaci usque ad Broyam. ...
+<lb/>Item <persName>Iaquetus Ruchunet</persName> ... dixit quod /f. 2 v./ ... habet dominium
+<lb/>dominus episcopus Lausanne a ponte de Chastilliens prouti Broya proten-
+<lb/>ditur superius et est tota Broya in dicto dominio episcopus lausannensis. ...
+<lb/>/f. 3/ ... Item <persName>Borcardus de Berchie</persName> de Ruex ... dixit ... quod dominium
+<lb/>episcopi lausannensis se extendit a dicto ponte de Chastilliens tendente ad
+<lb/>cimisterium de Servyon. ...
+<lb/>/f. 5 v./ ... Iohannes dictus <persName>Maulmynyot</persName> ... dixit ... quod fuerant capti
+<lb/>prope Arrant, qui locus est iurisdictionis domini episcopi lausannensis.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C IV 430 (Cahier de papier: vidimus du 1er avril 1408) </p>
+      </div>
+      <div>
+        <p>176 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

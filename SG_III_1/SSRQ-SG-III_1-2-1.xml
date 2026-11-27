@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Heinrich von Wildberg gewährt den Leuten des Stiftes Schänis freies Geleite auf ihre Alpen im Sarganserland</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-2-1</idno>
+        <idno type="uuid">6e1869d4-2810-4f66-9016-496cc66f1ff9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Heinrich von Wildberg gewährt den Leuten des Stiftes Schänis freies Geleite auf ihre Alpen im Sarganserland</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1283-06-14" calendar="julian">14. Juni 1283</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 2), Nr. 2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="2" facs="0035"/>
+      <div>
+        <p><lb/>In nomine Domini. Noverint quos nosse fuerit opportunum. Quod nos
+<lb/>Heinricus junior de Wildenberg ad instantiam reverendae dominae Elisa-
+<lb/>betae abbatisae in Schennis per praesentes non solum ei, verum etiam suis
+<lb/>hominibus, cum plena securitate damus ducatum in isto anno in alpiibus eorum
+<lb/>transeundi, permanendi, exeundi, tam in rebus quam in personis. Praeterea hi
+<lb/>sunt homines quibus damus securitatem: Homines in <placeName>Murgen</placeName> et in Andmen,
+<lb/>in Flyhen, cum Hen. [rico] <persName>Barren</persName>, in Schennis, in Ruvii, et von Dorf, in
+<lb/>Maseldrangen, in Chastren, in <placeName>Rieden</placeName>, in Benchon, et in Buochberg<hi rend="sup">1</hi>, in Riten,
+<lb/>et in <placeName>Biliten</placeName>, qui sunt et spectant ad monasterium in Schennis. Datum
+<lb/>Fröuwdenberg, anno Domini MCCLXXXIII feria secunda post octava Pente-
+<lb/>cost. Indictione XI.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Gedruckt bei Aegidius <persName>Tschudi</persName>, Chronik. I p. 191; hier berichtigt nach der «Reinschrift» in der Zentralbibliothek Zürich, Mskr. A 58. Druck: UB. Glarus I Nr. 28, p. 82. Bemerkung: Bei Tschudi folgt anschließend eine deutsche Übersetzung. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

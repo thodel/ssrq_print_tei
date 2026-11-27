@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kriegerische Auszüge ins Wallis</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-293-1</idno>
+        <idno type="uuid">020728e1-a9b5-42eb-999f-00dd044f38c6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 69r</idno>
+          </msIdentifier>
+          <head>Kriegerische Auszüge ins Wallis</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1424-08-02" calendar="julian">1424 August 2</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 376–377), Nr. 293; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="376" facs="0453"/>
+      <div>
+        <p><lb/>Wir haben ein offen gebott und rüff getan in unser statt und allen emptren, als
+<lb/>ouch dz den von <placeName>Wallis</placeName> versprochen ist, dz nieman in der von Wallis gericht oder
+<lb/>uf ir furggen und land louffe und nieman da angriff oder uf yeman halte, es sye
+<lb/>unser vigend oder nit. Anders die von <placeName>Wallis</placeName> wellent einen hennken, welen sy
+<lb/>ergriффent, und des sint sy überein komen. Dor umb hüt sich iedermann.
+<pb n="377" facs="0454"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 69r (alt 41r): Eintrag des Heinrich Golz zu oder nach feria 4 ante <persName>Oswaldi</persName> = [1424] August 2. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Am rechten Rande statutum. – Registereintrag des Heinrich Golz, StALU RP 4 fol. 18r: Von der von <placeName>Wallis</placeName> wegen. Dort am Rande ebenfalls statutum. 2. Zum Hintergrund vgl. die Bemerkung 2 zu Nr. 291. Die <placeName>Walliser</placeName> hatten bereits am 26. August 1422 einen Friedensvertrag mit <placeName>Mailand</placeName> abgeschlossen und hatten sich im Mai 1424 be- müht, zwischen Mailand und den Eidgenossen zu vermitteln (Schuler-Alder, Reichsprivilegien 188, 191; vgl. EA 2,16 f. Nr. 24; 34 Nr. 56). Nun befürchteten sie offenbar, ihr Land könnte zu einem Schauplatz wegelagerischer Aktionen der Luzerner oder anderer Eidgenossen gegen durchreisen- de Mailänder Kaufleute werden, wie sie aus dem <placeName>Bodenseeraum</placeName> überliefert sind (vgl. Nr. 313 Anm. 5). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

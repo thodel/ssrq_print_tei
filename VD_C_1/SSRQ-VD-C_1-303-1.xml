@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>La prévention des incendies au Pays de Vaud</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-303-1</idno>
+        <idno type="uuid">17637511-b4af-45be-a081-8ae4af67d368</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 41</idno>
+          </msIdentifier>
+          <head>La prévention des incendies au Pays de Vaud</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Règlement réunissant sous le titre ordonnance pour prévenir les incendies au Pays de Vaud toutes les mesures émises auparavant visant à prévenir des incen- dies.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1783-05-28" calendar="unknown">1783 mai 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 770–771), Nr. 303; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="770" facs="0817"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="771" facs="0818"/>
+    </body>
+    <back>
+      <div>
+        <p>REMARQUE PRÉLIMINAIRE Le 24.11.1634, les baillis reçoivent l'ordre d'exiger des communes qu'elles se pourvoient d'échelles, de crochets et de brochets pour combattre le feu. De plus, afin d'empêcher que la paille s'enflamme, les communes doivent installer des gardes pour la surveillance du blé entre la récolte et le battage<hi rend="sup">1</hi>. Dans le même but de prévention du feu, un règlement promulgué le 11.11.1684 pour le Pays de Vaud demande que chaque commune nomme deux surveillants des cheminées<hi rend="sup">2</hi>. </p>
+      </div>
+      <div>
+        <p>ACV Ba 41 (livret fr.). Autres références: AEB gedrM, I, 43; ACV Ba 39/321; AVL Chancellerie A 60. Cité: Gilbert COUTAZ; Histoire de la lutte contre le feu (A l'occasion du centenaire du bataillon des sapeurs-pompiers, 1882–1982), p. 14. </p>
+      </div>
+      <div>
+        <p>REMARQUE L'ordonnance est réitérée le 2.12.1786, avec avertissement aux propriétaires d'immeubles que dans le cas où un incendie serait dû à leur négligence, toute contribution de la caisse de LL.EE. en faveur des victimes d'incendie leur serait refusée. Punition possible dans les cas de négligence grave<hi rend="sup">3</hi>. Vouée à l'histoire de la lutte contre le feu à Lausanne, une étude de Gilbert GOUTAZ met en relief le souci constant des incendies et les mesures de prévention prises par les autorités munici- pales autant au moyen âge que sous l'ancien Régime<hi rend="sup">4</hi>. </p>
+      </div>
+      <div>
+        <p>1 Cf. ACV Ba 14 II, fol. 31–32. 2 Cf. ACV Ba 14, 4, fol. 210vo–211. 3 Cf. ACV Ba 6, p. 89 et Ba 37. 4 Cf. Gilbert COUTAZ, Histoire de la lutte contre le feu (A l'occasion du centenaire du bataillon des sapeurs-pompiers, 1882–1982), Lausanne, 1982. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

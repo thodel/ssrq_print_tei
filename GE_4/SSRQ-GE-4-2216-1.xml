@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment du bibliothécaire</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2216-1</idno>
+        <idno type="uuid">1ca2e60a-e868-4c75-b3dd-ff69b4980bed</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment du bibliothécaire</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1666-12-29" calendar="unknown">29. XII. 1666</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 341–342), Nr. 2216; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="341" facs="0381"/>
+      <div>
+        <p><lb/>Arresté que le bibliothecaire prestera serment de conserver fi-
+<lb/>dellement tous les livres de la Bibliotheque, tant imprimés que non
+<lb/>imprimés et manuscrits, et en général toutes les choses qui dependent
+<lb/>de la Bibliotheque, suivant l'inventaire qui en sera pris par les
+<lb/>sre scholarques et recteur, duquel il y aura copie en la <orgName>Chambre</orgName> des
+<lb/>Comptes, pour en rendre compte à forme d'iceluy quand requis sera;
+<lb/>et que jusques à ce, la clef demeurera entre mains dud. sr recteur. —
+<lb/>Item de faire diligence à recouvrer et faire rapporter tous les livres
+<lb/>qui en ont esté distraicts et prestés, comme aussi à faire rapporter
+<lb/>aux marchands libraires deux exemplaires de tous les livres qui ont
+<lb/>esté imprimez depuis trente ans en ça, lesquels à ces fins seront
+<lb/>appelés ceans pour leur estre fait commandement de remettre lesd.
+<lb/>exemplaires, à défaut de quoy sera ottroyé contr'eux execution parée
+<lb/>pour les y contraindre. — Item de tenir et conserver fidelement les
+<lb/>themes publics qui luy seront remis en garde, sans permettre qu'ils
+<lb/>soyent vus par qui que ce soit, sinon par les sp. recteur et pro-
+</p>
+        <p><pb n="342" facs="0382"/><lb/>fesieurs qui auront charge de les corriger. — Et en general de
+<lb/>s'acquitter fidelement de toutes les fonctions de sa charge et de ne
+<lb/>confier la clef de la Bibliotheque à aucun, ni aucun livre sans en
+<lb/>faire mettre un reçu sur un livre qu'il tiendra en la bibliotheque
+<lb/>pour y escrire les choses qui la concerneront.
+<lb/>R. C., vol. 166, fol. 290 v°.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

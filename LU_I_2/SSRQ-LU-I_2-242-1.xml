@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der Eid des Werkmeisters</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-242-1</idno>
+        <idno type="uuid">219f7faf-8479-4f69-8200-2799b5e1fbd3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 74r: Eintrag Egloff Etterlins zu oder nach 6^a post Penthecost[em] = [1436] Ju</idno>
+          </msIdentifier>
+          <head>Der Eid des Werkmeisters</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1436-06-01" calendar="julian">1436 Juni 1 oder danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 219), Nr. 242; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="219" facs="0269"/>
+      <div>
+        <p><lb/>Jtem uff hütt hant min herren enpfangen ze jrem <persName>werkmeister Hansen</persName> Kisling.
+<lb/>Der hett geschworn, mitt jr werk mitt trüw und warheit umb ze gand und jrn
+<lb/>werkzůg trůwlich ze behalten und eim bumeister gehorsam ze sin und mitt sinem
+<lb/>rat ze buwen und sin bestz und wegstes ze tůnd, als jnn sin eid und ere wiset,
+<lb/>etc. – Und gibt man jm eins jars xx lib.  und j rok-<note>die Nr. 179. 2. In der zweiten Jahreshälfte 1435 wurde noch Hans Furter als Werkmeister bezeichnet (oben Nr. 179 Bemerkung 2 und StALU RP 4 fol. 379r).</note> und alle tag, so er werket, vj
+<lb/>ß altz geltz, untz dz es ein rat endert, und eim knecht ouch als vil.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 74r: <hi rend="italic">Eintrag Egloff Etterlins zu oder nach</hi> 6^a <hi rend="italic">post Penthecost[em] = [1436]</hi> <hi rend="italic">Juni 1.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Vgl. RQ LU 1/1 Nr. 209 und oben Nr. 155, speziell zu</p>
+      </div>
+      <div>
+        <p>a–a Nachtrag Egloff Etterlins über der Zeile, k korr. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

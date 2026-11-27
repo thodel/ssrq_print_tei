@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Meieramtsbrief Bischof Hartmann Münchs von Münchenstein für Jakob von Wildenstein (Eptingen)(Beispiel)</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-64-1</idno>
+        <idno type="uuid">793e076f-5b9b-422c-9cf3-a2a23fc1054f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Meieramtsbrief Bischof Hartmann Münchs von Münchenstein für Jakob von Wildenstein (Eptingen)(Beispiel)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1422-01-06" calendar="julian">1422 Januar 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 112), Nr. 64; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="112" facs="0151"/>
+      <div>
+        <p><lb/>Wier Hartman von gottes gnaden bischoff ze Basel tûn kunt menglichem mit
+<lb/>disem brieff, daz wir unsern lieben getruwen Jakoben von Wildenstein geordnet
+<lb/>haben, meiger ze sinde in unser stat Biell dissz nechst künfftig jar, und dor zû im
+<lb/>vollen gewalt geben hant und geben in krafft dissz brieffs, bedû in unser statt
+<lb/>Biell und uff dem lande, so dorzû gehört, und jenset dem slosse ze richtende, ze-
+<lb/>tûnde und zelassende, als denn daz von alter har komen ist und gewonlich gesin,
+<lb/>ungevarlich; harumb so entphelent ûch reten und unsern burgern gemeinlich und
+<lb/>gerent<note>Sic; anstatt getrent?</note> von ûch, daz ir samenthafft den egenanten Jakoben von Wildenstein ze
+<lb/>einem meiger frûntlich entphachent und schwerent, ime gehorsam zesinde ze al-
+<lb/>len ziten, als dz von alter har komen ist, ane geverde. Dessz alles ze warem ur-
+<lb/>kunde so hand wir unser ingesigel tûn henken an disen brieff, der geben ist uff
+<lb/>dem Zwölfften tag nach Wyhnachten desz jares nach Cristi geburt thusent vier-
+<lb/>hundert zweintzig und zwei jar.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StdtA Biel, LXXXV 149. Original. Pergament. 23.5 x 13. Siegel des Bischofs, rot, hängt. Auf dem</hi> <hi rend="italic">Pergamentstreifen: Ja. Wildenstein.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="font_change">BEMERKUNG</hi> S. Nr. 45, Bem. 2. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

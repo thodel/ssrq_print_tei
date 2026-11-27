@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Vorübergehende Halbierung der Anzahl</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.3.3-1</idno>
+        <idno type="uuid">6c36d620-93f2-42b1-a03f-9f6850b4d81c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Vorübergehende Halbierung der Anzahl</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1533-01-01" to-custom="1533-12-31" calendar="julian">1533</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 8A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="742" facs="0234"/>
+      <div>
+        <p><lb/>Es ist ouch angesächenn, das yetlicher tagwan in unserm land zwen rats herren
+<lb/>dargebenn by irem eide unnnd söllent alle amptlütt, so uff disem tag angenomen,
+<lb/>deßglichen die nüner unnd fünffer in rat gon unnd hatt man der rätern nit mer
+<lb/>dann drissig verordnet.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>GRP 1 Bemerkungen: Das Datum ist nach dem Protokoll nicht eindeutig. Da jedoch Valentin Tschudi in seiner Chronik diesen Beschluss von der Maienlands Gemeinde 1533 ergehen lässt, ist am Datum nicht zu zweifeln (Val. Tschudi Chronik Jb 24 S. 145). Tschudi berichtet zusätzlich, dass vorher jeder Tagwen vier Räte gestellt habe und diese jetzt auf zwei reduziert worden seien. Doch söltend alle richter und die miner herren ämpter uff vogtyen versechind ouch in rat gan, so si anheimsch wärind. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

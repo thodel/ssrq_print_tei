@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Version allemande</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-0.4-1</idno>
+        <idno type="uuid">b618bda0-fa24-4f16-981a-5d31db203459</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 14, 1, fol. 26vo et 27</idno>
+          </msIdentifier>
+          <head>Version allemande</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1542-08-03" calendar="julian">1542 août 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 81–82), Nr. I; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="81" facs="0127"/>
+      <div>
+        <p><lb/><note>fol. 26vo, al. 20</note>Kein frouw mit dem schwert mer ze richtenn
+<lb/>Schuldthess unnd radtt zù Bern, unseren grütz zùvor. Lieber lanndvogtt, dem-
+<lb/>nach der zyt der gewäsnen hertzogenn der bruch gsin, das man wybsbi[1]der, so
+<lb/>das låbenn verwurck[t], hat köpffenn lassenn, unnd die cörper an galgen ge-
+<lb/>henck[t], unnd die köpff daruff gesteckt; wil unns somlich brüch vonn wågenn
+<lb/>wyblicher blòdikeyt nit lidenlich ze syn bedunckenn, sunders ist unser wil unnd
+<lb/>meynung, das die frouwenn, so das låbenn verwurckt unnd verurtheilt, mit dem
+<lb/>wasser gericht, ja, an denen ortenn, da man wasser hatt, die ze ertrânckenn. Wo
+<lb/><note>fol. 27, al. 1</note>aber in der näche nit wasser ist, / alldan die mit dem schwert richtenn unnd dem-
+<lb/>nach vergrabenn lassenn.
+<lb/>Aber die hexen sollend mit dem für gericht werdenn. Die aber ire eigne
+<lb/>kind verderben, labendig [!] vergrabenn. Hienach wiß dich hinfür in obgemeld-
+<lb/>tem willen zehaltenn unnd dartzù den gerichtsherenn in diner verwaltung, so
+<lb/>uber das blùt zù richtenn hannnd, sòmlichs anzùzeigen, sich darnach wüssen zù
+<lb/>halten.
+<lb/>Datum iij augusti 1542.
+<pb n="82" facs="0128"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 14, 1, fol. 26vo et 27. Cité: Maurice von der MÜHLL, Maléfices et Cour impériale, p. 115. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

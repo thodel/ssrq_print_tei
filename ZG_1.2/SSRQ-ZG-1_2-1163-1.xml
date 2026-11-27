@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hintersaßen</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1972-01-01" to-custom="1972-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_2-1163-1</idno>
+        <idno type="uuid">92c3bfee-01c2-4ee3-a1b8-d7129adf005e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Hintersaßen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1550-01-01" to-custom="1550-12-31" calendar="julian">1550 ff</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt, S. 595), Nr. 1163; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="595" facs="0045"/>
+      <div>
+        <p><lb/>a. Item mine herren und die burger hand ein insächen gethan: wann
+<lb/>ein hindersaß das, so obstaad, fürohin übersähen wird, das der
+<lb/>selbig sölle gestrafft werden umb zechen guldin. A. D. 1550.
+<lb/>b. <hi rend="italic">(Gleiche Hand)</hi> Item wann och ein hindersaß hüser oder ligende
+<lb/>gütter khoufft, sol er in jars frist nütt darinn noch daruff buwen, by
+<lb/>der straff zechen guldin, wie vorstaadt.
+<lb/>c. <hi rend="italic">(Spätere Hand)</hi> Es sol ouch ein hindersaß, wann er obghörtter
+<lb/>gstaltt hüser oder güter khouffen wird, sölichs in der kilchen an-
+<lb/>gentz darnach verkünden lassenn, damitt, ob ettwar züchen welt,
+<lb/>dessen wüssens thrage.
+<lb/>d. <hi rend="italic">(Spätere Hand)</hi> Wann och ein zug beschäch und der zug schilleg
+<lb/>erleitt ist, soll er ouch abkhünden den zug; dann welicher den zug
+<lb/>schilleg erleitt hatt und dann zum ersten abkhündt, derselbig soll
+<lb/>vorgân.
+<lb/>e. <hi rend="italic">(Spätere Hand)</hi> Item wann och ein hindersaß ein khouff thütt,
+<lb/>soll er nit meer winkhouff uffthryben dan vom 100 gl ein gl.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>BAZug, Bürgerbuch I fol. 26 v. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

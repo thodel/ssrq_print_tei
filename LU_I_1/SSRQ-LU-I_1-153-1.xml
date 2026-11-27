@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bezahlung der Weinhändler</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-153-1</idno>
+        <idno type="uuid">ef85b191-b1ba-4df3-bd35-53ba12a351b7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 3 fol. 34v: Gestrichener Eintrag des Heinrich Golz zu 4a post Leodegarij = [1417] Okto</idno>
+          </msIdentifier>
+          <head>Bezahlung der Weinhändler</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 253–254), Nr. 153; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="253" facs="0329"/>
+      <div>
+        <p><lb/>Von den wirtten.
+<lb/>Decretum: Welher wirt win kouft, Unser herren hant gesetzt: Weler
+<lb/>der sol bi der tagzit den win bezaln oder wirt oder ander win kouft in unser
+<lb/>er behabs mit sim willen. Tete einr des statt, der sol inn bi der tagzit bezaln
+<lb/>nit, wes denn der fürman in schaden oder mit eins willen behan. Tete einr
+<lb/>kem, dz sol er gen, alz er hie ligen mûst, des nit, wes denn der, so den win ver-
+<lb/>kunt er ze klept. kouft hetti, in schaden kem mit zerung
+<lb/>hîe ze ligen, dz sol einr bezalenn und
+<lb/>den schaden abtragen. Actum<note>Über der Zeile folgt (wohl von anderer Hand des 15. Jh.) 4.</note> post
+<lb/>Laurencij<note>Wohl verschrieben für Leodegarij.</note> anno mccccxvij<hi rend="sup">o</hi><note>Es folgt (von der Hand Renward Cysats) mittwochen nach Laurentij 1417 RP 1.</note>.
+<pb n="254" facs="0330"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 3 fol. 34v: Gestrichener <hi rend="italic">Eintrag</hi> des Heinrich Golz zu 4<hi rend="sup">a</hi> post Leodegarij = [1417] Oktober 6 (Druck, linke Spalte). – StALU RP 1 fol. 389r (alt 1B fol. clxxxiiij): <hi rend="italic">Eintrag</hi> des Hein- rich Golz (Druck, rechte Spalte). – StALU COD 1245 von 1573, fol. 78v: <hi rend="italic">Abschrift</hi> / <hi rend="italic">Paraphrase</hi> Renward Cysats aus RP 1 mit der Überschrift Wynkouffens halb wirtten und anderet. Zitiert: von Segesser, Rechtsgeschichte 2,510 Anm. 4, aus RP 1 (zu 1417 August 11). </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Registereingtrag des späten 15. Jh., StALU RP 1 fol. 441r (alt 1B fol. liij): Von der wirtten wegen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

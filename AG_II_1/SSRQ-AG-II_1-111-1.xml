@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid des Leutpriesters gegenüber dem Collator</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-111-1</idno>
+        <idno type="uuid">393abf06-de53-4bfd-9e72-c5e03cb17da1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Eid des Leutpriesters gegenüber dem Collator</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1510-01-01" to-custom="1510-12-31" calendar="julian">um 1510<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 366), Nr. 111; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="366" facs="0386"/>
+      <div>
+        <p><lb/>Ego Caspar <persName>Sevogel</persName>, plebanus ecclesie in Lutwil Constantiensis
+<lb/>diocesis, iuro et promitto, quod ero fidelis ecclesie in Werd, ipsius
+<lb/>commoda promovendo et damna precavendo pro nosse et posse in
+<lb/>licitis et honestis, preposito et capitulo ipsius ecclesie obediendo et
+<lb/>quod ecclesiam in Lutwyl mihi per dominos meos collatam circa sub-
+<lb/>ditos in sacrosancta cum aliisquæ ad presbyterum ratione cure paro-
+<lb/>chialis de iure vel consuetudine spectantibus fideliter providebo et
+<lb/>apud dictam ecclesiam in Lutwyl personalem residentiam facere,
+<lb/>quamdiu ipsius ecclesie possessor fuero, item contentus ero fructibus
+<lb/>et proventibus ecclesie prefate per dominos nominatos, ut ab antiquo
+<lb/>observatum est, nec unquam aliquid ultra a dominis meis collatoribus
+<lb/>petam, nisi gratiose aliquid mihi dare velint; insuper iura episco-
+<lb/>palia consueta et inconsueta plebanatum concernentia sine expensis
+<lb/>dominorum solvam et expediam; item domum in debita structura ser-
+<lb/>vabo; item ecclesiam seu plebanatum ad nullius manus vel petitionem
+<lb/>nisi dominorum meorum collatorum resignabo neque etiam sine
+<lb/>eorundem consensu permuabo; promitto denique omnia prescripta
+<lb/>bona fide adimplere nec contra quovis modo venire per me aut alium
+<lb/>directe vel indirecte sine dolo et fraude neque contra promissa ali-
+<lb/>quando premissorum dispensationem impetrabo neque impetrata utar,
+<lb/>sie me deus adiuvet et sancta dei evangelia.
+<lb/>Attestor manu propria mea assignata nuntiis domino <persName>Ulrico custodi</persName>,
+<lb/>Heinrico Schowenberg et <persName>Caspar Muntzer</persName> canonicis.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Pap. im StASoloturn: Schönenwerd, jetzt vermißt. Abschrift: das Urkundenbuch des Stifts Werd 447 f. Das Datum ergibt sich wie folgt: <persName>Ulrich Strub</persName> stirbt als Custos 1511, Heinrich Schauenberg ist 1488 Chorherr und 1525 Propst. <persName>Caspar Münzer</persName> ist seit 1512 bezeugt und 1530 Propst (A. Schmid Kirchensätze 64). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der Eid der „Weinzieher“</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-274.3-1</idno>
+        <idno type="uuid">2c24720a-c245-4986-a0bb-e987699ead68</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 4r: Gestrichener Eintrag des Heinrich Golz</idno>
+          </msIdentifier>
+          <head>Der Eid der „Weinzieher“</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1423-01-01" to-custom="1423-12-31" calendar="julian">[Jahreswende 1423/1424 oder wenig danach]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 360–361), Nr. 274c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="360" facs="0437"/>
+      <div>
+        <p><lb/>Die winzieher sond sweren:
+<lb/>Enkein win in ze legen noch in ze ziehen, es sy inen denn vor erlöst von dem,
+<lb/>der den bösen pfenung ufnimpt, noch dz si kein win in die schif zien sôllen, denn
+<lb/>mit des sinners rât. Und sônd ouch kein win nienanthin legen noch zien, a–er sy–a
+<lb/>denn vormals geschetzt, b–dann mit des synners rât–b. c–Und nieman kein win ze
+<lb/>kouffen–c.
+<pb n="361" facs="0438"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 4r: Gestrichener Eintrag des Heinrich Golz. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Zur zeitlichen Zuordnung vgl. hier die Vorbemerkung und Einleitung S. LXI f. – Als Vorlage diente die jüngere Version des „Weinzieher“-Eides im Vorspann des RP 3 (Nr. 121, rechte Spalte; vgl. </p>
+      </div>
+      <div>
+        <p>Nr. 56 Art. 6 und Nr. 64c). Eine weitere Fassung des „Weinzieher“-Eides im Vorspann des RP 4 (fol. 9r) wurde Ende 1446 oder kurz danach aufgezeichnet. Die Formel schliesst auf fol. 4r an den Eid der Wirtte an. Ihr folgt eine Liste der „Weinzieher“ (vgl. Nr. 121 Bemerkung 2). – Weitere solche Listen finden sich in RP 4 auf fol. 8r–9r (zu dem „Weinzieher“-Eid auf fol. 9r). </p>
+      </div>
+      <div>
+        <p>a–a Über der Zeile für gestrichen es werde (wohl von gleicher Hand). b–b Nachtrag derselben Hand. c–c Nachtrag einer jüngeren Hand (wohl derjenigen Egloff Etterlins). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid der Grossräte</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2012-01-01" to-custom="2012-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_4-18.14-1</idno>
+        <idno type="uuid">dde09603-46f5-44f0-9c2b-abd4737a8412</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU Akten 12/187: Aufzeichnung einer Hand des späten 17. oder des frühen 18. Jh. auf einem Do</idno>
+          </msIdentifier>
+          <head>Eid der Grossräte</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1700-01-01" to-custom="1799-12-31" calendar="unknown">[17. oder frühes 18. Jh.]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/4 (Stadt und Territorialstaat Luzern. Geschworener Brief, Eidbücher (16.–18. Jh.)), Nr. 18n; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_4/LU_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="513" facs="0559"/>
+      <div>
+        <p><lb/>Der großen rhäten eydt.
+<lb/>Die grosse rhät sollend schwöhren, unser statt recht, jhr freyheit undt guete
+<lb/>gewohnheit zue halten undt zum rhat zue gehen, wan undt so ihnen bey dem eydt
+<lb/>gepotten wird, undt da hellffen zue richten undt zue rhaten nach unser statt nuz
+<lb/>undt ehren undt zue hâlen, waß zue hâlen ist, undt zue leiden, waß zue leiden ist,
+<lb/>auch dem rhat gehorsam zue syn, zue mahlen deß standß wohlfahrt undt ansehen
+<lb/>zue fürderen, deßen schaden aber in allweg zue wenden, auch daß statt recht
+<lb/>undt den geschwohnen brieff, so offt er an sie kompt undt <note>Gestrichen.</note> aber die gnad nit
+<lb/>außschließet, zue richten.
+<lb/>Eß soll auch ein jeder der hundernten schwöhren, die ordnung der wahl halb
+<lb/>klein- undt großen rhäten, auch der fürnembsten der statt ämpteren mit dem heim-
+</p>
+        <p><pb facs="0560"/><lb/>lichen looß der pfeningen undt büchsen, wie rhät und c° anno 1594  und a.°
+<lb/>1720 <note>Über der Zeile nachgetragen, wohl von der Hand Joseph Anton Leodegar Kellers.</note> angesehen, nit allein zue halten, sonderen auch hellffen zue erhallten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>513 </p>
+      </div>
+      <div>
+        <p>StALU Akten 12/187: <hi rend="italic">Aufzeichnung einer Hand des späten 17. oder des frühen 18. Jh. auf einem</hi> <hi rend="italic">Doppelblatt.</hi> </p>
+      </div>
+      <div>
+        <p>Vgl. Nr. 6 Art. 52 und Nr. 12 Kap. 3. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

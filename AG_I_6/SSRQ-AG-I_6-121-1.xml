@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Von der stür wegen</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_6-121-1</idno>
+        <idno type="uuid">5d11c4fb-e890-4174-8721-e1e5b7368d53</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Von der stür wegen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1454-01-01" to-custom="1454-12-31" calendar="julian">1454-05-05</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 117–118), Nr. 121; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="117" facs="0143"/>
+      <div>
+        <p><lb/>Vff sunnentag nach des heiligen crůcz tag im meygen anno etc.
+<lb/>liiiij sind die rātt vnd die vierzig ze ratt worden von der stůr wegen,
+<lb/>wie man die hinfür inbringen vnd vffnemen sol, das ist also: wer
+<lb/>der ist, der sin stůr nit gitt zů zyten, als man dann die verkündt vnd
+<lb/>vffnimpt zum ersten vnd zum nachgenden, der oder dieselben söllend
+<lb/>von stund by iren eiden vber Ryn vnd zů keinem thor vskommen vnd
+</p>
+        <p><pb n="118" facs="0144"/><lb/>tûn als von alter harkomen ist. Weliche aber die find, so guldin
+<lb/>oder filberin pfand gebend, es sy zů dem ersten oder zum nachgenden
+<lb/>zyl, die selben pfand fôllend nit lenger stan dann acht tag, vnd fôllend
+<lb/>denn für die stür, da sy vmb gefeczst find, vergangen<note>Stadtbuch B fügt bei vff den vffart abent.</note> sin, darumb
+<lb/>sol man fürer nieman me ze antwürten verbunden sin. Weliche auch
+<lb/>die find, die die stüren vffnement, die fond dem also vestenklich
+<lb/>nachgan vnd niemant anders zyl geben, noch zum meister, noch für
+<lb/>die râtst wysen, denn nach gelegenheit fond sy gewalt haben, einem
+<lb/>zil ze geben acht tag vnd nit fürer, vnd fond die stür zů irem teil
+<lb/>vffnemen vnd den feckleren gancz antwürten,<note>Stadtbuch B fügt bei vff vnsers herren froneichnam abent.</note> vnd die, so die stür
+<lb/>legend, fond lich teilen vnd die halben fond auch halbe stür vffnemen
+<lb/>vnd die weren, dessglichen fond die nachgenden auch, wie vor stat, tûn.<hi rend="sup">3</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Stadtbuch A S. 179; Stadtbuch B fol. 27. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

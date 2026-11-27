@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Dimanches et fêtes</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-208-1</idno>
+        <idno type="uuid">444db8dc-6eae-4e7d-82ac-df50128000d6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Dimanches et fêtes</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1457-06-07" calendar="julian">7. VI.1457</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460, S. 413–414), Nr. 208; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="413" facs="0435"/>
+      <div>
+        <p><lb/>Concluditur quod obtineatur licentia a domino archiepiscopo ut
+<lb/>cridari faciat per civitatem quod nullus, in diebus Dominicis et
+<lb/>festivis mobilibus, aliquas denariatas vendat, nec appothecas seu
+<lb/>operatoria tenea(n)t apperta.
+<lb/>R. C., vol. 3, fol. 46 (t. I, p. 199).
+<pb n="414" facs="0436"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> On lit dans le Registre du Conseil, sous la date du 13 mars 1459: «Primo super leprosis non rendutis in civitate existentibus et per eandem per- gentibus et conversantibus, ordinatur quod omnes existentes morbo lepre infecti et suspecti citentur coram domino officiali ad se separandum a non infectis; et de aliis rendutis discurrentibus per civitatem, ordinatur et concluditur quod ordinacio facta per 80 dominum Cornet^num insequatur et exequicio fiat juxta ipsius formam et tenorem. (R. C., vol. 4, fol. 8; t. I, p. 277). — Voir ci-dessus, p. 359 n. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

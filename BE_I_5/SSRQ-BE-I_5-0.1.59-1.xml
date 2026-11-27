@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>von 1529</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1959-01-01" to-custom="1959-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_5-0.1.59-1</idno>
+        <idno type="uuid">63635419-4345-4642-b2e0-c76f60edd426</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>von 1529</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1529-01-01" to-custom="1529-12-31" calendar="julian">1529</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/5 (Das Stadtrecht von Bern V: Verfassung und Verwaltung des Staates Bern, S. 67), Nr. Β; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_5/BE_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="67" facs="0099"/>
+      <div>
+        <p><lb/>macht haben, alzit miltrung und lütrung zetünd, wie uns nach gestalt der
+<lb/>sach güt und zimlich wirdt beduncken.
+<lb/>[3.] Wöllich aber uß unsern oder von unser Eidgnoschaft landen und
+<lb/>gebieten an die obbemelten ziehen, die selben all, deßglichen tagwanner
+<lb/>und derglich arm lätt, so nit eigen güt, für und liecht haben und deßhalb
+<lb/>wäder wun, noch weid bruchen, söllen nit schuldig sin, das lanträchcht zü
+<lb/>erkouffen, noch darumb einiche beladnüß zü tragen, sondern harinn ge-
+<lb/>rûwigot und untersücht beliben, in kraft diß briefs, den wir des zü urkünd
+<lb/>under unserm anhangen[den] sigel verwart, uffgericht und den genannten
+<lb/>uß unserm lantgericht haben gäben lassen. Datum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Ob. Spruchb. Y 117; U. Spruchb. G fol. 249. Vgl. FR. E. WEITI in Beitr. zur Heimatkunde des Amtes Sefigen (1906) 56f. </p>
+      </div>
+      <div>
+        <p>Bemerkung: Am 2. Juni 1529 beschlossen Sch und R, daß die frombden, die ins landgricht Söfftigen (<placeName>Blumenstein</placeName>) zogen sind, die landstür gen, unangesehen, das sy da gewibet etc (RM 222, 39): Bendicht Bruner, amman zü Blümenstein und mit im Tho- mann hatten vor Sch und R angebracht: allsdann sy gemeinlich mit verwiligung und nachlaß ir herschaft den frömbden, so sich by inen niderlassen, wunn und weid bruchen und nutzen, jetlichem 20% landstür uffgeleit und die von inen zogen, weigerten sich doch die Tröller aus Lamparten, so by inen gewibet, zu zahlen, darumb, das sy wiber im land genommen. Beschluß: wir haben andern den unsern gnädigklich zügelassen, das sy uff dye frömbden harkommen lüt söllich stür legen und die zü irem gemeinen nutz züchen mogend, und also denselben von <placeName>Blümenstein</placeName> ir brief und gemecht, so sy der frömbden halb --- angesächen hand, bestättet und bekreftiget; und wellen also, das gedacht Tröler und ander, so sich by inen niderlassen und hußhablichen setzten und da wunn und weid bruchen wellen, das sy die 20% geben, jeder inusonders, unangesächen, ob sy glich woll im land wiben; dann söllichs sy nit fryen soll --- (Ob. Spruchb. DD 373). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

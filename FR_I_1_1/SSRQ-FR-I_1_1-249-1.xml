@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Viehhandel</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-249-1</idno>
+        <idno type="uuid">8b727272-fe4d-4219-825e-098b22ce784c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Viehhandel</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1461-01-01" to-custom="1461-12-31" calendar="julian">1461 VIII 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 232–233), Nr. 249; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="232" facs="0256"/>
+      <div>
+        <p><lb/>Die vicesima tercia mensis augusti anno domini millesimo quater-
+<lb/>centesimo sexagesimo primo statutum est et ordinatum per nobilem
+<lb/>virum Othoninum de <persName>Lauignyaco</persName>, aduocatum, consulesque et communi-
+<lb/>tatem ville Mureti, quod quicunque corratarius qui emerit equos,
+<lb/>vachas et boues ad vendendum, non possit nec debeat ipsos equos,
+<lb/>boues seu vacas custodire seu pasturare in pascuis ville Mureti et in
+<lb/>pascuis totius iurisdictionis nisi per vnam diem et noctem integras,
+<lb/>quod si de contrario fuerit repertus, committit bannum decem soli-
+<lb/>dorum bone monete pro quolibet animali; et in hoc presenti statuto
+</p>
+        <p><pb n="233" facs="0257"/><lb/>non comprehendunt carnifices dicte ville Mureti. Quodquidem statu-
+<lb/>tum debet cridari et nunciarí.
+<lb/>Satungen VII S. 41.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> sic. <hi rend="sup">2</hi> <hi rend="italic">Eine Satzung d. d. 1461 I 27. (Satungen VII S. 41.) erklärt als verbotene Spiele</hi> <hi rend="italic">35 ludus taxillorum, cartarum, du perrod et de la corroufeiza.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Städtischer Läufer</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-90-1</idno>
+        <idno type="uuid">a8bee088-633f-4ee4-a895-01242a44e31d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 139v</idno>
+          </msIdentifier>
+          <head>Städtischer Läufer</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1429-02-11" calendar="julian">1429 Februar 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 65), Nr. 90; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="65" facs="0115"/>
+      <div>
+        <p><lb/>Wir haben dem <persName>Zschanöy</persName>, unserem lûiffer, sinen lon gebessert und wellent jm
+<lb/>hin für geben von einer mil iij ß hllr.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 139v (alt 110v): <hi rend="italic">Eintrag Johannes Fründs zu 6^{a} post Cinerum = [1429] Februar</hi> <hi rend="italic">11.</hi> <hi rend="italic">Zitiert: von Segesser, Rechtsgeschichte 2,200 Anm. 3.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. <hi rend="italic">Registereintrag des Hans Kiel, RP 4 fol. 22r: Dz den löffern jr lon gebessret jst und man</hi> <hi rend="italic">eim von einer mil iij ß h. g[eben] sol.</hi> 2. <hi rend="italic">Eintrag des Heinrich Golz, StALU RP 4 fol. 51r (alt 23r) zu jpsa die sancti Johannis ewan-</hi> <hi rend="italic">gelist = [1423] Dezember 27: Wir hant <persName>Hermann</persName> Schulthess zů unserm lûiffer genomen untz sant</hi> <hi rend="italic">Johans baptiste tag. So wellen wir jnn versîchen, ôb er swigen well.</hi> <hi rend="italic">Eintrag eines unbekannten Schreibers^{1}, StALU RP 4 fol. 88v (alt 59v): An mentag nach der</hi> <hi rend="italic">helgen Drykungen tag^{2} haben wir zů unserm lûiffer genomen <persName>Hans Zschannôîli</persName> anno xxvj.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Vgl. Wanner, Schreiber, Chronisten S. 7 (bei Anm. 42).</hi> <hi rend="sup">2</hi> <hi rend="italic">1426 Januar 7.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

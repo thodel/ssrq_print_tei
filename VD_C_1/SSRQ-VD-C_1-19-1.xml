@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Interdiction de saisir le débiteur pour des dettes non avouées</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-19-1</idno>
+        <idno type="uuid">1512d5c9-2190-45ba-a40e-6469635134e7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Interdiction de saisir le débiteur pour des dettes non avouées</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Lettre du Conseil informant le bailli de Lausanne qu'une convention a été con- clue entre les villes de Berne et de Fribourg. Statuée à l'égard de leurs bailliages respectifs dans le Pays de Vaud, elle abolit l'abus consistant à saisir la personne du débiteur pour des dettes non reconnues et oblige le créancier à intenter une action en paiement devant le juge ordinaire.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1544-08-22" calendar="julian">1544 août 22</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 85), Nr. 19; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="85" facs="0131"/>
+      <div>
+        <p><lb/><note>p. 32, al. 1</note>Min gnädigen herrn von Bernn unnd von Fryburg hannd angesechenn, das
+<lb/>man umb ungichttig schülnden nieman niderwerffe in disem nüw gewunnenn
+<lb/>lande
+<lb/>Schulthes unnd rhat zu Bernn, unnsern grüs zuvor, lieber landtvogtt, als
+<lb/>dann hievor inn savoyischenn landenn ein mißbruch gsin, welicher unnthar noch
+<lb/>gewärtt hatt, das widerwürff<note>widerwürff: remplacer par niderwürff.</note> unnd hafft umb ungichttig<note>gichtige schuld désigne une dette reconnue comme exigible par le débiteur, soit par obligation notariée, soit en justice, cf. Hermann RENNEFAHRT, Grundzüge III, p. 323.</note> schüldeenn beschä-
+<lb/>chenn, darus rechtvertigungenn<note>rechtfertigung signifie procédure judiciaire, cf. RENNEFAHRT, ibid. III, p. 47 et 108. 5 3 Cf. Henri SANDOZ, La procédure de saisie et de vente forcée, p. 20, n. 24 et l'ordonnance du 26.3.1543, ci-dessus No 17, p. 82.</note> ennstannndenn; habenn wir unnd unnser mit-
+<lb/>burger von <placeName>Fryburg</placeName> zu abstellung des unns undderet unnd miteinanndernn
+<lb/>beschloßenn, das söllich niderwurf unnd arrestierung umb ungichttig schüldeenn
+<lb/>hinfur nit beschächen söllind, sonnders umb söllich der cleger den versprecher
+<lb/>vor sinem ordennlichenn richtter rechtlich sùchenn unnd anlangenn sölle.
+<lb/>Dathum xxii<hi rend="sup">ten</hi> augustij 1544.
+<lb/>ACV Ba 1, p. 32. Autres références: ACV Ba 14, 1, fol. 32; AVL B 28 bis, fol. 171.
+<pb facs="0132"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>REMARQUE A l'origine de cette convention se trouve le fait qu'au Pays de Vaud une dette est considérée comme avouée si le débiteur l'a reconnue par sa signature (cédule), alors que le droit bernois, plus exigeant, ne considère comme avouée que la dette attestée comme telle (en all. gichtig) par un notaire ou en justice<hi rend="sup">3</hi>. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

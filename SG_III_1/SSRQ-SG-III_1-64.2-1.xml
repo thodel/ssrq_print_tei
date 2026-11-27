@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kirchenordnung</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-64.2-1</idno>
+        <idno type="uuid">fc97905d-b3d1-437a-a4a0-c5f4d794a351</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kirchenordnung</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Vereinbarung der Schirmorte Schwyz und kath. Glarus mit dem Bischof von Konstanz anläßlich der Visitation zu Schänis: Nachdeme solche mißverstan- dige puncten wegen anstellung der processionen, erlaubung der knechtlichen arbeit, sowohl in fuhren als anderen, an feir- und sonntägen, der ehesachen und kirchenrechnungen halber, in weitläufigen anzug kommen, und zuo folg beiderseiten pro et contra alles eingeführten producirt und geredt worden, ist endlichen der schluß von beiden hohen ehrenparteien dahin gestellt worden, daß fürohin die form und manier, wie dato in löbl. cath. ort Schweitz und Glarus dieser . . . puncten halber practicirt, auch in dieser landschaft fründt- lichen künftig beobachtet und solchem allerseits nachgelebt werden solle.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1691-05-24" calendar="unknown">24. Mai 1691</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 151–152), Nr. 64; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="151" facs="0184"/>
+      <div>
+        <p><lb/>Anbei aber ihr hochfürstl. gnaden an beider löbl. orten herren ehrengesand-
+<lb/>ten verlangen, dahin bestelt zu cooperieren, daß ihre allesseits herren und obere
+<lb/>gestatten welten, daß wegen der kirchenrechnung ihro möchten summarie
+<lb/>substantialiter schriftlich wissenhaft gemacht werden mögen, in was stands
+<lb/>sich solche einkünften befinden; welches aber hochgedachte herren ehren-
+<lb/>gesandte nit zusagen, sondern ad referendum nemen; auserst demme aber alles
+<lb/>fründmütig bei obbemeltem schluß verbleiben lassen wollen.
+<lb/>Darbei denne ihr hochfürstl. gnaden, fahls letzteres verlangen nicht placid-
+<lb/>diert werden möchte, es auch gänzlichen bei obigem der 4 puncten halber be-
+<lb/>wenden und vest bestelt sein lassen. (Datum, Unterschriften des bischöflichen
+<lb/>Kanzlers und des (der ?) Landschreiber nur mit N. N. angegeben.)
+<pb n="152" facs="0185"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kopie im Landesarchiv Glarus, 25. Claß, Nr. 70a. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

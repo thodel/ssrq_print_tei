@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Obligation d’entretenir les maisons de Fribourg</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-621-1</idno>
+        <idno type="uuid">ab8e705e-4349-4f09-b5b1-dac39371a855</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc001060" xml:lang="de">Fribourg</settlement>
+            <repository xml:lang="de">Staatsarchiv Freiburg</repository>
+            <idno xml:lang="de">StAFR Législation et variétés 5 a</idno>
+          </msIdentifier>
+          <head>Obligation d’entretenir les maisons de Fribourg</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Contre ceulx qui laissent condescendre lour maisons en ruyne sises en la ville</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1455-04-13" calendar="julian">[1455 avril 13]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 478), Nr. 621; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="478" facs="0491"/>
+      <div>
+        <p><lb/>Item, ou jour, en l’an et <hi rend="italic">presence</hi> des quelx dessus, est ordonné ensi <hi rend="italic">comment</hi>
+<lb/>plusieurs maisons sont permeye ville qui vont en ruyne par deffaulte de couverture
+<lb/>ou aultre maysonnement qui redoude a grand damaige et deshonneur de la ville,
+<lb/>pregniant exemple a la police et <hi rend="italic">gouvernement</hi> d’aultres bonnes villes et <hi rend="italic">que auxi</hi>
+<lb/>ancianement est heu observé en ceste ville par <hi rend="italic">nostres predecessours, confer-</hi>
+<lb/>mant icelle ancianne coustume, hont ensi ordonné que, quant une maison par tel
+<lb/>defaulltouldra en ruyne, que le banderet et les maisonnyours de la bandery ont
+<lb/>telle maison est sise doigent intimer et notiffier a cellui ou celle qui telle maison
+<lb/>apartient ou ayent droit et action dessus que ilz didant ung terme qui lour sera
+<lb/>nommé recouvrant et melliorant telle maison. Et le quel <hi rend="italic">que</hi> passé cellui terme
+<lb/>ce ne feroyt, le ville se puisse et doige torné sus et en faire a son plaisir. Et le dit
+<lb/>terme se doige donner a la cognoissance et discrecion du consel toutjour scelun
+<lb/>le cas. <note>Dans la marge gauche: f. f.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">B^{1}: AEF, Législation et variétés 5 a (dite 1^{ère} collection des lois), fol. 170v, n° 621. – B^{2}: AEF,</hi> <hi rend="italic">Législation et variétés 6 (dite 2^{ème} collection des lois), fol. 24v.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der Eid des Rates</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-275.1-1</idno>
+        <idno type="uuid">7ca91aa3-94d5-407d-8f14-0feba838a15e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 1v: Eintrag des Heinrich Golz</idno>
+          </msIdentifier>
+          <head>Der Eid des Rates</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1424-01-01" to-custom="1427-12-31" calendar="julian">[1424–1427]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 361–362), Nr. 275a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="361" facs="0438"/>
+      <div>
+        <p><lb/>Rāt<note>Die Überschrift wohl nachgetragen (von Golz).</note>.
+<lb/>Ein rāt swert, unser statt nutz und ere ze fürdren<note>Von Melchior Russ mit Verweiszeichen nach</note>–und jren schaden ze wen-
+<lb/>den<hi rend="sup">–b</hi> und unser stattrecht, ir fryheit und gůte gewonheit ze halten und den geswor-
+<lb/>nen brief ze richten, als er geschrieben ist, und ze heln, ze leiden und schuldig ze
+<lb/>gent, als si ir eide und ere wist,<note>angefügt. c–c Nachtrag einer jüngeren Hand des 15. Jh.</note>–und zem raut ze gänd<hi rend="sup">–c</hi>.
+<pb n="362" facs="0439"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 1v: <hi rend="font_change">Eintrag</hi> des Heinrich Golz (Druck). – StALU COD 1245 von 1573, fol. 105v: <hi rend="font_change">Abschrift</hi> Renward Cysats mit der Überschrift Der rhätten eyd und der Bemerkung Ernüwert a.° 1423. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Die Eide des Rates und der Gemeinde schrieb Golz in einem Zuge. Dies geschah wohl nach den Ersteinträgen im Vorspann des RP 4 (vgl. dazu die Vorbemerkung zu Nr. 274), aber sicherlich bevor Golz im Jahre 1427 aus der Kanzlei ausschied (Einleitung S. XLIX f.). – Zum Eid des Rates auch die Nr. 100. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kirchengut zu Murten</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-298-1</idno>
+        <idno type="uuid">446bac43-3142-4223-a465-998c2ab29d51</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kirchengut zu Murten</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1532-01-01" to-custom="1532-12-31" calendar="julian">1532 X 4</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 288–289), Nr. 298; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="288" facs="0312"/>
+      <div>
+        <p><pb n="289" facs="0313"/><lb/>Murten gezogen, dem Schaffner des Kirchenguts jährlich 3 Mitt Roggen,
+<lb/>3 Mitt Dinkel, 3 Mitt Haber ausrichten solle;
+<lb/>2. dass die von Murten jährlich ihrem Schultheissen oder beiden
+<lb/>Seckelmeistern von Freiburg und Bern, wenn sie es verlangen, über das
+<lb/>Kirchengut Rechnung ablegen;
+<lb/>3. dass <persName>Hans Lando</persName>, Venner zu Murten, als Schaffner des Kirchen-
+<lb/>gutes, über die vergangenen zwei Jahre Rechnung stelle;
+<lb/>4. dass die vom Schultheissen aufbewahrten Briefe, das Kirchengut
+<lb/>betreffend, denen von Murten übergeben werden und dass das Kirchengut
+<lb/>für den Gottesdienst, die Löhnung der Prädikanten, den Kirchenbau <hi rend="sup">10</hi>
+<lb/>und die Armen zu verwenden sei. — 1532 X 4.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Abschrift im StAMurten, Kirchen und Pfrundhäuser, Urkde. n° 22f und im StaatsAFreiburg, Murtenbuch A 73. Vgl. auch StAMurten, Kirchen und Pfrundhäuser, Urkn. n° 22a–c. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

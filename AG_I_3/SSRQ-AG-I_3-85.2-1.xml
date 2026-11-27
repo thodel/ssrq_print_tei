@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ämterbesetzung</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1905-01-01" to-custom="1905-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_3-85.2-1</idno>
+        <idno type="uuid">20bec359-e807-460b-9b3b-29568fb65b08</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG mit der Aufschrift 20 Extract stattrechte</idno>
+          </msIdentifier>
+          <head>Ämterbesetzung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1590-01-01" to-custom="1590-12-31" calendar="unknown">Um 1590</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/3 (Die Stadtrechte von Kaiserstuhl und Klingnau, S. 334–335), Nr. 85; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_3/AG_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="334" facs="0350"/>
+      <div>
+        <p><lb/>Ordnung die ämbter zue änderen.
+<lb/>Erstlich sezt man zwey newe rät,
+<lb/>Zum anderen, ob man einen im rat mangelbar wäre den rat zu
+<lb/>besezen,
+<lb/>Zum dritten das gericht,
+<lb/>Zum vierten den stattknecht,
+<lb/>Zum fünften flaischgeschauer,
+</p>
+        <p><pb n="335" facs="0351"/><lb/>Zum sechsten brotgeschauer,
+<lb/>Zum sibenden seür- und haaggeschauer.
+<lb/>Die rät, rat und stattknecht werden von rät, rat und gemeiner
+<lb/>burgerschaft durch die merere hand geseßt. Die übrige werden von
+<lb/>rät und rat ernambset. Und geschicht difes in der jahrgemeind,
+<lb/>welche ein <persName>vogt</persName> nach belieben ansicht und bey dem eyd verfambeln
+<lb/>lasset. Samentlich werden sodan durch den <persName>vogt</persName> sambt der ganzen
+<lb/>burgerschaft in den eyd genommen. Außer dieser gemeind dürfen
+<lb/>die von Clingnau keines von difen ämbter besezen. Sotan wird
+<lb/>ungefährlichen vor oder nach Martini ein gemeind gehalten, darbey
+<lb/>macht man ein messner, nachtwächter und banwart auch durch die
+<lb/>mere hand.<hi rend="sup">1</hi>
+<lb/>Uf sonntag vor Johanni<hi rend="sup">2</hi> 1590 jahr ist ein rat einhellig eins wor-
+<lb/>den und hand also diß nachgeschribne ordnung gemacht:
+<lb/>Item des ersten so hat man ein sekelmeister geseßt, namlich
+<lb/><persName>Heini Küssenberger</persName>, dem foll all der statt schulden eingeeantwortet
+<lb/>werden, es seyen stüren, umbgelt und all alte schulden, so der statt
+<lb/>zuegehörig, daß er die inziehen foll und einem rat jährlich eine rech-
+<lb/>nung darumb geben.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Nach einer Abschrift aus dem 18. Jhdt. im Staatsarchiv Argau mit der Aufschrift 20 Extract stattrechte. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2006-01-01" to-custom="2006-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_9-250.2-1</idno>
+        <idno type="uuid">491cd07b-621b-4ba5-87bf-b836ab2a7395</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG AA/2769/1</idno>
+          </msIdentifier>
+          <head>Eid</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1620-07-11" calendar="unknown">1620 Juli 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/9 (Die Freien Ämter II: Die Landvogteiverwaltung 1712 bis 1798. Die Reuß bis 1798, S. 519), Nr. 250b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_9/AG_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="519" facs="0611"/>
+      <div>
+        <p><lb/>Diß ist der eydt, so die gleidtß leüth unseren herren und oberen der acht orthen
+<lb/>gethan
+<lb/>Ihr werden schweren unseren herren und oberen noch lauth der alten zoll und
+<lb/>gleidtß rodlen, inzuzeichen und eüweres best zuthuon, alß von alter hero ein
+<lb/>brauch gewäsen. Und waß da falt und ihr innemmendt, nit zuo beseckhlen noch
+<lb/>zuo behalten, sonder daß angentz in die gleidtßbüchsen thuon. Deßgleichen sol-
+<lb/>lendt ihr bi ewerem eydt mit wib, kindt und gesindt auch sorg haben von gleidtß,
+<lb/>und selbigen innemmendt, daß das selbig auch in die gleidtß büchsen kommen
+<lb/>und darin gelegt werden, ihr sollendt auch niemantß weder durch miedt noch
+<lb/>gaaben oder in ander wäg, weder zuo vil noch zuo wenig abnemmen, sonder den
+<lb/>alten rödlen gestrackhtß nachkummen und dan alle jahr auff die jahrechnung die
+<lb/>gleidtß büchsen sambt demjenigen, so ihr eingenommen, unseren herren und
+<lb/>oberen, den gesanten zuo Baden, überantworten, alleß ehrbar, getreülich und
+<lb/>ungefahrlich [...]
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Abschrift: StAAG, AA/2769/1, Papier fol. (in der Geleitsordnung integriert).</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

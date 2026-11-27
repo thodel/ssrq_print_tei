@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schachenbesiedlung zu Rüderswil</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-257.6-1</idno>
+        <idno type="uuid">cef800a4-ba6d-479b-82b4-40080a0bb0fd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schachenbesiedlung zu Rüderswil</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1632-12-18" calendar="unknown">1632 Dezember 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 446), Nr. 257f; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="446" facs="0506"/>
+      <div>
+        <p><lb/>Der Landvogt zu Trachselwald soll durch Augenschein feststellen, ob die uß-
+<lb/>theilung deß schachens, so die von Rüderßwyl etlichen bürlinen verwilliget,
+<lb/>kein schaden den nachbaren und kein böse consequentz gebaren möge.
+<lb/>Allßdan soll er sy uff lidenlichen bodenzinß hingeben, dem schloß urbar in-
+<lb/>verlyben und ir gnaden verrechnen. Und aber darneben disen bürlinen heitter
+<lb/>vermelden, mrgh ußtruckenlicher will und verstandt sye, daß daß absteckendt
+<lb/>erdtrich by den jetzwesenden hüßlinen blyben und davon weder über kurtz
+<lb/>oder lang nit verüßeret werden sölle [...]
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>RM 64 S. 209. <hi rend="sup">1</hi> Auch als «unterer Lützelflühßchachen» bezeichnet – am linken Ufer der Emme zwischen Fluss und Bernstrasse (Trachselwald-Urbar 5 (1736) fol. 134.); s. Historische Karte. <hi rend="sup">2</hi> Auch bezeichnet als untere trägerey (Trachselwald-Urbar 5 (1736) fol. 228b). <hi rend="sup">4–4</hi> Sollte heissen oberen; richtig im Trachselwald-Urbar. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wägen von Butter aus dem Eigental</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-223-1</idno>
+        <idno type="uuid">a8815fde-d6fa-476b-8697-3b03bfe7dc2d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 388v: Eintrag Johannes Schillings zu mitwochen vor Corporis Christi anno etc</idno>
+          </msIdentifier>
+          <head>Wägen von Butter aus dem Eigental</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1483-05-28" calendar="julian">1483 Mai 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 241–242), Nr. 223; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="241" facs="0289"/>
+      <div>
+        <p><lb/>Ancken von <placeName>Eygental</placeName>.
+<lb/>Als man den ancken von Eygental alle sampstag harab bringt und den ein
+<lb/>ruben j pla. necher git denn an der <placeName>Egg</placeName>, hand sich beid rât bekennnt, dz die, so den
+<lb/>ancken kouffent, davon den waglon geben sôllend, wie ander dz tûnt, die den
+<lb/>ancken an der Ekk kouffent. Des glich jn dem wegen sol der wagmeister denen,
+<lb/>die da kouffent, uff der wage den usslag geben, als er den andern ancken wigt.
+<lb/>Act[um] mitwochen ut [supra].
+</p>
+        <p><pb n="242" facs="0290"/><lb/>sint geordnet und dar zů gebenn über <placeName>Eyental</placeName>, dz versorgen sollen, da<note>Über der Zeile (von Russ d. Ä.) für gestrichen dz.</note> mit hüsser und schüren mit
+<lb/>tach und gemach jn eren gehalten werden, des glich die gütter mit graben auch besorgen und zů
+<lb/>schwenden, wo sy dz nottürftig sin bedunckt, und alles dz, so ze <placeName>Eyental</placeName> ze<note>Davor gestrichen ist.</note> tünd und für ze nemen
+<lb/>und ze handlen ist, das sollen sy versorgen und des ze tünd gewalt haben.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 388v: <hi rend="italic">Eintrag Johannes Schillings zu mitwochen vor Corporis Christi anno etc.</hi> <hi rend="italic">lxxx3^{o} = 1483 Mai 28</hi>. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Zur Ankenwaage und zum Butterverkauf vgl. oben Nr. 46, unten Nr. 259a, zur Butter aus dem Eigental unten Nr. 322 Bemerkung 3 (drittletzter Absatz). 2. Das Eigental wurde zu dieser Zeit wohl bereits als Gemeindealp betrieben. Vgl. Nr. 215 Art. 1 und Bemerkung 1. – StALU RP 5B fol. 381r, Eintrag Melchior Russ d. Ä. wohl zu frittage ante Misercordye domini jm lxxxij jar = 1483 April 11: <persName>Petter Fankhusser</persName> und <persName>Rûdy Habermacher</persName> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

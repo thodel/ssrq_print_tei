@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kaufbrief um den halben Teil der Vogtei</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-10.2-1</idno>
+        <idno type="uuid">d73a725b-ca08-40da-9086-93a485200d83</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH Urk. St. und L. n° 3121</idno>
+          </msIdentifier>
+          <head>Kaufbrief um den halben Teil der Vogtei</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1463-05-24" calendar="julian">1463 Mai 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 46), Nr. 10; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="45" facs="0063"/>
+      <div>
+        <p><lb/><persName>Vigura</persName> Bletscherin, Stoffel Zípen eliche wirtin, verkauft <persName>Felix</persName>
+<lb/>Örin, <persName>burger</persName> Zúrich, vor dem Schultheissengericht dieser Stadt iren halben
+<lb/>teil und alle ir rechtung der vogtyen zú Birmenstorff und zú <placeName>Urdorff</placeName>
+<lb/>mit lüten, güllen, nützen und mit aller rechtung, friheit und ehafftí, so darzu
+<lb/>gehört, wie ir vordren und ly das harbracht, genutzet und genoffen hettind,¹
+<lb/>gulte iro jerlichen zú irem teil ze zinf zwentzig und sechs Rinfcher guldin,²
+<lb/>vierthalb malter haber, fünff fiertel kernen, vasnacht- und herpsthünr, um
+<lb/>die Summe von 620 fl. Rhein.
+<lb/>Es siegeln der <persName>Schultheiss Hans</persName> Öri und Klaus von Burg, des Rats,
+<lb/>erbeter Vogt der Verkäuferin.
+<lb/>Uff zinstag vor dem heiligen pfinstag 1463.
+<pb n="46" facs="0064"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 23½/41 cm St. A. Z., Urk. St. und L. n° 3121. Kopie: Corp. dipl. nov. XV, 487. </p>
+      </div>
+      <div>
+        <p>Beide Siegel wohl erhalten. Dorsualnotiz des 16. Jahrhunderts: „Kouffbrief frow Bletscherin, wie fy den halben teil der vogti zú Birmenstorf und Urdorf dem Ori zú koufen gab.“ </p>
+      </div>
+      <div>
+        <p>¹ Die Bletscher besaßen die Vogtei seit 1385. Vgl. oben n° 6. ² Vgl. die Urk., dat. 1375 August 31. Oben n° 3. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

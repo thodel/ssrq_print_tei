@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Inventar des Landweibels</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-100.2-1</idno>
+        <idno type="uuid">f5879859-fc8c-45b8-a8bf-6f3aef59389c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Inventar des Landweibels</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1734-06-26" calendar="unknown">26. Brachmonat 1734</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 175–176), Nr. 100; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="175" facs="0208"/>
+      <div>
+        <p><lb/>Den 26. tag brachmonat 1734 hat alt herr landweibel und jetz neüw er-
+<lb/>welter ratherr Lienhardt Melchior <persName>Glauß</persName> dem neüw erwelten landweibel,
+<lb/>herrn <persName>Jacob Antoni Sächser</persName>, in beisein tit. herrn landseckelmeister Dr. Jo.
+<lb/>Caspar Zweifel und mein endsbenenten folgende der landschaft zugehörige
+<lb/>sachen übergeben und zuo gestelt: Erstlich zwölf silberne löffel; schabellen
+<lb/>guet und schlecht 14; item ein steinenen, eingefassten tisch, den man an zwei
+<lb/>orten auszichen kan; weiter ein steinenen rund eingefassten tisch sambt
+<lb/>schragen; ferner zwei lange stüöhl; mehr zwei brandzeichen, eins mit buoch-
+<lb/>staben, andere mit wappen; item drei himleten bettstatten; auch ein rund
+<lb/>hölznenen tisch mit schragen; weiter ein langen tisch von brätteren und auch ein
+<lb/>alte schaffreite; ferner drei kupferne pfacht geschir, ein maß, ein ha . . .<note>Weggerissen; halbmaß?</note> und
+<lb/>ein quärdtlin; ein sinngelten und ein weintrachter; ein groß eisene waag in dem
+<lb/>rathausbogen, . . ., zwei waagbretter, auch eisene und steinene gewicht d . . .;
+<lb/>eisene gewicht, eine von 36 pfunden, zwei von 10 . . ., eine von 4 ℔, zwei jede
+<lb/>von 3 ℔, eine von ein pf[und]<note>Weggerissen.</note> und eine von halbem pfund, auch eine von 2 ℔;
+<lb/>steinene, einer von 109 pfund, ein anderer, der zu <placeName ref="loc008953">Rufi</placeName> ligt, von 103 ℔, einer
+<lb/>von 68 ℔, zwei von 63 ℔, einer von 51 ℔.
+<lb/>Es gehört auch den landsleuten das rathaus sambt hostett und garten, auch
+<lb/>stallig.
+<lb/><persName>Landschreiber Glauß</persName>.
+<pb n="176" facs="0209"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im bischöflichen Archiv zu St. Gallen, Sammlung Fräfel, Akten zur Stiftsgeschichte, Fasz. 6; beschädigt, Rand teilweise weggerissen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

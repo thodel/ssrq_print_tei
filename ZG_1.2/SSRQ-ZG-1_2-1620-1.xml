@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zinsrodel der Segesser</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1972-01-01" to-custom="1972-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_2-1620-1</idno>
+        <idno type="uuid">5b3115a9-f96d-45dc-bc48-c572c84a392b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zinsrodel der Segesser</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1414-03-04" calendar="julian">1414 März 4</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt, S. 903), Nr. 1620; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="902" facs="0352"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="903" facs="0353"/>
+    </body>
+    <back>
+      <div>
+        <p>Or. BAZug A 31.0. – Druck: UBZG Nr. 529. – Kop. Zurlauben, MHT I, 285. – Vgl. auch die Zinsrodell von 1418 und 1452. Or. Pap. BAZug A 31.0. Druck: UBZG Nr. 948 und 952. – Zinsrodell von 1423, ebd. Reg.: UBZG Nr. 643. – Zinsrodell von 35 </p>
+      </div>
+      <div>
+        <p>1424, ebd. Druck: UBZG Nr. 646. – Zinsrodell 1456, BAZug A 34.16.0. Reg.: UBZG Nr. 2468 (992a). – Zinsrodell 1493, BAZug A 31.1. Steinhauser Urbar, 1. Teil. Reg.: UBZG Nr. 2482 (1619a). – Zinsrodell 1506, ebd. 2. Teil. Druck: UBZG Nr. 2499 (1886a). – Zinsrodell 1516, BAZug A 31.0. Reg.: UBZG Nr. 2516 (2086a). – Zinsrodell 1522, ebd. Reg.: UBZG Nr. 2523 (2242a). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

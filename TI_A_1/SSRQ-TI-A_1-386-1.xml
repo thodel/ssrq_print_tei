@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Legname d’opera</title>
+        <editor>
+          <persName>
+            <forename>Mario Fransioli con Luisa</forename>
+            <surname>Cassina</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Andrea a</forename>
+            <surname>Marca</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2006-01-01" to-custom="2006-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-TI-A_1-386-1</idno>
+        <idno type="uuid">a5c2146b-319d-418d-8773-fae72fea02ae</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Legname d’opera</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="it"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1700-06-24" calendar="unknown">1700 giugno 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ TI A 1 (I. Ordini di Dalpe e Prato (1286—1798), S. 155), Nr. 386; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/TI_A_1/TI_A_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="155" facs="0232"/>
+      <div>
+        <p><lb/><note>ii, S, f. 36r</note>1700 a’ di 24 guno li generali vicini dela dughagna di Pratto hano hordinatto
+<lb/>che per l’avenire se cualcheduno vorà talare piante nel faura di santo Giorgio
+<lb/>a–per fabrica prima che habino la licenza dali vicini conforma li hordini
+<lb/>sogondob dopo la licenzza che nisuno hardise di talare niuna piante se prima
+<lb/>non siano desegnati dal consile et che hogni parsona prettenderà piante per
+<lb/>fabrica che habino di tochare la mane a nome di guramentto di doperare
+<lb/>per quelo et che il consile a–o gurat<note>Aggiunto sopra la linea. b Così nel testo, si intenda secondo.</note> per il guramentto suo habino di haver locio
+<lb/>et se cualcheduno contrafar[à] siano riportatti in tempo che si darà il castigho
+<lb/>conforma li hostrimenti<note>Così nel testo, si intenda strumenti.</note> parla et di pioii sia dato parte al giudice e che sia dato
+<lb/>il castigho che meritarano. Io Felice Pozzo ò scritto de comisione del consile et
+<lb/>vicini.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

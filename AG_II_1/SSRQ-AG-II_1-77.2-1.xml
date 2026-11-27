@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Landmarchen</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-77.2-1</idno>
+        <idno type="uuid">4002fb89-137b-43bd-8d47-461ee5fe26c5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Lenzburg BB 1113</idno>
+          </msIdentifier>
+          <head>Landmarchen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1609-01-01" to-custom="1609-12-31" calendar="unknown">1609—1618</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 307–308), Nr. 77; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="307" facs="0327"/>
+      <div>
+        <p><lb/>a) Marchbereinigung zwüschen Lentzburg vnd st. Michels Amt vom
+<lb/>29. V. 1609.
+<lb/>Bern und <placeName>Luzern</placeName> kommen überein, die schlechte vuanfechenliche
+<lb/>vnd gringe marchtein, die auch nunmehr alt fyen, zu Verhinderung
+<lb/>von Streitigkeiten durch rechte <placeName>hoche</placeName> vnd anfechenliche zu erneuern,
+<lb/>was eine Abordnung beider Teile an Hand der alten Marchbriefe aus-
+<lb/>führt und die Grenze vom Rötzbach — — schier zu vserest am <placeName>Schilt</placeName>-
+<lb/>wald gegen dem <placeName>Reehag</placeName>, da st. Michels ampt vnd dz ampt Büren
+<lb/>vnd Triengen zefammen stoßend, bis zur hohen egerten beim Lüfch-
+<lb/>hoff sehr ausführlich beschreibt; ein Streitpunkt, ob die <placeName>Murmatten</placeName> oder
+<lb/>das <placeName>Murbächli</placeName> die richtige March sei, war schon 1603 durch die Obrig-
+<lb/>keiten erledigt worden.
+<pb n="308" facs="0328"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">a</hi> Randvermerk in B: Darnoch den jenigen, so ussert lands, unschädlich. <hi rend="sup">b</hi> B zinfag den dryten wynmonats, als man zalt von vnsers herren vnd einigen heilands Jelu Christi selig machender gepurt vnd menschwerdung thussend sachshundert acht jar. <hi rend="italic">Ebenso C. Dieses Datum ist jedoch falsch, denn der 3. Weinmonat 1608 fiel 35</hi> <hi rend="italic">auf einen Montag, dagegen war der 3. Mai ein Dienstag.</hi> </p>
+      </div>
+      <div>
+        <p>Original: Pergamentlibell von 4 Blättern 29/34 cm in Pergamentumschlag mit den an rot-schwarzen bezw. blau-weißen Seidenschnüren hängenden Siegeln von Bern und Luzern im StAArgau: Lenzburg BB 1113 (PP 17). Abschriften: Lenzbg. Dokumentenbuch II 404 im StAArgau, <placeName>Luzern</placeName>-Buch 245 im StABern. </p>
+      </div>
+      <div>
+        <p>b) Landmarchen gegen das Amt Willisau. 1618 VII. 25./VIII. 4. Druck: oben S. 59 <hi rend="sup">93</hi>. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

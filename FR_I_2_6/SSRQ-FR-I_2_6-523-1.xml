@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment d’un notaire juré de Fribourg qui reçoit la commission des protocoles de son frère</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-523-1</idno>
+        <idno type="uuid">89e5035e-671e-4ecd-b75e-6328639ed6be</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment d’un notaire juré de Fribourg qui reçoit la commission des protocoles de son frère</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1441-08-25" calendar="julian">[1441 août 25]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 405–406), Nr. 523; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="405" facs="0418"/>
+      <div>
+        <p><lb/>Pour la juraz de <persName>Johan</persName> de Soucens notoyre
+<lb/>Ou jour susdit, Johan de <persName>Soucens</persName> notaire est fait jurey de messegnieurs et <hi rend="italic">com-</hi>
+<lb/><hi rend="italic">missaire</hi> sus les prothocolle de son frere Aymonet <note>Aymon de Soucens, de Lucens, bourgeois de Fribourg depuis 1422 (AEF, Deuxième livre des bourgeois, fol. 40v) mourut le mardi 1er août 1441, comme le note Jean Gruyère dans son re- gistre, AEF, RN 69, fol. 100v, et non en 1442 comme c'est édité dans A. Büchi, Hans Greierz und seine Annalen, dans FG, 10, 1903, p. 17. – Est-ce le dit Jean ou un homonyme qui fut emprisonné au cours du deuxième semestre 1442? A ce sujet, voir AEF, CT 80 (1442, 14 juin – 1443, 8 février), p. 47. – Sur la famille de Soucens, voir P. de Zurich, Un annaliste fri- bourgeois inconnu: Guillaume Gruyère (XV^{e} siècle), dans AF, 7, 1919, p. 198–199.</note>, per condicion que il haz
+<lb/>jurey serement solemnpel <hi rend="italic">que</hi> durant sa vie il fira sa residence en laz ville de Fri-
+<lb/>borg, excepta <hi rend="italic">que</hi> se aulcons ovale ou aulcons cas ley aventast <hi rend="italic">que</hi> il se conven-
+<lb/>tast partir de la ville, <hi rend="italic">que</hi> adonc cen fust ou regart de messegnieurs de conseil et
+<lb/><hi rend="italic">que</hi> adonc se il le <hi rend="italic">conventast</hi> partir de la ville, <hi rend="italic">que</hi> cen non ley dehest graver a
+<lb/>son serement. <note>Cancellé.</note>
+<lb/><hi rend="italic">Reg.: R.D., 8, p. 239.</hi>
+<pb n="406" facs="0419"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Darlehen aus der Neuamts-Büchse für Lehrling</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-23.4-1</idno>
+        <idno type="uuid">883c1dfa-1f39-4a42-8b42-cda05f8d59fc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH B XI Niederglatt 189 fol. 103, Grundprotokoll</idno>
+          </msIdentifier>
+          <head>Darlehen aus der Neuamts-Büchse für Lehrling</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1733-09-04" calendar="unknown">1733 September 4</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 83–84), Nr. 23d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="83" facs="0111"/>
+      <div>
+        <p><lb/><persName>Felix Bertschj</persName>, steinmez zu Niderglat, dermahlen bey mr. <persName>Gottfrid Weiß</persName> allhier
+<lb/>noch in der lehr, solle aus verwiligung der herren obervögten 15 fl. geliehen gelt
+<lb/>der Neuamts büchs, selbige innert 2 oder 3 jaren widerum zu bezahlen.
+<pb n="84" facs="0112"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAZH B XI Niederglatt 189 fol. 103, <hi rend="italic">Grundprotokoll</hi>. </p>
+      </div>
+      <div>
+        <p>Underpfand: 3 meßl. acher auf der Sandgrub, welche ihme noch wegen seines burgerrechtens aufbehalten worden, anstöß vide lit. K, fol. 190. Datirt den 4. herbstmonat anno 1733. N. 8 R fordert auf disem ächerli <persName>Barbara Bertschi</persName>, des Felixen schwöster, welches gelt sie dem bruder angeliehen zum aufdingen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

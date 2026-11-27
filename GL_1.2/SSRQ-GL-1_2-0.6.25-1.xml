@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordnung bei militärischen Auszügen</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.6.25-1</idno>
+        <idno type="uuid">e8ca538d-edb5-400d-aded-1ae4a1602014</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordnung bei militärischen Auszügen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1678-01-01" to-custom="1678-12-31" calendar="unknown">nach 1678<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 73E; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="881" facs="0373"/>
+      <div>
+        <p><lb/>Erstlichen betreffent dan die vaterlendische uszug ist abgeredt, das wan alle
+<lb/>lobl. ohrt ins gmein us zugent undt ein erkläret find were, sol es des uszugs
+<lb/>halber wie von altem haro geübt undt practicirt worden gehalten und die
+<lb/>usnemung und abtheylung der manschafft, jedoch die 3 vogtyen als Werden-
+<lb/>berg, Utznacht und <placeName>Gasteren</placeName> ohn berüerth, auff die tagwen gmacht undt
+<lb/>gelegt auch die cösten us dem landtseckhell genomen werden. Wan aber kein
+<lb/>erklärter find und allgemeiner vaterlendischer auszug wäre oder ein religions
+<lb/>krieg abgebe, soll als dan jeder religion absönderlich jedoch in irem eigenen
+<lb/>costen auszuziehen oder aber gar daheim ze blyben befreyt stohn. Belangent
+<lb/>dannethin die jenigen cösten, so in den letzten Baslerischen auszügen für die
+</p>
+        <p><pb facs="0374"/><lb/>krygsvölcker von beiden religionen usgesecklet und erliten worden, widerumb
+<lb/>us gemeinem landsteckell genomen und erstatedt werden sollendt.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Miscellanea zur Glarner Geschichte Ms. LB N 62 S. 70. Es handelt sich um ein undatiertes Fragment, das nach dem Auszug nach Basel 1678 niedergeschrieben wurde. Es ist nicht unterschrieben, es scheint aber die damaligen Rechtsverhältnisse wiedergegeben zu haben. Ein inhaltlich gleiches Schreiben findet man im AEA Kiste 24 Militärwesen Nr. 33a. Dieses wurde ev. Glarus, das sich in Zürich diesbezüglich erkundigt hatte, 1792 zugestellt mit der Bemerkung, dass man in den Landesvertragsakten von 1683 in dieser Sache nichts anderes gefunden habe und nicht ersichtlich sei, ob es sich nur um ein Projekt oder um ein Abkommen gehandelt habe. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Stadtbach</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1898-01-01" to-custom="1898-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_1-59-1</idno>
+        <idno type="uuid">1b478a93-eb7c-48ba-bb70-89b5ddfa9b1c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Stadtbach</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>„Ein bericht vom stattbach, so denen von Sur vorgelesen, und was von ihnen geantwortet worden des 6ten [und 12.] mertzen a. 1478“ (betr. Reinigung und Instandhaltung eines Teils des Stadtbachs im Surer Twing, Verunreinigung des Baches durch „wöschen wâschen</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1478-01-01" to-custom="1478-12-31" calendar="julian">1478-03-06--1478-03-12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/1 (Das Stadtrecht von Aarau, S. 130–131), Nr. 59; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_1/AG_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="130" facs="0158"/>
+      <div>
+        <p><pb n="131" facs="0159"/><lb/>und anders ungfübers in den bach thün“, sowie über das Eigentum
+<lb/>des Baches. Sur anerkennt seine Verpflichtungen zur Unterhaltung
+<lb/>des Baches und Unterlassung von Verunreinigungen und gibt zu,
+<lb/>daß der Bach alleiniges Eigentum der Stadt sei).
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">5</hi> &lt;oder — kouff&gt; fehlt in B. <hi rend="sup">6</hi> fiertel. <hi rend="sup">7</hi> Späterer Zusatz zu A von der Hand B. </p>
+      </div>
+      <div>
+        <p>Stadtarchiv Aarau; Akten Bd. 590 fasc. 1; Kopialbuch I (Urbar) fol. 452–456. Druck: (Hans Herzog), Urkunden und Regesten betr. den Aarauer Stadtbach p. 9–12. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

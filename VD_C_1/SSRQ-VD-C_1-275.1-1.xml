@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>La surveillance du bétail au Pays de Vaud</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-275.1-1</idno>
+        <idno type="uuid">26e499e4-f055-4f12-9d56-1db167e6f41e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 41</idno>
+          </msIdentifier>
+          <head>La surveillance du bétail au Pays de Vaud</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Introduction, par la voie d'un règlement concernant le bétail à cornes pour le Pays de Vaud, du régime de surveillance de la santé du bétail par des inspecteurs communaux et du système des billets de santé.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1765-08-12" calendar="unknown">1765 août 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 723–724), Nr. 275a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="723" facs="0770"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="724" facs="0771"/>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 41 (impr. sous forme de livret). </p>
+      </div>
+      <div>
+        <p>REMARQUES 1. Le règlement du 12.8.1765 est rappelé à l'intention des sujets vaudois le 17.12.1783, précisant qu'il est interdit aux inspecteurs de dresser des certificats pour du bétail leur appartenant en propre ou appartenant à des proches<hi rend="sup">7</hi>. 2. Le 15.9.1795, s'adressant cette fois aux sujets allemands et romands, LL.EE. insistent sur la nécessité de produire un certificat de santé lors de chaque aliénation de bétail. Par la même oc- casion, il est décidé que la première instance pour des litiges à propos de ventes de bétail sont les <placeName>baillis</placeName> ou, si la valeur litigieuse est importante, le Conseil<hi rend="sup">8</hi>. 3. Dans la seconde moitié du 18<hi rend="sup">e</hi> siècle, le dirigisme de LL.EE. se fait sentir dans les interven- tions à propos du commerce du bétail. Le 11.5.1762, une ordonnance adressée à tous les bouchers et marchands, qu'ils soient sujets, confédérés ou étrangers, leur interdit d'acheter du grand bétail en dehors des marchés<hi rend="sup">9</hi>. Cette restriction est cassée le 9.3.1763, quand Berne déclare la liberté de l'achat du bétail<hi rend="sup">10</hi>. Mais le gouvernement revient sur ses pas le 15.5.1770, en réintroduisant l'in- terdiction d'acheter du bétail ailleurs qu'aux marchés<hi rend="sup">11</hi>. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

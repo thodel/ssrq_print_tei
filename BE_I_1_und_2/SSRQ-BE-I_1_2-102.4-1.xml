@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>In welcher zyt die Schätzung beschechenn soll</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>2. Auflage bearbeitet von Hermann Rennefahrt unter Mitarbeit von Hermann</forename>
+            <surname>Specker</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_1_2-102.4-1</idno>
+        <idno type="uuid">a8f50b41-d822-4bef-87a9-77d0ea2e8a7d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>In welcher zyt die Schätzung beschechenn soll</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1539-01-01" to-custom="1539-12-31" calendar="julian">1539</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/1–2 (Das Stadtrecht von Bern I und II, S. 625), Nr. 102; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_1_und_2/BE_I_1_und_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="625" facs="0673"/>
+      <div>
+        <p><lb/>Item, wår in vnuser statt buwt, der soll inndert dem nechsten jar dar-
+<lb/>nach, so er den buw vollbracht hat, die buwherenn vnd schetzer berüeffen,
+</p>
+        <p><pb facs="0674"/><lb/>die mur besichtigen vnd schetzen lassen vnd stür oder schatzung vorderen.
+<lb/>Der aber innerthalb jarsfrist æmlichs nit thätte, demselben soll sin nachpur
+<lb/>oder stürschuldig nit verpunden sin einiche schatzung dafür hinzegebenn.
+<lb/>Vnd sollent die buwherenn vnd schetzer auch nach verschyung deß jars
+<lb/>über denselben buw kein gwalt mer haben.
+<lb/>Vgl. R, S. 258 Nr 90 (I 74).
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Spätere Handschriften fügen bei: Doch von denen muren, so zwüschcn den hoffinen oder gärten gebuwen, sol die schatzung eins gemachs hoch, vom herd uf, geben werden, wann schon niit daran oder dryn gebuwen wirt (Vgl. St III F 83). 43 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

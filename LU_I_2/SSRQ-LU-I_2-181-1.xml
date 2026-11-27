@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zoll derer von Unterwalden</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-181-1</idno>
+        <idno type="uuid">e90052ca-a552-41d6-9520-fbd85b1481b8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 4r: Eintrag Egloff Etterlins zu vigilia Johannis baptiste = [1432] Juni 23</idno>
+          </msIdentifier>
+          <head>Zoll derer von Unterwalden</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1432-06-23" calendar="julian">1432 Juni 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 152–153), Nr. 181; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="152" facs="0202"/>
+      <div>
+        <p><lb/>Man sol mit<note>Davor gestrichen reden.</note> dem vogt von Habs-
+<lb/>purg reden: Wer die syent, die mit schäf-
+<lb/>fen von Underwalden über se
+<lb/>Jtem man sol mit dem vogt von
+<lb/>Habsburg reden: Wer die syent, die mit
+<lb/>schaffen von Underwalden über se
+</p>
+        <p><pb n="153" facs="0203"/><lb/><placeName>Meggen</placeName>, dz er schaff, dz si da verboten
+<lb/>und her jn gewist werden und den zoll
+<lb/>richten. Und köme der deheiner her, dz
+<lb/>sol man eim rautzrichter enpfelhen, dz
+<lb/>er die selben heisse trösten oder schwe-
+<lb/>ren und den zoll ze bezaln, den si
+<lb/>entfürd hant, etc.
+<lb/>farent gen Meggen, das er schaff, das si
+<lb/>verboten und her jn gewist werden
+<lb/>und den zol richten. Und kome der
+<lb/>deheiner her, das<note>Irrtümlich wiederholt.</note> sol man eim rätz
+<lb/>richter enpfelhen, das er die selben
+<lb/>heisse trösten oder swerrren<note>Zweites r über der Zeile.</note> und den
+<lb/>zoll ze bezalen, den si entfürd hand.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 4r: <hi rend="italic">Eintrag Egloff Etterlins zu vigilia Johannis baptiste = [1432] Juni 23 (Druck,</hi> <hi rend="italic">linke Spalte). – StALU RP 4 fol. 174r (alt 145r): </hi>Eintrag Johannes Dietrichs zu vigilia Johannis baptiste = [1432] Juni 23 (Druck, rechte Spalte). Zitiert: von Segesser, Rechtsgeschichte 2,297 f. Anm. 4, aus RP 4. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Hans Kiel, RP 4 fol. 24v: Von der von Underwalden wegen, so mit schiffen gen Meggen farend. 2. Vgl. Nr. 65. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

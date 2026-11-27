@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Cries diverses</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-650-1</idno>
+        <idno type="uuid">73e8a8df-5ad1-4df3-9ee9-9b952e18f61c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Cries diverses</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1530-06-25" calendar="julian">25. VI. 1530</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 287–288), Nr. 650; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="287" facs="0311"/>
+      <div>
+        <p><lb/>L'on vous faict à savoyr etc.
+<lb/><hi rend="italic">Au temps de peste.</hi> — Que nultz, de quelque estat et condition
+<lb/>qu'il soyent, ne soyent hozé ne sy hardys de mener ou fore mener
+</p>
+        <p><pb n="288" facs="0312"/><lb/>pasquerer mothons ny aultres bestes quelles que se soyent auprès de
+<lb/>l'hospital pestilencial ny dedans les <placeName>Crez de la Renolliere</placeName> du pré de
+<lb/>Plain Palaix, sus la poyne de cinq solz et de la perdiction des bestes,
+<lb/>donné à l'hospital pour l'amour de Dieu.
+<lb/><hi rend="italic">Des agrex.</hi> — Item que nu[l]z ne soit hozé ne sy hardys de vendre
+<lb/>ny fere vendre agrex dedans la cité et franchises, sus la poyne de
+<lb/>cinq solz pour une chescune foyz, sans grace avoir.
+<lb/><hi rend="italic">Du blé.</hi> — Item que nultz, de quelque estat et condiction qui soit,
+<lb/>ayant de son creu assés blez pour son vivre, ne soit hozé ne sy hardys
+<lb/>de l'acheter en quelque sorte que se soyt, soit pour semer ou revendre,
+<lb/>sus la poyne de lx solz et de perdre le blé, sans grace avoir.
+<lb/><hi rend="italic">Du blé.</hi> — Item que tous ceulx et celles qui voudront vendre de
+<lb/>blez soyent tenus de le fere porter vendre au marché. Et nultz ne
+<lb/>soit houzé ne sy hardys de vendre ou acheter de blé sinon aux lieux
+<lb/>desputees, c'est à savoyr en Longemala et dessoubz l'ale devant la
+<lb/>mayson de la ville, sus la poyne de perdre le blé, sans grace avoir.
+<lb/><hi rend="italic">(Signé:)</hi> A. de <persName>Gingino</persName>, vicarius.
+<lb/>Furent cryeos le xxv jour de juin 1530.
+<lb/>Arch. de Genève, <hi rend="italic">R. publ.</hi> 1, p. 25.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

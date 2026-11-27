@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Aufnähme Auswärtiger</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_4-0.8.10-1</idno>
+        <idno type="uuid">574585ce-db79-4756-b008-8e169d7b57be</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Aufnähme Auswärtiger</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1794-01-01" to-custom="1794-12-31" calendar="unknown">1794</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1655), Nr. 27B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1655" facs="0175"/>
+      <div>
+        <p><lb/>An einem expreß ausgekündten tagwen hat man herrn Herman Heinrich
+<lb/>Franz Gotlob Hentsch als tagwenman angenohmen um 750 fl und 10 ß auf
+</p>
+        <p><pb facs="0176"/><lb/>jeden tagwenman zu vertrinken. Obbemelter herr Hentsch hat 2 söhne, Caro-
+<lb/>lus 9 jahr alt und Isaac 5 jahr alt.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Gem. A Netstal Tagwensprotokoll 1783–1798 S. 384</hi> Bemerkungen: Von den 750 Gulden, die diese <placeName>Genfer</placeName> Familie zu entrichten hatte, fielen 400 in den Gemeindeseckel und 350 wurden zusätzlich verteilt. Am 17. Dezember wurde ferner Johann Peter Deville aus Genf für 850 Gulden Tagwenmann (S. 384); weitere Genfer Familien, die in der Ost- schweiz eine Zuflucht suchten, bürgerten sich z. B. in Glarus und Milödi ein. Die Hentsch besiz- zen das Netstaler Bürgerrecht noch heute, wohnten aber nie im Glarnerland. Neben diesen Genfern erwarben damals noch drei Familien aus Lyon das Netstaler Tagwensrecht und bezahlten dafür zusammen 2800 Gulden (S. 395f.). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

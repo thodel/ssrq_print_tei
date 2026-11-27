@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kaufbrief um die halbe Vogtei</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-18-1</idno>
+        <idno type="uuid">135a2739-4047-434f-a6df-8b066d856319</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH Urk. St. und L. n° 3126</idno>
+          </msIdentifier>
+          <head>Kaufbrief um die halbe Vogtei</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1511-07-21" calendar="julian">1511 Juli 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 52), Nr. 18; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="51" facs="0069"/>
+      <div>
+        <p><lb/>Ludwig Hösch von Opfikon, Bürger in Zürich, verkaufet B.M. und
+<lb/>R. dieser Stadt vor dem Schultheissengericht sinen halben teyl und alle sin
+<lb/>rechtung und gerechtikeit der vogtye und vogtlür zu Birmenstorff und
+<lb/>zu Urdorff mit gerichten, lüten, güllen, nützen, fräffeln, bußen und mit aller
+<lb/>rechtung, fryheyt und ehafft, so darzu und darin gehört, wie inn dann füllche
+<lb/>vogtye von sinem vatter selig in erbsweise ankommen were, und gulte im jerlichen
+<lb/>zu sinem teyle zu zinse zwentzig und sechs Rinfcher guldin, vierdthalb malter
+<lb/>haber, fünff fiertel kernen, faßnachthüner und herbsthüner um 725<hi rend="sup">1/2</hi> fl. Rhein.
+<lb/>Es siegeln der Schultheiss Hans Effinger und Ludwig Hösch.
+<lb/>An sant Maria Magdalena abend 1511.
+<lb/>Beide Siegel wohlherhalten.
+<lb/>Dorsualnotiz des 16. Jahrhunderts: „Kaufbrief umb Birmenstorf und Urdorf
+<lb/>umb des Höschen halben teil.“
+<pb n="52" facs="0070"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 39/62 cm. St. A. Z., Urk. St. und L. n° 3126. Kopie: Corp. dipl. nov. XV, 621. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Jönen, westlich von Hedingen, Kant. Aargau. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

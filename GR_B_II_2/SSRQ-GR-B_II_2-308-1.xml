@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schreiben von Hans von Sax an den Landrichter im Oberen Bund</title>
+        <editor>
+          <persName>
+            <forename>Elisabeth Meyer-Marthaler unter Mitarbeit von Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Evelyn</forename>
+            <surname>Ingold</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2008-01-01" to-custom="2008-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GR-B_II_2-308-1</idno>
+        <idno type="uuid">c3c885ec-44c1-44ef-b4cb-1ca3ff6f32e8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000007" xml:lang="de">Chur</settlement>
+            <repository xml:lang="de">Staatsarchiv Graubünden</repository>
+            <idno xml:lang="de">StAGR LA I, Nr. 162</idno>
+          </msIdentifier>
+          <head>Schreiben von Hans von Sax an den Landrichter im Oberen Bund</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1499-10-02" calendar="julian">[1499] Oktober 2<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GR B II/2 (Landesherrschaft und Bundesrecht, S. 417), Nr. 308; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GR_B_II_2/GR_B_II_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="417" facs="0545"/>
+      <div>
+        <p><lb/>Lieber her lanrichter. Nachdem und ich verordnet bin worden von den räten und
+<lb/>houp tlüten Gemeiner Pün ten gen Kurwalden, die selben gericht in aid zů neh-
+<lb/>men, hab ich den amman <persName>Schmid</persName> von Rozüns verordnet in das schloss <placeName>Strassberg</placeName>
+<lb/>und im ain knecht zů geben, mit nammen <persName>Stoffel Worich</persName>, zouger dis briefs. Ist
+<lb/>min bitt um den selben sin verdienoten sold. So wil solichs in guotum umb dich
+<lb/>beschulden.
+<lb/>Geben zů Walterpurg, uf mitwochen nach Michhhahelis anno etc.
+<lb/>Hans von Saxs.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Druck: JM II, Nr. 133, S. 241 nach Original (A) StAGR, LA I, Nr. 162. – Auszug: Calvenfeier II, Nr. 254; Raetia III, S. 181. – Regest: JM I, Nr. 277; LA StAGR I, Nr. 162. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Bei Ineinnahme des Gerichtes Churwalden durch die Bünde wird im Herbst 1499 Strassberg mit einem Knecht versehen. Die Burg ist nicht besetzt. Noch 1498 Dezember 30. hatten die österreichischen Kommissare den Auftrag erhalten, einen Verweser zu bestellen; vgl. JM II, Nr. 131. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

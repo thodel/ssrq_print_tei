@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Il faut publier le texte complet des ordonnances</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-175.2-1</idno>
+        <idno type="uuid">88dc2638-0b15-41f2-921f-5017aa3c46a1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 23, 3, pages non paginées, avant-dernière feuille, recto et verso</idno>
+          </msIdentifier>
+          <head>Il faut publier le texte complet des ordonnances</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1699-06-24" calendar="unknown">1699 juin 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 506–507), Nr. 175b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="506" facs="0552"/>
+      <div>
+        <p><lb/>Statthalter und raht der statt Bern, wir habend mißfellig vernemen müßen, wie
+<lb/>etlich unser ambtleuth sich dahin erfrächend daß jeh ihnen zugeschickt oberkeit-
+<lb/>liche befelche nit wie sie ihnen zugeschickt worden, sondern nur was ihnen hie-
+<lb/>von ze publicieren gefellig, verkünden laßend, welches uns veranlaßet, dir in
+</p>
+        <p><pb n="507" facs="0553"/><lb/>conformitet wie vom 22 may 1695<note>Cf. ci-dessus, No 175 a.</note> auch beschen, gleich ubrigen unseren ambt-
+<lb/>leuthen, hiemit ernstlich ze befehlen mitkommendes getreydtmandat<note>Cf. ci-dessus, remarque et n. 1.</note> in allem
+<lb/>seinem inhalt ohne einige veränderung, mindrung oder zusatz von cantzlen ver-
+<lb/>künden ze laßen, auch deßselben nachgelebt werde, die krefltige handobhaltung.
+<lb/>Gott mit dir. Datum den 24 junij 1699.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 23, 3, pages non paginées, avant-dernière feuille, recto et verso. </p>
+      </div>
+      <div>
+        <p>1 Il s'agit de l'ordonnance du 24.6.1699 par laquelle le Conseil des deux cents – en raison d'une grave pénurie de blé – interdit toute exportation de céréales, sous peine de confiscation, cf. Walter BODMER, Die Wirtschaftspolitik Berns und Freiburgs im 17. und 18. Jh., p. 95.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

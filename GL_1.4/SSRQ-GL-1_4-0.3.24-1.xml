@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Austeilung von Rütenen</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_4-0.3.24-1</idno>
+        <idno type="uuid">b0377bff-4be4-4bd1-80cc-935dc8638132</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Austeilung von Rütenen</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Vorbemerkungen: In den Tagwensbüchern ist erst in der zweiten Hälfte des 17. Jh. von der Abgabe der Rüttenen die Rede. Solche wurden z. B. 1675 für zehn Jahre ausgeteilt (ältestes Tag- wensbuch S. 88). Etwas Näheres erfahren wir dann aber erst 1688.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1688-01-01" to-custom="1688-12-31" calendar="unknown">1688</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften), Nr. 30C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1662" facs="0182"/>
+      <div>
+        <p><lb/>Auff hütt dadte den 18. tag merz anno 1688 hand gemeine tagmen lütt einhellig
+<lb/>mit ein anderen ermeredt ---, nämlich daß man die rüttezün jeden auß seinem
+<lb/>eigenen midtlen onne der tagmen lütden kosten und schaden zünen und auff-
+<lb/>han solle, wilien die rütdenen werend, und ist zu wißen, daß man ermeredt
+<lb/>had, daß man die rütden 8 jar sole nutzen und bruchen nach seinem belieben,
+<lb/>so fer er selbstien sadten darin macht. Wan er aber kein sadten darin pflanzen
+<lb/>wedt ---, so sol den er die selbig nidt befüögt zu nuzen, sonder sey sol den
+<lb/>tagmenlüdt zugefallen sein, ebenmäßig fill weniger sol er die selbig einem
+<lb/>anderen zu lin laßen, sonder wie ob verdüdt, wan ein oder der ander die nidt
+<lb/>selbsten --- nutzen welte, so soll sey --- den dagmenlüten zugefallen sein. Ist
+<lb/>weidter angehendt und ermeredt worden, daß, wan deren wären und keine
+<lb/>rütte nämen ---, so sol man imme keine mer schuldig sein zu geben biß die ---
+<lb/>acht jar verfloßen seind ---.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Gem. A Netstal Tagwenserkanntnusse 3c Bemerkungen: Als 1703 wiederum Rüttenen für acht Jahre zur Verteilung kamen, bestimmte man, daß die drei letzten Jahre hanff darin zu machen sei (ebenda S. 23). 1724 ist ausdrücklich von der Zuteilung von Hanffrütenen à 60 Klafter die Rede (ebenda S. 44). 1767 wurden für zwölf Jahre je 40 Klafter abgegeben, mit der Bedingung, dass Heuen oder verlechnen an einen Beisäss verboten sei (ebenda S. 105). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

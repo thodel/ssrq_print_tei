@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Abarbeiten von Bussen</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-371-1</idno>
+        <idno type="uuid">61e9ce36-b4c7-49e7-9db6-a74614e0c527</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 135r: Eintrag Johannes Dietrichs</idno>
+          </msIdentifier>
+          <head>Abarbeiten von Bussen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1458-11-17" calendar="julian">1458 November 17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 330–331), Nr. 371; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="330" facs="0380"/>
+      <div>
+        <p><lb/>Sexta post Ottmari 1458
+<lb/>hand sich min herren beid rât einhelleklich bekent und gesetzt, dz–sy hin-
+<lb/>für–<note>y korr. aus i, h über der Zeile nachgetragen.</note> nieman gunnen noch erloben sôllend noch wellend, kein bûs ab ze werchen,
+</p>
+        <p><pb n="331" facs="0381"/><lb/>er sy joch rich oder arm. Und welichen vor ist gönnen ab ze wechen<note>Verschrieben für werchen.</note>, die sond
+<lb/>öch dz fürderlich und an verziehen abwerchen, wenn si das der buwmeister heist.
+<lb/>Und welicher dz denn nüt tüt, der sol es da für hin nüt mer abwerchen noch jm
+<lb/>gunnen werden ab ze werchen. – Et fuerunt 22 jn nummero vel plus<note>Nachtrag Dietrichs. d–d Gestrichen.</note>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 135r: <hi rend="italic">Eintrag Johannes Dietrichs.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Am linken Rande von der Hand Dietrichs statut[um]. 2. Dass gelegentlich Bussen durch Arbeitsleistungen abgegolten wurden, zeigen u. a. auch die oben in Nr. 223 Bemerkung 1 abgedruckten Quellen. Hier seien lediglich noch zwei besonders bemerkenswerte Fälle zitiert. Im ersten von ihnen wurde eine Busse abgearbeitet, welche mit einem Verbannungsurtel verbunden war, im zweiten Fall scheint der Verurteilte sogar die „Busse“ (= Genugtuungsleistung) für den Prozessgegner mit Arbeitsleistungen „bezahlt“ zu haben. StALU RP 4 fol. 333r (Bussen, 1. Hälfte 1425), gestrichene Einträge des Heinrich Golz: Hensli <persName>Wetgis</persName> x lib. umb dz er meineid ist, und het gesworn, nit in die statt zekomen, e er die bezalt oder er behebs mit der büsufnemer willen. – Er het abgedienet v lb. minus v ß. <hi rend="sup">d</hi>Hans von Eich<hi rend="sup">d</hi> v lib. gegen <persName>Hensli Decann</persName>, und sol im v lb. gen. Und het gesworn, die x lb. hinannt Ostern ze bezaln oder in unser statt und nit drus ze komen, ee er die x lib. uns und jme bezale, oder er behebs mit der büsufnemern willenn. – Er het abgedienet vij lib. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

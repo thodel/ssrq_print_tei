@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Investiture de Guillaume de Menthonay</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-22-1</idno>
+        <idno type="uuid">efc84795-b808-4698-bbc5-97280ff75bea</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C I b 35</idno>
+          </msIdentifier>
+          <head>Investiture de Guillaume de Menthonay</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1398-01-01" to-custom="1398-12-31" calendar="julian">22 VI 1398</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 22; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="16" facs="0048"/>
+      <div>
+        <p><lb/>Wencellaus dei gracia Romanorum rex... notum facimus... [quod]...
+<lb/>venerabilis Guillelmus episcopus Lausanne princeps... nobis humiliter
+<lb/>supplicavit quatenus sibi omnia sua et dicte sue ecclesie regalia sive feuda
+<lb/>conferre ipsumque de eisdem investire graciosius dignaremur.
+<lb/>Nos itaque... recepto prius ab eo fidelitatis, subiectionis et obedien-
+<lb/>cie iuramento debito et consueto, regalia necnon temporalia sive feudum
+<lb/>dicte sue lausannensis ecclesie unacum vicariatu civitatis et territorii Lau-
+<lb/>sanne ac eciam cum universis eisdem actinenciis, que singulare quoddam
+<lb/>et insigne membrum Romani extitit imperii cum mero et mixto imperio ac
+<lb/>eciam exercicio iuridicionis temporalis necnon universis suis iuribus, hono-
+<lb/>ribus et consuetudinibus, observenciis et pertinentiis, sicut eadem bone
+<lb/>memorie sui predecessores lausannenses episcopi acthenus possederunt,
+<lb/>contulimus et conferimus ac ipsum de eisdem investivimus et tenore pre-
+<lb/>sencium liberaliter investimus...
+<lb/>Datum Frankfordie anno Domini millesimo tricentesimo nonagesimo
+<lb/>octavo die vicesima secunda iunii.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C I b 35 (Vidimus de l'official du 29 octobre 1518 reprenant un vidimus du même official du 14 avril 1468) </p>
+      </div>
+    </back>
+  </text>
+</TEI>

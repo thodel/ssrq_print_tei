@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Handelsweg Zürich-Luzern</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1972-01-01" to-custom="1972-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_2-1466-1</idno>
+        <idno type="uuid">74f62380-f128-45d4-bf82-e7e2ffd03d3a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Handelsweg Zürich-Luzern</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1399-12-09" calendar="julian">1399 Dezember 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt, S. 819), Nr. 1466; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="818" facs="0268"/>
+      <div>
+        <p><lb/>Vor Rudolf von <persName>Hospental</persName>, Ammann in Zug, wird ein Streit zwischen
+<lb/>den Leuten der Vorburg zu Cham und denjenigen von <placeName>Steinhausen</placeName>,
+<lb/>welche den Weg von Zürich nach Luzern benützen, in dem Sinne aus-
+<lb/>getragen, das die von Chaam d[en]selben hodeln von Steinhausen
+<lb/>einen weg gen hand dur ir bette willen dur die <placeName>Blegi</placeName> un[d] zem us-
+<lb/>gang über und ob dem <placeName>Birchi</placeName> inher, zwüschen dem <persName>Stumpen</persName> und
+<lb/>dem Schweighauß<note>Die genannten Höfe liegen östlich des Städtlerwaldes Ch.</note> hin, und sun die egenanten hodel von Stein-
+<lb/>hausen den selben weg machen, das sie ihn gefahren mögend, dien
+<lb/>von Chaam ohnschädlich, und, wen die obenanten von Steinhausen
+<lb/>den selben weg nit fürer [machen], als do vor ist bescheiden, so
+<lb/>mögend die obenanten, die gemeindt von Chaam, oder der mer-
+<lb/>theill under ihnen, wen si daß lustet, ihnen den weg absagen.
+<pb n="819" facs="0269"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>GACham, Urbar St. Andreas von 1694, fol. 27. – Reg.: UBZG Nr. 2434 (318a). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

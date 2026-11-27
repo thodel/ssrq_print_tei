@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jährliche Rechnungsablage der Vögte</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-1.161-1</idno>
+        <idno type="uuid">c7aa12f2-fe1d-4c20-8bf2-c8422da4c92a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Jährliche Rechnungsablage der Vögte</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1553-01-01" to-custom="1553-12-31" calendar="julian">1553</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 1.161; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="629" facs="0121"/>
+      <div>
+        <p><lb/>Es söllend alle^c, die so wittwen und weyßlinen vögt sind, von irer vogtyen
+<lb/>wegen alle jar ein fart rechnig geben, vor fründen und nachpuren, deßglichen
+<lb/>so söllent auch allwegen inn demselben tagwan, da die rechnig beschicht, zwen
+<lb/>ratsherren darby sin und von den fründen oder vögten zü der rechnig
+<lb/>ervordert werden. Dieselben söllend eygentlich ußflügen, das es recht zügange.
+<lb/>Und so dann dieselben rât bedunckt, das etwas mangels inn der rechnig
+<lb/>syge, dardurch arme wittwen und weyßlin beschwärt, söllend sy es minen
+<lb/>herren einem amann und gantzen rath unverzogenlich anzeigen und nit
+<lb/>verschwygen bin eyden. Darüber söllend dann min herren handlen, was sy
+<lb/>recht und billich bedunckt.^d
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Blatt 35 A, BI Nr. 158 ^a Der Titel wurde von späterer Hand nachträglich eingefügt. ^b Gemäss GRP fasste die Landsgemeinde diesen Beschluss am Sonntag vor ingehendem meyen 1553 (GRP 8 S. 361). ^c Text gleicher Schreiber wie Nr. 160. Vgl. Nr. 138 Ann. a. ^d Am Rand Bleistiftnotiz gilt nüt. Doch ist der Artikel in Ausgaben bis Ende des 18. Jh. verzeichnet. </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Am 22. November 1557 bestätigte der GgRat obigen Beschluss, wobei festgelegt wurde, dass in Abwesenheit von fründen die beiden Ratsherren die Rechnung abzunehmen hätten, und zwar seien sie schuldig, diese abzunehmen, falls der Vormund eine entsprechende Anzeige gemacht habe. Schliesslich heisst es: Es soll auch jeder, der vom andern weiss, dz er die satzung übersehen, den andern dem amman oder statthalter angeben bim eid (GRP 7). Am 7. Mai 1580 beschloss der GgRat, in dieser Sache ein Mandat zu erlassen (GRP 13 S. 540). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

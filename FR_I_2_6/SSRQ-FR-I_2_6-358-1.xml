@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance sur la balance des bouchers</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-358-1</idno>
+        <idno type="uuid">24152441-a459-4f39-88e5-a8b5a04c7c5c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc001060" xml:lang="de">Fribourg</settlement>
+            <repository xml:lang="de">Staatsarchiv Freiburg</repository>
+            <idno xml:lang="de">StAFR Législation et variétés 5 a</idno>
+          </msIdentifier>
+          <head>Ordonnance sur la balance des bouchers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1428-08-24" calendar="julian">1428 août 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 277), Nr. 358; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="277" facs="0290"/>
+      <div>
+        <p><lb/>Pour les masaleir pour les esbalances
+<lb/>Le jour de feste Saint Bartholomey, l'an de grace courant mil III<hi rend="sup">c</hi> et XXVIII, est
+<lb/>ordonney <hi rend="italic">per</hi> conseil, LX et II<hi rend="sup">c</hi> que tuyt <hi rend="italic">nostres</hi> masaleir soient entenuz de faire
+<lb/>a faire lour esbalances sus les quelix lour peysont la cher, de couvro ou de fer et
+<lb/>faire affaire plusours <hi rend="italic">pertuys</hi> ou font deis <hi rend="italic">dictes</hi> esbalances, a celle fin <hi rend="italic">que</hi> ly
+<lb/>aigue qui distillera de la cher puisse sallir furs deis <hi rend="italic">pertuys</hi>. Auxi que les cordes
+<lb/>deis esbalances soient bien pàres de long et que l'on lour baillioit le <hi rend="italic">serement</hi>
+<lb/><hi rend="italic">que</hi>, quant lour hauront pesar ung jour la <hi rend="italic">cher</hi> sus l'une deis <hi rend="italic">parties</hi>, <hi rend="italic">que</hi> lour
+<lb/>pesant la cher sus l'autre <hi rend="italic">partie</hi> saint tout agait. Auxi que ou chavon deis cordes
+<lb/>soient chenettes de fer ou de couvro, une espande ou<note>Suivi de dei biffé.</note> dues de long.<note>Sous le titre, main de F. Gurnel: Metzger. – Dans la marge gauche: f. f.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>B<hi rend="sup">1</hi>: AEF, <hi rend="italic">Législation et variétés</hi> 5 a (dite 1<hi rend="sup">ère</hi> collection des lois), fol. 101v, n° 358. – B<hi rend="sup">2</hi>: AEF, <hi rend="italic">Législation et variétés</hi> 6 (dite 2<hi rend="sup">ème</hi> collection des lois), fol. 124. <hi rend="italic">Reg.: R.D., 7, p. 257.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

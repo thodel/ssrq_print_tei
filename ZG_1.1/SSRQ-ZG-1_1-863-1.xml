@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kirchenruf</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_1-863-1</idno>
+        <idno type="uuid">31e3d919-e789-4c75-bf81-458202775cb0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kirchenruf</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1717-10-02" calendar="unknown">1717 Oktober 2</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt), Nr. 863; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="499" facs="0541"/>
+      <div>
+        <p><pb facs="0542"/><lb/>sothaner ordnung auch enthalten, daß hergegen denen Weltschen
+<lb/>der kauff deß viehs durch daß gantze jahr erlaubt seyn solte, in
+<lb/>unserem orth (Zug) aber auß erheblichen ursachen solcher verkauff
+<lb/>länger nicht alß biß auff St. Nicolai tag gestattet wird, mithin wir
+<lb/>deßwegen in sorgen gestanden, es möchte wohl etwan danahen der
+<lb/>unserigen vieh zu merckhlichem schaden im landt gesteckhet blei-
+<lb/>ben. Zürich möge seine Gesandten zur Jahresrechnung darüber in-
+<lb/>struieren.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>KAZug, Th. 117, X. B. – Weitere Akten betreffend Viehtrieb ebd. </p>
+      </div>
+      <div>
+        <p>StA Zürich A 259.3. – 1738 Mai 7. Zug beschwert sich in Zürich über den Verkauf von Vieh einiger Zürcher nach Italien. Ebd. A 259.4. – Ebenso 1738 Mai 29. Ebd. – Klage wegen Viehnachtrieb 1748 Oktober 22. Ebd. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Darlehen gegen Pfänder beim Spiel</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-205-1</idno>
+        <idno type="uuid">94732143-6ad0-40e8-a192-4817edfec925</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 3 fol. 68v: Eintrag des Heinrich Golz zu feria 2a e post Nativitatem Marie = [1420] Se</idno>
+          </msIdentifier>
+          <head>Darlehen gegen Pfänder beim Spiel</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1420-09-09" calendar="julian">1420 September 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 294–295), Nr. 205; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="294" facs="0370"/>
+      <div>
+        <p><lb/>Nieman sol bi dem spil<note>Davor gestrichen andern uf.</note> uf<note>Davor gestrichen nüt.</note> pfender nüt lien. Tüt<note>Davor gestrichen sol.</note> es darüber ieman, fint sich
+<lb/>denn, dz dz pfand eins<note>Davor gestrichen nit des. e Über der Zeile für gestrichenes 4a.</note> andern und nit des ist, der es versetzt het, so sol der nüt
+<lb/>dran han, der druf gelihen het.
+<pb n="295" facs="0371"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 3 fol. 68v: <hi rend="italic">Eintrag</hi> des Heinrich Golz zu feria 2<hi rend="sup">a e</hi> post Nativitatem Marie = [1420] September 9 (Druck). – StALU COD 1245 von 1573, fol. 93v: <hi rend="italic">Abschrift / Paraphrase</hi> Renward Cysats mit der Überschrift Wär by dem spil uff pfänder lycht. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Vgl. Nr. 9 Art. 149, Nr. 224 Art. 2. – Spielverbote: Nr. 9 Art. 96, 249, Nrn. 99, 155.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

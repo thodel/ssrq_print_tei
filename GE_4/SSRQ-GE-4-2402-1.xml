@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sainte cène</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2402-1</idno>
+        <idno type="uuid">b5e48ab5-db40-40c2-a917-cff6d63b7b36</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Sainte cène</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1675-04-03" calendar="unknown">3. IV. 1675</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 422–423), Nr. 2402; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="422" facs="0462"/>
+      <div>
+        <p><lb/>Noble <persName>Michel Denormandie</persName>, syndic, represente que selon l'advis
+<lb/>du Conseil, il a fait assembler en l'Hostel de ville les anciens du
+<lb/>Consistoire, procureurs de l'Hostel Dieu et diacres françois, pour leur
+<lb/>faire entendre que le V. C. a jugé à propos, pour corriger l'abus qui
+<lb/>s'est commis cy devant d'employer des personnes abjectes à verser
+<lb/>le vin et bailler le verre aux pasteurs en la distribution de la sainte
+<lb/>cène, d'employer à cette fonction les anciens, procureurs et diacres
+<lb/>susdits, lesquels ayant oui cette proposition ont volontairement offert
+<lb/>de s'y employer et de remettre la coupe aux pasteurs, pourveu que
+<lb/>les dixeniers versent le vin dans les verres, des mains desquels ils
+</p>
+        <p><pb n="423" facs="0463"/><lb/>les recevront, si tel est le bon plaisir du Conseil, lequel a approuvé
+<lb/>ledit avis.
+<lb/>R. C., vol. 175, p. 172.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

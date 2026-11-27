@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weggeld</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-142.2-1</idno>
+        <idno type="uuid">f570d60d-f5e0-4cb9-bafe-41368fda1e32</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 15</idno>
+          </msIdentifier>
+          <head>Weggeld</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Die Gasterländer beklagen sich, waßmasen ihre mit so vielen kösten er- richtete landstraßen durch die wegen eingefallener seegeförne nunmehr unter- nommene güterfertigung auf wägen und schlitten namhaft beschädiget und derselben erbeserung zu seiner zeit merklichen aufwand erfordere . . ., worauf Landammann und gesöffner Landrat zu Schwyz für ihren Ort erkennen: daß unser getreuen lieben mitangehörigen landschaft Gaster ihre billiche bitte gnädig zugesagt, somit für dermalen sowie in zukunft bey derley ähnlichen sich ergebenden fällen von allen durchgehenden kaufmanswaaren auf der ax</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1795-03-12" calendar="unknown">12. März 1795</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 237–238), Nr. 142; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="237" facs="0270"/>
+      <div>
+        <p><pb n="238" facs="0271"/><lb/>und schlitten und auf mehrschaz, laut unser unterm 20. wintermonat 1793 aus-
+<lb/>gestelter ortstimm das weeggelde solle bezalt und von mehrgedachter getreuen
+<lb/>lichen angehörigen landschaft Gaster bezogen werden mögen.
+</p>
+        <p><lb/>Ortstimme von <placeName>Glarus</placeName>: 1795 April 3./14., mit folgenden wesentlichen Abweichun-
+<lb/>gen: … von allen durchgehenden waaren, so auf der ax oder schlittenauf mehr-
+<lb/>schatz geführt, … bezogen werden möge, darunder aber die güter, so unseren
+<lb/>landeseinwohnern zuständig, nicht einbegriffen sind, … (Schlußformel.)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 15; Papier. Unterschrift des Landschreibers <persName>Anton Ulrich</persName>. Gleichlautender Auszug aus dem Ratsprotokoll von Schwyz, datiert 1795, März 25., ebendaselbst. </p>
+      </div>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Papier. Siegel aufgedrückt unter Papierdecke. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

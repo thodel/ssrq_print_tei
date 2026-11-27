@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Spruch zwischen Brugg und Schenkenberg betr. Reiszüge</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1899-01-01" to-custom="1899-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_2_2-90-1</idno>
+        <idno type="uuid">7eb168b6-d2e6-4202-bef4-9ba7b38b603c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Spruch zwischen Brugg und Schenkenberg betr. Reiszüge</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1513-01-01" to-custom="1513-12-31" calendar="julian">1513, 18. V</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/2.2 (Das Stadtrecht von Brugg, S. 169–170), Nr. 90; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_2.2/AG_I_2.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="169" facs="0183"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="170" facs="0184"/>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original</hi>: Perg. 41 : 27,3 cm im StABr.: Urk. 140. Das Berner Sekretsiegel (mit ver- kehrtem S) eingehängt. <hi rend="italic">Konzept</hi>: Tentach Spruchbuch des <orgName>obern</orgName> Gewölbs U 618 f im Staatsarchiv Bern. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">115</hi> <hi rend="italic">Zusatz von 1593.</hi> <hi rend="sup">116</hi> <hi rend="italic">eine etcas spätere Hand — kennlich an der blassern Tinte — erhöhte durch Bei- </hi> <hi rend="italic">fügung von xx zu jedem Ansatz die letztern je um 20 Gl. Die Hand des Zusatzes der</hi> <hi rend="italic">Note 113 (1615) schrieb schließlich noch die Ansätze von 1615 hin: 50, 75, 100 und</hi> <hi rend="italic">150 Gl.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weinhandel</title>
+        <editor>
+          <persName>
+            <forename>Pascale</forename>
+            <surname>Sutter</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2007-01-01" to-custom="2007-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-II_2_1-245-1</idno>
+        <idno type="uuid">cb8ec96f-0d88-4cf4-825a-42d643937262</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weinhandel</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1671-01-29" calendar="unknown">1671 Januar 29</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG II/2/1 (Rechtsquellen der Stadt und Herrschaft Rapperswil (mit den Höfen Busskirch/Jona, Kempraten
+    und Wagen), S. 676–677), Nr. 245; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_II_2_1/SG_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="676" facs="0750"/>
+      <div>
+        <p><lb/>Durch die frömbde weinhändler wein zeverkauffen, ist selbiges bey dem saum,
+<lb/>eimer unnd halb eimer wein zeverkauffen zugelassen. Im übrigen unnd anderst
+<lb/>abkent mit mehrerem, daß keiner sein wein, da er selben nit verkauffen könnte,
+<lb/>in unnsere keller abstosen unnd einlegen lasse, sonder^a ab dem wagen verkauffen
+<lb/>oder damit widerum abfahren, wohin er möge.^b
+<pb n="677" facs="0751"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="font_change">Ratsprotokolle:</hi> <hi rend="italic">StadtARap, Bd. B 15a, S. 128, Pap. 21 x 33,5 cm.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG 1689 Juni 20. Rapperswil: Auff einkomendte klag, daß die <placeName>Zürich</placeName> bawren wein in die keller legen und nacher darinnen trincken, bey dem kopf und gelten weggeben, wordurch der statt daß umbgelt und auch den burgern jhres gewühnlin enttzogen werden, jst darüberhin erkent, daß bedeyte Zürichbiter biß vesper zeit den wein auf dem wagen ligen und auf offendtlichem platz verkauffen sollen. Jedoch so jhnen etwaaß über bleibt, wohl möge in die keller legen, iedoch von dort auß nit anderst alß zuo einem und halb einem weiß durch unsere klëffere sollen ausgemäßen und verkaufft werden. So aber ein und andere sich verfehlt, ein wein in kelleren zuo trincken aus- schencken und bey dem kopf ausmäßen, solle gebührend abgestrafft werden (Ratsprotokolle: StadtARap, Bd. B 17, S. 137). Vgl. auch B 30, S. 370–371; 403; B 38, S. 439. </p>
+      </div>
+      <div>
+        <p>a Dahinter folgt gestrichen: s. b Darunter angefügt: Quaere nachgents, den 17. augusti 1671. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Forderungen der Gremper</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-11.2-1</idno>
+        <idno type="uuid">0fb52980-1e65-4b4d-9434-68db120682b5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU URK 211/3054: Aufzeichnung einer unbekannten Hand</idno>
+          </msIdentifier>
+          <head>Forderungen der Gremper</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1463-01-01" to-custom="1463-12-31" calendar="julian">1463</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 12–13), Nr. 11b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="12" facs="0060"/>
+      <div>
+        <p><lb/>1463<note>Die Jahreszahl möglicherweise von zweiter Hand (aber nicht von Cysat).</note>.
+<lb/>[1] Die gremperenn<note>Das dritte e korr. aus y.</note> begerent an min herrn schulth[ei]s[e]n und rãtt zů Lut-
+<lb/>zern, das sy verbietten lassen, das nyemand kein hirß vor dem gremper hus veil
+<lb/>habe, sunder wer hirß veil haben und verkouffen wölle usserthalb des gremper
+<lb/>huß, das er das tůge uff dem laden nevent der rãtt stegen und nit vor dem gremper
+<lb/>huß, und das nyemand by dem vierdling<note>e von jüngerer Hand korr.</note> noch by dem becher messe noch ver-
+<lb/>kouffe usserthalben des gremper hus.
+<lb/>[2] Jtem und das der <persName>Schmalin</persName> bym vierdling und bym bēcher zů messen und
+<lb/>zůverkouffen verboten werde, wann<note>Mit überflüssigem Kürzungszeichen.</note> sy habe wider miner herm von Lutzern ge-
+<lb/>botte getan und wölle dem nit nachgan, was min herrn gemacht haben.
+<pb n="13" facs="0061"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU URK 211/3054: <hi rend="italic">Aufzeichnung einer unbekannten Hand.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Der Text befindet sich auf einem kleinen Papierzettel (ca. 13,5 x 10 cm), der aus einem hochformatigen Doppelblatt herausgeschnitten worden sein dürfte (Spuren einer ehemaligen Faltung auf dem linken Rande). Oben rechts ist die Folio-Zahl 13 zu erkennen. Möglicherweise stammt sie von der gleichen Hand wie die Jahreszahl 1463. 2. Der Zettel wird zusammen mit dem Doppelblatt aufbewahrt, das die Nr. 11a überliefert. Dem Inhalt nach gehört er wohl zu Nr. 16. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

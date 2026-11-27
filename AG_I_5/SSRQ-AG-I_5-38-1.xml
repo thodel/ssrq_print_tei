@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verpfändung des Schlagschatzes der Zofinger Münze</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-38-1</idno>
+        <idno type="uuid">d291d5c0-527f-4058-8ce4-8618e040daf6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Verpfändung des Schlagschatzes der Zofinger Münze</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1377-01-01" to-custom="1377-12-31" calendar="julian">1377</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 71), Nr. 38; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="71" facs="0091"/>
+      <div>
+        <p><lb/><persName>Graf Symont von Thierstein</persName> der elter, Verena von Nydowe, fin
+<lb/>eliche frowe, vnd <persName>graff Symont von Thierstein</persName>, ir beder svn, (urkk.)
+<lb/>verkaufen vnserm lieben ôheim <persName>graff Rûdolfen von Kyburg</persName>, lantgrafen
+<lb/>ze Bürgenden vnd herren ze <persName>Nydow</persName>, vnd allen sinen geswiftrigen
+<lb/>vnd erben den slegschatz der münze ze Zouingen mit allen rechten,
+<lb/>so da zů gehöret vnd wir daran bant, so vnser phant ist von der
+<lb/><placeName>herschaft von Ôsterrich</placeName>, vmbe zweithusent guldin von <placeName>Florentz</placeName>. Sie
+<lb/>setzen die Käufer in Gewalt und Gewere des verkauften Slegschatzes
+<lb/>und geloben Währschaft zu leisten unter Verzicht auf jede Anfechtung.
+<lb/>Die Käufer tun den Verkäufern die gnade vnd früntschaft des Wieder-
+<lb/>kaufes um die 2000 Gl. zu jeder Zeit, ebens ist die Herrschaft Ôsterreich
+<lb/>zur Lösung berechtigt.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. im Stadtarchiv Zofingen: Urk. 54. An Pergamentstreifen hängen 15 die Siegel der Aussteller (Urk. Zof. Siegeltaf. IV n° 5–7): 1) ○ † S' SIOLVDI + CÔITIS + D' + TIERSTEI 2) ○ † S' VERENE COMITISSE · D' · TIERSTEIN. 3) ○ † S' SIOLVDI · DE · TIERSTEI. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

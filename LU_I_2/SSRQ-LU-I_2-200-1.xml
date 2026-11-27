@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lange Messer</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-200-1</idno>
+        <idno type="uuid">5090a5a3-2eff-4467-8e6a-6407812b4046</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 182v</idno>
+          </msIdentifier>
+          <head>Lange Messer</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1434-05-07" calendar="julian">Wohl 1434 Mai 7–12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 168), Nr. 200; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="168" facs="0218"/>
+      <div>
+        <p><lb/>Jtem weller ein kurtz messer in ein lange scheiden tüt, dem sullent die weibell
+<lb/>die scheiden enmitten enzwei howen, ob dz messer nit zelang were. Were es aber
+<lb/>ze lang, so sullent sy dz messer nemen. – Jtem und des schulth[eise]n und des
+<lb/>amanns knecht sullent ouch nit lange messer tragen, oder man sol jnen die nemen
+<lb/>als andern luten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 182v (alt 153v): Eintrag des Johannes Fründ mit der Überschrift Nüw rät zu oder nach crastino Ascensionis = wohl [1434] Mai 7, vor quarta ante Pent[ecostem] = wohl [1434] Mai 12. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Hans Kiel, RP 4 fol. 25r: Von der messern wegen, so zü lang sind. 2. Zur Datierung oben Nr. 198 Bemerkung 2. 3. Vgl. RQ LU 1/1 Nr. 9 Art. 98 f., Nrn. 128, 203 und hier Nr. 183 Art. 1. 4. StALU RP 4 fol. 275v (Anzeigen und Klagen, 1. Hälfte 1429), gestrichener Eintrag Johannes Fründs: Ratzman hett nachtz ein lang messer getragen über dz, so unser herren dz verboten hant. StALU RP 4 fol. 362v (Bussen, 1432), gestrichener Eintrag Egloff Etterlins: Jtem Nagler von <placeName>Zug</placeName> v lib., dz er ein lang messer trüg argwenlich, über dz jms unser weibel gewert hatten. – Et ju- ravit satisfacere, als ers an den büssufnemern vindet, etc. StALU RP 4 fol. 290v (Anzeigen und Klagen, wohl 1. Hälfte 1434), gestrichener Eintrag Egloff Etterlins: Jtem <persName>Andres Buser</persName> hett nachtz ein schwert argkwenlich getragen jn der statt. Do es jm ist gewert worden, hett er geantwurt, er hab mit dem Ziegler etwz ze schaffen, dar umb trage ers, etc. – Reus. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

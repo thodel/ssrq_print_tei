@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bündnis mit Graf Rudolf, Herrn zu Neuenburg, auf zehn Jahre</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-17-1</idno>
+        <idno type="uuid">b21fbbe7-adc8-4813-bb35-db0f7cc2322d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bündnis mit Graf Rudolf, Herrn zu Neuenburg, auf zehn Jahre</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Das Bieler Bannergebiet wird darin folgendermassen umschrieben: et eciam hiis qui sunt ad eorum vexillum spectantes et pertinentes utpote illis de Beyterlon1, de Meynesberg, de valle Sancti Ymerii, et a foramine Byperthuz2 sursum usque ad Rivum de Phyle3.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1332-06-23" calendar="julian">1332 Juni 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 25), Nr. 17; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="25" facs="0064"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StdtA Biel, CCI 2. <hi rend="font_change">Original.</hi> Pergament. 19/18 x 10, Bug 1.5. Siegel Graf <persName>Rudolfs von Neuenburg</persName> (wenige Resten) hängt. Dorsualvermerke: Pünndt graff Rudullff von Nüwenbürg anno 1336<hi rend="sup">a</hi>; Hie- rinn wirtt in specie gemeldet waß für dörffer zum paner gehörendt (16. Jh.); ddd. Druck: Matile, 404 Nr. CCCXCIV; Tr. III, 422 Nr. 261 nach Matile; FRB VI, 17 Nr. 20. Regest: EA I (2. Aufl.), 402 Nr. 150 Literatur: Michel, Grenzziehung, 100. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> Zahlreiche Abschriften und Drucke datieren irrtümlich 1336 (sec[un]do als sexto gelesen), so FRB VI, 296 Nr. 303; EA I (2. Aufl.), 405 Nr. 161. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Pieterlen. <hi rend="sup">2</hi> Pierre Pertuis. <hi rend="sup">3</hi> Ruz de Ville, Bach westlich von La Neuveville (Siegfried-Atlas 1:25000, Blatt 134, La Neuve- ville). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

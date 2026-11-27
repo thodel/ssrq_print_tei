@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Besteuerung</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-111-1</idno>
+        <idno type="uuid">95cc7d7a-c52c-4330-a42b-fd042ee8a833</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Besteuerung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1407-01-01" to-custom="1407-12-31" calendar="julian">1407 X 30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 159–160), Nr. 111; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="159" facs="0183"/>
+      <div>
+        <p><lb/>Penultima die mensis octobris anno domini millesimo CCCCMo sep-
+<lb/>timo statutum est et ordinatum per <persName>Rodulphum de Ponte</persName>, domicellum,
+<lb/>aduocatum, consules et communitatem de Mureto predictos, quod
+<lb/>quicunque burgensis feu residens in villa feu districtu de Mureto
+<lb/>cuiuscunque condicionis existat, qui palam uel occurre<note>sic.</note> murmurauerit
+<lb/>uel locutus fuerit contra ordinacionem feu imposicionem tallie nunc
+<lb/>impofite, uel per dictos consules et communitatem de Mureto pre-
+<lb/>dictos imposterum imponende, tocens quociens contigerit, committit
+<lb/>statutum sexaginta solidorum lauf. sine misericordia recuperandorum.
+<lb/>Satungen IV S. 64.
+<pb n="160" facs="0184"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1 Eine andere Hand fügt bei et aliarum litterarum in taxatione non contentatarum ad respectum duorum de consilio Mureti, et in eorum dissonancia ad respectum burgensium magistri, videlicet sub quocunque sigillo fuerint sigillate uel recepte.</p>
+      </div>
+      <div>
+        <p>35 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

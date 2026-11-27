@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wächterlohn</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-68-1</idno>
+        <idno type="uuid">b7149234-9fa5-414f-a678-498d27e7de58</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Wächterlohn</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1593-01-15" calendar="unknown">1593 I. 15./25</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 95–96), Nr. 68; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="95" facs="0115"/>
+      <div>
+        <p><lb/>Wächterlohn, wer den jährlichen zu geben schuldig feye.
+<lb/>Auf den 15 tag Jenner annò 1593 ward dess wächterlohn halben,
+<lb/>wer denselben jährlichen zu geben schuldig, von einer gantzen ge-
+<lb/>meind der statt Arburg abgeredt, gerathen vnd beschlossen, dass alle
+<lb/>die, so in der statt oder demselbigen viertell fürhin hausháblich oder
+<lb/>haushoffstatten innhaben oder künfftig bekommen möchten, ob schon
+<lb/>dieselbigen von ihnen oder anderen vnbeuohnet oder besessen, so solle
+</p>
+        <p><pb n="96" facs="0116"/><lb/>doch derselbig, wer gleichwol der were, nach gebühr wie von allter
+<lb/>har den wächterlohn hievon zu geben schuldig seyn.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Abschrift: Gemeind-Buch von 1702 Bl. 18 im Gemeindearchiv Arburg. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

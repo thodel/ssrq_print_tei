@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Projet de traité de paix au sujet de Morges</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-66-1</idno>
+        <idno type="uuid">6b6532f1-5358-4f95-8924-1ab1a7363ab4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C IV 136</idno>
+          </msIdentifier>
+          <head>Projet de traité de paix au sujet de Morges</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1300-01-01" to-custom="1300-12-31" calendar="julian">circa 1300</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 66; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="73" facs="0105"/>
+      <div>
+        <p><lb/>1. Louis de Savoie recevra en fief de l'Eglise et de l'évêque de Lausanne
+<lb/>la ville et le château de Morges, avec tous les biens et droits qui s'y
+<lb/>rattachent, sur lesquels l'évêque, le chapitre et le prévôt renoncent à
+<lb/>toutes leurs prérogatives.
+<lb/>2. Louis de Savoie s'engage à ne pas accepter dans la ville les hommes
+<lb/>de corps taillables de l'évêque, du chapitre, du prévôt et de leurs vas-
+<lb/>saux. Leurs autres sujets en revanche peuvent venir s'installer dans
+<lb/>la ville, à condition toutefois d'abandonner tous les biens immobiliers
+<lb/>qu'ils tiennent de leur seigneur, auquel ils feront automatiquement
+<lb/>retour.
+<lb/>3. Les conquêtes de Louis de Savoie entre la <placeName>Venoge</placeName> et <placeName>l'Aubonne</placeName> seront
+<lb/>tenues en fief de l'évêque.
+<lb/>4. Pour compenser les dommages causés à l'évêque, au chapitre, au prévôt
+<lb/>et à leurs vassaux, Louis de Savoie s'engage à verser une somme d'ar-
+<lb/>gent, dont le montant et les termes de versement ne sont pas déter-
+<lb/>minés dans le projet.
+</p>
+        <p><pb facs="0106"/><lb/>5. Louis de <persName>Savoie</persName> s'engage pour lui et ses successeurs au respect strict
+<lb/>des présentes conventions.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C IV 136 (Parchemin original) ACV Ac 3, f. 119 v.-120 (Copie sur registre de papier du début du XV<hi rend="sup">e</hi> siècle) (Publié in MDR VII, pp. 76-77; Monumenta Histor. Patrie, Chart. I, 1495) </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> L'état de nos sources ne permet pas de savoir si ce projet a été suivi d'un traité définitif et si, le cas échéant, celui-ci a fait l'objet d'une exécution. C'est en tout cas exclu pour les points 1 et 3. </p>
+      </div>
+      <div>
+        <p>73 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

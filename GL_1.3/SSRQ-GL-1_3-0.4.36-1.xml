@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schatzprojekt</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_3-0.4.36-1</idno>
+        <idno type="uuid">45aa7615-f915-4946-8a3e-eb167bef300b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schatzprojekt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1754-01-01" to-custom="1754-12-31" calendar="unknown">1754</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate), Nr. 49E; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1171" facs="0197"/>
+      <div>
+        <p><lb/>cronen gulden schilling
+<lb/>Ein landstathalter solle in schaz bezahlen los-
+<lb/>geld 10
+<lb/>und bei ausgang des landammanamts 300
+<lb/>Ein pannerherr 100
+<lb/>losgeld 7 10
+<lb/>Ein landshauptmann 100
+<lb/>losgeld 4 thaler 7 10
+<lb/>Ein landseckelmeister 10
+<lb/>losgeld 6
+<lb/>Ein landsfändrich 20
+<lb/>loosgeld 7 10
+<lb/>Ein landtvogt nacher Baden 10
+<lb/>lossgeld 10
+<lb/>Ein zeugherr 100
+<lb/>losgeld 4 thaler 7 10
+<lb/>Ein evangel. seckelmeister 5
+<lb/>losgeld 6
+<lb/>Ein vortrager 10
+<lb/>losgeld 4 thaler 7 10
+<pb facs="0198"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>cronen gulden schilling Ein landtmayor, so nicht des raths 33 wann aber einer des raths 20 Ein 9 er und ein 5 er richter samt dem lossgeld 58 40 Ein eherichter er seje des raths oder nicht 33 Ein augenscheinsrichter, der des rats ist, sol geben 3 cronen und 6 fl losgeld ist also nur 3 6 und einer der nicht des raths ist soll geben 58 40 Ein landvogt gen Werdenberg samt dem lossgeld der 10 fl 26 Ein landvogt ins Thurgeüw 26 Ein landvogt ins <placeName>Rheinthal</placeName> 26 Ein landvogt in die Freyenämter 26 Ein landvogt gen <placeName>Sargans</placeName> 26 Ein landvogt gen Lauis 26 Ein landvogt gen Luggarus, welcher nur 6 fl losgeld zahlen soll 22 Ein landvogt gen <placeName>Mendris</placeName> 22 Ein landvogt ins Mejnthal 22 Ein hauptmann gen <placeName>Weil</placeName> 100 loosgeld 6 Ein gesanten über das gebirg samt losgeld 10 40 Ein gesanten gen <placeName>Solothurn</placeName> 10 40 Ein gesanten über den ehrschaz 6 Ein gesanten ins Gaster 6 Ein landschriber losgeld 6 Ein landtweibel vor den auflag 150 5 losgeld 6 6 Ein schiffmeister 150 losgeld 6 Ein hausmeister 50 fl und 6 fl loosgeld macht 56 Ein wagmeister lossgeld 6 Ein läuffer losgeld 6 Für frömbd ausländische landschreibereien: Ein landschreiber gen Baden 50 losgeld 6 Ein landschreiber nach <placeName>Rheinegg</placeName> 50 losgeld 6 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

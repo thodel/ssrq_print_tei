@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eindringen in die Weinberge</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-186-1</idno>
+        <idno type="uuid">2876a99d-9d91-4af0-aaf9-1c43ca202a25</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU „Ratsprotokollfragment I“ in COD 1240, fol. 18r: Eintrag des Heinrich Golz</idno>
+          </msIdentifier>
+          <head>Eindringen in die Weinberge</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1419-09-27" calendar="julian">1419 September 27</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 281), Nr. 186; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="281" facs="0357"/>
+      <div>
+        <p><lb/>a– Statutum pro vineis: Que sit pena illorum, qui clam intrant vineas alienas<hi rend="sup">–a</hi>.
+<lb/>Unser<note>Davor Kapitelzeichen (wohl von gleicher Hand wie a–a).</note> herren ret und hundert sint überein kon: Wer eim in sin reben oder in
+<lb/>sin wingarten gât und darim<note>So COD 1240.</note> schaden tût, es si tags<note>Folgt gestrichen oder nachtz. e–e Von Golz mit Verweiszeichen unter der Datierung nachgetragen.</note>, der ist umb ein hand kon ân
+<lb/>gnad. Und wellent darumb unser herren strenklich richten. e– Wer aber dz nachtz
+<lb/>teti, ab dem wil man richten nach der friheit, so wir hant von römischen künigen<note>Wie Nr. 811 Anm. 1. – Zusätzlich ist hier wohl noch an eines der Privilegien König Sigmunds vom 15. April 1415 gedacht (StALU URK 20/842; RI 11 Nr. 1618; vgl. Schuler-Alder, Reichs- privilegien 209, 237).</note>,
+<lb/>also dz man jnn wil han alz ein dieb und dar nach richten nach reht<hi rend="sup">–e</hi>. Actum 4<note>Von jüngerer Hand des 15. Jh.; davor Kapitelzeichen.</note>
+<lb/>ante Michahelis anno etc. xix<hi rend="sup">o</hi>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU „Ratsprotokollfragment I“ in COD 1240, fol. 18r: <hi rend="font_change">Eintrag</hi> des Heinrich Golz (Druck). – StALU COD 1245 von 1573, fol. 60v: <hi rend="italic">Abschrift / Paraphrase Renward Cysats (im Anschluss an</hi> <hi rend="italic">die Nr. 811).</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. die Nrn. 811 und 242. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

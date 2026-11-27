@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzugbrief</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-7.11-1</idno>
+        <idno type="uuid">0d335fe9-3309-4c8b-aca3-31ad5dd0e7ab</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH A. 99. 1</idno>
+          </msIdentifier>
+          <head>Einzugbrief</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Das Einzuggeld wird für die zürcherischen Angehörigen und den ehe- maligen Gemeindegenossen, der von neuem Eigen und Erb in B. erwirbt, auf 25 fl. erhöht. Nichtzürcherische Eidgenossen haben 50 fl. Einzug der Gemeinde und ebensoviel dem Vogt auf Kiburg als Schirmgeld zu zahlen. Neu sind folgende Bestimmungen.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1603-04-30" calendar="unknown">1603 April 30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 410), Nr. 7; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="409" facs="0429"/>
+      <div>
+        <p><lb/>[12.<hi rend="sup">a</hi>] Und wann dann ein vater in die gmeind Basserstorff,
+<lb/>darinnen er erb und eigen erkauft hat, zücht und den inzng bezalt
+<lb/>und in syner hushaltung föhn mit im darhin brechte, die schon ver-
+<lb/>hyratet werind, deren sygind dann einer ald mehr, fo föllint dieselben
+<lb/>föhn, so lang sy bim vater in syner hushaltung belybend, nit rechte
+<lb/>insessen heissen noch fyn, sonders, so dero einer hernach in irer gmeind
+<lb/>eigen und erb erkauft oder ererbte, es were glych vom vater ald
+<lb/>anderen, sölle derselbig zevor und ehe er von der gmeind zum in-
+<lb/>sessen angenommen und des gmeinwerchs theilhafftig wirt, das gwon-
+<lb/>lich inzuggelt, wie syn vater gethan, ouch erlegen.
+<lb/>[12.<hi rend="sup">b</hi>] Wo aber ein vater in ir gmeind zuge und föhn, die noch
+<lb/>nit verhyratet weren, mit ime in syner hushaltung dahin brechte,
+<lb/>so sölle es in diferem fal by der alten ordnung belyben und ein
+<lb/>vater für dieselben föhn kein inzng gar nit bezalen, sonders sy durch
+<lb/>den inzng, so der vater erleit hat, rechte insessen heissen und, sy
+<lb/>kauffind ald erbind eigen und erb, kein wytern inzng mehr für sich
+<lb/>selbs ze geben schuldig syn.
+<lb/>den letsten tag aprellens 1603.
+<pb n="410" facs="0430"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kanzleiabschrift, St. A. Z. A. 99. 1. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Haltung eines Bären unter der Lederschal</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-172-1</idno>
+        <idno type="uuid">da4084df-c8f9-44cc-b28a-34974d89828f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 478r: Eintrag Melchior Russ d. Å. nach quarta post Laurencij anno etc. lxxvij^</idno>
+          </msIdentifier>
+          <head>Haltung eines Bären unter der Lederschal</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1478-08-12" calendar="julian">1478 August 12—26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 193–194), Nr. 172; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="193" facs="0241"/>
+      <div>
+        <p><lb/>Berr.
+<lb/>Von des beren wegen ist bekent, dz mann jn under die leder schäl binden sol.
+<lb/>Und wer jn entbindet, der sol j lib. ån gnäd ze buß geben. Und ist jm zů pfleger
+<lb/>geben <persName>Hans Mure</persName>. Der sol jn versorgen und jm zů essen geben. – Dz hant r. et c
+<lb/>bekent.
+<pb n="194" facs="0242"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 478r: <hi rend="italic">Eintrag Melchior Russ d. Å. nach quarta post Laurencij anno etc. lxxvij^{o}</hi> <hi rend="italic">= 1478 August 12, vor mitwochen nach Bartolomej anno etc. lxxvij^{o} = 1478 August 26.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG StALU RP 5A fol. 320r, <hi rend="italic">Eintrag Melchior Russ d. Å.: Uff fritag post <persName>Galle</persName>^{1} hant bed rå̄t sich</hi> <hi rend="italic">bekent, das <persName>Petter</persName> Vasbind den beren by v lib. binden und besorgen sol, dz er niemann schaden zů</hi> <hi rend="italic">füg, dann wo er dar über jemann schadenn zů fügte, dz sol Petter Vasbind ab tragen, so ver sin lib</hi> <hi rend="italic">und gütt gelangen mag und nach dem und dann der schad ist.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> [1471] Oktober 18. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

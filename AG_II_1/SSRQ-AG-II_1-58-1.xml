@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Vergabungen an die Pfarrkirche</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-58-1</idno>
+        <idno type="uuid">e3a40e85-ac37-4251-b6ba-d1e38e637515</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Vergabungen an die Pfarrkirche</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1499-11-27" calendar="julian">1499 XI. 27</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 77–78), Nr. 58; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="77" facs="0097"/>
+      <div>
+        <p><lb/>Wir der schulthess vnd rat zů Bern thun kund mit disem brief,
+<lb/>das hüt siner dat | vor vns find erschinen der ersamen vnser lieben
+<lb/>getruwen gemeiner | herschaft lüten vnd vnderthann zů Arburg erber
+<lb/>botten vnd haben vns | zů erkennen geben, als si in taglicher sübung,
+<lb/>ir pfarkirchen in zimlich wäsen | zů setzen vnd dero nuntzung<note>sic!</note> vnd
+<lb/>zůgehörd zů besseren, syen sy in sorgen, wo dz | also beschechen,
+<lb/>das inen von den herrn der <placeName>stift</placeName> Zoffingen abzug vnd ingriff | be-
+<lb/>gegenen, des si mochten entgelten, vnd vns dar vff angerufft, solich
+<lb/>ir | fursorg vnd beswerd zu bedencken vnd inen dawider fursechung
+<lb/>ze tůnd, dero si | sich in künftigem mogen getrosten. Vnd als wir
+<lb/>solich ir beger vnd | anbringen tougenlich vnd der billikeit gemäss
+<lb/>geachtet, haben wir darzu | gewilliget vnd daruff angesehen vnd
+<lb/>beslossen, was gülden, gütz oder | ander nutzung an die berurten
+<lb/>pfarkirchen zů Arburg oder der selben | pfund hinsur geben vnd<note>über der Zeile.</note>
+</p>
+        <p><pb n="78" facs="0098"/><lb/>verordnet wirt, das solichs alles daby beliben vnd | von der selben
+<lb/>kilchen vnd pfrund zů deheinen künftigen ziten, es fye | durch die
+<lb/>herren der <placeName>stift</placeName> Zofingen oder ander, gezogen, sunder von den | ge-
+<lb/>nanten von Arburg in der selben kilchen nutz vnd frommen verwendt |
+<lb/>vnd bekert folle werden, dann wir si ouch daby handthaben, schutzen
+<lb/>vnd | schirmen wollen, wie sich geburt, in craft dis briefs, des zů
+<lb/>vrkund mit vn-|serem anhangendem sigel verwart. Datum mitwuch
+<lb/>nach Katherine in | dem jar, als man zalt von der gepurt Cristi
+<lb/>tusent vierhundert nuntzig vnd | nun jar.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 30,8/25,7 cm (inbegr. 6 cm Falz) im Gemeindearchiv Arburg: Urk. 2; das Siegel ist abgefallen. — Orthographie im Abdruck vereinfacht. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Monnaie</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1241-1</idno>
+        <idno type="uuid">e875f5d3-cf82-41d4-8574-436cef9a43ec</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Monnaie</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1585-09-01" calendar="unknown">1. IX. 1585</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 416), Nr. 1241; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="416" facs="0440"/>
+      <div>
+        <p><lb/>Les seigneurs commis à la <orgName>Chambre des Comptes</orgName>, jointz avec
+<lb/>eulx mr le syndique <persName>Varro</persName>, general des monoyes, ont rapporté . . . qu'ils
+<lb/>sont d'advis, affin que le billon demeure en la ville et que led. maistre
+<lb/>puisse faire battre sans sa perte, aussy que les ouvriers ayent moyen
+<lb/>de travailler continuellement, que ce pris du fin luy soit mis à quarante
+<lb/>quatre florins six solz le marc et suyvant cela:
+<lb/>Que les pieces de trois solz soient fabriquées à raison de 4 d.
+<lb/>8 grains de fin et 2 grains de remède, et en poids 17 quernes et
+<lb/>1 piece et 1 de remede; pour le seigneuriage 1 s. 11 d. pour marc;
+<lb/>et au maistre pour son brassage 12 s. 3 d.
+<lb/>Les solz à raison de 3 d. de fin, 2 grains de remede, 37 quernes
+<lb/>en poids et 2 pieces de remede; pour le seigneuriage 1 s. 11 d. pour
+<lb/>marc; et au maistre pour son brassage, en payant ce qu'il doibt payer,
+<lb/>12 s. 7 d. — Ce qu'estant entendu, a esté arresté qu'ainsy soit faict.
+<lb/>R. C., vol. 80, fol. 124.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

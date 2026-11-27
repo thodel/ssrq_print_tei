@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Dasselbe</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1968-01-01" to-custom="1968-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_10-130.4-1</idno>
+        <idno type="uuid">ca40a372-6b62-4bae-9b5e-042bff59ec0f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Dasselbe</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>SchuR nehmen Bezug auf ihr Mandat1 gegen starcke Bettler, Landstreicher und Zigeuner und auf die Tagsatzungsbeschlüsse vom 25. Februar2 und 14. April 15393, wonach auch die frömbden veldsiechen - - - uß der Eydgno- schaft verwysen werden sollen und befehlen dem Amteuten, das, wo du in diner amptsverwaltung starck pättler oder pättlerin, an denen kein prästen noch lybskranckeyt erschint, ankompst, dieselben rechtvertigest und er- kundest; wann sy dann mit güten bscheid können geben oder sonst arg- wänig personen sind, vencklich annemest und uns überschickest; und die man mit dem seyl und die frouwen mit dem thumysen pinlich fragest; was</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1539-01-01" to-custom="1539-12-31" calendar="julian">1539</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/10 (Das Stadtrecht von Bern X: Polizei, behördliche Fürsorge, S. 467–468), Nr. 130d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_10/BE_I_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="467" facs="0487"/>
+      <div>
+        <p><pb n="468" facs="0488"/><lb/>sy dann verlächen uns des berichtest. Glicherstalt sollt mit den ziginern
+<lb/>handlen und insonders darvor sin, das sy uff unser erdtrych nit trättind,
+<lb/>sonders hindersich gewysen werind, und nit passieren lassen; deßglichen
+<lb/>die frömbden veldsiechen, wo sy nit von iren oberkeiten güt kundtschaft-
+<lb/>brief könnend anzöugen, und argwänig sind, gestrags fürwysen - - -.
+<lb/>P 1.340.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Vgl. c hievor. <hi rend="sup">2</hi> Eidg. Absch. IV Abt. 1C 1067 Nr 647f. <hi rend="sup">3</hi> Eidg. Absch. IV Abt. 1C 1086 Nr 656f, bestätigt am 14. Juni 1539 (aaO 1102 Nr 667g). </p>
+      </div>
+      <div>
+        <p>Bemerkung 1544 September 20: Unter Hinweis auf den Inhalt des vorstehenden Mandats wird bestätigt, daß die Amtleute blöden, kranken und übelmögenden lüten, alters, kranckeyt oder jugent halb unvermöglichen ze arbeiten und ir narung ze gwinnen, deßglichen denen, so vergangnen jars von des mißgwächs wegen von huß scheiden müssen und noch nit von gegenwürtiger thüre wägen heimkeren mögend, das best und handreychung ze thün; aber der heyden und ziginern halb lassends wir by unserm vordrigen ansächen blyben (P 1.341; RM 289.325). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gemeinde Hunzenschwil</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-12.4-1</idno>
+        <idno type="uuid">ae83865e-0e66-4a3c-9e4c-68953e014303</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Gemeinde Hunzenschwil</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 598–599), Nr. 12d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="598" facs="0618"/>
+      <div>
+        <p><pb n="599" facs="0619"/><lb/>c. 1300. Bona et districtus subnotatos tenuit comes quondam de Kiburg usque ad obitum
+<lb/>annum; item districtus in Huntzisle. — Habsb. Urbar II 210.
+<lb/>1312 VI. 29. Die Herren von Rinach besizen Güten zu Huntzisle. — <placeName>UBArau</placeName> 24 n° 25.
+<lb/>1356 V. 12. Schultheiß und Rat zu Aron bezeugen eidlich, das wir für war wissen,
+<lb/>das der twing ze Huntzisle ie und ie gewesen ist, fid wir gedenken, des vromen
+<lb/>ritters herr Berhtolds fäligen von Rinach und <persName>Heinrich Schultheis</persName> fäligen von
+<lb/>Arowe und ir beider kinden und befatzten und enfatzen mit gerichten und andren
+<lb/>dingen den selben twing, als untz har fitt und gewonlich ist in difen landen. —
+<lb/>Das. 77 n° 81.
+<lb/>1530 IV. 21. Zehntgrenzen. — Stadtr. v. Aron 190 n° 95. Vgl. n° 18.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Acta Murensia: ad Hunziswil (Druck: Hintziswil) mansum habemus. — Quellen z. Schweiz. Gesch. III<hi rend="sup">b</hi> 88. 1201. Hunzeliswilre. — Font. rer. Bern I 192; Merz Mittellalt. Burgant. 1 264. 1293 s. unten bei Möriken-Holderbank. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

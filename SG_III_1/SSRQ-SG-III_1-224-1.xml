@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Brunnenordnung</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-224-1</idno>
+        <idno type="uuid">d242390c-e696-4687-a84e-e872551ae6d7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Brunnenordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1695-05-01" to-custom="1695-05-31" calendar="unknown">Mai 1695</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 329–330), Nr. 224; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="329" facs="0362"/>
+      <div>
+        <p><lb/>Aus einer Vereinbarung zwischen den Genossamen von Rufi und Dorf über
+<lb/>den Gründten brunen: Und ist von beid gnosamen abgeredt und ermechret:
+<lb/>[1] Das welche ross wolten darüber tränken und fast mangel wäre des
+<lb/>wasser halben, so söllend die ross kein gewalt han am morgen vor 7 uren und
+<lb/>an abend auch nit nach 3 uren, damit daß küö fech auch köne das wasser
+<lb/>gnüßen, ohne verheindert.
+</p>
+        <p><pb n="330" facs="0363"/><lb/>[2] Weiters das wasser holen in die hushaltigen; also ist es auch abgeredt
+<lb/>und ermeret, das auch niemand solle in wassers nöten wasser holen an morgen
+<lb/>vor 7 uren und an abend nach 3 uren.
+<lb/>[3] Weiters ist es ermeret und abgeredt, daß niemand solle in dem trog
+<lb/>wäschen, weder köll [!] noch gwandt, bei 6 batzen zu buoß.
+<lb/>[4] Und ist über die satzung des brunens von beiden gnossamen [bestimmt],
+<lb/>die söllend ein ufsähen tuon, und wan etwan sey buoßfellig anträffen und dar-
+<lb/>umb leidten, so gehört von der buoß denselben 2 batzen und das überig an
+<lb/>die brunenkosten und seind brunenvogt . . . zu Ruffy . . . und zuo Dorf . . .,
+<lb/>und seind kosten und satzung vor beiden zu Ruffey verleidt und ufgriecht
+<lb/>den gemeinden [!], und war jetz gnosenvogt zuo Ruffey Christen Steiner
+<lb/>und zuo Dorf Balz <persName>Selliner</persName>; die nament ein jedwetter ein brief zuo hand; und
+<lb/>wan es in das künftig mehr kosten würde gäben mit dem brunen, so wurde es
+<lb/>nach beilligkeit [!] demnach abgeteilt wärdem. <persName>Sebastian Förschler</persName> zuo Ruffey.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Archiv der Ortsgemeinde Ruf; Papier, beschädigt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

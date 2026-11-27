@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Deux commissaires du comte Amédée VI de Savoie bornent des pâturages litigieux entre les habitants des Ormonts et ceux d'Ollon. Les Ormonts</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-422-1</idno>
+        <idno type="uuid">20cee123-c485-4001-93e0-72bc630ae0fc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Deux commissaires du comte Amédée VI de Savoie bornent des pâturages litigieux entre les habitants des Ormonts et ceux d'Ollon. Les Ormonts</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1365-08-25" calendar="julian">1365 août 25</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 503), Nr. 422; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="503" facs="0539"/>
+      <div>
+        <p><lb/>[...] Vocatoque cum eisdem <note>= Jean de Blonay, bailli du Chablais, et Guillaume de Caselbone (?), les commissaires.</note> ad predicta adimplenda <persName>Aymonodo Alamandi</persName> vice-
+<lb/>dompno <placeName>Olonis</placeName> ibidem personaliter assistente, metus seu terminos posuerunt et
+<lb/>plantaverunt infrascriptos iubxeruntque <note>sic.</note> poni et plantari videlicet unum termi-
+<lb/>num seu metam in loco vocato ut asserunt ipsi commissarii in «<placeName>Pede plastarie</placeName>»,
+<lb/>prope currentem Aquefrigide a parte occidentali iuxtaque iter tendens de <placeName>Lasiaz</placeName>
+<lb/>de Siz versus <placeName>torrentes de Orginal</placeName> et de Culat qui insimul immiscuntur. Item modo
+<lb/>eodem unum alium terminum sive metam in loco vocato in «<placeName>Pede de Lasiaz</placeName> de
+<lb/>Siz» citra torrentem iuxta iter tendens versus <placeName>Vilant</placeName>  directe precedendo versus
+<lb/>metam vel terminum superius designatum qui a loco presenti «Pedis de Lasiaz
+<lb/>de Siz» videri  potest <note>lect. difficile.</note> fide oculta [...].
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC Ollon, inv. Isabel, Q 5, <hi rend="italic">parchemin double original</hi>, pâli par endroits, 25 x 36,5 cm, signet manuel du notaire Guillaume de Malion. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

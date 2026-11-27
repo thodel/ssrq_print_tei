@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Abzug gegen Seewis (im Prättigau), Fanas und Valzeina</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-143.2-1</idno>
+        <idno type="uuid">67dca3c4-7999-42f4-9a23-8c7d41b25802</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 6, Nr. 8</idno>
+          </msIdentifier>
+          <head>Abzug gegen Seewis (im Prättigau), Fanas und Valzeina</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1795-12-15" calendar="unknown">15. Dezember 1795</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 238), Nr. 143; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="238" facs="0271"/>
+      <div>
+        <p><lb/>Landammann und Rat des Gerichtes Seewis, Fanas und Valzeina urkunden,
+<lb/>daß im fahl unsern allhiesigen beissäßen, denen drei schwösteren Buß, das
+<lb/>ihnen in der grafschaft Gaster auf <placeName>Ambden</placeName> zugefallene erb mit fl 10 abzug von
+<lb/>jedem hundert verabfolget wird, wir in zukunft bei seich [!] etwann ergeben
+<lb/>möchtenden fählen, wann angehörige der grafschaft Gaster allhier in unserem
+<lb/>gericht in eben derlei fählen, wenn von hier dorthin gezogene personen leibs-
+<lb/>erben bekommen oder ihnen sonsten eigentümliche mittel zufallen wurden, wir
+<lb/>ihnen solche um den gleichen abzug, ohne einig andere und fernere hindernuß
+<lb/>wollen verabfolgen lassen. (Schlußformel.) Johann Flütsech, gerichtsschreiber.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 6, Nr. 8. Das gerichts ehren secret insiegel aufgedrückt, unter Papierdecke. Die Urkunde ist ausdrücklich als revers bezeichnet. Weitere ähnliche «Reverse» enthält das Urkundenbuch II von Dominik <persName>Gmür</persName> (Handschrift im Staatsarchiv St.Gallen, Gaster). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

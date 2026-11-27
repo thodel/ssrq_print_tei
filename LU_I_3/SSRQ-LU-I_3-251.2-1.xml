@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Keine frischen Tannen schlagen</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-251.2-1</idno>
+        <idno type="uuid">8d6ec931-6dbf-4396-8d43-83859faeaaa2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 6 fol. 65v: Eintrag Melchior Russ d. Ä. zu oder nach mitwuchenn vor dem sontag Palmaru</idno>
+          </msIdentifier>
+          <head>Keine frischen Tannen schlagen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1485-03-23" calendar="julian">1485 März 23 — April 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 259), Nr. 251b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="259" facs="0307"/>
+      <div>
+        <p><lb/>Ein rüff von holtz wegnn.
+<lb/>Bed rât hant sich bekent und ein rüff laussen tûn, ze<note>Fehlt davor das?</note> <placeName>Littôw</placeName>, an der Emen,
+<lb/>ze <placeName>Ebikon</placeName>, ze <placeName>Hörw</placeName>, ze <placeName>Kriens</placeName>, ze <placeName>Meggen</placeName>, och jn <placeName>Rottenburger</placeName> ampt und ze
+<lb/><placeName>ring umb unser statt, niemannna</placeName> dehein tannenn höwen sol, so frûsch sy sigen,
+<lb/>jung ald alt, by iij ß bûß von jegklichemm stock, än gnäd. Und sol je einer den
+<lb/>andrenn leiden by dem eid.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 6 fol. 65v: <hi rend="italic">Eintrag</hi> Melchior Russ d. Ä. zu oder nach mitwuchenn vor dem sontag Palmarum anno domini lxxxv = 1485 März 23, vor oder zu mendag nach der osterwuchen = [1485] April 11. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. Nrn. 162, 211, 314. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

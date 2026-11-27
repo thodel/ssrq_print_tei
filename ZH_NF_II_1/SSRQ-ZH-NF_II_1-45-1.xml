@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gantbrief</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-45-1</idno>
+        <idno type="uuid">388b9995-6928-4bc4-89e8-31b992e6690c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Kloster Wettingen, Urk. Nr. 1320</idno>
+          </msIdentifier>
+          <head>Gantbrief</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1525-10-19" calendar="julian">1525 Oktober 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 137–138), Nr. 45; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="137" facs="0165"/>
+      <div>
+        <p><lb/>BmuR urkunden, das alle die gerechtigkeit, so die unseren <persName>Rüidj</persName> unnd <persName>Clein</persName>-
+<lb/>heinj, die Winkler von Hochfeldenn, gehept hand an jrem güet, genant <placeName>Meriß</placeName>-
+<lb/>halden, daselbs zü Hochfelden gelegen, lut der briefen durch unser jngewyner
+<lb/>jngewunen und demnach von der cleger anrüffen wêgen veyl gerüfft worden
+<lb/>dristund und mer als recht ist, und niemas mer darumb pietenn noch gebenn wolt
+<lb/>dann der erwurdig geistlich her Anderes, abt zü Wettingen, unser lieber her und
+<lb/>frund, von wegen sins gotshuß. Dem selben ouch sollichss alles und besonnder
+<lb/>Rüidj und Cleinheinis der Winklerenn rechtung, so sy darann wie obstatt gehept
+<lb/>hand, umb nüin und zwentzig mut, dru fiertel und vierthalb ymi kernen usstends
+<lb/>zins zu kouffen geben worden, ouch jm umb unnd fur solliche sum pliben und
+<lb/>verstandenn. Unnd wann sollichss nach unser statt recht unnd gewonheit be-
+<lb/>schechen und volfürt ist, so habenn wir unser statt Zurich secret jnsigel offenn-
+<lb/>lich laßen henken an dißenn brief. Der geben ist am nunzehenden tag winmonet
+<lb/>1525.
+<pb n="138" facs="0166"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: StAAG, Kloster Wettingen, Urk. Nr. 1320, Perg. 19 x 14 cm, Falz 3 cm. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

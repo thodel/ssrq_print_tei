@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ziegelpreis</title>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_1-129-1</idno>
+        <idno type="uuid">f84012d3-c3bd-4332-8851-40ed2adb0e5e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ziegelpreis</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1754-11-22" calendar="unknown">1754 November 22</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 319–320), Nr. 129; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="319" facs="0388"/>
+      <div>
+        <p><lb/>Aus sonderen gnaden haben ugghh. und obern einer gemeint von Vitznau als welche
+<lb/>wegen erlittnen sturmwind an den tächern viles unglück ausgestanden, in ansehung ihrer
+<lb/>35
+</p>
+        <p><pb n="320" facs="0389"/><lb/>armnoth und bedürftigkeit die ziegel in dem preis, wie es die burger haben, zuo reparation
+<lb/>ihrer tächer aus dem oberkeitlichen ziegel hütten verabfolgen lassen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StA LU RP 106, S. 91 Bemerkung: In der Stadt Luzern wurden die Verkaufspreise für Ziegel von der Obrigkeit niedrig gehalten. Die Ziegelpreise für die Landschaft lagen ungefähr um 20 % höher. Die Mehreinnahmen kamen dem Ziegler zugute (vgl. 1660 Mai 24; StA LU RP 73, fol. 173v). 100 Ziegel kosteten in der Stadt 25 ß, ausserhalb derselben 30 ß. Ein Fässchen Kalk wurde in der Stadt für 30 ß verkauft, ausserhalb derselben für 36 ß. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

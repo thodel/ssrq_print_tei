@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Dingszehren</title>
+        <editor>
+          <persName>
+            <forename>Pascale</forename>
+            <surname>Sutter</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2007-01-01" to-custom="2007-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-II_2_1-180.7-1</idno>
+        <idno type="uuid">104a7054-fb72-499a-bd4a-93df2f119c28</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Dingszehren</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1680-09-05" calendar="unknown">1680 September 5</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG II/2/1 (Rechtsquellen der Stadt und Herrschaft Rapperswil (mit den Höfen Busskirch/Jona, Kempraten
+    und Wagen), S. 550–551), Nr. 180g; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_II_2_1/SG_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="550" facs="0624"/>
+      <div>
+        <p><lb/>Dingszehren unndt dzings-weinzollen über die gasß ist ins gemein verpotten bej
+<lb/>10 liber bueß ohne gnadt für iedes mahl so wol von dem würthen alß von dem
+</p>
+        <p><pb n="551" facs="0625"/><lb/>gast unndt wellicher die bueß nit zuebezahlen hete, der solle 2 täg unndt nächt^e in
+<lb/>waßer unndt brodt mit der gefangenschafft belegt werden. Eß soll auch ieder
+<lb/>würth unndt weinschänckh die hierwider verfehlende bey seinem eydt auch bey
+<lb/>obgesetzter straff leiden unndt angeben. Soll im mandat verlesen werden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="font_change">Ratsprotokolle:</hi> <hi rend="italic">StadtARap, Bd. B 15b, S. 449, Pap. 21 x 34 cm; ebenso Ratsurteilbuch: Stadt-</hi> <hi rend="italic">ARap, Bd. B 53, fol. 228r, Pap. 28 x 42,5 cm.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">BEMERKUNG</hi> 1681 Juni 30. Rapperswil: Die Verordnung wegen des Zingszehrens wurde von beiden Räten be- stägtigt (<hi rend="italic">Ratsprotokolle: StadtARap, Bd. B 15b, S. 491; vgl. auch S. 74; B 28, S. 377</hi>). </p>
+      </div>
+      <div>
+        <p>a Dahinter folgt gestrichen: lisch. b Dahinter folgt gestrichen: solle. c Dahinter folgt gestrichen: mehr oder. d Dahinter folgt gestrichen: sein. e Dahinter folgt gestrichen: bei. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

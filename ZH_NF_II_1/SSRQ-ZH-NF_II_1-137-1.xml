@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rechte der Stadt Zürich zu Oberhasli</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-137-1</idno>
+        <idno type="uuid">e69d72eb-1731-46b1-9f75-626bfcef2dae</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH F IIa 272 fol. 151, Kopiar der Vogteirbare der Stadt Zürich</idno>
+          </msIdentifier>
+          <head>Rechte der Stadt Zürich zu Oberhasli</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1500-01-01" to-custom="1500-12-31" calendar="julian">s. d. [um 1500]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 309–310), Nr. 137; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="309" facs="0337"/>
+      <div>
+        <p><lb/>Jtem zü Oberhaßle sind zwing und benn, öch all büßen miner herren von Zúrich,
+<lb/>als verr jr holtz und veld gant. Und welicher sinen hushablichen sitz da hât und
+</p>
+        <p><pb n="310" facs="0338"/><lb/>sin eigen bröt da yssset, der git miner herren oberfögt ein vasnacht hün, hät vor
+<lb/>jären zů gehört <persName>Heinrichen von Rümmlang</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAZH F IIa 272 fol. 151, <hi rend="italic">Kopiar der Vogteirbare der Stadt Zürich.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Der abgedruckte Eintrag über Oberhasli erscheint in dem gegen 1485 angelegten Vogteirbar</hi> <hi rend="italic">als Nachtrag.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

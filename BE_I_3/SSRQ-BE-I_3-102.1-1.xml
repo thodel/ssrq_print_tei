@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verpflichtung Hemmans von Grünenberg</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1945-01-01" to-custom="1945-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_3-102.1-1</idno>
+        <idno type="uuid">50d7e8e2-9e24-4fc0-a904-4f8860d0c950</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Verpflichtung Hemmans von Grünenberg</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1391-02-13" calendar="julian">13. Februar 1391</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 275–276), Nr. 102a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="275" facs="0293"/>
+      <div>
+        <p><lb/><persName>Henman von Grünenberg</persName> gelobt: „wenne ich oder min erben, ob
+<lb/>ich nüt were, die herschaft Arwangen erlidigent und erlöset hant
+<lb/>oder jemande gónde ze lösende von <persName>Henman Murnhart</persName> ze Basel oder
+<lb/>von sinen erben, ob er nüt were, umb die summe gütes noch des
+<lb/>brieves wisung, den er von mir hat, das ich da by dem eyde, so ich
+<lb/>har umb liplich gesworn han zen heilgen mit ufgehepter hant und
+<lb/>gelerten worten, vorhin besorgen sol und versechen, das die von Berne,
+<lb/>noch die iren in einem gantzen jore noch der lidegunge von dem
+<lb/>selben slosse Arwangen weder dar uß nach dar yn werdent geschediget,
+<lb/>ane alle geverde. Und binden ouch dar zů mich und min erben by
+<lb/>--- minem geswornen eyde den --- von Bern mit disem briefe“.
+<lb/>Siegelvermerk. Datum.
+<pb n="276" facs="0294"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: St. Fach Aarwangen. Pergament 40 × 9 und Falz 1,2 cm. Siegel des Ausstellers hängt, leicht beschädigt. Wann die Verpfändung an Murnhart stattfand und wann die Auslösung aus der Pfandhaft, ist nicht ersichtlich. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

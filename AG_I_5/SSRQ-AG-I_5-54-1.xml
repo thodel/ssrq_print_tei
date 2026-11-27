@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bestätigung der Freiheiten der Stiftskirche</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-54-1</idno>
+        <idno type="uuid">a34963ee-8716-475d-9435-e236a4b00ba3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Zofingen- Stift 228. Am Pergamentstreifen ist wohl erhalten in Wachsschale das</idno>
+          </msIdentifier>
+          <head>Bestätigung der Freiheiten der Stiftskirche</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1407-01-01" to-custom="1407-12-31" calendar="julian">1407</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 87), Nr. 54; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="87" facs="0107"/>
+      <div>
+        <p><lb/><persName>Friderich</persName> von gots gnaden herzog ze Österr[eich] ze Steyr ze
+<lb/><placeName>Kärnden</placeName> vnd ze <placeName>Krain</placeName>, graf ze <placeName>Tyrol</placeName> etc. nimmt, als wir von orde-
+<lb/>nung wegen der hochgeporn fürten vnsrer lieben brüder hie in difen
+<lb/>landen beliben sein vnd aller sachen, sunder all gnad freyhait vnd
+<lb/>gewonhait ze bestätten ze geben vnd die ze vernewen, gantzen vnd
+<lb/>vollen gewalt haben, Propst und Kapitel zu Zouingen in besondern
+<lb/>Schirm und Gnade und bestätigt ihnen ihre Freiheiten und guten Ge-
+<lb/>wohnheiten, als ob sie wörtlich in den Brief geschrieben wären, damit sie
+<lb/>dabes payd in der statt vnd auff dem land beleiben vnd die haben
+<lb/>vnd nyeffen, als sy von alter her genoffen vnd gehabt haben, doch
+<lb/>vnsern prüdern vns vnd vnsern erben an dem vogtrecht vnd andern
+<lb/>vnsern rechten vnuergriffenlich. Geben ze Schaffhausen 1407 II. 1.
+<lb/>(an vnsrer frauen abent der Isechtmesse).
+<lb/>Unterfertigung unter dem Falz: d[ominus] d[ux] per conf[ilium].
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 32,5/28,5 cm (inbegr. 5,4 cm Falz) im Staatsarchiv Argau: ZofingenStift 228. Am Pergamentstreifen ist wohl erhalten in Wachsschale das (rote) Siegel eingehängt. Abschrift: Kopialbuch Z 99 ff daselbst. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

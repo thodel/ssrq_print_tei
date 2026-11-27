@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hasle. Rückkauf der Güter des Arnold von Brienz</title>
+        <editor>
+          <persName>
+            <forename>Josef</forename>
+            <surname>Brülisauer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_7-4-1</idno>
+        <idno type="uuid">56d80b5c-7ecb-4042-bf06-08604a781446</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Hasle. Rückkauf der Güter des Arnold von Brienz</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1270-10-04" calendar="julian">1270 Oktober 4</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/7 (Das Recht des Amtes Oberhasli, S. 3–4), Nr. 4; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_7/BE_II_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="3" facs="0047"/>
+      <div>
+        <p><lb/>Pateat universis quod ego Philippus advocatus de Briens bona quondam domini
+<lb/>Arnoldi militis de Briens a domo et fratribus sancti Lazari in Urania pro viginti
+<lb/>marcis legitimo venditionis titulo comparavi promittens bona fide me soluturum
+<lb/>fratribus predictis argentum iamdictum certis terminis datis ad hoc fideiussoribus
+<lb/>domino Úlrico milite villico de Kussnach, Nôggero de <placeName>Littowa</placeName>, Arnoldo uf der
+<lb/><placeName>Mura</placeName> et Úlrico de Obernowe sponte se obliganti&lt;bus me solution&gt;*e cessante se
+<lb/>recipiant in obstagium usque ad solutionis effectum debitum permansuri. Tenore
+<lb/>presentium me obligando ad non petendum deinceps per me seu meos successores
+<lb/>exhibitionem warandie a fratribus supradictis aut eorum successoribus sed ipsis ab
+<lb/>ea totaliter inposterum absolutis. In cuius testimonium presens instrumentum sigil-
+<lb/>lis discreti viri Heinrici decani et incurati Lucernensis et meo extitit roboratum.
+<lb/>Datum anno domini M°CC°LXX°, III° nonas Octobris, indictione XIII°.
+<pb n="4" facs="0048"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Klosterarchiv Seedorf. Original. Pergament. 11.5 × 10.5. Siegel: abhangend, 1. defekt, 2. ab. Druck: Gfr 12 (1856) 14; 41 (1886) 26; F II. 749 N 694. </p>
+      </div>
+      <div>
+        <p>a) Alle Drucke ergänzen die Lücke (ein Loch im Pergament) mit obliganti[bus quod m]e. T. Schieß schlägt in QW I/1. 470 N 1046 wohl richtig die Version vor: obliganti[bus me solution]e cessante. </p>
+      </div>
+      <div>
+        <p>Bemerkungen: 1. Es handelt sich wohl nur um den Rückkauf der Güter im Berner Oberland, nach der früheren Bestätigungsurkunde vor allem um Besitzungen im <placeName>Haslital</placeName> (R. Durrer, Die Freiherren von <persName>Ringgen</persName>- berg. In: Jahrbuch für Schweizerische Geschichte 21 [1896] 216). 2. 1275 November 17. Vogt Philipp von Ringgenberg verkauft dem Sohn des Leutpriesters von Hasle ein Gut zu Brienz, das einst Ritter Arnold von Brienz gehört hatte (StABern, Fach Interlaken. Or. Perg. Druck: F III. 148 N 153). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

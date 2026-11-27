@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Laienzehnt zu Mühleberg – a)</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1952-01-01" to-custom="1952-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_5-39.1-1</idno>
+        <idno type="uuid">47287ba6-dd1c-410a-a4c3-7317875d0b2f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Laienzehnt zu Mühleberg – a)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1463-01-01" to-custom="1463-12-31" calendar="julian">1463</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/5 (Das Recht des Amtsbezirks Laupen, S. 52–53), Nr. 39a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_5/BE_II_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="52" facs="0120"/>
+      <div>
+        <p><lb/><persName>Gilian Schüchmacher</persName> und Peter Bergers von Müllenberg verkaufen um
+<lb/>36 Rhein. Gulden dem erberen Hennsli Schüchmacher von <placeName>Brünnen</placeName> und
+<lb/>allen sinen erben oder der persone, so disen brieff mit sinem willen innhat,
+<lb/>namlich dryg mütt dinckels yerliches zinses, alle järe uff sant Andreas
+<lb/>des heiligen zwölffbotten tag vallende, für fry lidig eigen, von, uff und ab
+<lb/>ünserm korn und hōw zechenden zů <placeName>Nider Müllenberg</placeName>, ist ein viertel,
+</p>
+        <p><pb n="53" facs="0121"/><lb/>und was vor zitten Sarbachs. Erbetenes Siegel des Hannsen <persName>Frecklin</persName>,
+<lb/>seckelmeister und des rattes ze Bern.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1)</hi> es folgt und Nüweneck, eingerahmt. </p>
+      </div>
+      <div>
+        <p>St. Fach Stift. Pergament 29.5 × 21 cm; Siegel abgefallen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

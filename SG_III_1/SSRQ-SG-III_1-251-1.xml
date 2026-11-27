@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kirchenordnung</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-251-1</idno>
+        <idno type="uuid">0648c1c1-a2f7-47a9-a018-9344e748f2fc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kirchenordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1600-01-01" to-custom="1600-12-31" calendar="unknown">um 1600<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen), Nr. 251; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="364" facs="0397"/>
+      <div>
+        <p><lb/>Hernach volgedt das inkommen der pfarpründ zů Benken, wie
+<lb/>auch, was ein pfarherr daselbst zů tün schuldig sige.
+<lb/>[1] Erstlichen hat ein pfarherr alle wochen an barem gelt 2 gulden.
+<lb/>[2] Us dem jarzitzbůch über die zwenzig guldin nach lut desselbigen.
+<lb/>[3] Von einer yeden hushaltung ein zügi holz; doch muß der pfarherr das-
+<lb/>selbig in sinem costen lassen ufmachen.
+<lb/>[6] An der kirchwyhung die malzydten wie anderen priesteren.
+<lb/>[7] Hus und hofstadt sampt den bäumen, ein krudtgarden und haufland<hi rend="sup">3</hi>.
+<lb/>Es folgen die Pastorationspflichten des Pfarrers:
+<lb/>[4] Item er sol sich flisen, so vill im möglich gestyfft in glicher früöe [!] in
+<lb/>die kilchen ze gan, damit er dem arbeider dest bese gelegenheid mache.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Papierheft im Pfarrarchiv Benken; beschädigt; Seitengröße 16,5 × 11,5 cm. Auf den letzten Seiten ein Verzeichnis der Meßgewänder und der kirchlichen Geräte. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

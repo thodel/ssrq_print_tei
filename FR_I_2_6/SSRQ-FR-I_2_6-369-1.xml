@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance pour la tenue de la justice (identique à l’ordonnance 372)</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-369-1</idno>
+        <idno type="uuid">2936ce4f-9b2f-46bd-a748-8f24be0525be</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc001060" xml:lang="de">Fribourg</settlement>
+            <repository xml:lang="de">Staatsarchiv Freiburg</repository>
+            <idno xml:lang="de">StAFR Législation et variétés 5 a</idno>
+          </msIdentifier>
+          <head>Ordonnance pour la tenue de la justice (identique à l’ordonnance 372)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1429-06-18" calendar="julian">1429 juin 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 283), Nr. 369; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="283" facs="0296"/>
+      <div>
+        <p><lb/>Pour tenir la justice
+<lb/>Est orduna le XVIIIe jour de juing, l'an mil CCCC° et XXIX, per messeigneurs
+<lb/>consel et sexanta que le jour que l'on voudra tenir justice, que les gaïtes fieront
+<lb/>VII ou VIII cop a [la] cloche de la gaïte et puis après bien al'isir de la grossa
+<lb/>clochi VII ou VIII cop. Et que l'on ne tiegnie justice quant l'on seraz eis feires
+<lb/>de Genevaz jusque XV jour après loz jour que ly feirez de Genevaz commence.
+<lb/>Et se tiegnie ly justice devant disnar a l'oura que plaira et vendra bien a mon-
+<lb/>seigneur l'avoyé. Et que ly justice cessoit dix la Saint Jaquemoz jusques a la
+<lb/>Saint Bartholomey¹ forque deis cas et deis choses acostumees.ᵃ
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>B¹: AEF, Législation et variétés 5 a (dite 1ère collection des lois), fol. 103, n° 369. Autre copie, fol. 103v, n° 372. Ed.: R.D., n° 520. </p>
+      </div>
+      <div>
+        <p>ᵃ Cancellé. – A droite du titre, main de F. Gurnel: Gricht. </p>
+      </div>
+      <div>
+        <p>¹ Soit du 25 juillet au 24 août. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

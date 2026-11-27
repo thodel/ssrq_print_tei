@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le tarif des émoluments de justice</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-248-1</idno>
+        <idno type="uuid">723083c1-6c38-4464-87f4-4ce11c09a4d4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 40</idno>
+          </msIdentifier>
+          <head>Le tarif des émoluments de justice</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Sous le titre de Nouveau tarif et reglement des emoluments dus aux cours de justice baillivales et inferieures du Pays de Vaud, pour causes civiles et crimi- nelles, Berne fixe pour la première fois dans un seul tarif les montants des émo- luments des justices inferieures, baillivales et criminelles. Le tarif remplace le titre sur les émoluments de justice des Loix et Statuts de 16161 et abroge toute autre loi, coutume ou usage dans cette matière, dans l'ensemble du Pays de Vaud, y compris Lausanne et les localités régies par un autre droit que les Loix et Statuts.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1747-03-13" calendar="unknown">1747 mars 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798), Nr. 248; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="679" facs="0726"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 40 (livret fr.). Autres références: ACV Ba 8, 10; Ba 23, 6, p. 159–187, Ba 30, 3, p. 396 ss; Ba 33, 10, p. 460 ss; Ba 45. </p>
+      </div>
+      <div>
+        <p><hi rend="font_change">REMARQUES</hi> Dans la pratique, l'uniformisation des émoluments de justice dans l'ensemble des bailliages ro- mands visée par le tarif du 13.3.1747 ne se réalise pas du jour au lendemain. Une vingtaine d'années plus tard, le Conseil des deux cents constate que le tarif est mal appliqué et arbitrairement interprété. Une révision est effectuée le 30.6.1769. Le tarif révisé est également imprimé<hi rend="sup">2</hi>. En 1773, Le Conseil rappelle à la ville de Lausanne qu'elle est tenue d'observer le tarif révisé de 1769<hi rend="sup">3</hi>. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Cf. Loix et Statuts de 1616, III, XXIV, fol. 491 ss. <hi rend="sup">2</hi> Cf. ACV Ba 44 (livret fr.); Ba 11, 9 (livret fr. collé entre p. 122 et 123), Ba 25, 12 (livret fr. collé entre p. 479 et 480). Copies manuscrites: ACV Ba 23, 8, p. 189 ss; Ba 24, 4, p. 1 ss et Ba 33, 14, p. 307 ss. <hi rend="sup">3</hi> Cf. la lettre du Conseil du 25.11.1773, ACV Ba 33, 15, p. 247 ss. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

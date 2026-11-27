@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kesslerordnung</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-147-1</idno>
+        <idno type="uuid">3967331f-dc5e-417e-98b9-7e2ffd52269c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 162v</idno>
+          </msIdentifier>
+          <head>Kesslerordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1431-07-11" calendar="julian">1431 Juli 11 oder danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 112–113), Nr. 147; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="112" facs="0162"/>
+      <div>
+        <p><lb/>[1] Wir haben unsern kessleren gönnen, das kein frömder kessler in unser statt
+<lb/>noch in allen unsern gebietten nit kesseln noch werken noch veil haben sol, us-
+<lb/>gnomen uff offnen jarmergkten. Wer aber das überfüre und darüber in unsern
+<lb/>gebietten veil hette oder kesslete, der frömde were oder ir geselleschafft nit en-
+<lb/>pfangen hette, das si den hefftten mögen und einemm richtter antwürten, wo dz
+<lb/>denn sye, dz der darumb gestrafft werde. Doch das si nieman<note>Über der Zeile (wohl von der Hand Friunds) für gestrichen den.</note> nit steigrenn sollen
+<lb/>und ouch nit verkomen miteinandern deheines ufsatzzes, also das einr alz tür
+<lb/>gebe alz der ander, und arm lüt denn dar dur möchten beswert werden, wann,
+<lb/>wenn uns semlichs fürkeme, so wöllen wir diss wider absprechen.
+<lb/>[2] Wöllen aber unser güten fründ von <placeName>Zürich</placeName> jnen gönnen, diss uff offnen
+<lb/>jarmergkten ouch ze halten, so wöllen wir das ouch tün, sider unser güten fründ
+<lb/>von <placeName>Bern</placeName> den jren des gönnen<note>nn mit überzähligem Schaft.</note> hant<note>RQ BE 1/8/1 S. 455 f. Nr. 184a.</note>.
+<lb/>[3] Und sol diss bestän untz uff unser widerrüffen. Doch hant die kessler her
+<lb/>wider versprochen, wz kesseln oder geschirres ir hantwerk an treffent etc. iemant
+<lb/>entragen wird, das solte denn gemein hantwerk abtragen und bezaln.
+<pb n="113" facs="0163"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 162v (alt 133v): <hi rend="italic">Eintrag Johannes Fründs zu oder nach 4^{a} post Ůlrici = [1431]</hi> Juli 11. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Hans Kiel, RP 4 fol. 23v: Von der kesßler wegen. 2. Zur Datierung vgl. Nr. 145 Bemerkung 3. – Zur Sache vgl. die Nr. 74, RQ LU 2/2 (Willisau) 2 Nr. 40 und Dubler, Handwerk, Gewerbe S. 86 ff., bes. S. 88. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

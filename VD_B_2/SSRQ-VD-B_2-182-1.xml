@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Otto de Strassberg, bailli impérial, confirme les privilèges particuliers de certains marchands résidant à Payerne</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-182-1</idno>
+        <idno type="uuid">879bfea7-0d99-41ef-8f84-6f8cff309bb0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Otto de Strassberg, bailli impérial, confirme les privilèges particuliers de certains marchands résidant à Payerne</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1303-11-01" to-custom="1303-11-30" calendar="julian">1303 novembre</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 207–208), Nr. 182; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="207" facs="0243"/>
+      <div>
+        <p><lb/>Nos, Otho comes de Straperch, serenissimi principis domini <persName>Alberti</persName> dei gratia
+<lb/>Romanorum regis et semper augusti ballivus per Burgundiam generalis, notum
+<lb/>facimus universis quod nos auctoritate predicti domini regis et nostra, tenore pre-
+<lb/>sencium, confirmamus Francisco et Iaquemino fratribus et Ruffino dictis de
+<lb/><persName>Gorzano</persName> civibus et mercatoribus astentibus ac sociis, heredibusque et familie
+<lb/>eorundem, omnes libertates et condiciones quas eisdem per decem annos bur-
+<lb/>genses et communitas de Paterniaco concesserunt prout in quadam littera con-
+<lb/>fecta super libertatibus et condicionibus predictis plenius continetur<note>Ce document n'a pas été retrouvé.</note>, mandamus
+<lb/>siquidem et precipimus auctoritate qua supra burgensibus et communitati de
+</p>
+        <p><pb n="208" facs="0244"/><lb/>Paterniaco predictis in quantum possimus, ut dictos mercatores socios, heredes
+<lb/>et familiam eorumdem contra omnes pro posse suo custodiant, manuteneant et
+<lb/>defendant et specialiter contra nos si contra ipsos mercatores, socios, heredes et
+<lb/>familiam eorumdem aut aliquem ex ipsis iniuste vel indebite, quod absit, aliquid
+<lb/>faceremus.
+<lb/>Et promittimus bona fide loco iuramenti pro nobis et omnibus nobis adhaeren-
+<lb/>tibus quod contra presens instrumentum sive contra predicta vel aliquid ex eis
+<lb/>facto verbo vel consensu non veniemus per nos vel per alium in futurum.
+<lb/>In cuius rei testimonium nos dictus ballivus sigillum nostrum presentibus
+<lb/>duximus apponendum.
+<lb/>Datum mense novembri anno domini millesimo tercentesimo tercio.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC Payerne, E 1/3, <hi rend="italic">parchemin original</hi> 26,5 x 10,5 cm, fragment de sceau pendant en cire naturel- le du comte Otto de Strassberg. – <hi rend="italic">Copie et traduction</hi>: AC Payerne, E 7, no. 7. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

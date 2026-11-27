@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Compagnies de la Ville</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-1546-1</idno>
+        <idno type="uuid">6b079923-56db-4a88-a54d-28dfb6facde0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Compagnies de la Ville</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1621-05-08" calendar="unknown">8. V. 1621</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 5), Nr. 1546; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="5" facs="0045"/>
+      <div>
+        <p><lb/>A esté arresté que la premiere sepmaine après la Pentecoste la
+<lb/>reveue des compagnies de la Ville se face aux boulevards du Pin,
+<lb/>de <placeName>Rive</placeName> et St Gervais, chacune selon son quartier; et que les capi-
+<lb/>taines tiennent main que chacun soit fourni des armes qui lui seront
+<lb/>enjointes. Que ceux qui ne seront obeissans à leur commandements
+<lb/>soyent par eux amendez selon l'advis du chef du quartier. Et que
+<lb/>les subjects de la Seigneurie soyent distribuez sous lesd. compagnies.
+<lb/>Le tout par l'advis de monsieur le syndicque de la garde, auquel
+<lb/>est mandé de tenir main à ce que le present arrest soit executé.
+<lb/>R. C., vol. 120, fol. 130.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

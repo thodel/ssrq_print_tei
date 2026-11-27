@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hôpital</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1109-1</idno>
+        <idno type="uuid">836fb574-5f4b-4759-bc71-2e8dfff995a9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Hôpital</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1569-07-28" calendar="julian">28. VII. 1569</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 279), Nr. 1109; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="279" facs="0303"/>
+      <div>
+        <p><lb/>Les seigneurs commis ont rapporté s'estre assemblés à l'hospital
+<lb/>et avoir advisé ce qui a esté conclu et arresté, assavoir que desormais
+<lb/>[nul] ne sera receu à l'hospital pour y estre nourry et entretenu de tous
+<lb/>ceux qui ont corps pour pouvoit gagner leur vie; et d'entre les ma-
+<lb/>lades et impuissans, nul ne soyt receu s'il n'est citoyen ou bourgeois,
+<lb/>comme d'ancienneté, sans licence expresse du Conseil.
+<lb/>Quant aux enfans, soyent filz ou filles, ne seront receus aud.
+<lb/>hospital dès qu'ilz auront passé l'age de xij ans, ains seront laissés
+<lb/>à leurs parens, s'il est possible, ou mis à mestier avec pension, prix
+<lb/>d'apprentissage et obligation de terme de deux, trois, quatro ou cinq
+<lb/>ans, heu esgard à la qualité de la personne, du mestier et du temps.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

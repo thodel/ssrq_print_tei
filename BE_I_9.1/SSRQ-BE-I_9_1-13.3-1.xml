@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Brunnmeisters alte ordnung</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1967-01-01" to-custom="1967-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_9_1-13.3-1</idno>
+        <idno type="uuid">e88d3f90-079d-4985-ad0e-3b535debda11</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Brunnmeisters alte ordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1538-01-01" to-custom="1538-12-31" calendar="julian">vor 1538<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/9.1 (Das Stadtrecht von Bern IX: Gebiet, Haushalt, Regalien, S. 41), Nr. 13γ; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_9.1/BE_I_9.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="41" facs="0069"/>
+      <div>
+        <p><lb/>1. --- Ein jeder brunnmeister, der uf osterm zu disem ampt --- ver-
+<lb/>ordnet wirt, soll demnach in Sant <placeName>Gallen</placeName>-wädel rören houwen, das er also
+<lb/>ein gantz jar zu der statt nodturft versehen sye.
+<lb/>2. Er soll die brugg vor dem obren thor und vor der Gollattenmatthor
+<lb/>mit der beschiesi in güten ehren und buw halten; darzu auch die usser
+<lb/>brugg im <placeName>Sulgenbach</placeName> und an der Künitzstraß mit der bschiesse. MgH lie-
+<lb/>fern ihm das geschnittene Holz zu diesen Brücken; er soll aber das holz sel-
+<lb/>ber in sinem kosten houwen und machen ---.
+<lb/>Stadarchiv Bern. Bauamts alter urbar I 31 ff.
+<lb/>δ) Den bach, so an der Matten in den eegraben gat, sollen die Bauherren
+<lb/>auf Kosten der Stadt in einem Teilstück bei der färby oder mangi unterhalten,
+<lb/>weiter unten soll jeder hinder sinem hus den --- bach in sinem eigen
+<lb/>costen, ohne Kosten der Stadt machen und in wärt behalten.
+<lb/>Den <placeName>schlyfebach</placeName> --- an der Matten, so an die schlyfe louft, den söllent
+<lb/>die buwherrn in der stat costen, am anfang das schloß, wend und brügkli
+<lb/>machen, und demnach für nider ein jeder von dem sinen bis zu dem brückli
+<lb/>ob der schlyfe; dieselbig bruck aber bis an die schlyfe sol auch in der stat
+<lb/>costen gemacht und erhalten werden.
+<lb/>aaO 42.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bemerkungen 1. Über die Ermächtigung, Bauten auf Kosten der Stadt ausführen zu lassen, ergingen öfter Beschlüsse; so 1675 August 30, (P 8.9), 1687 Juli 6. (V 395 Ziffer XIV), eingehend 1694 (Nr 18, Ziffer 14 hienach). 2. 1614 November 28: Gehalt des Bauherrn vom Rat in Geld jährlich 320 % (P 3.382). 3. 1635 Februar 20: Bauherr vom Rat hat die Direktion der eisenkammer und verwahrt deren Schlüssel (P 5.54). 4. 1668 September 1: Bauherr vom Rat ist ermächtigt, Bauholz (bis zu 4 Stück) zu bewilligen (P 7.427). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

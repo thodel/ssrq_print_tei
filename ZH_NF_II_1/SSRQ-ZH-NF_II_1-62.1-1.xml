@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzugsbriefe – a)</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-62.1-1</idno>
+        <idno type="uuid">e01a115f-a89e-4460-9627-c63f9d76f9c7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH B V 4 fol. 96</idno>
+          </msIdentifier>
+          <head>Einzugsbriefe – a)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1529-05-24" calendar="julian">1529 Mai 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 166–167), Nr. 62a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="166" facs="0194"/>
+      <div>
+        <p><lb/>BmuR urkunden, das unnser lieb und getruw gmeyn jnsessen der gmeind zü
+<lb/>Ober-, Nyder- und Eneth Höry jr bottschafft vor unns gehebt und erscheyndt ha-
+<lb/>bend, das sy mit den frömbden jnzüglingen mergklich beschwert unnd übersetzt
+<lb/>wurdint, unnd unns dar uff angerufft und gebetten, wir weltind sy myt eynem ge-
+<lb/>burlichen jnzug gelt bedenken und glycher gstalt wie ander die unsern verse-
+<lb/>chen. Also habend wir angesechen söllich jr bytt und die nach gstalt jrer sachen
+<lb/>zymlich geachtet unnd jnen daruff vergunst, verwilget und zu gelaßen, das ein
+<lb/>jeder, der zü jnen zichen und by jnen huß hablich sin will, ouch tryb, tratt, wun
+<lb/>und weyd nutzen unnd bruchen, jnen züvor sol geben und ußrichten funff pfund
+<lb/>unsere muntz und werung, die zü jr gmeind nutz behalten unnd angelegt und
+<lb/>sunst anderer gstalt nit verthann werden, ouch mit dem geding und vorbehaltung,
+<lb/>das die, so uff jr eygen [?] hofstetten und güter dhahin [!] züchend oder jnn le-
+<lb/>chenwyß buwend, jnen nuzet zu geben schuldig sin sollind, sonnders die selben
+<lb/>fryg uff zuchen lasßen. Siegelvermerk. Mentags vor Corporis Christi 1529.
+<pb n="167" facs="0195"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Konzept: StAZH B V 4 fol. 96. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG 1526 Juni 4. Vor dem Gericht des Neunamtes beruft sich die Gemeinde Höri als Beklagte auf eine bereits damals vorhandene Satzung über das Einzugsgeld (StAZH A 135.1 Nr. 38): Was fernd ergangen sige, dar umb gebendt sy yetz gar undd gantz kein antwurt, ursachen halb, min heren sigend die, so uff dis jar jnen ein nuwen vogt geben habendt; myt dem selben vogt als jre rechten oberhand, jn bin wesen der gmeind, habend sy ein nuw recht undd satzung gmacht, welen gunn [?] undd gwerb oder gütter bin jnen koufft, was der selbig geben sölle. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

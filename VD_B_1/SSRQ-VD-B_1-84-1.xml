@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Louis 1er vend la sénéchalie de Pully à Guillaume de Genève</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-84-1</idno>
+        <idno type="uuid">85d259e1-6e12-48ac-bc5b-c2d747d2bd13</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ab 1, pp. 35-38)</idno>
+          </msIdentifier>
+          <head>Louis 1er vend la sénéchalie de Pully à Guillaume de Genève</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>84. Le duc Louis Ier de Savoie vend la sénéchalie de Pully à Guillaume de Genève, sire de Lullin.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1455-01-01" to-custom="1455-12-31" calendar="julian">14 XI 1455</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 84; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="100" facs="0132"/>
+      <div>
+        <p><pb facs="0133"/><lb/>Ludovicus dux Sabaudie, Chablaissii et Auguste, Sacri Romani princeps,
+<lb/>... baro Vuaudi ... universis ... fiat manifestum quod nos ... vendimus, cedi-
+<lb/>mus, concedimus et remittimus per presentes, titulo et ex causa pure ...
+<lb/>venditionis spectabili, fidei consiliario nostro sincere dilecto domino Guil-
+<lb/>lermo de Gebennis, domino Lullini ... seschalliam Poulliaci prope civita-
+<lb/>tem et in dyocesi lausannensi una cum seignoria, redditis, servitiis, usa-
+<lb/>giis ... et pertinentiis universis et singulis ipsius seschallie per ipsum dominum
+<lb/>Guillemum alias venditis nunquam delende memorie illustrissimo domino
+<lb/>Amedeo tunc Sabaudie duci, genitori meo metueundissimo.
+<lb/>Et hoc pro pretio... iusto et legali mille quingentorum quinquaginta
+<lb/>quatuor florenorum sex denariorum ... per nos ab eodem domino Guil-
+<lb/>lermo habitorum.
+<lb/>Datum in Sancto Porciano, die quatuordecima novembris anno Domini
+<lb/>millesimo quatergentesimo quinquagesimo quinto.
+<lb/>Loys.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AET Protocoles ducaux série de Cour I, fol. 63-67 (Copié in ACV Ab 1, pp. 35-38) </p>
+      </div>
+      <div>
+        <p>100 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Nyon</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-0.1.12-1</idno>
+        <idno type="uuid">2f16e956-d7b8-4a2d-bec0-de5d127b74b7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Nyon</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 152), Nr. Chapitre 10; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="152" facs="0188"/>
+      <div>
+        <p><lb/>Prangins. Le comte Philippe de Savoie obtint de l'archevêque de Besançon la
+<lb/>cession du domaine direct sur Nyon en 1272 et le sire de Prangins dut dès lors
+<lb/>lui prêter hommage. Malgré cet engagement, Aymon de Prangins assujettit le
+<lb/>château et la ville de Nyon moyennant 1000 livres à la dauphine Béatrice de
+<lb/>Faucigny. Cette félonie fut cause d'une guerre acharnée engagée par le comte
+<lb/>de Savoie et Louis Ier sire de Vaud. Ce dernier reçut finalement de son frère la
+<lb/>ville de Nyon, le sire de Prangins devant se contenter d'une indemnisation finan-
+<lb/>cière. Les sires de Vaud résidèrent fréquemment à Nyon, dotée d'autorités mu-
+<lb/>nicipales dès le début du XIVe siècle. Les habitants étaient soumis à des franchi-
+<lb/>ses particulières (1439) et pour le surplus aux franchises de Moudon, qui leur
+<lb/>auraient été concédées en 1293.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bibliographie: Maxime REYMOND, «Comment l'archevêque de Besançon est devenu seigneur de Nyon», Revue d'Histoire ecclésiastique suisse 1915, p. 242–249, et «Le problème de l'évêché de Nyon», Revue d'Histoire ecclésiastique suisse, 1917, p. 104–108. – F. de GINGINS-LA-SARRA, «Histoire de la cité et du canton des Equestres (<placeName>Nyon</placeName>)», Lausanne 1865, MDR XX. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

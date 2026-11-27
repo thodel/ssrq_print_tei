@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Anstellung von zwei Werkmeistern, ihr Eid</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-7-1</idno>
+        <idno type="uuid">fbe8b5e9-0b2d-4b45-80e0-37f604db2702</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 197v: Einträge Melchior Russ d. Ä</idno>
+          </msIdentifier>
+          <head>Anstellung von zwei Werkmeistern, ihr Eid</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1463-01-07" calendar="julian">1463 Januar 7, 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 6–7), Nr. 7; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="6" facs="0054"/>
+      <div>
+        <p><lb/>[1] Jtem <persName>meister Ülrich</persName>, der murer – hant min herren ze jrem werchmeister ge-
+<lb/><hi rend="italic">nommen uff^{a} fritag nach dem Zwelfften tag anno lxiiij jar^{1}. Hatt geschworn, miner</hi>
+<lb/><hi rend="italic">herren nutz und ere ze fůrdren und jren schaden ze wenden und jr werch geschir</hi>
+<lb/><hi rend="italic">ze samen haltten und kein nüwen buw an ze vachen åne eins bumeisters wil und</hi>
+<lb/><hi rend="italic">rãtt.</hi>
+<lb/>[2] Jtem Heinrich Nollen, den zimerman, hant min herren ze jrem werch-
+<lb/><hi rend="italic">meister genomen uff sant Sebastyonnes abent anno^{b} lxiiij jar^{2}. Hatt geschworn, mi-</hi>
+</p>
+        <p><pb n="7" facs="0055"/><lb/>ner herren nutz und ere ze fürdren  und jrn schaden ze wenden <note>Von Russ über der Zeile nachgetragen.</note> und jr werch
+<lb/>geschir ze samen hielten und kein nüwen buw an ze vachen åne eins bumeister <note>So RP 5B.</note>
+<lb/>wil und rātt.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 197v: <hi rend="italic">Einträge Melchior Russ d. Ä.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. RQ LU 1/1 Nr. 209, RQ LU 1/2 Nrn. 155, 242 und unten Nrn. 121, 220, 281, 335, Nr. 338 Art. 40. </p>
+      </div>
+      <div>
+        <p>a Davor gestrichen de. b Mit überflüssigem Kürzungszeichen.</p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> 1463 Januar 7. <hi rend="sup">2</hi> 1463 Januar 19. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verzeichnisse von Mannlehen, Erneuerung der Lehen</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-202.2-1</idno>
+        <idno type="uuid">92a55998-c38e-4087-8268-7d99655ec693</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 528r: Eintrag Johannes Schillings zu oder nach mitwochen vor Ferene anno etc</idno>
+          </msIdentifier>
+          <head>Verzeichnisse von Mannlehen, Erneuerung der Lehen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1481-08-29" calendar="julian">1481 August 29 oder wenig danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 222), Nr. 202b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="222" facs="0270"/>
+      <div>
+        <p><lb/>Unnser lechen.
+<lb/>Als wir allenthalben jn unsern emptern und gepieten vil manlechen hant, die
+<lb/>aber vast abgan und verschinet, jst bekant und unsern schribern bevvolchen, dz
+<lb/>die us unsern lechenbüchern alle lechen schriben und ieglichem vogt die lechen
+<lb/>jn sim ampt jn gescrift geben sollend. Und sol man jn allen emptern dis verkün-
+<lb/>den, dz jedermann hie zwüschend und sant <persName>Gallen</persName> tag<note>Oktober 16.</note> solich und ander lechen,
+<lb/>die myn herm zugehörent, sy standent jn unsern lechenbüchern oder nit, solich
+<lb/>lechen ernüwern und die von unserm schult[heisse]n empfachen, so wann wer
+<lb/>dz nit dǖt, des lechen wil man dannenthin als verswigen und vervallen lechen
+<lb/>andern lichen, etc.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 528r: Eintrag Johannes Schillings zu oder nach mitwochen vor Ferene anno etc. lxxxj^o = 1481 August 29. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Vgl. RQ LU 1/2 Nrn. 207, 380. – Wie das Mannlehenbuch StALU COD 5005 zeigt, begannen die Neu verleihungen erst, als sie nach dem hier wiedergegebenen Text bereits hätten abgeschlossen sein sollen, nämlich im November, und dauerten bis zum Frühjahr 1482. Eine grosse Zahl von Lehenserneuerungen fand am Mittwoch vor Lichtmess = 30. Januar 1482 statt.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

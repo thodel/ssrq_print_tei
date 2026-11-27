@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bettel auf Trinkstuben und in Wirtshäusern</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-40.2-1</idno>
+        <idno type="uuid">da7abd4b-933f-423d-a699-bf64f033bc4c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU „Ratsprotokollfragment I“ in COD 1240 fol. 31r: Eintrag Johannes Schillings</idno>
+          </msIdentifier>
+          <head>Bettel auf Trinkstuben und in Wirtshäusern</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1468-12-07" calendar="julian">[1468 wohl nach Dezember 7]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 50–51), Nr. 40b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="50" facs="0098"/>
+      <div>
+        <p><lb/>Sol man den bettlern verbieten, uff<note>Korr. aus jn (von Johannes Schilling).</note> kein drinckstuben noch wirteß hüsern noch
+<lb/>ander hüser zegand, sunder vor den husern zeheisch[en]<note>Kein Kürzungszeichen für -en zu erkennen.</note>. Und weller dz über-
+<lb/>sicht, den sol man von der <placeName>statt</placeName> slagen.
+<pb n="51" facs="0099"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU „Ratsprotokollfragment I“ in COD 1240 fol. 31r: <hi rend="italic">Eintrag Johannes Schillings.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Zur Datierung: Der Eintrag befindet sich auf dem selben Blatt wie Nr. 36. Man würde deshalb zunächst vermuten, dass er noch mehr oder weniger gleichzeitig mit Nr. 36 entstanden sei. Auf einen etwas späteren Zeitpunkt deutet jedoch die folgende Notiz, welche, wie es scheint, das Verbot vorbereitete. Die Notiz schliesst auf fol. 146v des RP 5A an den Text der Nr. 40a an und wurde wie dieser von Melchior Russ d. Ä. geschrieben: Jtem an bed rât von der frömdenn knechttenn wegen, auch von des spils<hi rend="sup">1</hi> wegen, so falsch sin sol, ouch von der betlerenn wegen, so uff trinckstubenn gant. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Vgl. Nr. 44. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

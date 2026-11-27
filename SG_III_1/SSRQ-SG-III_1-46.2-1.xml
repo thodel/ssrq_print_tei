@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Decreta visitationis concernentia capitulum infra Langarum in partibus Helvetiae</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-46.2-1</idno>
+        <idno type="uuid">bee5e693-6dd2-4aa2-a879-04dd492b1b5d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Decreta visitationis concernentia capitulum infra Langarum in partibus Helvetiae</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1663-01-01" to-custom="1663-12-31" calendar="unknown">1663</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 139), Nr. 46; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="139" facs="0172"/>
+      <div>
+        <p><lb/>. . .
+<lb/>Es soll auch ein jeder pfarer ain oder mer buͦcher haben, in welchen er die
+<lb/>nahmen der getauften, gefuͦrmbten, verehelichten und abgestorbnen personen
+<lb/>absonderlich und vleisig einschreibe, bey straf 10 cronen.
+<lb/>. . .
+<lb/>Weilen wir auch an unterschiedlichen orten so wol bey pfarr- als filialkirchen
+<lb/>befunden, daß rdaß die schluͦssel zu den kirchenladen und opferstuͦcken, unsers
+<lb/>geehrten herrn vorfahrers bischof <persName>Johann</persName> decretis stracks zu wider, allein bey
+<lb/>den kirchenvoͦgten aufbehalten werden, woͤllen und befehlen zu volzug ange-
+<lb/>deuͦter decretien wir nochmalen bey straf der geistlichen censuren, daß zu ieder
+<lb/>kirchenlad und opferstock 2 unterschiedene schluͦssel gemacht, und der eine dem
+<lb/>pfarer aufzuͦbehalten eingehendiget, der andere aber bey den kirchenvoͦgten
+<lb/>verbleiben, und die kirchendreithungen je und allzeit in beysein eines pfarers
+<lb/>gehalten werden sollen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Konzeptheft in Papier, im bischoͦflichen Archiv zu Chur; diente als Vorlage fuͦr die Visitationsrezesse an die einzelnen Pfarrgemeinden. Verfasser: Bischof <persName>Ulrich</persName> VI. Demont. Nach dem ingressus communis folgen die particularia decreta fuͦr <placeName>Gommiswald</placeName>, dann einige wenige decreta generalia, und nachfolgend die decreta particularia fuͦr die Pfarreien <placeName>Schänis</placeName>, <placeName>Benken</placeName>, Wesen, <placeName>Anden</placeName>, <placeName>Quarten</placeName>, <placeName>Walenstad</placeName>, <placeName>Flums</placeName>, <placeName>Mels</placeName>, <placeName>Vilters</placeName>, <placeName>Sargans</placeName>, <placeName>Ragaz</placeName> und Vaͦtts. Die decreta generalia umfassen wenige Bestimmungen und verweisen im uͦbrigen auf die decreta et constitutiones des Bischofs <persName>Johannes V. Flugi</persName> von Aspermont, von 1605 und die Erlasse des Tridentinums. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

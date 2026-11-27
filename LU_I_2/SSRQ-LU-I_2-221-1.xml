@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Besetzung des Gerichts mit Vertretern des "alten Rats" und der Hundert</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-221-1</idno>
+        <idno type="uuid">e14e2392-4e3a-4ec8-b0e6-80f7a5591163</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 25r: Eintrag Egloff Etterlins zu 2a post Epiphaniam = [1435] Januar 10</idno>
+          </msIdentifier>
+          <head>Besetzung des Gerichts mit Vertretern des "alten Rats" und der Hundert</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1435-01-10" calendar="julian">1435 Januar 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 205–206), Nr. 221; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="205" facs="0255"/>
+      <div>
+        <p><lb/>Ret und c sint über ein komen, dz man das gericht von den reten hin für allwegen
+<lb/>von dem alten rat und nit von dem nūwen besetzen sol und denn mit den c ouch,
+<lb/>als von alter her komen ist.
+<pb n="206" facs="0256"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 25r: <hi rend="italic">Eintrag</hi> Egloff Etterlins zu 2<hi rend="sup">a</hi> post Epiphaniam = [1435] Januar 10. Zitiert: von Segesser, Rechtsgeschichte 2, 206 Anm. 3 (zu 1434). </p>
+      </div>
+      <div>
+        <p>BEMERKUNG In RP 5A folgt die Liste derer, die für das erste Halbjahr 1435 an das Gericht gewählt waren. Wie es seit spätestens den 1390er Jahren üblich war, handelte es sich bei ihnen um je drei Vertreter des Kleinen und des Grossen Rates. Der Gerichtsweibel, der in der Regel den Vorsitz ausübte und der sein Amt jeweils über eine längere Zeitspanne hin wahrnahm (vgl. oben Nr. 114 Bemerkung 2 und unten Nr. 233), wurde auf diesen Listen nie erwähnt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

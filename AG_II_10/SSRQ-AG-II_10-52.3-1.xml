@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Erneuerung des Privilegs</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_10-52.3-1</idno>
+        <idno type="uuid">f9bccb59-1e9b-444a-87b9-644674fc32db</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU TA 52, fol. 254r/v</idno>
+          </msIdentifier>
+          <head>Erneuerung des Privilegs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1593-05-11" calendar="unknown">1593 Mai 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/10 (Die Freien Ämter III: Die Ämter Meienberg und Meerenschwand, S. 98–99), Nr. 52c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_10/AG_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="98" facs="0198"/>
+      <div>
+        <p><lb/>Aus dem Tagsatzungs-Abschied der Fünf katholischen Orte: Es württ ieder
+<lb/>herr gesandter sine herren und obern züberichten wüssen, was die underthanen
+<lb/>von Meyenberg in <placeName>Fryen</placeName> Emptern an unns langen lassen ires fendlins halb,
+<lb/>was gstallt sy befryet, darumb sy ein fryheit brieff, wie jedem herren gsandten
+</p>
+        <p><pb n="99" facs="0199"/><lb/>desselbigen ein abgschrifft geben worden. Und wie sich die undern empter
+<lb/>mercken laßen, alls ob sy ein anders uffrichten wöllent, deßen sy aber uß krafft
+<lb/>desselbigen fryheitbrieffs nitt befüegt.
+<lb/>Haben wir uff gfallen und gütttheißen unser aller herren und obrn gemellten
+<lb/>fryheitbrieff den vorgenannten von Meyenberg widerumb von nüwem bekrefftiget, wie dann unns nitt zwyfflet, unser herren und obrn sy auch daby beschirmen und handhaben werden. Und so sy eines nüwen mangelbar, haben wir inen verwilliget, das sy ein nüws machen laßen mögent.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU, TA 52, fol. 254r/v. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

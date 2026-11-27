@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance pour la levée de la taille</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-587-1</idno>
+        <idno type="uuid">01a2f69b-bb7f-4a3c-94fc-3b91b03db3a5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc001060" xml:lang="de">Fribourg</settlement>
+            <repository xml:lang="de">Staatsarchiv Freiburg</repository>
+            <idno xml:lang="de">StAFR Manual, 2, fol. 36 B1: AEF, Législation et variétés 5 a</idno>
+          </msIdentifier>
+          <head>Ordonnance pour la levée de la taille</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1450-01-12" calendar="julian">1450 (n. st.) janvier 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 457–458), Nr. 587; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="457" facs="0470"/>
+      <div>
+        <p><lb/>Le XII<hi rend="sup">e</hi> jour de janvyer mil CCCCLXIX est ordonna per messeigneurs le capi-
+<lb/>tan, l'avoyé, conseil, banderet, LX<hi rend="sup">ta</hi> et II<hi rend="sup">c</hi> a cause de la dicte tallie / ensi comment
+<lb/>aulcuns veulent taxar lour censes sur le pays haut, les aultres bas pour plusours
+<lb/>raisons que leur metton avant, premierement que leur ont perdu la seignorie per
+<lb/>la pronunciation faicte per monseigneur le duc Albrecht; item, que les biens sont
+<lb/>decheshu et amendry a vil pris a cause de la guerre et aultres raisons que leur met-
+<lb/>tont et ont mis avant. Non obstant telles raisons car, se Dieu plait, les choses re-
+<lb/>viendront briefement en valour et en meilleur estre, est ensi ordonné pour bien de
+<lb/>paix et affin que ly taxe se menoit egalment que ung chaschun taxeit tel censes a
+<lb/><note>fol. 164</note>
+</p>
+        <p><pb n="458" facs="0471"/><lb/>raison de VIII d. per lib. et la cense de bla auxi les diesmes tousjours a l'enquant,
+<lb/>saulva censes a rachel tels se doigent taxar scelon le contenu dez rachel. <note>Cancellé.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Minute: AEF, Manual, 2, fol. 36 B<hi rend="sup">1</hi>: AEF, Législation et variétés 5 a (dite 1<hi rend="sup">ère</hi> collection des lois), fol. 163v, n° 587. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

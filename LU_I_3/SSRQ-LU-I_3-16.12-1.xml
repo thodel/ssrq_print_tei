@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kürschner</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-16.12-1</idno>
+        <idno type="uuid">4f935b7e-34ca-429c-a3c4-351ea42987d4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU SA 3562 fol. 8r: Aufzeichnung Melchior Russ d. Ä</idno>
+          </msIdentifier>
+          <head>Kürschner</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1463-08-11" calendar="julian">1463 August 11, 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 29), Nr. 16l; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="29" facs="0077"/>
+      <div>
+        <p><lb/>Der kürsener begerung und ordnung.
+<lb/>[1] Jtem als sich die kürsener erclagen, dz die schneider ouch mit beltz und
+<lb/>kürsener werch umgangen und röck da mit füttren, da gevielle den zů gesetzzten,
+<lb/>das dehein schneider fürer me mit beltz werch und andrem, so kürseneren zů
+<lb/>gehört, umb gan sölent.  Doch so ist den schnidren erloupt und vorbehaltten,
+<lb/>das sy jnen selbs und jr wib und kinden und jrem gesind wol mogen machen
+<lb/>kürsenen werch, so vil sy ze bruchen notturftig sind, und sust niemann<note>Von Russ mit heller Tinte nachgetragen.</note>.
+<lb/>[2]  Jtem<note>Vgl. oben Nr. 16c Art. 1.</note> als si sich aber erclagen, man kouffe jnen us den henden marder,
+<lb/>füschs, eichorn und ander belg und fel, so zů jrem hantwerch dienet, ist zů minen
+<lb/>herren rãtt und hundert gesetzt, wie man dem tůn wel<note>Gestrichen.</note>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU SA 3562 fol. 8r: <hi rend="italic">Aufzeichnung Melchior Russ d. Ä.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

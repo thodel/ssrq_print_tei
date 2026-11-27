@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mandat widerredens halb</title>
+        <editor>
+          <persName>
+            <forename>Charles</forename>
+            <surname>Studer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1987-01-01" to-custom="1987-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SO-I_2-318-1</idno>
+        <idno type="uuid">b90cf935-2def-4a89-ae1d-bb17f4d8368a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Mandat widerredens halb</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1574-01-01" to-custom="1574-12-31" calendar="julian">1574-06-16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SO I/2 (Mandate, Verordnungen, Satzungen des Standes Solothurn von 1435 bis 1604, S. 411–412), Nr. 318; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SO_I_2/SO_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="411" facs="0419"/>
+      <div>
+        <p><lb/>R. habendt ernstlich aberaten, diewil man denn landtlüthen vonn der
+<lb/>widerreden wegen die büßen abnemend, das deshalben zu vergleichung der
+<lb/>sachen man die burger in der statt auch darumb straffen sölle glych wie
+<lb/>die uff dem land, damit sich kein theil zu erklagen habe. Es möchte aber
+<lb/>einer den andren so gröblich schelten, das es minen herren nit by der sat-
+<lb/>zung der einfachen büß wurden belyben lassen.
+</p>
+        <p><lb/>der widerreden halb die burger gleich den landleuthen zu strafen
+<pb n="412" facs="0420"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>MB 1 S. 431. Druck: WFVG 1846 S. 80 Nr. 80. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

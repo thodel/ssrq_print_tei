@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kapellgasse, Eisengasse</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-36.1-1</idno>
+        <idno type="uuid">9d100310-49c3-48f4-843e-cafdb1db2a77</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 107r</idno>
+          </msIdentifier>
+          <head>Kapellgasse, Eisengasse</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1427-08-01" calendar="julian">1427 August 1</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 27–28), Nr. 36a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="27" facs="0077"/>
+      <div>
+        <p><lb/>Unser herrenn hant gönnen, dz die an der <placeName>Capelgassen</placeName> mögent von dem brunnen
+<lb/>an der Isengassen in dem trog under den rören wasser vassen und nemen und ein
+<lb/>brunnli hieniden machenn in ir kosten uff unser widerrüffenn, doch wellen wir
+<lb/>inen nu zemål tünchel dorzů gen. – Diss ist ab und ist denen am Weguss gôn-
+<lb/>nen<note>Nachtrag Egloff Etterlins.</note>.
+<pb n="28" facs="0078"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 107r (alt 78r): Gestrichener Eintrag des Heinrich Golz zu feria sexta post Jacobi = [1427] August 1. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Vgl. RQ LU 1/1 Nr. 76 und unten Nr. 212. – Gestrichener Eintrag des Heinrich Golz, StALU RP 4 fol. 97v (alt 68v) zu feria sexta post <persName>Martini</persName> = [1426] November 15: Für bedret von der brunnen wegen: Steinen kenel. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Dîme des gesses</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2234-1</idno>
+        <idno type="uuid">23367812-f667-47cb-a872-46387ef40bcc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Dîme des gesses</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1668-07-01" calendar="unknown">1. VII. 1668</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 355–356), Nr. 2234; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="355" facs="0395"/>
+      <div>
+        <p><lb/>Sur ce qui a esté rapporté que sp<hi rend="sup">ble</hi> <persName>Alexandre Deharsy</persName> fait plainte
+<lb/>de ce que les dixmiers du <placeName>Grand Sacconnex</placeName> veulent dixmer des gesses
+</p>
+        <p><pb n="356" facs="0396"/><lb/>contre l'ancien usage, ce que le procureur du roy luy a dit de ne
+<lb/>pas souffrir; — arresté que l'on luy die de payer lad. dixme et aux
+<lb/>dixmiers de l'exiger indistinctement d'un chacun, à raison neantmoins
+<lb/>de seize monceaux un; et en cas de refus de se pourvoir à justice
+<lb/>contre les refusants.
+<lb/>R. C., vol. 168, fol. 120.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Du 23 juin 1668: Les armuriers ayants présenté requeste pour obtenir la per- mission d'elire deux maistres jurés avec <persName>maistre Aubert</persName> pendant qu'il n'y aura que luy de citoyen et qu'en cette qualité il sera continué; — leur a esté ottroyé (R. C., vol. 168, 35 fol. 117 v°). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

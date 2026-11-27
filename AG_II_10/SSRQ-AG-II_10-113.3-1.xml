@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid des Gerichtsschreibers</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_10-113.3-1</idno>
+        <idno type="uuid">5192da4f-e12e-406d-baae-05010dc2d33c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG AA/6146, Fasz. I</idno>
+          </msIdentifier>
+          <head>Eid des Gerichtsschreibers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1700-01-01" to-custom="1799-12-31" calendar="unknown">[18. Jahrhundert]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/10 (Die Freien Ämter III: Die Ämter Meienberg und Meerenschwand, S. 208), Nr. 113c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_10/AG_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="208" facs="0308"/>
+      <div>
+        <p><lb/>[5] Des gericht schreybers eydt
+<lb/>Ein gerichtschreiber soll schwöhren, dem herren zwingherren und dem gericht
+<lb/>gehorsam zu seyn, des gerichts urthel zu wahren, da selbst zu schreiben, was ur-
+<lb/>thel gibt und welcherley am gericht und mit recht gehandelt wird, reichen und
+<lb/>armen gleich, und das nit zu lassen weder durch neyd, hass, mieth, miethwan,
+<lb/>noch durch keinerley ursach willen. Auch mit denen gerichts-bücheren mit treü
+<lb/>und wahrheit umzugahn, dieselbe niemanden zuotragen noch leihen ohne vor-
+<lb/>wüssen des gerichts, gleichfahls die gült- und aufschlag-copeyen, kauf-beil-brief
+<lb/>und kundtschaften mit treüen schreiben, auch um ergangene gerichts-urthel,
+<lb/>gülten, aufschläg-copeyen und beil-brief von ihme ein fleissiges prototholl ge-
+<lb/>führt werden. Danne leyden, was zu leyden ist, getreulich und ohn alle gefahr,
+<lb/>als ihme sein eydt und ehre wyst.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Die Abschrift enthält die oben edierten Eide und neu den Eid des Gerichtsschreibers: </p>
+      </div>
+      <div>
+        <p>Abschrift: StAAG, AA/6146, Fasz. I, Papier fol. </p>
+      </div>
+      <div>
+        <p>1 Zur Datierung: Die Eide sind Teil der als Vorlage benützten undatirten Rechtssammlung, die nebst der Twingöffnung von 1503 von gleicher Hand den Marchbrief von 1654 (s. unten Nr. 115) beinhaltet. Die Rechtssammlung dürfte im Blick auf die Übertragung der Herrschaftsverwaltung an das Kornamt von 1655 entstanden sein. 2 In Reuße gg innerhalb des Grabens hatte Luzern das Mannschaftsrecht (s. unten Nr. 136). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

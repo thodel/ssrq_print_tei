@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment de l'évêque François de Savoie</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-348-1</idno>
+        <idno type="uuid">1a9d2374-5613-47fe-b220-52520e978824</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment de l'évêque François de Savoie</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1487-06-28" calendar="julian">28. VI. 1487</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 94–96), Nr. 348; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="94" facs="0118"/>
+      <div>
+        <p><lb/>Millesimo quatercentesimo octuagesimo septimo et die vigesima-
+<lb/>octava junii, illu. ac reverendissimus in Christo pater et dominus
+<lb/>noster dominus Franciscus de Sabaudia, Auzitanensis archiepiscopus
+<lb/>ecclesieque et episcopatus Gebennensium perpetuus administrator et
+<lb/>princeps, instantibus nobilibus et comendabilibus viris <persName>Claudio Gavit</persName>,
+<lb/><persName>Girardo de Vaudo</persName>, <persName>Johanne de Planis et Johanne</persName> de Lompnis, sicut
+</p>
+        <p><pb n="96" facs="0119"/><lb/>ejusdem inclite Gebenn. civitatis sindicis, debitum super observacione
+<lb/>et manutencione privilegiorum, franchisiarum, bonorumque usuum et
+<lb/>consuetudinum ejusdem civitatis per ejus in presulatu Gebennensi
+<lb/>antecessores prestari assuetum prestitit juramentum, instrumento per
+<lb/>me subsignatum notarium, ducalemque et dicte civitatis secretarium,
+<lb/>de ipsa prestacione recepto plenius elucidante alibi levato.
+<lb/>Favver, n.
+<lb/>Arch. de Genève, Livre des Franchises (Ms. h., n° 62), fol. 60ter v°.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Ci-dessus, t. I, p. 192. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jeu de paume</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1054-1</idno>
+        <idno type="uuid">fa782170-db38-45aa-9cd4-a0729806fadd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Jeu de paume</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1564-08-11" calendar="julian">11. VIII. et 13. XI. 1564</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 158), Nr. 1054; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="158" facs="0182"/>
+      <div>
+        <p><lb/><persName>François Albuy</persName>, paulmier, a presenté requeste affin qu'il plaise
+<lb/>à Messrs d'autoriser les articles qu'il a dressés pour le jeu de paume,
+<lb/>qui sont qu'on ne doive jouer que trois parties; et si le gagnant
+<lb/>veut acorder en un revanche, qu'il soyent d'une partie; et s'ilz sont
+<lb/>quittes, qu'ilz paient par moitié. — Item qu'on ne joue point à l'acquit;
+<lb/>que les escoliers ne jouent point aux heures des leçons publiques.
+<lb/>Les escoliers des classes ne pourront jouer s'ilz ne sont capables de
+<lb/>se conduire. Aux marchands, gentilzhommes et autres, sont laissé à
+<lb/>leur liberté. — Arresté qu'on les montre à Mr de Beze, et s'il les
+<lb/>trouve bons, on les autorise.
+<lb/>R. C., vol. 59, fol. 88. — Impr. dans <hi rend="italic">Fragments historiques</hi>, p. 97.
+</p>
+        <p><lb/>C. O., 13 novembre 1564.
+</p>
+        <p><lb/>Les ordonnances presentées par le paumier et revues par mons
+<lb/>de Beze ont esté approuvées.
+<lb/>Ibidem, fol. 141 v°.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

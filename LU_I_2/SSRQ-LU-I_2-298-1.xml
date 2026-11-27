@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Senf</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-298-1</idno>
+        <idno type="uuid">1efd5d27-38d7-49ef-8533-4239dbff2b9a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 15r: Eintrag Egloff Etterlins zu ipsa die Conceptionis Marie = [1441] Dezem- b</idno>
+          </msIdentifier>
+          <head>Senf</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1441-12-08" calendar="julian">1441 Dezember 8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 267), Nr. 298; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="267" facs="0317"/>
+      <div>
+        <p><lb/>Wir sint überein komen, wer die sint, die senff machent, das die sôllent schwe-
+<lb/>ren, dz si dar zů nützit anders nement denn senfsämen und den machent mitt win,
+<lb/>der gůt und wol geschmak sie, und kein bier noch suss ützit anders dar zů tügent,
+<lb/>etc., der win sie denn sur oder süssé, etc.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 15r: <hi rend="italic">Eintrag Egloff Etterlins zu ipsa die Conceptionis Marie = [1441] Dezem-</hi> <hi rend="italic">ber 8.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Am linken Rande von der Hand Egloff Etterlins stat[utum]. – Registereintrag des Hans Kiel, RP 5B fol. 1r: Der senffmacher eyde. 2. Vgl. oben Nr. 105, zur Verwendung von Bier auch Nr. 272 Bemerkung 2. 3. StALU RP 5B fol. 29v, Eintrag Johannes Etterlins zu 2<hi rend="sup">a</hi> ante Afre = [1442] August 6: Jtem uff hütt hand wir Negellin erloubt, senff ze machen mit biren most untz uff sant Gallen tag, und da für hin aber mit win, als der eyd wiset. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

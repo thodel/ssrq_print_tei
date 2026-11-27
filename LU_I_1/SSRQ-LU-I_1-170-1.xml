@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sensenschmiede</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-170-1</idno>
+        <idno type="uuid">f740955f-70e5-4721-a853-954edf623fe9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 3 fol. 47v: Gestrichener Eintrag des Heinrich Golz zu Consules, centenarii, ipsac die</idno>
+          </msIdentifier>
+          <head>Sensenschmiede</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1418-06-29" calendar="julian">1418 Juni 29</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 266–267), Nr. 170; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="266" facs="0342"/>
+      <div>
+        <p><lb/>Man sol den segensernn schmidten ver- Den<note>Darüeber von Hand Cysats 1417 RP 1.</note> segenser schmidten ist by x lb.
+<lb/>bieten, dz si kein segensen zeichent, verboten, dz si kein segensen zeich-
+<lb/>denn die si schmidten, bi x lb. nent, denn die si hie schmidten.
+<lb/>Und sōllent Wiechsler und <persName>Hechler</persName>
+<lb/>die segensen<note>s korr. c Davor gestrichen feria.</note> – sōllent uszien und lei-
+<lb/>den und darüber sweren.
+<pb n="267" facs="0343"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 3 fol. 47v: <hi rend="italic">Gestrichener Eintrag</hi> des Heinrich Golz zu Consules, centenarii, ipsa<hi rend="sup">c</hi> die sanctorum <persName>Petri</persName> et Pauli = [1418] Juni 29 (Druck, linke Spalte). – StALU RP 1 fol. 389v (alt 1B fol. clxxxiiij): <hi rend="italic">Eintrag</hi> (nach der Nr. 165a) des Heinrich Golz (Druck, rechte Spalte). – StALU COD 1245 von 1573, fol. 79r: <hi rend="italic">Abschrift</hi> Renward Cysats aus RP 1 mit der Überschrift Sägessern ordnung halb und der Daterung vigilia <persName>Leodegarij</persName> [= Oktober 1] a.° 1417. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Cysats Datierung stützt sich auf die Nr. 151 (weiter oben auf fol. 389v des RP 1). – Vgl. die Nr. 91 und Dubler, Handwerk 147 f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

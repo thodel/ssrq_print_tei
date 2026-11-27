@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>"Wegus", Eisengasse</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-36.2-1</idno>
+        <idno type="uuid">21e81727-a092-4658-b133-91ac75e65077</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 113r</idno>
+          </msIdentifier>
+          <head>"Wegus", Eisengasse</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1427-10-31" calendar="julian">1427 Oktober 31</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 28), Nr. 36b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="28" facs="0078"/>
+      <div>
+        <p><lb/>Jtem consules et centum hand gōnnen denen ab dem Weguss ein brunnen ze
+<lb/>nemen und ze fassen an der Ysengassen under der rōren und ze leiten an den
+<lb/>Weguss. Und wellend min herren das luter jn jrem kosten, än der jm Weguss
+<lb/>kosten, tūn, etc.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 113r (alt 84r): <hi rend="italic">Eintrag</hi> Egloff Etterlins zu sexta post Symonis et Jude = [1427] Oktober 31. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. <hi rend="italic">Registereintrag des Hans Kiel, RP 4 fol. 20v: Als denen am Wāgus gōnnen ist, einen brun-</hi> <hi rend="italic">nen zefassen an der Yseng[assen].</hi> 2. <hi rend="italic">Eintrag Johannes Fründs, StALU RP 4 fol. 109r (alt 80r) zu ferya 4^{a} post <persName>Leodegary</persName> =</hi> <hi rend="italic">[1427] Oktober 8: Jtem von des brunnen wegen am Weguß sol man den bumeyster und Walker</hi> <hi rend="italic">darzū geben, die sond noch zwēn nemen. Dunk die, das es verfangklich sy, so sol man jnen ze hilff</hi> <hi rend="italic">komen. Wer es aber nit, so sōlt man da von stān. – Dazu Registereintrag des Hans Kiel, RP 4 fol.</hi> <hi rend="italic">20r: Von des brunnen wegen am Wāguss.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

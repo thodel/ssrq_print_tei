@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le règlement pour les meuniers du Pays de Vaud</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-313-1</idno>
+        <idno type="uuid">25bf55bc-ea27-4ed2-9aec-4c345e6b5708</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 40</idno>
+          </msIdentifier>
+          <head>Le règlement pour les meuniers du Pays de Vaud</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Le règlement pour l'ensemble de l'ancien Etat de Berne est remplacé au Pays de Vaud par un nouveau règlement souverain pour les meuniers du Pays de Vaud.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1787-03-26" calendar="unknown">1787 mars 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 782–783), Nr. 313; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="782" facs="0829"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="783" facs="0830"/>
+    </body>
+    <back>
+      <div>
+        <p>REMARQUE PRÉLIMINAIRE Le 11.3.1667, Berne constate que les moulins et les fours banaux du Pays romand sont dans un mauvais état. Les <placeName>baillis</placeName> sont instruits d'entreprendre les démarches nécessaires auprès des re- sponsables afin que ces installations soient réparées<hi rend="sup">1</hi>. Le 2.1.1771, le Conseil édicte un règlement pour les meuniers du Pays allemand et romand<hi rend="sup">2</hi>. Les vingt-et-un articles de ce règlement remplacent toute disposition antérieure. Le règlement mo- difie la mensuration de la farine en n'admettant que la mensuration par poids, au lieu des mesures creuses utilisées auparavant<hi rend="sup">3</hi>. </p>
+      </div>
+      <div>
+        <p>ACV Ba 40 (livret fr). Autres références: AEB gedrM IV 77; ACV Ba 6, p. 92–93; Ba 11, 11, p. 367–368; Ba 16, 10, fol. 108vo–110; Ba 21, 9, p. 136–138; Ba 23, 10, p. 193–195; Ba 24, 7, p. 54–58; Ba 24, 8, p. 279–281; Ba 25, 13, p. 117–119; Ba 28, 12, p. 100–102; Ba 39/322 et Ba 41. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Cf. ACV Ba 14, 2, p. 544. <hi rend="sup">2</hi> Version française dans ACV Ba 24, 8, fol. 25vo–27vo. <hi rend="sup">3</hi> Sur la diversité régionale des mesures au Pays de Vaud, Cf. Patrick-Ronald MONBARON, Me- sures céréalières d'Ancien Régime, p. 65–102. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Von Graf Rudolf von Kiburg</title>
+        <editor>
+          <persName>
+            <forename>Charles</forename>
+            <surname>Studer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1949-01-01" to-custom="1949-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SO-I_1-78.2-1</idno>
+        <idno type="uuid">34113a6b-4754-46cd-a845-b540b8d61c30</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Von Graf Rudolf von Kiburg</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1377-05-05" calendar="julian">1377 Mai 5</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SO I/1 (Die Rechtsquellen der Stadt Solothurn von den Anfängen bis 1434, S. 155), Nr. 78b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SO_I_1/SO_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="155" facs="0183"/>
+      <div>
+        <p><lb/>Nos Rüdolfus comes de Kyburg, filius quondam spectabilis domini
+<lb/>Hartmanni comitis de Kyburg et langravii jurisdictionis de Bürgenden,
+<lb/>notum facimus presentem inspectoribus seu auditoribus universis, quod cum
+<lb/>illustris dominus Rüdolfus felicis memorie comes de Novocastro, quondam
+<lb/>condominus et langgravius jurisdictionis et comitatus de Nydöwe, progenitor
+<lb/>noster, per mandatum et recognitionem quondam coram serenissimo domino
+<lb/><persName>Rüdolfo</persName>, dei gracia Romanorum rege, factam renuntiasset omni discordie
+<lb/>et exactioni, quem habebat in burgenses de Solodoro.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Es folgt wörtlich der gleiche Text wie an der vorhergehenden Urkunde, mit Ausnahme, dass nach comitis de Novocastro, per genitoris nostri steht. </p>
+      </div>
+      <div>
+        <p>Original: Pergament, 24 cm × 16 cm, im St. So. Auf der Rückseite: Confirmatio der „umb des zolls zu Nydowe von grave Rüdolfes zu Kyburg freyheit“. Siegel: abhängend, 3 cm Durchmesser, Umschrift unleserlich, in gelben Wachs. Abschrift: Aktenband Bucheggberg IV, Nr. 6. Druck: Wagner, Streitbandlung, S. 69 (mit deutscher Uebersetzung); FRB IX, S. 539 Nr. 1119. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

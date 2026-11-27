@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Königsdiplom für Schänis</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_1-52-1</idno>
+        <idno type="uuid">46d21e95-aa88-450f-818c-05cc685028d2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Königsdiplom für Schänis</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>52. König Heinrich III. nimmt auf Fürsprache seiner Gemahlin, der Kö- nigin Agnes, der Bitte des Grafen Ulrich1 entsprechend, das von dessen Vorfahren und ihm erbaute Kloster Schänis SG (Skennines), im Gau Churwälen, und die Nonnen daselbst samt den dazu gehörigen Besitz- zungen in seinen Schutz. Unter diesen Besitzungen wird der Besitz in Baar genannt.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1045-01-30" calendar="julian">1045 Januar 30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt), Nr. 52; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="67" facs="0105"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Stiftsarch. St. Gallen, Pfäfers, Ms (Tschudi) XVIII, 7. – Druck: MG. Diplom V, Nr. 130; Urk. St. Gallen-Süd I, Nr. 124. – Reg.: Tschudi, Chron. I, 17; Oe. 17; Hidber 1331; QW I, I, Nr. 78. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Ulrich I. von Lenzburg. Graf des Aargaus, 1037 Reichsvogt von Zürich. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

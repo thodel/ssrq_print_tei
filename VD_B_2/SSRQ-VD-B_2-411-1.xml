@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Barthélémy de La Sarraz, seigneur de La Sarraz et de L'Isle, confirme les libertés et franchises de L'Isle</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-411-1</idno>
+        <idno type="uuid">d40053b8-b7cb-4ee8-89aa-0a9413699fd1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ai 1062/1, inventaire Wagnon, p. 212–221</idno>
+          </msIdentifier>
+          <head>Barthélémy de La Sarraz, seigneur de La Sarraz et de L'Isle, confirme les libertés et franchises de L'Isle</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1502-04-11" calendar="julian">1502 avril 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 487), Nr. 411; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="487" facs="0523"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Copies et trad. françaises: AC L’Isle, Grosse Wagnon, no. 28; ACV, Ai 1062/1, inventaire Wagnon,</hi> <hi rend="italic">p. 212–221.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Paragraphe 16: Montreux</hi> <hi rend="italic">Composée de plusieurs villages, la paroisse de Montreux appartenait aux évê-</hi> <hi rend="italic">ques de Sion (XI^{e} s.) qui en avaient fait une vidamie. Cette charge fut vendue à</hi> <hi rend="italic">Girard d’Oron en 1295, qui devait céder au comte Amédée V une partie de ses</hi> <hi rend="italic">droits, ne conservant pour lui que la seigneurie du Châtelard. Par mariage cette</hi> <hi rend="italic">seigneurie passa aux mains des nobles de La Sarraz, puis aux Gingins. La ba-</hi> <hi rend="italic">ronnie relevait immédiatement du duc de Savoie (bailliage du Chablais). En</hi> <hi rend="italic">1476, le château est pillé et brûlé, les Gingins dépouillés de leurs biens. En 1490,</hi> <hi rend="italic">Amédée de Gingins obtient la restitution de la seigneurie pour son neveu</hi> <hi rend="italic">François.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

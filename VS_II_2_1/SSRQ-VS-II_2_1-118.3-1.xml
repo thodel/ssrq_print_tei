@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Acte de consécration par l’évêque Guillaume [III] de Rarogne de l’autel majeur dans l’église de Vionnaz</title>
+        <editor>
+          <persName>
+            <forename>Gregor</forename>
+            <surname>Zenhäusern</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2017-01-01" to-custom="2017-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VS-II_2_1-118.3-1</idno>
+        <idno type="uuid">9ff8c2b1-533f-4de6-b855-98adc354a413</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Acte de consécration par l’évêque Guillaume [III] de Rarogne de l’autel majeur dans l’église de Vionnaz</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1445-02-11" calendar="julian">1445 février 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VS II/2/1 (Le gouvernement de Monthey (XIIIe s. – 1798)), Nr. 118c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VS_II_2_1/VS_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="305" facs="0425"/>
+      <div>
+        <p><lb/>Pro magno altari
+<lb/>Nos Guill[iel]mus de Raronya, dei et apostolice sedis gratia episcopus
+<lb/>Sedun[ensis], prefectus et comes Vallesii, universis et singulis Christicolis ad
+<lb/>quorum noticiam presencium / tenor devenierit, salutem in domino sempiternam.
+<lb/>Cum justissimum sit veritatis peribere testimonium, in verbo igitur veritatis at-
+<lb/>testamur quod / anno a nativitate domini m° cccc° xlvi<hi rend="sup">[a]</hi>, die xi mensis februarii,
+<lb/>ecclesias, clerus et populum nostre diocesis, sicut ex nostro pastoralí incumbit /
+<lb/>officio visitantes, in ecclesia parochiali Sancte Marie virginis de Viona, nostre
+<lb/>diocesis, constituti et nobis concomitantibus in actu nostre visitacionis viris /
+<lb/>venerabilibus et circumspectis dominis <persName>Henrico Esperlin</persName>, decano Sedun[ensi], /
+<lb/><persName>Johanne</persName> de Leyserio, officiali et canonico Sedun[ensi], <persName>Symone Bidermann</persName>, ca-
+<lb/>nonico Sedun[ensi], / discretis viris / Johanne <persName>Ekar</persName>, Johanne Jacoti, capellanis
+<lb/>nostris et in nostra Sed[unensi] ecclesia matriculariis, religioso viro fratre Petro
+<lb/>de / <persName>Fonte</persName>, conventus Girunde, ordinis carmelitarum alias de Monte Carmeli,
+<lb/>altare magnum eiusdem ecclesie, pontificalibus solemnitatibus / in talibus so-
+<lb/>litis et consuetis, in dei nomine consecravimus, sub harum testimonio litterarum
+<lb/>sigillo nostro ad hec solito sigillatarum / et expeditarum anno, die, mense et ubi
+<lb/>primo dictis. /
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Signé, à gauche : G[uillielmus], episcopus predictus.</hi> <hi rend="italic">Signé, à droite : Sy[mon] Bidermann.</hi> <hi rend="italic">Original : ACom Vionnaz, Pg 31, parchemin de 27.5/27 x 7/6 cm, jadis scellé sur simple queue.</hi> <hi rend="italic">Mention dorsale : Littera magni altaris [XV^{e} s.]. Ancienne cote : D N°. 15^{a}.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Erteilung des Neuamts-Bürgerrechts</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-0.3.3-1</idno>
+        <idno type="uuid">828581c5-6430-48a0-af85-f6891266a1d1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Erteilung des Neuamts-Bürgerrechts</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1784-08-13" calendar="unknown">1784 August 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 50), Nr. 11egg; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="50" facs="0078"/>
+      <div>
+        <p><lb/>Joh. <persName>Wanger von Kloten</persName>, so das wirthshauß zu Stadel gekauft, hat sich in ehren-
+<lb/>biertigkeit gemeldet und angehalten, daß jhme theils das burger-recht ertheilt,
+<lb/>theils aber bemeldter kauff, so um 3^550 R ergangen, oberkeitl[ich] rafficiert
+<lb/>werden möge, worauf, nachdem <persName>Hans Heinrich Seifrig</persName> als verkäufer sich er-
+<lb/>klährt, daß er mit allem völlig zufrieden seye, gedachtem Wanger theils das bur-
+<lb/>gerrecht im Neü Amt ertheilt, theils aber bemeldter kauff oberkeitl[ich] ratificiert
+<lb/>und bestätigt und ihm segen und glück dazu gewünscht wurde.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAZH B VII 28.18 S. 35 Ziff. 7, <hi rend="italic">Urteilsprotokoll</hi>. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

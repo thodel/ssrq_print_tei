@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Inventaire des biens maternels</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2608-1</idno>
+        <idno type="uuid">617e4221-a055-47dd-b2f8-0c01696bcaf5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Inventaire des biens maternels</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1685-04-03" calendar="unknown">3. IV. 1685</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 511–512), Nr. 2608; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="511" facs="0551"/>
+      <div>
+        <p><lb/>Arresté que, pour la conservation des biens maternels des enfans,
+<lb/>les peres, trois mois après le deces de leurs femmes, seront obligés
+</p>
+        <p><pb n="512" facs="0552"/><lb/>de faire par serment un estat des droits et effets appartenans à
+<lb/>leurs enfans mineurs, dont sera passé acte et declaration par devant
+<lb/>notaire qui les devront enregistrer, et ce en presence de deux plus
+<lb/>proches parens des dits enfans et du sr procureur general, à peine
+<lb/>d’être privés et dechus de l’usufruit des biens et de la succession
+<lb/>des dits enfans. La dite declaration se fera sans frais, en payant
+<lb/>trois sols pour le seau et le labeur; et mons^r le premier syndic ne
+<lb/>signera point d’annonces de veuf qu’il n’y ait satisfait. Et que le
+<lb/>present arrest sera publié.
+<lb/>R. C., vol. 185, fol. 48 v^o.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

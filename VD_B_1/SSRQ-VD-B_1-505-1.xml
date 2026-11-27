@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Proclamation des bans</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-505-1</idno>
+        <idno type="uuid">7da6522c-c82b-49d6-b1b7-4ecf45ae4486</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Proclamation des bans</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1480-01-01" to-custom="1480-12-31" calendar="julian">29 IX 1480</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 505; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="718" facs="0750"/>
+      <div>
+        <p><lb/>Congregatis tribus statibus voce preconis, ut moris est, presente nobili
+<lb/>Petro de <persName>Montefalcone</persName> ballivo Lausanne, fuit statutum et conclusum in
+<lb/>loco magne curie domini ballivi Lausanne, hora meridiana, unanimiter,
+<lb/>quod nullus debeat vindemiare ante decem dies proxime futuros sub pena
+<lb/>banni trium solidorum.
+</p>
+        <p><pb facs="0751"/><lb/>Item quod vindimie incipiant et fiant per particulas et territoria secum-
+<lb/>dum quod fuerit visum et ordinatum per eligendos, eciam sub pena consi-
+<lb/>mili; durat huiusmodi statutum pro presenti anno tantum.
+<lb/>Que premissa fuerunt relictà ad prudentiam providerum virorum
+<lb/><persName>Ianini</persName> Lloys et Petri Wavraz pro territoriis sive parchetis ordinandis statuen-
+<lb/>dis et determinandis. Et fuerunt electi pro parte venerabilis capituli et cleri
+<lb/>Lausanne venerabilis vir dominus <persName>Humbertus de Octens</persName> et dominus Iacobus
+<lb/><persName>Baleson</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AVL D 2, p. 327 (Publié in MDR XXXV, p. 207) </p>
+      </div>
+      <div>
+        <p>718 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wechselkurs für „Blanken“</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-330-1</idno>
+        <idno type="uuid">d0bc21e0-d84a-4e63-a6c3-0745cda34aed</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 7 pag. 26: Eintrag Petermann Etterlins, wohl zu mentag vor Martinj = [1489] Novem- ber</idno>
+          </msIdentifier>
+          <head>Wechselkurs für „Blanken“</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1489-11-09" calendar="julian">1489 wohl November 9—13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 368–369), Nr. 330; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="368" facs="0416"/>
+      <div>
+        <p><lb/>Jtem man sol ouch die blancken mit den sparen und flamen verkuōffen, dz sy
+<lb/>niemantz türer sōlle gāben noch nāmen dann ein für vij an[gster]. Und wellicher
+<lb/>die türer gibt oder nimpt, der sol ān gnād j lib. minen heren zů buß verfallen sin.
+<lb/>Und sol ouch jecklicher den anderen leiden by sinem eyde, wye ob stātt.
+<pb n="369" facs="0417"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 7 pag. 26: <hi rend="italic">Eintrag Petermann Etterlins, wohl zu mentag vor Martinj = [1489] Novem-</hi> <hi rend="italic">ber 9, vor fritag näch sant Martis tag = [1489] November 13.</hi> <hi rend="italic">Druck: Haas, Münzgeschichte (1897) 123 Nr. 87.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. Nr. 267 Bemerkung 2. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

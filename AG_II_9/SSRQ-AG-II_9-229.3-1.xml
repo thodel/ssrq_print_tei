@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eine Lösung für die Kostenfrage?</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2006-01-01" to-custom="2006-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_9-229.3-1</idno>
+        <idno type="uuid">b9ffbd8a-d499-4162-bceb-22d578ce6c6f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU TA 18, fol. 135v–136r</idno>
+          </msIdentifier>
+          <head>Eine Lösung für die Kostenfrage?</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1543-03-12" calendar="julian">1543 März 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/9 (Die Freien Ämter II: Die Landvogteiverwaltung 1712 bis 1798. Die Reuß bis 1798, S. 467–468), Nr. 229c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_9/AG_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="467" facs="0559"/>
+      <div>
+        <p><lb/>Aus dem Jahrechnungs-Tagsatzungs-Abschied: [...] Von wegen der erfahrung der
+<lb/><placeName>Limmat</placeName> und Rūß, da ist angsāchen und abgeredt, das unser Eidtgrossen von
+<lb/>Zürich die Limmat nach irer fryheit und altem bruch, deßglichen die von Luzern
+<lb/>und Zug die Rūß von irer statt bis in den Limmatsptitz erfaren mogen. Doch so
+</p>
+        <p><pb n="468" facs="0560"/><lb/>sölle keiner teyl den costen nit mer uß der gleits bůchs zů Baden nemmen, sonder
+<lb/>sölle jedes ort den sinen den costen selbs ußrichten. Ob aber ettlich straffen von
+<lb/>den fachen und vischentzen fallen, die selben sol ein jeder landtvogt zů Baden
+<lb/>intzechen. Ob ettws falt und das selbig dem ort, under dem die gfallen sind,
+<lb/>geben so lang, bis inen der cost gentzlich worden ist. Ob aber nit so vil fallen, so
+<lb/>sol jedes ort den costen, so über die sinen mit erfahrung des wassers gangen, nach-
+<lb/>ziehen und an im selbs haben. Ober aber an sölchen straffen vor sin, das selb
+<lb/>sölle dann den acht orten zůgehören.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU, TA 18, fol. 135v–136r. </p>
+      </div>
+      <div>
+        <p>Regest: EA 4/1d, 227, Art. 119f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

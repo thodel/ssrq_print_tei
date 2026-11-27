@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fahr bei Sins</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1972-01-01" to-custom="1972-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_2-1366-1</idno>
+        <idno type="uuid">5dd1cf12-93c1-4f78-a1bc-71dbbbc0158d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Fahr bei Sins</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1530-03-19" calendar="julian">1530 März 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt, S. 749), Nr. 1366; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="749" facs="0199"/>
+      <div>
+        <p><lb/>Wirr, derr aman unnd ratt derr statt Zug, bekennend offenlich in
+<lb/>kraft dis unsers bûchs, das wir uff hütt datto unserr farr an der
+<lb/>Rüß verlichen handt Hans Groben ein jar umb 16 g, und wyll man
+<lb/>in ein jar versüchen, und sol alles das ze thün schuldig sin, wie
+<lb/>Hans Golder sich hie vor verschriben hatt, unnd, was er daruff
+<lb/>findett, das sol er daruff lassen, unnd sind Mathis Fillinger und Jacob
+<lb/><persName>Groben</persName> bürge umb den zins und andere trostung, die will er das var
+<lb/>inhatt. Beschâchen uff Sampshtag vorr Oculy mey a. D. im 1530°.
+</p>
+        <p><pb facs="0200"/><lb/>Itemm vnnd sol das jar ußgan jârlich uff Mitfasten, vnnd, was
+<lb/>daruff wächst, das sol er daruff etzen und daruff lassen pliben. Des
+<lb/>glichen die schiffung, wie er die findett, also sol ers lassen pliben,
+<lb/>und ist ouch darby gesin zu lest by der abredung <persName>Hans</persName> Graff, vogt
+<lb/>Heß und vogt Wyß.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>BAZug, Ratspr. A 39.26.0 fol. 31 r. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

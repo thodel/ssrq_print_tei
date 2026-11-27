@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le duc Louis de Savoie accorde aux Veveysans le transfert de la cour des appellations de Villeneuve à Vevey. Thonon</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-281-1</idno>
+        <idno type="uuid">2acc116b-d939-4d44-a524-7b682beb8b75</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Le duc Louis de Savoie accorde aux Veveysans le transfert de la cour des appellations de Villeneuve à Vevey. Thonon</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1454-02-18" calendar="julian">1454 février 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 306), Nr. 281; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="306" facs="0342"/>
+      <div>
+        <p><lb/>Ludovicus, dux Sabaudie [...] universis serie presencium fiat manifestum quod
+<lb/>nos supplicationi dilectorum fidelium nostrorum nobilium, burgensium et inco-
+<lb/>larum ville nostre Viviaci super hiis nobis facte, laude dignis moti respectibus
+<lb/>annuentes et presertim ut subditorum expense victentur baillivique nostri <placeName>Cha</placeName>-
+<lb/>blaysii [...] labores, allementum pariter atque sumptus, attento eciam quod in
+<lb/>loco ut infra transmutato numerus consuetudinariorum facilius comperiri poterit
+<lb/>quam in Villanova Chillionis cum ibi consuetudine utatur et non iure scripto et
+<lb/>insuper utilitate nostra evidenti super inde considerata eidem baillivo moderno et
+<lb/>futuro licenciam, auctoritatemque [...] impartimur plenariam et potestatem om-
+<lb/>nimodam sedem tenendi in loco nostro Viviaci ubi placitare consuetum est, vi-
+<lb/>delicet pro causis appellationum que tractari solent et inolerunt devolvique ac
+<lb/>terminari per consuetudinem <placeName ref="loc006086">Lausannensem</placeName> in Villanova Chillionis, videlicet
+<lb/>diebus mercurinis hora vesperorum coram eodem baillivo <placeName>Chablaysii</placeName> seu eius
+<lb/>locumtenente [...].
+<lb/>Datas Thononu<note>sic.</note> die decima octava februarii anno domini millesimo quater-
+<lb/>centesimo quinquagesimo quarto.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">AC <placeName ref="loc008027">Vevey</placeName>, E Bleu 36, parchemin original, 50 x 31 cm, sceau pendant du duc Louis de Savoie.</hi> <hi rend="italic">Ed. MDR XXVII, p. 277–278.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

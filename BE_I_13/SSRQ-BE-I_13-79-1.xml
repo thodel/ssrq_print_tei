@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Auffrischung einzelner Satzungen und Verbote</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-79-1</idno>
+        <idno type="uuid">20d74d59-0b10-45c5-bb12-66311feb7248</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Auffrischung einzelner Satzungen und Verbote</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1470-01-14" calendar="julian">1470 Januar 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 122–123), Nr. 79; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="122" facs="0161"/>
+      <div>
+        <p><lb/>Und am süntag alz man schwür hat man iederman verkündt,
+<lb/>[1.] wem trostung von eim der räten, den weibelu oder burgern gebotten wur-
+<lb/>de untz andz drit mäl, und dz uberseche mit worten oder mit wercken, die welte
+<lb/>man sträffen an lib und an güt nach der statt satzung inhalt, und für meyneidig
+<lb/>haben.
+<lb/>[2.] Ouch ist gebotten, dz wer der statt armbrest, handbüchsen und anders inn-
+<lb/>hat, dz der dz in acht tagen nechstkünfftig [zurückgeben soll.]^a Wer dz nit täte
+<lb/>und sich funde, den wölte man sträffen an lib und an güt.
+<lb/>[3] Ouch sol nieman in <placeName>Kibingers holtz holtzen</placeName>. Weler darwider täte, verfiel
+<lb/>alz von iecklichem stogk iij lib.
+</p>
+        <p><pb n="123" facs="0162"/><lb/>[4.] Ouch ist gebotten, wem ǔtzit von den fǔrgeschôwern gebotten wirt zema-
+<lb/>chen, und dz nit tâte, dz man die bûs inder hantvesti<note>Richtig wäre: Stadtsatzung (Nr. 57, Art. 25).</note> gschriben an all gnäd von
+<lb/>inen zichen wil.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StdtA Biel, RP 3, 7 </p>
+      </div>
+      <div>
+        <p>BEMERKUNG In ähnlicher Weise wurden auch in anderen Jahren am Schwörtag oder am Tag darauf diese und andere Bestimmungen in Erinnerung gerufen: 1472 Januar 12 und 13 (StdtA Biel, RP 3, 11), 1473 Januar 10 (RP 3, 13), 1474 Januar 16 (RP 3, 17). 1472 Januar 12 (uff dem sǔntag alz man geschworn hat) kamen zu den oben abgedruckten noch die zwei folgenden Art. hinzu: Wele ouch win hin us verkauffen, sôllent by iren eiden verschaffen, dz den burgermeistern der zoln davon werden oder si den bezalen. – Wele ouch ǔtzit uff der statt <placeName>wag</placeName> wegen wôlten, sôllent dz by iren eiden nit tǔn denn in gegenwǔrtigkeit der burgermeistern oder mit irem wüssen und willen. StdtA Biel, RP 3, 11. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> Fehlt in der Vorlage. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

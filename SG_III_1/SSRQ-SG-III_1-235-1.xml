@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Allmend in der Gastermatt</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-235-1</idno>
+        <idno type="uuid">63723cf0-3b36-428b-8a94-1cdb5b690c6c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Allmend in der Gastermatt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1356-05-18" calendar="julian">18. Mai 1356</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 336), Nr. 235; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="336" facs="0369"/>
+      <div>
+        <p><lb/>Ich <persName>Ulrich Stucki</persName>, undervogt ze <placeName>Glarus</placeName>, ze <placeName>Wesen</placeName> und in dem Nidern Ampte
+<lb/>ze <placeName>Schennis</placeName>, kundt und vergihe menklichem mit disem brief, daß für mich
+<lb/>kamend ze Schennis an den Bul, da ich von mins herrn wegen offenlich ze ge-
+<lb/>richte saße, die erbern lüte ab <placeName>Rüti</placeName> gemeinlich, und offeneten mit fürsprechen,
+<lb/>si hetten in Gastermatt teil und gemeind und steg und weg, als vil und als ver,
+<lb/>als die von Schennis und die von Winckhelen und die us dem rieth, und baten,
+<lb/>ob si das jahren oder lougneten. Des namen die vorgesetzten erber lüte von
+<lb/>Schennis, von Winckhelen und uß dem rieth gemeinlich ein fürsprechen, und
+<lb/>giengen uß und berienten sich und kamend wider und antwurten darumb und
+<lb/>sprachen, si möchten das nit gelougnen und wölten auch da für nit schaden.
+<lb/>Darumb fraget ich des rechten. Da geviel da mit gemeiner urteil, daß ich, von
+<lb/>min ampts wegen, und ein jeglicher amptman, so nach mir käme, die vor-
+<lb/>benempten erber lüte ab Rüti uf der geschribnen antwurt schirmen sule nu
+<lb/>und hie nach. Darnach batend die erber lüte ab Rüti zu erkennen, ob ich
+<lb/>inen billich einen brief darumb sölt geben; das geviel auch mit gemeiner urteil;
+<lb/>und wan mir das also erteilet ware, so hab ich ze urkund dirra vorgeschribnen
+<lb/>sache und das auch des also stete belibe nu und hie nach, min eigen insigel
+<lb/>gehenket an disen brief, der geben zu Wesen an dem nechsten mitwochen vor
+<lb/>sant Urbanes [!] tag, do nach gottes geburte warend drüzechenhundert und
+<lb/>fünfzig und darnach in dem sechsten jar.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kopie im Archiv der Ortsgemeinde Rütißberg, mit folgendem Vermerk: Daß obestehnte copia von dem auf pergament geschriebenen und gesigelten, wegen seines altertums nit mehr gar wohl leslichen original getreüwlich abgezogen, bescheint mit eigener unterschrift und beitrückung gewohnlichen mindern insigels, in Schänis, den 7ten januarii 1762. Dr. Zweyfell, der zeit undervogt im Gaster. Siegel des Dr. Zweifel, aufgedrückt, unter Papierdecke. Druck: Fritz Stucki, Beiträge zur Geschichte des Landes Glarus vor seiner Befreiung. Zürcher Dissertation 1936, Beilage 2. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

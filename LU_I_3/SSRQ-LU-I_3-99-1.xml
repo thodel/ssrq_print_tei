@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verbotene Ausfuhr von Holz</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-99-1</idno>
+        <idno type="uuid">000ec729-a972-41fd-b958-828e61007820</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 325v: Eintrag Melchior Russ d. Ä. zu mendag antte Thomann jm lxxj jar = 1471 D</idno>
+          </msIdentifier>
+          <head>Verbotene Ausfuhr von Holz</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1471-12-16" calendar="julian">1471 Dezember 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 115), Nr. 99; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="115" facs="0163"/>
+      <div>
+        <p><lb/>Uff dem obgnntn. tag hant rât und hundert sich bekent von des holtzes wegen, so
+<lb/>mann das waser ab fürt und das verboten ist: Dz mann denenn die bûs an gnäd
+<lb/>abnemen und das ein vogt das by sim eid jnziechen sol und das ein vogt<note>Davor gestrichen bott.</note> hin us
+<lb/>ritten und ein zûtz jm nemen und ein kreis machenn, das niemann ob dem kreis
+<lb/>dehein holtz enweg fürenn, by der obgnntn. bûs, und das mann dz jn der kilchen
+<lb/>us rüffen sol.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 325v: <hi rend="italic">Eintrag Melchior Russ d. Ä. zu mendag antte Thomann jm lxxj jar = 1471</hi> <hi rend="italic">Dezember 16.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Ältere Holzausfuhrverbote: RQ LU 1/1 Nr. 9 Art. 23, Nr. 87; RQ LU 1/2 Nr. 258, Nr. 317 Art. 2, 3. – Vgl. unten Nrn. 115, 250, 314a. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

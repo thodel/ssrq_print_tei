@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Freiheit der Schuhmacher und Gerber</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1898-01-01" to-custom="1898-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_1-87-1</idno>
+        <idno type="uuid">db364f73-a01e-4864-8a46-1cbd0d847154</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Freiheit der Schuhmacher und Gerber</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1527-01-01" to-custom="1527-12-31" calendar="julian">1527-03-30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/1 (Das Stadtrecht von Aarau, S. 186–187), Nr. 87; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_1/AG_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="186" facs="0214"/>
+      <div>
+        <p><lb/>[Sambstag nach annunciationis Mariæ.] Es kamend für gemein
+<lb/>burger die schümacher vnd gerwer, begärend von inen die fryheit,
+<lb/>daß yeder irs handwerks hie sitzend irem ansähen müß geläben etc.
+</p>
+        <p><pb n="187" facs="0215"/><lb/>Doruff inen geantwurtet, dass fy vnder inen wol etwas ansåhens vnd
+<lb/>bekommnuß machen mögen, doch foll darzu niemans bezwungen wer-
+<lb/>den. So aber ettwar sich zu inen gütwillig verpfficht, foll dan
+<lb/>folchem gelåben vnd nachkumen.
+<lb/>Stadtarchiv Aarau: Ratsmanual 25 fol. 35.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> <persName ref="per017433">Hans Ulrich von Heidegg</persName>, damals Schultheiß von Arau, Gemahl einer Tochter Heinrich Hafsurters, um dessen Erbeschaft es sich handelte. <hi rend="sup">2</hi> <persName>Barbara Sumerin</persName>, Chorfrau zu Rüsgow, Enkelin desselben Heinrich Hafsurter. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

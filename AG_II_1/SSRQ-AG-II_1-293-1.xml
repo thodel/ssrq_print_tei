@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weidgang im Kestenberg</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-293-1</idno>
+        <idno type="uuid">62832746-0178-4a9f-97ad-7ed6a323b2d3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weidgang im Kestenberg</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1557-09-17" calendar="julian">1557 IX. 17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 684–685), Nr. 293; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="684" facs="0704"/>
+      <div>
+        <p><lb/><hi rend="italic">Bern bestätigt eine von seinen Abgeordneten im Streite des Meiers</hi>
+<lb/><hi rend="italic">auf Brunegg und Christoffel Effingers zu Wildegk samt den Tuingsäßen</hi>
+<lb/><hi rend="italic">zu Möriken berůrend das aschram vnd völdfart im Kestenberg zwůlchen</hi>
+<lb/><hi rend="italic">bessen schlössern Brunnegk vnd Wildegk getroffene Übereinkunft;</hi>
+<lb/><hi rend="italic">danach hat der Besitzer des Hauses Brunegg trättete, weidgang vnd</hi>
+<lb/><hi rend="italic">fart mit fynem vech biß an beyde schlösser Hapsurg vnd Wildeck,</hi>
+<lb/><hi rend="italic">ins Aschram aber, auch wenn es im Überfluß gibt, nur mit 24 Schweinen</hi>
+<lb/><hi rend="italic">und gar nicht in des Effingers ingeschlagen holtz vnd güter, dahin</hi>
+<lb/><hi rend="italic">vnd daryn die von Möriken zu ime mit ze faren noch einiche ge-</hi>
+<lb/><hi rend="italic">rächtigkeit noch nutzung habend; die von Möriken dagegen dürfen</hi>
+<lb/><hi rend="italic">ihre Schweine bloß bis zu der am letzten vndergang — noch unter <persName>Hans</persName></hi>
+<lb/><hi rend="italic">Ulrich Segesser sel. — festgelegten March treiben und nur das gehörnte Vieh</hi>
+<lb/><hi rend="italic">weiter laufen lassen vorbehaltlich der Ersatzpflicht für von ihm an Gütern</hi>
+<lb/><hi rend="italic">verursachten Schaden. Der Acker genandt vff dem <placeName>Abintach</placeName> sampt</hi>
+<lb/><hi rend="italic">bygelegnem höltzlin darob, zwůlchen der nůwen gelezten marchen</hi>
+<lb/><hi rend="italic">vnd lachen vnd der vfleren wand oder flů gelegen, der in Mörgiker</hi>
+</p>
+        <p><pb n="685" facs="0705"/><lb/>dwing liget, doch die eigenschaft dem huß Brunegk gehörig, darf
+<lb/>mit Schweinen geweidet werden, dagegen dürfen die von Möriken hier
+<lb/>weder Holz houwen, schwenden noch rüten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 65,5/38,2 cm (inbegr. 7,5 cm Falz) im Schloßarchiv Wildegg; (Urk. 123, besiegelt von Bern (Sekretssiegel beschädigt eingehängt) und Christoffel Effinger 5 (Siegel wohl erhalten). Abschrift: Lenzb. Dokumentenbuch III 369–383 im StAArgau. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

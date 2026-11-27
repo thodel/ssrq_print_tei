@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wirte</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-105-1</idno>
+        <idno type="uuid">bae8d5a3-f38a-431b-b343-bea862fb2123</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Wirte</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1406-01-01" to-custom="1406-12-31" calendar="julian">1406 VI 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 157), Nr. 105; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="157" facs="0181"/>
+      <div>
+        <p><lb/>Sexta die mensis iunii anno domini millesimo CCCC<hi rend="sup">mo</hi> sexto
+<lb/>statutum est et ordinatum per Rodulphum de Ponte, domicellum, aduo-
+<lb/>catum, consules et communitatem de Mureto, quod de cetero vnuf-
+<lb/>quifque tabernarius vendens vinum pro precio sibi ordinando per
+<lb/><persName>Johannem</persName> carnificem et Nicolaum <persName>Schülteitz</persName>, burgenses Mureti, pro
+<lb/>taxatione vini ordinatos, debet deducere venditioni, uel de vno anno
+<lb/>vinum non vendat, qui vero vinum ultra contradictum dictorum ta-
+<lb/>xantium vendiderit, tenetur exire villam per vnum annum integrum
+<lb/>et eo non obstante pro quolibet dolio per ipsum vendito committit
+<lb/>bannum decem librarum lauf. absque gratia recuperandam <hi rend="sup">3</hi>.
+<lb/>Satungen IV S. 58.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

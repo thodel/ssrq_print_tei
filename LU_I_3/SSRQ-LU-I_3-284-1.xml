@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Anstellung und Vereidigung eines Totengräbers</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-284-1</idno>
+        <idno type="uuid">b2ad35c6-950b-4991-b9f3-8125fab1f1ab</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 6 fol. 176r: Eintrag Melchior Russ d. Ä</idno>
+          </msIdentifier>
+          <head>Anstellung und Vereidigung eines Totengräbers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1487-05-04" calendar="julian">1487 Mai 4</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 289–290), Nr. 284; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="289" facs="0337"/>
+      <div>
+        <p><lb/>Dottengreber.
+<lb/>Uff fritttag nach des helgen Krütz tag ze meyen jm lxxxvij jar hant min herren
+<lb/>zu jrem dottengreber entpfangen Willy den <persName>Walchen</persName>. Der hat des dottengrebers
+<lb/>eid geschworen, als dz jm eid büch geschrieben städ<note>Nr. 338 Art. 53. 2 Am 31. März 1490 wurde ein neuer Scharfrichter angestellt; vgl. StALU COD 8515 (Ungeld) fol. 34r.</note>.
+<pb n="290" facs="0338"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 6 fol. 176r: <hi rend="italic">Eintrag Melchior Russ d. Ä.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Vgl. RQ LU 1/2 Nrn. 31, 281. 2. StALU RP 7 pag. 28, Eintrag Petermann Etterlins zu mentag vor sant Katrinen tag = [1489] November 23: Jtem uff disem tag hand rât und hundert meister Steffen dz tottengreber ampt gelichen, und och dz er die bôum soll machen, etc. Meister Stefan war anderthalb Jahre früher zum Scharfrichter bestellt worden (Nr. 268). Diese Funktion gab er aber offenbar schon bald wieder auf^{2} und wurde dafür im Frühjahr 1490 mit der Beseitigung von Tierkadavern betraut. – StALU RP 7 pag. 62, Eintrag Petermann Etterlins zu fritag vor mitter vasten = [1490] März 19: Uff disem tage hätt man meister Steffen, dem alten nächrichtter, dz keiben schinder ampt von siner bitt wegen gelichen. Und wil man jnn och dar by schirmen. Doch so sol und wil man mit jmm bekomen und reden, dz er die lüt bescheidenlichen haltte. – Vgl. Huggel, in: Richtstätte und Wasenplatz 2 S. 203 f. StALU RP 7 pag. 113, Eintrag Petermann Etterlins zu fritag post Michahelis = [1490] Oktober 1: Jtem man hätt meister Steffen, dem alten nächrichtter, ein bettelbrieff erlöptt, da mit er sich desterbaß möge ernern.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

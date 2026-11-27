@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Interdictions d'importer des chapeaux</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-305-1</idno>
+        <idno type="uuid">bcd66389-a4f5-4da4-91c9-e2c226ec2a51</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 41</idno>
+          </msIdentifier>
+          <head>Interdictions d'importer des chapeaux</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1785-04-29" calendar="unknown">1785 avril 29</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 772), Nr. 305; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="772" facs="0819"/>
+      <div>
+        <p><lb/>Interdiction d'importer des chapeaux de fabrication étrangère, sauf à l'usage
+<lb/>personnel.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>REMARQUE PRÉLIMINAIRE La production des chapeaux et leur vente par les maîtres chapeliers sujets, allemands et romands, sont réglées par une ordonnance du 24.4.1765<hi rend="sup">1</hi>. Afin de les protéger, Berne interdit le 14.4.1769 l'importation de chapeaux en provenance de l'étranger<hi rend="sup">2</hi>. </p>
+      </div>
+      <div>
+        <p>ACV Ba 41 (placard fr.). Autres références: AEB gedrM II 11 (placard all.) et XXVI 247 et ACV Ba 3, 1 (placard fr.). </p>
+      </div>
+      <div>
+        <p>REMARQUE L'interdiction d'importer des chapeaux étrangers est réitérée en même temps que le monopole des maîtres chapeliers pour le commerce des chapeaux est confirmé<hi rend="sup">3</hi>. </p>
+      </div>
+      <div>
+        <p>1 Cf. AEB gedrM, XXVI, 160 (placards all. et fr.) et ci-dessus, le règlement de la maîtrise des chapeliers du Pays de Vaud du 13.6.1699, No 180, p. 510. 2 Cf. SDS BE VIII, 1, p. 183–184. 3 Cf. ACV Ba 39/299. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

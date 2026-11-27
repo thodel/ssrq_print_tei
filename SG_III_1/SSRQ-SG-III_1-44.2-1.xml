@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Militärische Bereitschaft</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-44.2-1</idno>
+        <idno type="uuid">e5d531d6-6385-4ea7-9c3f-8c92440e221b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 3</idno>
+          </msIdentifier>
+          <head>Militärische Bereitschaft</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1653-06-04" calendar="unknown">4. Juni 1653</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 137), Nr. 44; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="137" facs="0170"/>
+      <div>
+        <p><lb/>Landammann und Rat zu Schwyz schreiben dem alt Untervogt Johann Wilhelm
+<lb/>im Gaster: Alle <persName>weilen</persName> die zwüschent der statt <placeName>Lucern</placeName> und ihrer [!] rebellischen
+<lb/>undertonen güetliche underhandlung der 4 orten zuo <placeName>Stantz</placeName> in <placeName>Unterwalden</placeName>
+<lb/>habenden herren ehrnigesandten<hi rend="sup">1</hi> nichts verfangen mögen und nun mehr die
+<lb/>sach zuo einer tädtlikeit das ansachen<hi rend="sup">2</hi> hat: Als ist uns allerernstlichst obge-
+<lb/>legen, noch ein hundert wolgerüstter mann von ewer landschaft dergstalt abze-
+<lb/>vordern, daß selbige in bereitshaft stehn und also gefaßt sigen, daß selbige uf
+<lb/>stündtliches abholen, ihr waffen ab dem tisch ligen, in die hand nemen und
+<lb/>darmit fort züchen können. Hiearan erstatten ihr unsern trungenlichen be-
+<lb/>velch, so wir gegen euch mit vätterlichen gonsten zuo widergelten nit ver-
+<lb/>gässen werden. In yl, den 4. Juni 1653.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 3; Papier. Siegel aufgedrückt, unter Papierdecke. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

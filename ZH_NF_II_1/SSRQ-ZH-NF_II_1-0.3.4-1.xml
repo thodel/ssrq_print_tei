@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>s. d. [nach 1367]</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-0.3.4-1</idno>
+        <idno type="uuid">0fa19dff-f69f-46fb-be9e-6d92b9e13c82</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>s. d. [nach 1367]</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1367-01-01" to-custom="1367-12-31" calendar="julian">s. d. [nach 1367]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 109), Nr. 33A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="109" facs="0137"/>
+      <div>
+        <p><lb/>[1.] [D]is ist dz gericht ze Adlikon, dz halbs ûnserz gotzhus ist und òch halbs jun-
+<lb/>ker Wôlflis des <persName>Brechter von Zûrich</persName>.<hi rend="sup">2</hi>
+<lb/>[2.] Wir sôlen òch da richten, als verr ir wisen und akker und holtz stos-
+<lb/>ß[en], und umb alles, dz den pfenning gewinnen oder verlieren mag, umb all
+<lb/>sachen, denn dz dem man an sin hals gat, dz sol der vogt von Kiburg richten.
+<lb/>[3.] Wir und der Brechter sôlent dz gericht gemein han und die besserung und
+<lb/>die richt schilling und die vad bûssen und die holtz bûssen.
+<lb/>[4.] Wir sond òch unser offnung dristunt jn dem jar tûn, eins uf sant Wald-
+<lb/>burgs tag<hi rend="sup">3</hi>, dz ander uf sant Mart[is] tag, der<hi rend="sup">4</hi> dritt uf sant Hylariun tag.<hi rend="sup">4</hi>
+<lb/>[5.] Da sol òch menlich sin, witwen und weisen, der dar twinghôrig ist.
+<lb/>[6.] Dar nach sôlent wir richten, als dik, als si sin notûrftig sint.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original fehlt; Wiedergabe nach Abschrift 1. Abschriften: 1. StAAG, Kloster Wettingen, Urk. Nr.</hi> <hi rend="italic">761 fol. 8v, Papier, nach 1367 angelegtes Kopialheft der Klosteroffnungen; 2. StAAG, Kloster Wet-</hi> <hi rend="italic">tingen, Nr. 3135, 1409 begonnene Abschrift der Klosteroffnungen auf Pergament.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Druck: RQZH I S. 7.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Im Gegensatz zur späteren Abschrift (unten B) fehlen Bestimmungen spezifisch lokalen Inhalts. Die</hi> <hi rend="italic">Abschrift dürfte deshalb nicht vollständig sein, oder die Offnung war zum Zeitpunkt der Anlage des</hi> <hi rend="italic">Kopialheftes noch nicht vollständig schriftlich niedergelegt.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

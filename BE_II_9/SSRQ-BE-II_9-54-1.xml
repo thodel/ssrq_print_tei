@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Handwerksordnung der Schneider</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-54-1</idno>
+        <idno type="uuid">dc1205c6-75dd-4a34-bb5d-f9ebc87eba69</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A I 403, 292–294</idno>
+          </msIdentifier>
+          <head>Handwerksordnung der Schneider</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1486-11-30" calendar="julian">1486 November 30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 161–162), Nr. 54; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="161" facs="0270"/>
+      <div>
+        <p><lb/>SchuR der Stadt Bern vidimieren am 25. Februar 1606 auf Bitte der Meister
+<lb/>Schneiderhandwerks der Stadt Burgdorf den vorgelegten permentynen bryeff
+<lb/>[...] wider die frömbden ussländischen stümpler und landtfharer ires handt-
+<pb n="162" facs="0271"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABE, A I 403, 292–294; <hi rend="italic">Vidimus</hi> für die Stadt Burgdorf A I 426, 528 ff.; 362, 528 f. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Weitere frühe Handwerksordnungen: 1. Metzger von 1463 nicht erhalten; sie wurde bei der Erstellung eines Vidimus 1689 als noch lesbar bezeichnet (BAB, A 53, 133); 2. Schneider von 1469, von ihr wurde 1629 ebenfalls ein Vidimus verfaßt (BAB, A 37, 13). </p>
+      </div>
+      <div>
+        <p>wercks [...] Wellicher bryeff ettlichermassen inn abgang khommen und von müßen, an siglen und perment gar übell geschädiget worden, aber doch sonst unargwönig und der schrifft halb noch woll läßlich gewäsen [...]. Es folgt der Urkundstext von 1486 (Druck: RQ Interlaken 248 Nr. 147; RQ Konolfingen 83 Nr. 43). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

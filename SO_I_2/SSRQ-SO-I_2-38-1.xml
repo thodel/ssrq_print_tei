@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kornmesser</title>
+        <editor>
+          <persName>
+            <forename>Charles</forename>
+            <surname>Studer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1987-01-01" to-custom="1987-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SO-I_2-38-1</idno>
+        <idno type="uuid">10046199-fa59-4bf6-8a22-e3cb97fdf17d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kornmesser</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1499-01-01" to-custom="1499-12-31" calendar="julian">1499-11-20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SO I/2 (Mandate, Verordnungen, Satzungen des Standes Solothurn von 1435 bis 1604, S. 95–96), Nr. 38; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SO_I_2/SO_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="95" facs="0103"/>
+      <div>
+        <p><lb/>Sch. &amp; R. hand einhälliklich angesehen unnd geordnot, einen korn-
+<lb/>messer ze setzenn, unnd dem des jares zegeben 16 lb unnd ein kleyd,
+<lb/>der des korns getrüwlich warte. Unnd ob jemends in der statt umb
+</p>
+        <p><pb n="96" facs="0104"/><lb/>zins, korn oder zechenden stössig würde, das derselb kornmesser, si dess-
+<lb/>halb entscheide, unnd was der luttre, das es daby belibe; unnd der so
+<lb/>allso durch sinen entscheid unrecht gewunt, das der demselben korn-
+<lb/>messer vier pfenning gebe. Dessgelich, ob jemandis desselben kornmessers
+<lb/>begärtte ze messen, das derselb, so sin allso begärt, imm von jedem mütt sol
+<lb/>geben zwen pfenning …
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">(Es folgen die Namen der Räte, die diese Satzung beschlossen haben)</hi> <hi rend="italic">MB 1 S. 15</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

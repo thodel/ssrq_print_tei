@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Überlaufen von Nauen</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-118.4-1</idno>
+        <idno type="uuid">939058da-01a7-435b-a1b8-a6def58b191b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU „Ratsprotokollfragment I“ in COD 1240 fol. 15v</idno>
+          </msIdentifier>
+          <head>Überlaufen von Nauen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1416-07-01" calendar="julian">[vor 1416 Juli 1]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 218–219), Nr. 118d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="218" facs="0294"/>
+      <div>
+        <p><lb/>Unser herren sint überein kon, dz nieman sol<note>Es folgt gestrichenes l.</note> in kein nawen louffen bi iij ß.
+<lb/>Und dz sol leiden <persName>Peter Rissi, Peter</persName> Goltssmit, <persName>Wernher Michelman</persName> und Gōs-
+<lb/>wil und die weibel
+</p>
+        <p><pb n="219" facs="0295"/><lb/>[1] Wir haben erkent, dz keinr, es si burger oder gast, nit sol am zistag in die nawen louffen, <hi rend="sup">1</hi>t
+<lb/>ze helffen oder ze kouffen, by x ß, als dik es gescheeh. Und den gesten sol man es ouch verkün-
+<lb/>den.
+<lb/>[2] Dis ist am kantzler usgerüfft. – Und ist harüber gesezt <persName>Ülman von Hall</persName> und <persName>Felix Mure</persName>. Die
+<lb/>sond die lüt pfenden. Und von ieklichem j pla. sol inen werdenn.
+<lb/>Dazu Registereintrag von der Hand Goltz', RP 4 fol. 17v: Das niemann sol in die nawen louf-
+<lb/>fen. Dort von Goltz am Rande statutum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU „Ratsprotokollfragment I“ in COD 1240 fol. 15v: <hi rend="italic">Abschrift</hi> des Heinrich Golz (Druck). – StALU COD 1245 von 1573, fol. 65v: Verkürzte <hi rend="italic">Abschrift</hi> Renward Cysats zu 1409 mit der Über- schrift Vom louffen jn die nawen. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Zur Datierung S. 214. – Vgl. den Eintrag des Heinrich Golz in RP 4 fol. 52v (alt 24v) zu <persName>Consules</persName>, centenarii, feria sexta post Antonii = [1424] Januar 21 (unvollständig zitiert: von Segesser, Rechts- geschichte 2, 364 Anm. 1): </p>
+      </div>
+    </back>
+  </text>
+</TEI>

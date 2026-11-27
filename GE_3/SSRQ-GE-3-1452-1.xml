@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Débiteurs de la Seigneurie</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1452-1</idno>
+        <idno type="uuid">b2001576-d86c-41ee-a4c5-80ca0e9d76f6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Débiteurs de la Seigneurie</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1615-08-04" calendar="unknown">4. VIII. 1615</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 567–568), Nr. 1452; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="567" facs="0591"/>
+      <div>
+        <p><lb/>A esté arresté que d'oresenavant les debiteurs de la Seigneurie
+<lb/>qui ne payeront aux termes portez par leurs admodiations faites et
+<lb/>à faire seront tenus d'en payer les interets au denier quinze; et que
+<lb/>les secretaires du Conseil insereront ceste clause en toutes les ad-
+<lb/>modiations qu'ils passeront en argent. Mandant neantmoins aux seig<hi rend="sup">rs</hi>
+<lb/>syndiques de l'arche et tresoriers d'exiger diligemment desd. debi-
+</p>
+        <p><pb n="568" facs="0592"/><lb/>teurs, aux termes portez par leursd. admodiations, et à defaut de
+<lb/>payment executer virilement contre eux.
+<lb/>R. C., vol. 114, fol. 179.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1 Ci-dessus, p. 547. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

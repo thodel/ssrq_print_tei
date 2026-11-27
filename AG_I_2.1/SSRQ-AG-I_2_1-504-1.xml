@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Judenzoll</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1899-01-01" to-custom="1899-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_2_1-504-1</idno>
+        <idno type="uuid">f9e095ed-7d3d-4f2a-a248-7d9455460a46</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Judenzoll</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1676-01-01" to-custom="1676-12-31" calendar="unknown">1676-09-04</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/2.1 (Das Stadtrecht von Baden, S. 352), Nr. 504; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_2.1/AG_I_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="352" facs="0376"/>
+      <div>
+        <p><lb/>Wegen der juden zoll halber ist erkhent worden, wan dieselben
+<lb/>in die statt khommen vnd etwas geschafften halber zu thun haben
+<lb/>vnd hernach witerß gen Hütticken vnd selbiger enden reissen, sollen
+<lb/>sie sowol von der statt als in dem rugkreisen den gewöhnlichen zoll
+<lb/>geben. Wan sie aber geraden wegs von <placeName>Lengnauw</placeName> nacher Hütticken
+<lb/>vnd selbiger enden reissen vnd wider zu rugkh kehren
+<lb/>selbigen tags, oder nur ein nacht über nacht bleiben, sollen sie
+<lb/>2 batzen, ein im durchreisen vnd 1 rugkreisen<hi rend="sup">1</hi> (an stat wie vor
+<lb/>disem 4 geben) bezahlen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABaden: Ratsmanual XVI S. 241<hi rend="sup">b</hi>. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

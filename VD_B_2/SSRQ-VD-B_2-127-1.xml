@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le comte Amédée VIII de Savoie confirme les franchises et libertés de Moudon dont les habitants lui prêtent serment. Moudon</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-127-1</idno>
+        <idno type="uuid">b0ad347e-f431-401e-bf15-6a7b17264192</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Le comte Amédée VIII de Savoie confirme les franchises et libertés de Moudon dont les habitants lui prêtent serment. Moudon</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1398-12-20" calendar="julian">1398 décembre 20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 143–144), Nr. 127; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="143" facs="0179"/>
+      <div>
+        <p><lb/>Nos <persName>Amedeus, comes</persName> Sabaudie, [...] nobilibus, burgensibus, incolis et subdictis
+<lb/>nostris ville et castellanïe ac districtus dicti loci Melduni [...] confirmamus ac de
+<lb/>novo concedimus per presentes in omnibus et per omnia prout et quemadmodum
+</p>
+        <p><pb n="144" facs="0180"/><lb/>in dictis privilegiis franchesiis, immunitatibus, libertatibus et consuetudinibus
+<lb/>est notatum et descriptum [...].
+<lb/>Et vice versa dicti nobiles, burgenses, habitatores et incolae dicti loci nostri de
+<lb/>Melduno et generaliter tota universitas hominum loci ipsius in nostri presencia
+<lb/>existencium, nominibus eorum et quorumcunque absencium loci eiusdem seu
+<lb/>ville et castellanie predictorum promiserunt pro se et eorum posteritatibus qui-
+<lb/>buscunque nobis et nostris successoribus quibuscunque perpetuo ad sancta dei
+<lb/>euangelia iuraverunt, digitos eorum indices ad celum erigentes et dicentes
+<lb/>unanimiter, vocibus altis et iteratis «Viva <placeName>Savoya</placeName>», esse boni et legales, fideles
+<lb/>et obedientes erga nos et nostros legitimos successores [...].
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC Moudon, AEC 9, <hi rend="italic">parchemin original</hi>, 34 x 43 cm, sceau équestre pendant du comte sur ruban vert, contrescel rouge. – <hi rend="italic">Copies</hi>: AC Moudon, AEC 11, copie vidimée sur parchemin du 23 juillet 1439, 44,5 x 44 cm, sans le sceau pendant commun du bailliage de Vaud annoncé; AEC 24, fol. 29r–30v; AC Morges, AEA 9/3, copie sur papier levée en 1790 par P.-D. Tissot. <hi rend="italic">Ed. MDR XXVII, p. 207 et s; trad. française in GRENUS, p. 35, no. 19.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

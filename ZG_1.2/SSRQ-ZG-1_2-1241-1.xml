@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Landstraße</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1972-01-01" to-custom="1972-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_2-1241-1</idno>
+        <idno type="uuid">28385ae2-6f01-4a87-a87c-406ad5664f31</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Landstraße</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Laut Rodel bestand ein Weg von der Landstraße durch Heini Fryen Bißwicht sowie des Hans Jörg und des Eberhart Matten nieder in die Weide des Schicker, dann in die Allmende und wieder in die Land- straße. Jörg Tachelhoffer, Inhaber der Matten, gerät ob des Weges in</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1550-05-19" calendar="julian">1550 Mai 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt, S. 665), Nr. 1241; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="664" facs="0114"/>
+      <div>
+        <p><pb n="665" facs="0115"/><lb/>Streit mit den Nachbarn. Es wird entschieden, daß der Weg fortan
+<lb/>unten her von der Allmende durch <persName>Hans Schickers</persName> Weide bei dem <placeName>Art</placeName>-
+<lb/>bach bis unten an <persName>Jakob Bachmanns</persName> Riedmatte, dann über den Art-
+<lb/>bach durch Jörg Tachelhoffers Matten verlaufen soll. Der letztere muß
+<lb/>zwei Gräben erstellen. Der Weg ist öffentlich. Zugegen sind Hans
+<lb/>Lätter, Ammann, <persName>Jakob Schäll</persName>, Statthalter, <persName>Oswald Bengk</persName> und Ulrich
+<lb/>Aeberhart, Ratsherren, <persName>Konrad Zurlauben</persName>, <persName>Jörg Schönbrunner</persName> und
+<lb/><persName>Peter Wyckhart</persName>, alle Burger von Zug.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Korp. A. Zug, Papierblatt, Beilage zum Straßenrodel von 1511. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kätzigen</title>
+        <editor>
+          <persName>
+            <forename>August</forename>
+            <surname>Bickel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2002-01-01" to-custom="2002-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_2_1-188.1-1</idno>
+        <idno type="uuid">41015028-422f-4ba4-9e84-f8a609757aa2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kätzigen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1757-06-16" calendar="unknown">1757 Juni 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.1 (Vogtei Willisau 1407-1798. Erster Halbband: Freiamt, Grafschaft, Landvogtei
+    Willisau, S. 808), Nr. 188a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.1/LU_II_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="808" facs="0827"/>
+      <div>
+        <p><lb/>Schreiben des Zivilrates an Schultheiss und Rat zu Willisau: Unser freündtlich
+<lb/>gruss und gnädig geneigten willen sambt allem guten zuvor, ehrsamme, ehrbare,
+<lb/>besonders liebe und getreüe!
+<lb/>Da wir in dem streitthandell, so zwischen den ausgeschossnen von <placeName>Altishof</placeName>-
+<lb/>fen, Tammerzellen und Buchs gewählet, <hi rend="sup">1</hi> gewahren müssen, das die von Buchs
+<lb/>und Altishoffen auf dem eint und anderen Kätziger hooff, so in keinem gericht
+<lb/>noch zwing laut autentischem urbario und schriften gelegen, <hi rend="sup">2</hi> berechtigungen
+<lb/>mit würtigung, copeyen, kauffbriefen etc. vorgenommen, so jmmédiaté euch
+<lb/>zugehören, als sollen hiemit dergleichen berechtigungen jhnen abgestrickht und
+<lb/>von euch wie anderwärtig lediglich dependieren. Wormit wir euch gotteß macht
+<lb/>schutz per Mariam empfehlen.
+<lb/>Den 16. junii 1757
+<lb/>Praesident und civilrhat der statt Lucern
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: KoA Willisau-Stadt, 103/1. Pap. OS. zum Verschluss aufg. (besch.) Adresse: Denen ehrsammen, ehrbahren, unseren jnsonders lieben und getreüen schultheiss und rhat der statt Willisauw. Regest und Archivsignatur von anderer, aber gleichzeitiger Hand: Wegen dem Kätzigen hooff zu Buchß, die berechtigung betreffendt des kauffßvertigenß und wührigenß. Anno 1757. / N. <hi rend="sup">o</hi> 95. Abschrift: Ebenda, 56, 592 (zeitgenössisch). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

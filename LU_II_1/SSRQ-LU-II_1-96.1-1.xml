@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Konkurrenzschutz für eine Sägerei</title>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_1-96.1-1</idno>
+        <idno type="uuid">8ea02975-abf6-4937-b930-2ce857192429</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 66, fol. 283v</idno>
+          </msIdentifier>
+          <head>Konkurrenzschutz für eine Sägerei</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1640-07-28" calendar="unknown">1640 Juli 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 244–245), Nr. 96a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="244" facs="0313"/>
+      <div>
+        <p><lb/>Zwischen <persName>Hans</persName> Schillinger von Fiznauw 1°,
+<lb/>so dane <persName>Christoff</persName> Schryber von Fiznauw 2°.
+<lb/>Da gedachter Schillinger m.g.h. gebürender masßen vortragen lasßen, wie das by jnen
+<lb/>nit ein geringe klag wägen des Christoffs unfllys sye, da selbiger nit allein die arbeit nit
+<lb/>ferge, sonder auch gar unfllysig sage, und er ein wasserfaal habe, mit underthäniger pit
+<lb/>m.g.h. wöllent jme vergünstigen, ein sagen ufbuwen zelassen, warüber m[eiste]r Christoff
+<lb/>antwortlich ingewendt, wie das er sin sagen in hohem pris erkaufft, und etwas haubtguts
+<lb/>zeverzinsen darauf stände, mit ebenmässiger pit, m.g.h. wöllent jne Schillinger deswegen
+<lb/>abwysen und jne by sinem kauf schützen.
+<lb/>Daso ist erkeut, das er Schillinger deswegen abgewysen sye und jme m[eiste]r Christoff
+<lb/>starck zugesprochen werden solle, mehreren flys anzuwenden.
+<pb n="245" facs="0314"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StA LU RP 66, fol. 283v </p>
+      </div>
+      <div>
+        <p>Bemerkungen: 1709 Juli 10: Statthalter und Rat von Luzern weisen <persName>Beat Jakob</persName> Müller von Weggis in seinem Begeh- ren ab, eine Sage aufrichten zu dürfen. <persName>Baltz</persName> Waldis, <persName>Joseph</persName> Sutter und Bläsi Stalder die Sager hatten sich dem Ansinnen widersetzt; sie hätten ihre Sage teuer an sich gebracht und könnten kaum Arbeit genug finden (StA LU RP 88, fol. 310r). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

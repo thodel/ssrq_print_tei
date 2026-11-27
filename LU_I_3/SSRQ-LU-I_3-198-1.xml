@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ein steinerner Brunnen am Fischmarkt</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-198-1</idno>
+        <idno type="uuid">f8c64974-96d7-4f72-bcae-f70a0696c315</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 514v: Eintrag Hans Wilds zu oder nach fritag vor Simonis und Jude anno mccccLx</idno>
+          </msIdentifier>
+          <head>Ein steinerner Brunnen am Fischmarkt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1480-10-27" calendar="julian">1480 Oktober 27 oder danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 217), Nr. 198; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="217" facs="0265"/>
+      <div>
+        <p><lb/>Rått und hundert hand sich bekent, das man am Vischmergkt ein steinin brunnen
+<lb/>trog und stok höwen lassen und machen sol<note>Es folgt von der Hand Renward Cysats: Der jst gmacht a.^{o} 1481. b Vielleicht mit -ss[en] aufzulösen.</note>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 514v: <hi rend="italic">Eintrag Hans Wilds zu oder nach fritag vor Simonis und Jude anno</hi> <hi rend="italic">mccccLxxx = 1480 Oktober 27.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Vgl. oben Nr. 72 Bemerkung 2. – StALU RP 5A fol. 531v, <hi rend="italic">Eintrag Johannes Schillings: Der</hi> <hi rend="italic">nüw brunn. – Als myn herren den nüwen steinyn brunnen am Vischmerckt umb j^{c} und x guld. ver-</hi> <hi rend="italic">dingt hatten und aber die meister für rått und hundert komenn sind und sich erclagt hant, dz sy vil</hi> <hi rend="italic">daran verlieren müssend, und damit sy an unns nit verliert noch sich zeerclagen hant, haben wir</hi> <hi rend="italic">jnen über dz verding j^{c} guld. geschenckt. Act[um] mendag nach Othmarj anno etc. lxxxj^{o} ^{1}.</hi> 2. StALU RP 5A fol. 532r, <hi rend="italic">Eintrag Johannes Schillings (zum gleichen Datum): Brunnen an der</hi> <hi rend="italic">Kappelgasß^{b}. – Rått und hundert hand verwiliget, dz man an der Kappelgas ein brunnen machen</hi> <hi rend="italic">und dz wasser us dem bruen jn der <placeName>Ysengassen</placeName> nemenn sol, doch sol der bumeister lüt zů jm ne-</hi> <hi rend="italic">menn und die sach geschouwen, damit man den zům unschädlichsten fürnem. Act[um] ut [supra].</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> 1481 November 19. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

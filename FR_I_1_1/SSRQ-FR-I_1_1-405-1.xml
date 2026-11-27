@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weibel-mütschen</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-405-1</idno>
+        <idno type="uuid">41999d9c-4e82-4730-85a7-16d8d3b22978</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weibel-mütschen</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Auf ein Gesuch des Großweibels und der beiden Kleinweibel zu Murten daß von denen laut der Murten-Satzung fol. 240 von jeder</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1763-01-01" to-custom="1763-12-31" calendar="unknown">1763 VI 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 557–558), Nr. 405; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="557" facs="0581"/>
+      <div>
+        <p><pb n="558" facs="0582"/><lb/>haushaltung in der herrschaft Murten ihnen gebührenden weib-
+<lb/>mütschen der wehrt an gewicht oder an gelt bestimmet werden
+<lb/>möchte, in massen viele dieser haushaltungen anstatt eines ehrlichen
+<lb/>leib brods ihnen dafür nur ein klein mütschlin aufrichten, beschließen
+<lb/>Bern und Freiburg, daß jede solcher mütschen an gewicht zwischen
+<lb/>fünf und sechs pfunden halten und jede haushaltung dieselbe von
+<lb/>gleichem brod, wie sie für sich baken lasset; aufrichten solle.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1 Die Daten beziehen sich auf die Ratifikation durch Bern bzw. Freiburg. </p>
+      </div>
+      <div>
+        <p>Abschrift aus dem Murten-Abscheid von 1761 pag. 30, in der Murtensatzung von 1715 (Kopie), im StAMurten. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

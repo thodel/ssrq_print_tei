@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Thorberg</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1960-01-01" to-custom="1960-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_6_1-20.5.7-1</idno>
+        <idno type="uuid">42427aa2-bbaf-48ef-92b0-06c5fc615b2f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Thorberg</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1470-01-01" to-custom="1470-12-31" calendar="julian">1470, 1498, 1500, 1530, 1532, 1546, 1572, 1663, 1730, 1749, 1773.</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/6.1 (Das Stadtrecht von Bern VI: Staat und Kirche, S. 369), Nr. 20eη; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_6.1/BE_I_6.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="369" facs="0417"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> RQ Bern IV<hi rend="sup">2</hi> 750 N 191 g. <hi rend="sup">2</hi> RQ Bern IV<hi rend="sup">2</hi> 759 N 191 g 3. <hi rend="sup">3</hi> RQ Bern IV<hi rend="sup">3</hi> 761 N 191 g 4 (1730). </p>
+      </div>
+      <div>
+        <p>24 40 </p>
+      </div>
+      <div>
+        <p>Diese klösterliche Herrschaft hatte schon vor der Reformation ausgezeichnete Urbare von 1470, 1498 und 1500 (St. Burgdorf Urbare N 26–29, 31 und 32). Nachher, 1530, schrieb Hans <persName>Blets</persName> einen Zins-, Zehnt- und Bodenzinsurbar (aaO N 33 und 34) und der Seckel- schreiber Eberhart von Rümlang 1532 einen solchen über die von der Schaffnerei Thun ver- walteten Einkünfte (aaO N 30). Weitere Erneuerungen folgten 1546 (aaO N 36 und 37), für Zinsbriefe 1572 (aaO N 40 und 41) und um 1730 (aaO N 42), für Zehnten und Boden- zinse 1663 (aaO N 38 und 39) und 1749 (Thun Urbare N 37); Appendix von 1773 an (Burgdorf Urbare N 52). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

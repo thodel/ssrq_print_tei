@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Armuriers</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2229-1</idno>
+        <idno type="uuid">5c5cf820-e4df-4947-bf9d-483a0cbf98e9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Armuriers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1668-03-07" calendar="unknown">7. III. 1668</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 348–349), Nr. 2229; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="348" facs="0388"/>
+      <div>
+        <p><lb/>Sur la requeste expeditive des armuriers que plusieurs estrangers
+<lb/>apportent des platines, fusils, pistolets et canons de <placeName>Forest</placeName>, que des
+<lb/>armuriers aheptent et sur lesquels ils mettent leurs marques, qu'ils
+<lb/>debitent comme besongne de Geneve, quoy que la pluspart ne vaille
+<lb/>rien; — arresté que defenses sont faictes à tous estrangers de vendre
+<lb/>aucune marchandise que devant les hasles, aux jours de marché et
+<lb/>après avoir esté visitées par les maistres jurés, à peine de confis-
+<lb/>cation et d'amende; et aux maistres d'en point ahepter qu'auxd.
+</p>
+        <p><pb n="349" facs="0389"/><lb/>temps, lieu et après lad. visite, et d'y mettre leur nom sous mesme
+<lb/>peine.
+<lb/>R. C., vol. 168, fol. 55.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

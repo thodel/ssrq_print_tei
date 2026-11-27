@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gründung des Katharinenspitals zu Murten</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-3-1</idno>
+        <idno type="uuid">b189fd40-8a07-4291-8f09-f0bab25e147f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Gründung des Katharinenspitals zu Murten</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>3. Petrus de Oleyres, advocatus de Murat, tritt mit Zustimmung seiner Brüder, Cuno, clericus, und Ulricus, miles, und aller seiner Erben dem Kloster Fons Andreæ ein Stück Eigenland ab ante portam de Murat, auf dem eine zu Ehren der hl. Katharina mit einem Spital ver- bundene Kapelle errichtet wird, an der er sich das Patronatsrecht vor- behält2. Ulricus de Oleyres bedient sich zur Siegelung der Urkunde des sigillum communitatis de Murat. — 1239.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1239-01-01" to-custom="1239-12-31" calendar="julian">1239</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 2), Nr. 3; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="2" facs="0026"/>
+      <div>
+        <p><lb/>sieri et sigillo nostro ius- simuf communis. | Datum apud <placeName>Berne</placeName> anno
+<lb/>dominice incarnationis millesimo CC<hi rend="sup">o</hi> XXX<hi rend="sup">o</hi> VIII<hi rend="sup">o</hi>, mense nouembris,
+<lb/>XII<hi rend="sup">o</hi> indictionis.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg., 20,9: 15,9 cm (incl. 3,1 cm Falz), im StAMurten, historische Urkunden, n<hi rend="sup">o</hi> 2. Siegel: Das Siegel hängt, sehr beschädigt, an einer Schnur. Drucke: Engelhard, Joh. Friedr. Ludw., Der Stadt Murten Chronik und Bürger- buch<hi rend="sup">1</hi>, Bern 1828, S. 122 f; FRB II 178. (Engelhard und FRB (Zeile 4 v. u.) lesen un- richtig pensator statt procurator.) </p>
+      </div>
+      <div>
+        <p>Original nicht erhalten. Drucke: Engelhard S. 123; Matile, Monuments de l'Histoire de Neuchâtel, n<hi rend="sup">o</hi> 111. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Alliance entre l'évêque et Jean III de Chalon-Arlay</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-155-1</idno>
+        <idno type="uuid">6e279448-f5b7-41ba-98bf-9242a5bba725</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Alliance entre l'évêque et Jean III de Chalon-Arlay</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1407-01-01" to-custom="1407-12-31" calendar="julian">11 IV 1407</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 155; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="159" facs="0191"/>
+      <div>
+        <p><pb facs="0192"/><lb/>Les deux parties se promettent l'aide militaire dans les évêchés de Lau-
+<lb/>sanne et Genève, dans l'archevêché de Besançon, dans le comté de Savoie
+<lb/>pour sa partie sise en deçà des monts, contre tout ennemi, spécialement
+<lb/>contre <persName>Aymon de la Sarraz</persName>, qui a pris le château de <placeName ref="loc007675">Bercher</placeName>. Ce devoir
+<lb/>réciproque ne s'exerce toutefois pas contre le pape, l'empereur, la famille
+<lb/>de Savoie et les vassaux des parties.
+<lb/>Chacun s'engage à recevoir l'autre et ses gens dans ses places fortes et
+<lb/>de l'y entretenir.
+<lb/>Chacun s'engage enfin à ne pas conclure de paix séparée et à ne pas
+<lb/>renoncer à ses droits sur Bercher.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>BCU Manuscrits Ruchat, t. V (Original perdu) (Publié in <hi rend="italic">MDR</hi> V, p. 316) </p>
+      </div>
+      <div>
+        <p>159 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

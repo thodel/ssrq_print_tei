@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zollordnung</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-302-1</idno>
+        <idno type="uuid">62d12639-6fcf-473a-9bf0-ad3b5fd2be78</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zollordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1746-02-09" calendar="unknown">1746 Februar 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 760–761), Nr. 302; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="760" facs="0801"/>
+      <div>
+        <p><lb/>1. Man laße es durchauß bey dem uralten zoll tarif, wie jede waar angesezet seye,
+<lb/>verbleiben; was aber nicht außgesezt sich befinde, alß tabac und andere ohn
+<lb/>specificirte kauffmanns güter, da werde der zoll zu faciliterung deß commercii
+<lb/>hinunder gesezt, ohne consequenz und so lang mnhh. gefällig, der centner auff
+<lb/>2 x<hi rend="sup">r</hi>, doch in ansehen der speditoren von Nydau mit der insinuation, daß der von
+<lb/>seiten dasiger statt den burgeren alhier frisch auffburdende laderlohn alß wider
+<lb/>die vertrág lauffend solle abgethan werden.
+</p>
+        <p><pb n="761" facs="0802"/><lb/>2. Was sothane speditoren von Nydauw von anno 1740<note>Letzte Ziffer korrigiert; nicht sicher lesbar.</note> schuldig und sich be-
+<lb/>laufte auff 306: [kronen] 18 : 1 :, werde ihnen auß habenden considerationen
+<lb/>nachgelassen biß auff 150: [kronen]<note>Vorlage: das für Kronen übliche Zeichen.</note> alsobald zu bezahlen.
+<lb/>3. Sie aber sollen dem hiesigen zoll commis hinkönfftig alle monat die bücher
+<lb/>von denen spediten waaren vorlegen, mit einem extract darvon, und deme nach
+<lb/>alle monat in treüwen den zoll bezahlen, er aber nichts desto weniger alle fracht
+<lb/>zedul ad notam nemen und dan gegen solche bücher halten.
+<lb/>4. Weilen hiesigen burgeren von seiten <placeName>Neüwenburg</placeName> der zoll bey der <placeName>Zihl</placeName>
+<lb/>Bruck umb das halbe verehret worden, alß sollen alle neüwenburgische waaren,
+<lb/>eisen und anders, so hierdurch gehen, im zoll gleich gehalten werden biß auff bil-
+<lb/>liche verabred- und vergleichung hin.
+<lb/>5. Vom durchführenden lotharinger salz solle bezahlt werden per faß ein
+<lb/>bazen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>VORBEMERKUNG Diese Zollordnung war von der durch Rät und Burger 1746 Februar 7 damit beauftragten Kommission Februar 8 in Form eines Gutachtens ausgearbeitet und durch Rät und Burger Februar 9 einmütig approbirt und gutgeheissen worden (StdtA Biel, RP 37, 430f.). </p>
+      </div>
+      <div>
+        <p>StdtA Biel, RP 37, 430f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fravail</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_3-45-1</idno>
+        <idno type="uuid">5a962ff9-4c55-4822-9924-d226af4bbd77</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Fravail</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1496-01-01" to-custom="1496-12-31" calendar="julian">1496 XI 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/3 (Le droit de Bulle, S. 44–45), Nr. 45; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_3/FR_I_1_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="44" facs="0060"/>
+      <div>
+        <p><lb/>45. <persName>Girard Grumalier</persName>, gouverneur de la ville de Bulle, et 35 bourgeois,
+<lb/>réunis en conseil ... voluerunt, | statuerunt et ordinauerunt quod scin-
+<lb/>dentes in dictis agris [<placeName>Treme</placeName>] nemora sint et esse debeant ad offen-
+<lb/>sam et pro dampno erga dictam | villam, videlicet pro qualibet scis-
+<lb/>sione dicti nemoris, banni alias impositi scilicet decem solidorum
+<lb/>Lausannensium bonorum dicte ville | et communitati seu suo precep-
+<lb/>tori, solvendorum sine contradictione per offendentem repertum in
+<lb/>dicta scissione seu cum curru vel lobia oneratis. | Et etiam quod si
+<lb/>quis ex ipsis reperiatur ducens cum curru suo de lignis et nemoribus
+<lb/>suis dictorum agrorum, sive fuerit | extra villam, sive in villa, aut
+<lb/>ante eius domum repertus, quod possit per commendatarium et pre-
+<lb/>ceptorem dicte ville, qui nunc | est, aut qui pro eo tempore fuerit,
+<lb/>prosequi et pugniri, de offensa et dampno per ipsum illatis pro scis-
+<lb/>sione facta in dictis | <placeName>agris</placeName> ad ordinationem ipsius ville et pro dictis
+<lb/>offensa et dampno illatis summarie et sine figura judicii pignorari, |
+<lb/>nisi ipse talis ducens dicta ligna suo corporali juramento ad sancta
+<lb/>Dei euangelia voluerit jurare quod non fuerint | ligna seu nemora
+<lb/>scissa in dictis agris, quo casu si jurauerit quietus et liber sit et
+<lb/>remaneat a dictis offensa et banno | pro illa vice ... Datum die
+<lb/>dominica post yemale festum beati Martini que fuit decima tertia
+</p>
+        <p><pb n="45" facs="0061"/><lb/>mensis novembris | anno Domini millesimo quatercentesimo nonage-
+<lb/>simo sexto.
+<lb/>A. <persName>Ponne</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: parch. 41,5/81 cm.; Arch. de Bulle A n° 7, tiroir? n° 68. Sceau: détruit. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

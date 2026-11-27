@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Münzcabinet und Antiquitäten</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1979-01-01" to-custom="1979-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_12-54.4-1</idno>
+        <idno type="uuid">a21b34d8-8a5f-4021-ad17-8f3db4090943</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Münzcabinet und Antiquitäten</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1727-01-01" to-custom="1727-12-31" calendar="unknown">1727</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/12 (Das Stadtrecht von Bern XII: Bildungswesen, S. 165), Nr. 54d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_12/BE_I_12.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="165" facs="0177"/>
+      <div>
+        <p><lb/>Beschluf der RuB, ein Münzcabinet und antiques statues, gesammelt
+<lb/>von under-commissarius <persName>Lerber</persName>, zum Kaufpreis von 6000% anzukaufen;
+<lb/>der Schulrat hat die Sammlung im bibliothec-cabinet zu verwahren.
+<lb/>RM 116.61.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bemerkungen 1. Aus den Excerpten aus <persName>Abraham Schellhammers</persName> Bernchronik, die sich im Nachlaß <persName>Franz Sigmunds</persName> von Wagner (siehe HBL VII 357) befinden, hat deren jetziger Eigentümer, Herr a. Staatsarchivar Dr. Rudolf von Fischer, freundlich mitgeteilt, daß 1716 ein Burger von <placeName>Murten</placeName> bei Grabarbeiten in seinem Keller auf einen Schatz von 800 Dukaten stieß; der kostbare Fund wurde ruchbar; der Schultheiß von <placeName>Fryburg</placeName> vermeinte, desselben auch teilhaftig sein zu sollen; allein die Obrigkeit von Bern sprach selbigen ganz dem Besitzer des Hauses zu. Eine Notiz zu diesem Bericht (welche nach Dr. Rudolf von Fischer wahrscheinlich 1835 von Sigmund von Wagner angebracht worden ist) lautet: «Ein Gesetz oder Verordnung<hi rend="sup">1</hi> soll sagen: alles Gold und Silber, das unter der Erde gefunden wird, gehört der Obrigkeit. Dieses will aber ohne Zweifel sagen, alle Bergwerksmetalle gehören der Landesregierung zu Handen des Staates<hi rend="sup">2</hi>. Oft hat zwar die Regierung solches auch auf gefundene Schätze ausdehnen wollen, sonderheitlich auf altes römisches oder anderes in vergrabenen Töpfen oder Kisten vergrabenes oder sonst unter der Erde gefundenes Geld, jedoch mit Entschädigung an den Finder». 2. 1728 August 18: SchuR beschließen, zu gütem der bibliothec zu Lausanne dortiger academey Dubletten zu überlassen (O.-B I 355; RM 119.90). 3. 1763 August 16: Münzfund zu <placeName>Kulm</placeName> (RM 266.372). – 1764 Januar 14: Münzfunde zu <placeName>Milden (Moudon</placeName>) vgl. VII<hi rend="sup">1</hi> 184 Nr 91; O.-B 2.27ff; aaO Mandate über Erwerb von Fund- gegenständen (médailles, statues und andere antiquitäten) durch die Obrigkeit, gegen be- lohnung des Finders. – 1765 Januar 26: Funde zu <placeName>Wifflisburg (Avenches</placeName>), RM 273.260. – 1779 Dezember 7: Über ein bei <placeName>Yvonand</placeName> entdecktes Mosaik wurden Pläne aufgenommen (RM 350.251). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

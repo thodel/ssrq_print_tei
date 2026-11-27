@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Auswärtige Krämer</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-217-1</idno>
+        <idno type="uuid">0fc3490c-476e-45dc-a897-faed248f6df1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 537v: Eintrag Johannes Schillings</idno>
+          </msIdentifier>
+          <head>Auswärtige Krämer</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1482-11-28" calendar="julian">1482 November 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 234–235), Nr. 217; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="234" facs="0282"/>
+      <div>
+        <p><lb/>Grempler.
+<lb/>Uff donstag vor sant Andreas tag anno etc. lxxxij^o hand sich râte und hun-
+<lb/>dert bekennnt, dz kein grempler me, der uswendig unnser statt Lucern sitzet,
+</p>
+        <p><pb n="235" facs="0283"/><lb/>dheinerley grempferie me jn unser statt Lucern trieben sol noch keinerley, weder
+<lb/>vaßmes noch anders, by dem becher, by eim halben becher verkouffen noch
+<lb/>usmessen sol. Und sol man jnen das verbieten und nit me gestatten. Doch so mag
+<lb/>einer das sin, vaßmesß und anders, uff unsern merckt führen und dz by dem viertel
+<lb/>oder halben viertel verkouffen und nit anders.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 537v: <hi rend="italic">Eintrag Johannes Schillings</hi>. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Vgl. oben Nr. 215 Art. 1 und dort Bemerkung 2. – Eine Vorschrift mehr oder weniger gleichen Inhaltes findet sich im Eidbuch (Nr. 338 Art. 78.1 Nachtrag b–b). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

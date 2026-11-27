@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Aufbesserung der Morgengabe im Todbett</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-250-1</idno>
+        <idno type="uuid">3e5e98ad-341a-409e-9264-a63497add4ea</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 91r: Eintrag Johannes Fründs zu quarta post Mauricij = [1436] September 26. Zi</idno>
+          </msIdentifier>
+          <head>Aufbesserung der Morgengabe im Todbett</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1436-09-26" calendar="julian">1436 September 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 227–228), Nr. 250; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="227" facs="0277"/>
+      <div>
+        <p><lb/>Als Forster sim wip gebessert hatt ir morgengab umb x guldin im todbett, dz ist
+<lb/>für c und ret gezogen. Die hant sich erkennnt, dz semlich bessrung, so einr untz in
+<lb/>sin todbett spart, kein crafft haben sol. Doch umb den Forster: Hett er da im tod-
+<lb/>bett nūt hin geben andern lūten uff x lb., so sol sin wip habent sin untz an x lb.
+<lb/>und nit fürer.
+</p>
+        <p><pb n="228" facs="0278"/><lb/>und jra denn verheist, die ze bessern und er die bessrung spart untz jn sin todbett und er jrs denn
+<lb/>bessrot mit x gl. etc., ob dz auch kraft haben sôll. – Zur Limite von 10 Pfund vgl. RQ LU 1/1 Nr.
+<lb/>139 und Nr. 199 Art. 1.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 91r: <hi rend="italic">Eintrag</hi> Johannes Fründs zu quarta post Mauricij = [1436] September 26. Zitiert: von Segesser, Rechtsgeschichte 2,442 Anm. 2. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Am linken Rande (wohl von der Hand Fründs) stat[utum]. 2. StALU RP 5A fol. 80v, Eintrag Egloff Etterlins zu oder nach 2<hi rend="sup">a</hi> post Petri et Pauli = [1436] Juli 2 (zitiert: von Segesser a. a. O.): Bring für die c: Wenn ein man sinem wib ein morgengab git </p>
+      </div>
+    </back>
+  </text>
+</TEI>

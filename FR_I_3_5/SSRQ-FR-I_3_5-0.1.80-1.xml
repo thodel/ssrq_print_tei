@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Item epistola comitis Sabaudie ad castellanum Graspurgi</title>
+        <editor>
+          <persName>
+            <forename>Albert</forename>
+            <surname>Bruckner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1958-01-01" to-custom="1958-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_5-0.1.80-1</idno>
+        <idno type="uuid">dd8d1c87-22a2-4917-97cc-229a0850aded</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Item epistola comitis Sabaudie ad castellanum Graspurgi</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1410-01-01" to-custom="1437-12-31" calendar="julian">1410-1437</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/5 (Das Notariatsformularbuch des Ulrich Manot, S. 674), Nr. CCLVI; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_3_5/FR_I_3_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="674" facs="0690"/>
+      <div>
+        <p><lb/>fol. 199 // Amedeus, comes Sabaudie, dilecto Petro<hi rend="sup">1</hi>, castellano nostro
+<lb/>Graspurgi, salutem.
+<lb/>Visa cedula hic annexa attendentes, quod castrum nostrum Graspurg
+<lb/>predictum indiget plurimum ouragiis et reparacionibus, de quibus in
+<lb/>dicta cedula agitur, tibi harum socio precipientes mandamus sic fieri,
+<lb/>volentes, quatenus edificia et ouragia contenta et declarata in dicta ce-
+<lb/>dula hic annexa per artistes ad hec expertos fieri et compleri facias,
+<lb/>facta prius visitacione sufficienti super dictis edificiis fiendis per di-
+<lb/>lectum Girardum Romanay, nostrorum operum et ouragiorum carpen-
+<lb/>tatorie magisturm, cui Girardo per presentes committimus et mandamus,
+<lb/>quatenus ad dictum castrum nostrum se personaliter transferat visis
+<lb/>presentibus predictaque edificia et ouragia, vocatis secum uno alio
+<lb/>carpentatore et uno lathomio expertis, diligenter visitet et examinet
+<lb/>tachiisque de et super dictis edificiis tradat, quibus videbitur eidem
+<lb/>preciis moderatis. Et nos precio dictarum tachiarum predicta promitti-
+<lb/>mus tibi Petro, castellano nostro predicto, bona fide nostra et sub
+<lb/>nostrorum obligatione bonorum, factis prius et completis ouragiis et
+<lb/>edificiis predictis habitisque proinde parte a carpentatoribus, lathomis
+<lb/>et aliis operariis, quibus dicte tachie tradentur, litteris de confessionibus
+<lb/>et receptis solvere, tradere et realiter restituere, quociens et quando
+<lb/>dictum castrum nostrum, quod nunc tenes a nobis sub certis pactis,
+<lb/>ad manum nostrum pervenerit, scilicet antequam eundem castrum
+<lb/>nobis restituere tenearis. Datum.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

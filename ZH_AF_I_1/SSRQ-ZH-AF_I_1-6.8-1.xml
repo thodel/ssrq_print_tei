@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Übergang der Vogtei an Zürich</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-6.8-1</idno>
+        <idno type="uuid">c5c9c546-b61e-4a2f-9578-6fd9a5f5d7d2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH Urk. St. und L. n° 2892</idno>
+          </msIdentifier>
+          <head>Übergang der Vogtei an Zürich</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1432-01-15" calendar="julian">1432 Januar 15 -</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon), Nr. 6; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="287" facs="0307"/>
+      <div>
+        <p><lb/><persName>Johans</persName> Tumb, burger Zürich<hi rend="sup">1</hi> urkundet, dass B. M. und R.
+<lb/>der Stadt Zürich ihm und seinen Nachkommen ir vesty Flums<hi rend="sup">2</hi>
+<lb/>um 1600 fl. zu Pfand gesetzt, welche Summe er zum Teil (900 fl.)
+<lb/>mit briefen, gülten und underpfanden versichert, den Rest (700 fl.)
+<lb/>durch Uebergabe der vogtyg ze Altstetten, mit allem rechten, fry-
+<lb/>heit, chaffty, alter güter gewonheit, als die von alter herkommen ist<hi rend="sup">3</hi>
+<lb/>beglichen hat, also daz fy mit derselben vogtig fürbaßhin ewenklich
+<lb/>wandlen, werben, tün und lassen söllent und mugent, als inen und
+<lb/>ir gemeinen statt Zürich daz komlich, eben, nutzlich und notdurfftig
+<lb/>ist, als mit irem fryen gült. Der Verkäufer verpflichtet sich auch die
+<lb/>obgeschrieben vogty [zu] lidgen und lösen an allen den enden, da
+<lb/>ich fy versetzt oder deheinswegs verkümberet hab. — Uff zinfntag
+<lb/>nach sant Hilaryen tag. 1432.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original, Perg 33/57 cm. St. A. Z., Urk. St. und L. <hi rend="sup">n°</hi> 2892. Kopie: Werdmüller, Corp. dipl. XXI, 349. </p>
+      </div>
+      <div>
+        <p>Das Siegel des Tumb wohl erhalten an Pergamentstreifen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

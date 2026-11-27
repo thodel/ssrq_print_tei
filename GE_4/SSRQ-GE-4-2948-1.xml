@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Nominations en CC</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2948-1</idno>
+        <idno type="uuid">a11be0ab-9dab-4741-bdb6-19dc4428f679</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Nominations en CC</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1700-12-17" calendar="unknown">17. XII. 1700</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 672–678), Nr. 2948; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="672" facs="0712"/>
+      <div>
+        <p><lb/>Il a été dit que, par l'Édit le droit du M. C. des Deux Cent de
+<lb/>procéder à une seconde nomination étant clairement établi, le non
+<lb/>usage ne peut pas l'en priver, et qu'ainsi à l'avenir la nomination
+</p>
+        <p><pb n="678" facs="0713"/><lb/>du Petit Conseil étant portée dans celui des Deux Cent, ledit M. C.,
+<lb/>sans aucune récusation des parens des dits nommés, ou d'autres qui
+<lb/>auront été indiqués, procédera aussi de son côté à une seconde nomi-
+<lb/>nation, soit en confirmant celle du Petit Conseil, en tout ou en partie,
+<lb/>soit en nommant tels autres que bon lui semblera, dans le même
+<lb/>nombre qu'il aura été fait en Petit Conseil.
+<lb/>R. C., vol. 200, p. 399.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

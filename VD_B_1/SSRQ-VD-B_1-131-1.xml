@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Accord entre le comte de Gruyère et le chapitre au sujet d'Albeuve et Riaz</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-131-1</idno>
+        <idno type="uuid">c21e4867-b013-41c7-a7d6-7dfa470d953b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Accord entre le comte de Gruyère et le chapitre au sujet d'Albeuve et Riaz</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>131. Accord entre le chapitre de la cathédrale et les comtes de Gruyère au sujet d'Albeuve et Riaz: les comtes cèdent tous leurs droits au chapitre, les comtes s'engagent à fournir otage jusqu'à pleine satis- faction des prétentions capitulaires. Ceux de leurs hommes qui déten- draient des biens du chapitre doivent les restituer sous peine d'excom- munication. Si des hommes du chapitre se rendent coupables de quelque délit à l'encontre des comtes, de leurs sujets ou de leurs biens, le cas sera soumis à l'arbitrage de prud'hommes du voisinage, chargés de déter- miner la sanction à leur infliger.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1200-01-01" to-custom="1200-12-31" calendar="julian">1200</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales, S. 143), Nr. 131; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="143" facs="0175"/>
+      <div>
+        <p><lb/>Mercatum vero de <placeName ref="loc007861">Bullo</placeName> ipse comes et sui iuraverunt perpetuo firmiter
+<lb/>tenere et mercatum de Gruieri quod sibi usurpaverant imperpetuum abiu-
+<lb/>raverunt.
+<lb/>Quic conventioni interfuerunt Willermus de Blonay, Namtelmus de
+<lb/>Escublens, ...
+<lb/>Datum est hoc in villa de <placeName>Rota</placeName> en Ogo.
+</p>
+        <p><lb/>1200
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Cart. NDL f. 44 (Publié in MDRs III, p. 216) </p>
+      </div>
+    </back>
+  </text>
+</TEI>

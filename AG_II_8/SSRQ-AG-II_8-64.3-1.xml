@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bremgarten</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1976-01-01" to-custom="1976-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_8-64.3-1</idno>
+        <idno type="uuid">9f4e4dd0-62fe-48b3-8c3f-ffb60d98926d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bremgarten</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Tagsatzung gemeiner Eidgenossen (Jahrrechnung) Aus dem Abschied:</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1598-06-28" calendar="unknown">1598 Juni 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/8 (Die Freien Ämter I: die Landvogteiverwaltung bis 1712, S. 64–184), Nr. 64c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_8/AG_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="64" facs="0191"/>
+      <div>
+        <p><lb/>Und alß dann mermalen beredt und anziehen worden, das von nöten,
+<lb/>so man gelegenheit überkommen, das ein landtvogt in Fryen Empteren
+<lb/>möchte ein behusung und sinen sytz und wonung zå Bremgarten haben,
+<lb/>damit vilerley trolwerckh, costen und allerley missbrüch möchten abge-
+<lb/>schafft und die fähl und buoßen möchten intzogen und in allen derselben
+<lb/>empteren ein besser ordnung möchte gemacht werden. – Und alß wir soli-
+<lb/>ches verstanden, habent wir das in unseren abscheidt genommen, an unser
+<lb/>herren und oberen gelangen zu lassen, damit in künftigem harin ein ge-
+<lb/>bührend insehen beschehen und ein landtvogt in gemelten Fryen Embte-
+<lb/>ren sin wonung haben möchte. ---
+<pb n="184" facs="0192"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAG 2298 Nr 2 Art. 5. Regest: Eidg. Absch. V Abt. 1 B 1475 Art. 14 zu Abschied Nr 355 f. </p>
+      </div>
+      <div>
+        <p>Bemerkung 25 1598 August 6. Gersau. Tagsatzung der fünf katholischen Orte. Aus dem Abschied: <placeName>Luzern</placeName> äußert sich zum geplanten Ankauf eines zur Residenz des Landvogts ausersehenen Hauses in Bremgarten. Ein solcher Kauf war schon früher von <placeName>Zürich</placeName> und Glarus angeregt, von den katholischen Orten jedoch aus triftigen Gründen nicht als tunlich erachtet worden. Da Instruk- tionen fehlen, wird die Angelegenheit in den Abschied genommen und Luzern beauftragt, an Zug Mitteilung davon zu machen (StOW. – Regest: Eidg. Absch. V Abt. 1 B 1475 Art. 15 zu Abschied Nr 359 b). 30 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

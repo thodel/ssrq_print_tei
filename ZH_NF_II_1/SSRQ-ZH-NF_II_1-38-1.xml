@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verbot, eine Kilbi zu halten</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-38-1</idno>
+        <idno type="uuid">e7e0de22-4639-4ea0-a164-733eb007f8e2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH A 42.4</idno>
+          </msIdentifier>
+          <head>Verbot, eine Kilbi zu halten</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1562-05-06" calendar="julian">1562 Mai 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 121–122), Nr. 38; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="121" facs="0149"/>
+      <div>
+        <p><lb/>Unnd als wir [<hi rend="italic">BmuR</hi>] hieneben ouch bericht sind, das die unsern von Adligken
+<lb/>wider unnser ußganngne mandath, die da wysen, das die kilbinen an das meren
+<lb/>der elteren jnn den kilch hörinen gestelllt, aber bj den cappellen oder da nitt eehaft
+<lb/>pfarren sigen, dheine kilbinen syn söllind, nüt dester minder kilbj habind, hat uns
+<lb/>dz an sy befrömbdet deßhalb, diewyl daruß meertheils nüt dann trunkenheit und
+<lb/>ein unwesen volget. Jst an dich unser befele, das du [<hi rend="italic">Untervogt des Neuamtes</hi>]
+<lb/>die kilbj bj denselben abschaffest unnd darob haltest, das unnsern gepoten an den
+<lb/>und anderm enden diner verwaltung gehorsamet, oder die widerspenigen gstrafft
+<lb/>werdint.
+</p>
+        <p><pb n="122" facs="0150"/><lb/>III. Ditikerhof
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Konzept: StAZH A 42.4. Das Verbot ist unter der Überschrift Nüw Amt der kilbinen halb einem</hi> <hi rend="italic">allen undervögten uff der landtschafft zugestellten mandat wider die trunkenheit unnd <persName>landtstrei</persName>-</hi> <hi rend="italic">cher vom 6. Mai 1562 angehängt.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

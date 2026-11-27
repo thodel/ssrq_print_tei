@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Vmb die alment</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>2. Auflage bearbeitet von Hermann Rennefahrt unter Mitarbeit von Hermann</forename>
+            <surname>Specker</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_1_2-141-1</idno>
+        <idno type="uuid">768a5d15-f9d2-48fd-b144-2433c16e9658</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Vmb die alment</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1400-01-01" to-custom="1400-12-31" calendar="julian">Angelegt um 1400<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/1–2 (Das Stadtrecht von Bern I und II), Nr. 141; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_1_und_2/BE_I_1_und_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="137" facs="0185"/>
+      <div>
+        <p><lb/>Anno domini M<hi rend="sup">o</hi> CCC<hi rend="sup">o</hi> XXX<hi rend="sup">o</hi> quinto an sant Steffans tag zů wiennacht
+<lb/>[ist] von schultheizen, rat vnd gemeinen burgern gesetzet vnd geordnet,
+<lb/>das man den teil an dem <placeName>Forst</placeName>, so <persName>Anthono Rentsch</persName> empfangen hat, vnd
+<lb/>darnach alle die alment, die in kurzen jaren verlichen was, es sy Clewin
+<lb/><persName>Krummen</persName>, Bongarter oder andren, wider sol zů alment geleit werden vnd
+<lb/>ouch also beliben, vnd das von dishin kein alment sol zů erblechen noch in
+<lb/>ander wis niemer me denn mit schultheizen, rates vnd der zwöyhundernten
+<lb/>rat, wüssent vnd willen hin uerlichen werden, vnd welerleye alment ane
+<lb/>der burgeren rat hin verlichen wurd, sol kein kraft haben.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

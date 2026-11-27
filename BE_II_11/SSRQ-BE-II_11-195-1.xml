@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bau der Thuner Stadtkirche, der Chor geht zu Lasten des Kollators Bern</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_11-195-1</idno>
+        <idno type="uuid">35d84c44-70b9-47ad-b8bd-5873a8f857e7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A II 743, 277 f</idno>
+          </msIdentifier>
+          <head>Bau der Thuner Stadtkirche, der Chor geht zu Lasten des Kollators Bern</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1738-02-26" calendar="unknown">1738 Februar 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 381), Nr. 195; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="381" facs="0484"/>
+      <div>
+        <p><lb/><hi rend="italic">Der schlechte Zustand der Kirche von Thun bewog die Stadt Thun zu einem Neu-</hi>
+<lb/><hi rend="italic">bau von grund auff mit Kosten von 15’000 Pfund. Habend mgh sothanen kirchen-</hi>
+<lb/><hi rend="italic">bauw nach dem eingegebenen plan beliebt. Und weilen denen selben als</hi>
+<lb/><hi rend="italic">collatoren das chor zu erbauwen und zu erhalten obliget, alß habend mgh der statt</hi>
+<lb/><hi rend="italic">Thun zu diesem vorhabenden bauw ihrerseits eine beysteuer von 1’000 Talern</hi>
+<lb/><hi rend="italic">gnädig verordnet [...]</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABE, A II 743, 277 f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

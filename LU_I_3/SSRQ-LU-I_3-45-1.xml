@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Entschädigung derer, welche mit Verhandlungen zwischen Luzern und Bern beauftragt gewesen sind</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-45-1</idno>
+        <idno type="uuid">4c029e51-7c7e-437e-8888-890359f08817</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 155r: Eintrag Johannes Schillings mit dem Hinweis während p[rese]nt[e]s rete u</idno>
+          </msIdentifier>
+          <head>Entschädigung derer, welche mit Verhandlungen zwischen Luzern und Bern beauftragt gewesen sind</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1469-03-06" calendar="julian">1469 März 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 55–56), Nr. 45; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="55" facs="0103"/>
+      <div>
+        <p><lb/>Eadem die fordreten <persName ref="per003807">Schiffman</persName> und P. Tanman, jnen zelonen jr arbeit, die si
+<lb/>gehept hetten mit der sach zwüschen <placeName>Bern</placeName> und Lutzern<note>Vermutlich handelte es sich dabei um einen Teil der Verhandlungen, welche dann zum Grenzvertrag zwischen Luzern und Bern vom 12. März 1470 führten. Dazu zuletzt: RQ BE 2/8/1 S. 110 ff. Nr. 88a.</note>, als si zůgesatzten
+<lb/>gewesen sind.
+<lb/>Jst jnen geantwurtet, diewile man jnen jn den sachen, war si geritten sind, jren
+<lb/>sold als andern mynen herrn geben hätt und<note>Davor gestrichen sol, wobei sol korr. aus einem anderen, mit</note> bitz har nie gewonlich gewesen ist,
+<lb/>dz man jeman, der denn jn der statt dienst geritten ist, me denn sinen sold<note>Auf dem Rande nachgetragen.</note> geben
+<lb/>hätt, dz man si denn bitten sol, myn herrn jn eim solchen unersůchet zelassen,
+<lb/>wann ob si joch jn der statt ettwas dagen vergangen hant mit denen sachen, das
+<lb/>haben ander myn herrn ouch getän, denen man ouch darumb nit geben hätt, und
+<lb/>das myn herrn solich jn andern sachen umb<note>um mit überzähligem Schaft. d Das erste n mit überzähligem Schaft.</note> si verdienen<note>beginnenden Wort.</note> wöllend.
+<pb n="56" facs="0104"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StALU RP 5A fol. 155r: Eintrag Johannes Schillings mit dem Hinweis während p[rese]nt[e]s rete</hi> <hi rend="italic">und hundert, zu mendag, wz sant <persName>Fridlis</persName> tag = [1469] März 6.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">BEMERKUNG</hi> <hi rend="italic">Vgl. unten Nrn. 69, 148, 184.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

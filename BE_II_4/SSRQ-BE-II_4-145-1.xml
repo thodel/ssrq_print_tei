@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zäziwil, Bowil. Zaunhafte</title>
+        <editor>
+          <persName>
+            <forename>Ernst</forename>
+            <surname>Werder</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1950-01-01" to-custom="1950-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_4-145-1</idno>
+        <idno type="uuid">a6647026-fb69-48e2-84c5-8681f2132c05</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zäziwil, Bowil. Zaunhafte</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Die 5 Dorfgemeinden Zäziwil, Rüinkhofen, Oberhofen, Reutenen und Bowil haben ihren bisher gemein gehaltenen Holz- und Krieschau geteilt. In den daran geknüpften Gedingen wurde u. a. von Sch. und R. bestimmt:</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1608-01-01" to-custom="1608-12-31" calendar="unknown">1608</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/4 (Das Recht des Landgerichts Konolfingen, S. 379), Nr. 145; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_4/BE_II_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="379" facs="0449"/>
+      <div>
+        <p><lb/>Derohalb so mit iren yngeschlaguen güeteren an sölliche abge-
+<lb/>theylten höltzer stoßendt, da inen mit holtzfeilen, kriß houwen und
+<lb/>sonst ire zün zerbrochen und gschent werdend, söllendt die gmeinden
+<lb/>das jänig holtz, so in den zünen und eines klafters wyth darvon
+<lb/>statt, zühouwen nit gwalt haben, sondern sol daßelbige denen, so die
+<lb/>zün zughörendt, züerhaltung derselben züstan.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Gde. A. Zäziwil: Perg. 2 Blatt je 69/59 cm, gut erhalten, mit Siegelstreifen zusammengehängt, Siegel fehlt. </p>
+      </div>
+      <div>
+        <p>15 Vgl. hiezu: 1. Vidimus eines Briefes an Zäziwil, Oberhofen, Rückhofen und <placeName>Steinen</placeName> vom 13. April 1548 wegen der Ehehaften an dem Berg rechter Hand von Signau gegen Höchstetten zu (u. S. FFF 459, o. S. 00 536). 2. Allmendteilung zwischen den Gemeinden Reutenen, Nüchteren, Bowil, Oberhofen, Rüinkhofen und Zäziwil vom 14. Juli 1679, mit Erläuterung vom 20 16. Mai 1681 (u. S. WW 376–402). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

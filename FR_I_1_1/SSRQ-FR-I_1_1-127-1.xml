@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Allmend im Wistenlach</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-127-1</idno>
+        <idno type="uuid">0f9c173c-0724-4942-b3d3-523b04040fc6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Allmend im Wistenlach</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1411-01-01" to-custom="1411-12-31" calendar="julian">1411 VI 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 165), Nr. 127; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="165" facs="0189"/>
+      <div>
+        <p><lb/>Quartadecima die mensis junii anno domini millesimo CCCO<hi rend="sup">mo</hi>
+<lb/>vndecimo statutum est et ordinatum per <persName>Petrum Rüfchimand</persName>, nunc
+<lb/>locumtenentem aduocati, consules et communitatem de Mureto pre-
+<lb/>dictos, quod in labinis communibus exifientibus inter illos de Willie,
+<lb/>videlicet de <placeName>Prato</placeName>, de <placeName>Nant</placeName>, de <placeName>Sougie</placeName> et de Chonmont, quicunque
+<lb/>intrauerit dicta labina ante orientem die banni pro fecando, et qui-
+<lb/>cunque ibidem pofuerit pro fecando vltra vnum fectatorem<hi rend="sup">1</hi> per fo-
+<lb/>cagium, uel qui mouerit lites ibidem, committit quilibet, hoc ydonee
+<lb/>reperito, bannum viginti solidorum lauf; mouens lites teneatur et
+<lb/>debet soluere dictum bannum partis fue aduerfe.
+<lb/>Satzungen IV S. 77.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Institutio capellani</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-385-1</idno>
+        <idno type="uuid">2ec7a789-0d92-4f7c-a72c-de86204de0ae</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Institutio capellani</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1632-09-20" calendar="unknown">20. September 1632</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 531), Nr. 385; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="531" facs="0564"/>
+      <div>
+        <p><lb/>Placidus … abbas illustrissimi, exempti et … sanctae sedi immediate
+<lb/>subiecti monasterii Einsidlensis urkundet: Nos hodierna die dilecto nobis in
+<lb/>Christo et religioso p. [atri] Michaeli Spreidler, canonico Praemonstratensi de
+<lb/>Münchroth, ad humiles ipsius preces capellaniam pagi nostri Caltbrunnensis
+<lb/>nobis ac monasterio nostro pleno iure subiectam cum omnibus suis pertinen-
+<lb/>tiis, iuribus, emolumentis, reditibus [!] et obventionibus perinstitutionem tam
+<lb/>tituli collativam quam auctorizabilem cum admissione ad praedicandum, con-
+<lb/>fessiones excipiendas et sacramenta administranda ac alias ecclesiasticas
+<lb/>curamque animarum concernentes functiones obeundas, praemissis praemit-
+<lb/>tendis, ex certa scientia et praehabita matura deliberatione contulisse et
+<lb/>assignasse. Quocirca teneatur ipse in fide sua sacerdotali nobis et successoribus
+<lb/>nostris obediens et fidelis existere ac sanctae matris ecclesiae nostrisque et
+<pb facs="0565"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>successorum nostrorum debitis parere mandatis, utilitatem et commodum nostrum promovere, damnum et incommodum nostrum vetare et avertere, in dictae capellaniae beneficio personaliter residere, vicarium parochiae Oberkirchensis in administratione sacramentorum adjuvare, missas in fundatione praenominatae capellaniae expressas legere ac alia onera sibi incumbentia pro posse supportare. Aedes beneficiales cum pertinentiis suis sartas tectas conservare nihilque ad saepe dictum beneficium spectans absque praescitu, consensu et voluntate nostra vendere, permutare, oppignere aut alio quovis modo alienare, neque debita in nostrum vel monasterii nostri aut capellaniae praedictae damnum et praejudicium contrahere, nec denique illam alteri, quam nobis aut successoribus nostris, resignare, vel cum alio beneficio sine nostra licentia et auctoritate permutare. Omnia bona fide et absque fraude et dolo. Caeterum nobis et successoribus nostris per expressum reservavimus ius in praefati p. [atris] Michaelis bona ab eo forsan post mortem relinquenda succedendi, si eum in istius vel alius nostri beneficii possessione, vel quasi, mori contingat, itemque ius eum ad nutum amovendi, prout nos et praedecessores nostri eadem iura ab antiquissimo et immemoriali tempore semper in viridi observantia et pacifica possessione habuimus atque ad praesens habere dignoscimur. (Schlußformel.) Original im Stiftsarchiv Einsiedeln, H·Q 3. Siegel des Abtes Placidus aufgedrückt, unter Papierdecke. Revers des P. Michael Spreidler, in notariell beglaubigter Abschrift ebendort. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

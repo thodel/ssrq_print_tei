@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jahrmarkt</title>
+        <editor>
+          <persName>
+            <forename>Ludwig Samuel</forename>
+            <surname>von Tscharner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1912-01-01" to-custom="1912-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_1_1-84-1</idno>
+        <idno type="uuid">4a82cbfe-d520-465b-b579-7a3cc1fa4eed</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Jahrmarkt</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>„Concession für die landschaft Ober-Simmental wegen abänderung 30 ihres jahrs-markts.“</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1759-02-15" calendar="unknown">1759, Februar 15</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/1.1 (Das Statuarrecht des Simmentales (bis 1798). Erster Halbband: Das Obersimmental, S. 211–212), Nr. 84; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_1.1/BE_II_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="211" facs="0256"/>
+      <div>
+        <p><lb/>Wir schultheiss und rat tun kund hiemit, demnach die landschaft
+<lb/>Ober-Simmental uns in demut nachgeworben, dass den ihnen all-
+<lb/>jährlich auf 21 September zu halten bewilligten jahrmarkt auf den
+<lb/>zweiten Dienstag nach Ostern wir transportiren und versetzen möchten, 35
+<lb/>und dass daraufhin wir nach gebührender untersuchung des begehrens
+</p>
+        <p><pb n="212" facs="0257"/><lb/>und vernommenen berichts von den benachbarten, dass harwider keine
+<lb/>opposition sich befinden und wir gedachter landschaft Ober-<placeName>Simmental</placeName>
+<lb/>hierin gnädigst willfahren, und anmit zugeben, dass gedachter jahr-
+<lb/>markt hinfüro anstatt den 21 September jeden jahrs in zunkunft auf
+<lb/>den zweiten Dienstag nach Ostern gehalten werden könne. In kraft
+<lb/>etc. etc. geben den 15 Februar 1759.
+<lb/><hi rend="italic">U. Spr. NNN pag. 691.</hi>
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

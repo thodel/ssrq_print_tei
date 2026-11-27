@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Die Marchstein, so das Kaͤßenthal und den Bremgarten scheiden</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_3-75-1</idno>
+        <idno type="uuid">9a39ef26-32db-4dc5-93ec-6d3dfea3874e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Königsf. 939</idno>
+          </msIdentifier>
+          <head>Die Marchstein, so das Kaͤßenthal und den Bremgarten scheiden</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1537-04-14" calendar="julian">1537 IV. 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/3 (Das Oberamt Schenkenberg, S. 156–157), Nr. 75; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_3/AG_II_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="156" facs="0166"/>
+      <div>
+        <p><lb/>Item vff dem 14. tag apprelen anno 1537 find die marchstein
+<lb/>zwüchen Kasenthal vnd dem Bremgarten, namlich so ist der erst
+<lb/>stein gesetzt ob der hagstele an dem alten kilchweg, so vs Kasen-
+<lb/>thal gan Elssingen gat, vff die recht hand vff der gechen schne-
+<lb/>schmältzy, vnd dennach füner find hinus ob der hagstele gesetzt
+<lb/>nach ein vj marstein von lachen zů lachen ein anderen nach bis
+<lb/>an den grossen marchstein [wie ich <persName>Hans V̄lrich Zechender</persName> das mit
+<lb/>Hans Ḡ<persName>ginhaffen</persName> vndergangen han, die wie obstat]<note>Am Rande von anderer Hand, eingewiesen. Hans Ulrich Zechender war Hofmeister zů Königsfelden 1533–1539.</note>, so an der stras
+<lb/><placeName>stat</placeName>, als man gån Elssingen vnd Loussenberg fart oder gat, by dem
+<lb/>hagenblihen stock.
+<lb/>Denne wider von dem obgenanten alten kilchweg<note>Vorlage nur kilch!</note> hinus vff die
+<lb/>linke hand von dem ersten marchstein vff der gechen schneschmältzy
+</p>
+        <p><pb n="157" facs="0167"/><lb/>der <placeName>alten hagstele vnd rein</placeName> nach hinuß byß an den bach vnd graben,
+<lb/>der Effingen vnd Käusenthal scheidet, in ein marchstein, vnd dar-
+<lb/>zwüschen stat auch ein marchstein in der hagstele. Ist vndergangen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Originalaufzeichnung auf Papier im StAArgau: Königsf. 939. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

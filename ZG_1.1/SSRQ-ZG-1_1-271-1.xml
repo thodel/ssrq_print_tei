@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fischenz in der Reuß</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_1-271-1</idno>
+        <idno type="uuid">6d20ef6a-f33b-454a-b7a4-d23bd5ea1a4e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Fischenz in der Reuß</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1362-05-16" calendar="julian">1362 Mai 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt, S. 1357), Nr. 271; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1357" facs="0174"/>
+      <div>
+        <p><lb/>271. <hi rend="italic"><persName>Graf Rudolf von Habsburg</persName> verzichtet auf die Fischenz in der Reuß,</hi>
+<lb/><hi rend="italic">welche Heinrich von Rüßegg von <persName>Gottfried von Hünenberg</persName> gekauft und</hi>
+<lb/><hi rend="italic">an <persName>Ulrich</persName> von Hertenstein verkauft hat, alls sy anfachet an Ryffen</hi>
+<lb/><hi rend="italic">matt, zwüschent Rott unnd Sins, unnd uff ir vischentz stoßet.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StALuzern Nr. 407/7484. Kop. – Reg.: UBZG Nr. 205. – 1382 Mai 16. Graf Rudolf</hi> <hi rend="italic">von Habsburg entsieht sich seiner Eigenschaft, Lehnenschaft und Mannschaft an der</hi> <hi rend="italic">Fischenz in der Reuß bei Root und Sins. Kop. StALuzern Nr. 407/7484. Reg.:</hi> <hi rend="italic">UBZG Nr. 205.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

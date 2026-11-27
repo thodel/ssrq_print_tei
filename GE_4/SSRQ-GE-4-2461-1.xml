@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Vin</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2461-1</idno>
+        <idno type="uuid">3200e69f-4f4b-430f-bec2-17a09d6c42c3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Vin</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1678-09-30" calendar="unknown">30. IX. 1678</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 453), Nr. 2461; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="453" facs="0493"/>
+      <div>
+        <p><lb/>A esté ordonné de deffendre la vente du vin nouveau jusqu'au
+<lb/>jour de St Martin xj^e^ 9bre prochain, à peine d'amende de dix escus
+<lb/>et de confiscation.
+<lb/>Arresté que l'on mande aux commis à l'exacton de l'entrée du
+<lb/>vin, au <placeName>port</placeName> et <placeName>port</placeName>es de la ville, de tenir registre exact de la qualité
+<lb/>et quantité du vin qui entrera, du lieu d'où il vient, de celuy à qui
+<lb/>il appartient et la maison où l'on l'amene, et à tous les voituriers et
+<lb/>conducteurs d'en faire la declaration, sous peine aux refusans ou
+<lb/>ceux qui declareront à faux, de la confiscation du vin, des bestes et
+<lb/>chariots, applicables le tiers au revelateur, le tiers au commis, et
+<lb/>le tiers au fisq.
+<lb/>R. C., vol. 178, p. 326.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Consistoire</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-989-1</idno>
+        <idno type="uuid">a613bfa7-b478-4f9f-84b8-78f25930cb58</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Consistoire</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1560-02-09" calendar="julian">9. II. 1560</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 101–102), Nr. 989; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="101" facs="0125"/>
+      <div>
+        <p><lb/>Ayant mis en avant la reformation, arresté de devoir concer-
+<lb/>nant le Consistoire, selon l'advis des spectables ministres et notam-
+</p>
+        <p><pb n="102" facs="0126"/><lb/>ment touchant l'election des ministres, et advis du Consistoire, pour
+<lb/>estre presentés au peuple affin d'i contredire s'ilz n'estoient capables;
+<lb/>item touchant l'excommunication jouxte la parole de Dieu. Et a esté
+<lb/>sus ce conclu et d'un commun accord unanimement arresté que lad.
+<lb/>reformation aye lieu, et qu'il en soit fait editz exprès et observé in-
+<lb/>falliblement à l'advenir. Et mesmes aussi qu'il n'y aye que deux du
+<lb/>Petit Conseil au <orgName>Consistoire</orgName>. Et au reste que tant du 60 que Deux
+<lb/>Cens l'on pourvoie de gens de bien et craignans Dieu, soient citoyens
+<lb/>ou bourgeois; et comme plus amplement est contenu aud. advis desd.
+<lb/>ministres et à l'edict qui en doibt estre couché sus le livre
+<lb/>R. C., vol. 56, fol. 6 v°.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

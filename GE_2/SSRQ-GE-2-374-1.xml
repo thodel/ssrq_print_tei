@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Déguisements. — Garde nocturne</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-374-1</idno>
+        <idno type="uuid">7fd597ea-5b8e-447c-9167-dd0935c45c72</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Déguisements. — Garde nocturne</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1491-01-25" calendar="julian">25 et 27. I. 1491</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 105–106), Nr. 374; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="105" facs="0129"/>
+      <div>
+        <p><lb/>Conclusum est quod debeant fieri prohibitiones ne quis de nocte
+<lb/>et de die incedere audeat in habitu dissimulato nec facere aliquoiter
+<lb/>les momons, et quod domini syndici debeant dicere domino Villeneuve<hi rend="sup">1</hi>
+<lb/>quod faciat retrahere gentes suas incedentes in armis de nocte et
+<lb/>facientes excubias, cum custodia nocturna civitatis et juridicio eidem
+</p>
+        <p><pb n="106" facs="0130"/><lb/>civitati pertineant; et quod si ejus gentes capiuntur, quod de eis fiat
+<lb/>justicia.
+</p>
+        <p><lb/>C. O., 27 janvier 1491.
+</p>
+        <p><lb/>Dicti domini syndici retulerunt obtinuisse eridam ne quis incedat
+<lb/>in habitu dissimulato nec cum visigeriis; et quod observetur primum
+<lb/>capitulum super stilo curie vicedompnatus, et quod gentes domini
+<lb/>Villeneuve non faciant excubias de nocte nisi cum vigillibus civitatis.
+<lb/>R. C., vol. 12, fol. 8 et 9 (t. IV, p. 329 et 331).
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">2</hi> Le seigneur de Villeneuve, frère de Charles de <persName>Seyssel</persName> qui était alors l'un des candidats au siège épiscopal de Genève. — Voir <persName>Gautier</persName>, <hi rend="italic">Histoire de Genève</hi>, t. Ier, p. 442. 85 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

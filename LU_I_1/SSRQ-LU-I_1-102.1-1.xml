@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Harnisch</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-102.1-1</idno>
+        <idno type="uuid">4d139ca6-01e9-4160-b433-2f447e6e0201</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 1 fol. 272r</idno>
+          </msIdentifier>
+          <head>Harnisch</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1414-11-11" calendar="julian">1414 November 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 200–201), Nr. 102a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="200" facs="0276"/>
+      <div>
+        <p><lb/>Jtem unser herren sint überein kon und die hundert, das ieklich burger und ieder-
+<lb/>man in unsern gerichten und emptren sölent harnesch han. Und sölent die vögte
+<lb/>jnn also legen und gebieten bi v lb. hinannt ze Wiennacht:
+</p>
+        <p><pb n="201" facs="0277"/><lb/>Welher hundert guldinn wert hat sins eigen gůtz über dz, so er gelten sol, der
+<lb/>sol eins gantzen mans harnesch hann. Hat aber einr ccc gl. wert, der sol ein
+<lb/>pantzer darzů han. Hat aber einr über ccc gul. wert, vil oder wenig, darnach sol
+<lb/>mann eim harnesch legen und gebietenn, alz bescheidenlich ist. Actum Martini
+<lb/>anno mcccxxiiij<hi rend="sup">o</hi>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 1 fol. 272r (alt 1B fol. cccxxiiij): <hi rend="italic">Eintrag</hi> des Heinrich Golz (Druck). – StALU COD 1245 von 1573, fol. 69r: <hi rend="italic">Abschrift / Paraphrase</hi> Renward Cysats mit der Überschrift Wär harnast haben sölle jn statt und land. </p>
+      </div>
+      <div>
+        <p>Zitiert: von Segesser, <hi rend="italic">Rechtsgeschichte</hi> 2,413 Anm. 5 (zu 1415). </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Der Satzung gehen auffol. 272r des RP 1 die Nrn. 105 und 103 voraus. Golz dürfte die drei Texte nach dem 15. Februar 1415 in einem Zuge eingetragen haben (gleiche Tinte). 2. Zur Sache vgl. Nr. 9 Art. 35, 209, 216, die Nrn. 174, 233 sowie die Waffenverzeichnisse von 1349 und 1353 (hg. von Paul Kläui, in: QW 2/3, S. 246–271), in welchen die Schutzbekleidungen und Armbrüste im Besitze der einzelnen Bürger aufgelistet werden. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

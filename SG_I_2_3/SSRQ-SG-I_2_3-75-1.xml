@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bussen bei Totschlag</title>
+        <editor>
+          <persName>
+            <forename>Peter</forename>
+            <surname>Erni</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Magdalen</forename>
+            <surname>Bless-Grabher</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-I_2_3-75-1</idno>
+        <idno type="uuid">925306ae-9087-4b14-bee2-9350b8513070</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bussen bei Totschlag</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1475-01-01" to-custom="1475-12-31" calendar="julian">Undatiert [ca. 1475]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/3 (Die Rechtsquellen der Stadt Wil, S. 171–172), Nr. 75; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_3/SG_I_2_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="171" facs="0220"/>
+      <div>
+        <p><lb/>Zû wissen syge aller mengklichem offembar, das der hochwirdig fürst und herre,
+<lb/>herr Ulrich, abtte des gotzhus Santgallen, unnser gnediger herr, schulthais, rête
+<lb/>und die drissig der statt Wyl sich geaint und diser satzung, die hinfür ewencklich
+<lb/>strenng zû haltende, unnderedt haben jn maß, wie harnach vergryfen ist:
+<lb/>[1] Welher burger ainen andern burger hie zû Wyl libloß tût, der ist dem gotz-
+<lb/>hus Sanntgallen und der statt hundert rinischer guldin on gnad zû gebende ver-
+<lb/>vallen.
+<lb/>[2] Desglich wenn ain burger ainen gast liblos tût, der ist och dem gotzhus
+<lb/>und der statt hundert guldin ôn gnäd zegebende verfallen.
+<lb/>[3] Wenn aber beschicht, das ain gast ainen burger liblos tût, der ist vervallen
+<lb/>dem gotzhus und der statt hundert pfund pfening, die on gnad abzûtragen, und
+<lb/>gepûren allweg dem gotzhus zwen tail und der statt der drittait jn semlichen ob-
+<lb/>gesaiten bußen, uswysung des versiglotten übertrags zwischent dem gotzhus und
+<lb/>der statt der hochgerichten halb usgangen.
+<lb/>[4] Jtem jn semlichem so haben schulth[ai]s, rête und die drissig uns allen
+<lb/>vorbehalten, ob ain sollicher, der ainen entlipt hett, sich hetti müßen lips und le-
+<lb/>bens werren, und sich das erfunde, das dem selben an der buß von ainem herren
+</p>
+        <p><pb n="172" facs="0221"/><lb/>von^a Santgallen und der statt gnäde bewyst werden sol, ye nach gelegenheit der
+<lb/>sache.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="font_change">Bucheintrag:</hi> <hi rend="italic">StadtAWil, Bd. 350 (1. Stadtbuch), S. 87 (Abschrift darnach) und Bd. 351 (2. Stadt-</hi> <hi rend="italic">buch), S. 41 f.</hi> </p>
+      </div>
+      <div>
+        <p>^a <hi rend="italic">Durch punktierte Unterstreichung gestrichen, darüber neu: zu.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

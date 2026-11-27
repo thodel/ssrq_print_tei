@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der Vertrag mit dem Untern Toggenburg</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1983-01-01" to-custom="1983-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_1-0.4.22-1</idno>
+        <idno type="uuid">3155361b-4310-4ec3-9c3b-b2a65beb562f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Der Vertrag mit dem Untern Toggenburg</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1440-03-20" calendar="julian">1440 März 20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.1 (Urkunden, Vereinbarungen und Gerichtsordnungen, S. 180), Nr. 90B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.1/GL_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="180" facs="0232"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb facs="0233"/>
+    </body>
+    <back>
+      <div>
+        <p>StA Schwyz Urk. Nr. 435. Orig. Perg. mit Siegel (leicht beschädigt). Druck: Tschudi Chron. II S. 298, Blumer II Nr. 227. Auszug: Absch. II S. 138, Edelmann S. 152. Die Urkunde stimmt fast wörtlich mit A überein, weshalb wir auf eine Wiedergabe verzichteten. </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Am 25. März 1440 nahmen die Freiherren Hiltbrand und Petermann von Raron für sich und das aus dem toggenburgischen Erbe herrührenden Erbteil ewiges Landrecht in Schwyz und Glarus an. (Absch. II S. 138 und Tschudi Chron. II Ausgabe Iselin S. 296ff.) Als dann das Toggenburg 1469 kaufsweise an das Kloster St. <placeName>Gallen</placeName> überging, verzichteten <placeName>Zürich</placeName> und <placeName>Luzern</placeName> auf ihre Rechte, die sie als Schirmorte über das Kloster nun auch im Toggenburg erhalten hätten (vgl. Edelmann S. 77 und 154). Zu Schwierigkeiten kam es dann in der Reformationszeit. Die Toggenburger schlossen sich mehrheitlich dem neuen Glauben an, und nachdem der Abt von St. Gallen des Amtes entsetzt war und die Stadt St. Gallen die Klostergebäude erworben hatte, suchten auch die Toggenburger frei zu werden. Am 27. Oktober 1530 schlossen Zürich und Glarus mit dem Toggenburg einen Vertrag über den Loskauf vom Kloster (Absch. IV 1b S. 1506). Infolge der Niederlage der Zürcher im 2. Kappelerkrieg wurde dann alles wieder hinfällig. Das Toggenburg spielte dann wieder eine Rolle im Vorfeld des 2. Villmergerkrieges. Durch den Frieden von Baden 1718 wurde dann das Landrecht mit Schwyz und Glarus de facto aufgehoben und durch ein Protektorat von Zürich und Bern ersetzt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

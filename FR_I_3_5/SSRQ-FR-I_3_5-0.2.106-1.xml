@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Vendicio IV solidorum censualium per villam Friburgi</title>
+        <editor>
+          <persName>
+            <forename>Albert</forename>
+            <surname>Bruckner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1958-01-01" to-custom="1958-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_5-0.2.106-1</idno>
+        <idno type="uuid">80582faa-8625-4ccd-ade8-499c31d1f751</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Vendicio IV solidorum censualium per villam Friburgi</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1410-01-01" to-custom="1437-12-31" calendar="julian">1410-1437</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/5 (Das Notariatsformularbuch des Ulrich Manot, S. 456–457), Nr. CLVIIa; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_3_5/FR_I_3_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="456" facs="0472"/>
+      <div>
+        <p><lb/><note>fol. 119 v</note>// Nos advocatus, consules et communitas de Friburgo diocesis Lau-
+<lb/>sannensis notum facimus universis, quod nos, scientes et spontanei,
+<lb/>bona et diligenti deliberacione prehabita, pro evidenti utilitate tocius
+<lb/>comunitatis ville nostre imperpetuum vendidimus et vendimus pro
+<lb/>nobis et nostris successoribus Úllino dús Meisters^1, dilecto bur-
+<lb/>gensi nostro, presenti et recipienti, pro se, heredibus assignatis et
+<lb/>assignandis suis et pro omnibus aliis personis ab ipso causam vel
+<lb/>titulum habentibus vel super hoc in futurum habituris sex libras et
+<lb/>quatuor solidos bonorum Lausannensium annui et perpetui redditus
+</p>
+        <p><pb n="457" facs="0473"/><lb/>censualis, videlicet pro justo precio et specialiter pro centum et
+<lb/>viginti quatuor libris eiusdem monete, quas quidem centum et viginti qua-
+<lb/>tuor Lausannenses a dicto Úllino de sua propria sorte integre habuimus
+<lb/>et recepimus in bona pecunia numerata, scilicet pro facto suo pro-
+<lb/>prio dictas centum et viginti libras Lausannenses dicte summe et pro
+<lb/>facto <persName>Berthini de Elswile</persName> residuas quatuor libras Lausannenses summe
+<lb/>predicte. Et ipsam pecuniam confitemur in evidentem utilitatem tocius
+<lb/>communitatis ville nostre implicitam fore totaliter et conversam.
+<lb/>Qua propter tenemur et promittimus pro nobis et nostris succes-
+<lb/>soribus bona fide nostra data loco juramenti prefato Úllino aut suis
+<lb/>quibus supra solvere, tradere et deliberare predictas sex libras et qua-
+<lb/>tuor solidos Lausannenses annui redditus censualis singulis annis in
+<lb/>festo beati Andree apostoli absque aliquo impedimento et sine sortis
+<lb/>diminucione dictarum centum viginti et quatuor librarum Lausannen-
+<lb/>sium non obstante aliqua guerra, sasina seu discordia alicuius domini
+<lb/>ecclesiastici.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^a idem. <hi rend="italic">Original</hi> ^1 Vgl. oben S. 455. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>«Gravamina»</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.6.20-1</idno>
+        <idno type="uuid">f4eaa8de-36b0-4669-b559-ffedab1525cd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>«Gravamina»</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1649-01-01" to-custom="1649-12-31" calendar="unknown">1649</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 45D; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="822" facs="0314"/>
+      <div>
+        <p><lb/>1. Die Herren Assessores werden gebeten, wegen der Entheiligung des Sabbaths
+<lb/>durch ein Mandat Remedierung zu verschaffen. 2. Betreff des Singweins wie
+<lb/>auch des Einkaufens der jungen Gesellen auf den Gassen soll ein Anzug
+<lb/>geschehen vor unseren gnädigen Herren und um ernsthliche Abschaffung gebeten
+<lb/>werden. 3. Betr. Tanzen in Werdenberg. 4. Papistische <placeName>Hintersässen</placeName> in Werden-
+<lb/>berg sollen nicht geduldet werden. 5. Diejenigen, die sich mit fleischlichen
+<lb/>Werken vergehen, sollen bestraft werden. 6. Die gnädigen Herren sollen ein
+<lb/>Mandat erlassen, um die Unordnung des Einsegnens in einer andern Gemeinde
+<lb/>als der Wohngemeinde abzuschaffen.
+<pb facs="0315"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Protokoll der Synode I S. 41 </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Der ev. Rat erliess dann am 2. April 1649 ein Mandat gegen das Einsegnen in einer andern Kirchhore. Ob den übrigen Anträgen Folge geleistet wurde, ist nicht ersichtlich. Nach dem Beschluss über den Erlass des erwähnten Mandats wurde im Ratsprotokoll eine Seite freigelassen, und in den weitern Protokollen dieses Jahres, die nicht vollständig vorhanden sein dürften, ist nichts mehr verzeichnet (ERP I). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

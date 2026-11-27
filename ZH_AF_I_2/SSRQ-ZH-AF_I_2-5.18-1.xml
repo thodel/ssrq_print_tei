@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kaufbrief um Dübelstein und die Vogtei zu Dübendorf</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-5.18-1</idno>
+        <idno type="uuid">852b91a5-0ca7-4a93-9ce9-1f25d46c6f0a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH Urk. St. und L. n° 3038</idno>
+          </msIdentifier>
+          <head>Kaufbrief um Dübelstein und die Vogtei zu Dübendorf</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1487-01-15" calendar="julian">1487 Januar 15</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 442), Nr. 5; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="442" facs="0460"/>
+      <div>
+        <p><lb/>BM., R. und ZM. der Stadt Zürich urkunden, dass ihr Mitbürger
+<lb/><persName>Suederus</persName> Schwend<hi rend="sup">1</hi> mit gunst, willen und willen . . finor vetern
+<lb/><persName>Hans</persName> Meifen und <persName>Hans</persName> Schwenden des Langen, och fins schwehers
+<lb/>Niclas <persName>Metzgers</persName> dem Bürgermeister <persName>Hans Waldmann, Ritter</persName>, die
+<lb/>veste Tübelsteyn mitsämpt dem wingarten und infang, och mit
+<lb/>dem zins im <placeName>Geren</placeName>, der hofreite und allen den gütern darin und
+<lb/>darzů gehörende, och die vogtye zů Tüßendorff mit dem zehenden
+<lb/>daselbs, der zů gemeinen jaren gilt by achtzig stucken ån die quart,
+<lb/>dz alles und jeglichs infonders mit allen iren zugehörungen an hůsern,
+<lb/>an hofreytinen, an höfen, hofftetten, ackern, matten, egarten, wunn,
+<lb/>weid, veld, höltzern, waffern, wafferrünsen, vichtriben, zůgeng und
+<lb/>vongeng, wie und wa die all gelegen, genant oder geheissen find,
+<lb/>beslichtz und unbeslichtz, ob und under erd, in dem nichtz usgenomen
+<lb/>noch vorbehalten, mit aller herlicheit und eren, gerichten, zwingen,
+<lb/>bennen, eigenlüten, hoptrechtten, fälen, eynungen, diensten, zinfen,
+<lb/>gülten, och nutzungen und aller eigenschaft och gerechtikeit — um
+<lb/>1700 Gulden Rhein. verkaufft habe.
+<lb/>Beschehen an sant Mårus des heiligen abtz tag, als man
+<lb/>zalt von der gepurt Cristy ünsers lieben herren thusend vier-
+<lb/>hundert achtzig und syben järe.
+<lb/>Stadtsiegel hängt.
+<lb/>Dorsualvermerk: Kouffbrief hern Johann Waldmans. Von anderer Hand bei-
+<lb/>gefügt: umb Tübelstein mit aller siner zugehört.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 21/35 cm. St. A. Z., Urk. St. und L. n° 3038. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

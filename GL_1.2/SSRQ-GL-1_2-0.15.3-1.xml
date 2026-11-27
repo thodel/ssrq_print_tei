@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mass und Gewicht</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.15.3-1</idno>
+        <idno type="uuid">f580da72-fbb4-4aae-9a50-348b36134df6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Mass und Gewicht</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>B Kontrolle von Mass und Gewicht</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1567-01-01" to-custom="1567-12-31" calendar="julian">1567</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 142B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="989" facs="0481"/>
+      <div>
+        <p><lb/>--- ist erkent, dz die fitzcheln unnd kapf alhar gen <placeName>Glarus</placeName> benutzen, der weibel
+<lb/>sampt seckelmeister unnd einem schreiber messen unnd dann der weibel gen
+</p>
+        <p><pb facs="0482"/><lb/>Math dahin dasselb thal die gweight unnd massen tragen, desglichen dz ander
+<lb/>thal in <placeName>Rüti</placeName>, ze <placeName>Schwanden</placeName>, Glarus. Die von <placeName>Bilten</placeName>, Kirenzen, Urnen und
+<lb/><placeName>Mullis</placeName> gen <placeName>Nefels</placeName> all ire gewigt, massen und halb massen tragen unnd durch
+<lb/>den weibel gmessen unnd gewogen werden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>GRP 9 S. 691 </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Am 10. Mai 1583 bestimmte der 2fRat, Läufer Trümpty solle in alle Tagwen gehen und Gewicht und Masse besehen, und jeder soll diese beim Eid herausgeben (GRP 14). Am 14. September 1625 befahl der GgRat in einem Mandat, dass in allen Tagwen Leute zur Prüfung von Mass und Gewicht zu verordnen seien. Der Waagmeister erhielt den Auftrag, auf das Blei, welches unten an die Gewichte gegossen werde, den landstärnen druf ze stämpfen (GRP 24). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

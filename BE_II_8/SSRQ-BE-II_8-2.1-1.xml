@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bestätigung der Schenkung durch König Heinrich</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-2.1-1</idno>
+        <idno type="uuid">c68f1e6c-3bf2-4452-a29f-8fbf225b826f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bestätigung der Schenkung durch König Heinrich</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1225-01-20" calendar="julian">1225 Januar 20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 2), Nr. 2a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="2" facs="0062"/>
+      <div>
+        <p><lb/>König Heinrich [Kaiser <persName>Friedrichs</persName> II. Sohn] bestätigt dem Deutschen Orden
+<lb/>die Schenkung des Freiherrn Lütold von Sumiswald, nämlich ecclesiam in Sö-
+<lb/>moldeswalt et ecclesiam Ascoldesbach<hi rend="sup">1</hi> cum iure patronatus et advocatia et
+<lb/>omni iure in eis ad eum spectante, et omne predium suum tam in terris quam
+<lb/>nemoribus et aquis infra terminos dicte parochie Sömoldeswalt, et montem
+<lb/>qui dicitur <placeName>Nidungen</placeName> et montem qui dicitur Arne, et proprietatem feodorum,
+<lb/>que fassalli sui in ea ab eo habebant. Der Orden verpflichtet sich, in Sumiswald
+<lb/>ständig zwei Priester zu haben und für Arme und Pilger ein Spital zu errichten.
+<lb/>De bonis autem feodorum addidit, ut fassalli sui, qui ea possident inpresen-
+<lb/>tiarum hereditario iure, et eorum heredes ea possideant tali pacto, ut de una
+<lb/>qualibet hūba domui solvant annuatim in festo sancti Johannis Baptiste unum
+<lb/>solidum monete de Turego; quod qui neglexerit, anno sequenti duplicatum
+<lb/>solvat. Si quis vero per annos quatuor violenter solvere supersederit, a iure
+<lb/>ipso cadat et hūba ipsa absolute ad domum transeat. Korroboration und Zeu-
+<lb/>genvermerk, Aussteller und Siegler: Heinrich VII., römischer König.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: StABern F. Trachselwald, Perg. 21 × 28 cm, Falz 2,5 cm, Königssiegel an roter Schnur angehängt, beschädigt. Druck: Fontes II 61 Nr. 47. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

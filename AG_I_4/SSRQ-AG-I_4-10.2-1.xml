@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zoll</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1909-01-01" to-custom="1909-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_4-10.2-1</idno>
+        <idno type="uuid">2c0217e0-5f80-4350-bafe-1c3749ef3e33</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Lenzburg 28</idno>
+          </msIdentifier>
+          <head>Zoll</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1379-01-01" to-custom="1379-12-31" calendar="julian">1379</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg, S. 210–211), Nr. 10; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_4/AG_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="210" facs="0228"/>
+      <div>
+        <p><lb/>Wir Leupolt von gots gnaden hertzog ze Ôsterrich ze Steyr ze
+<lb/>Kärnden vnd ze Krain, graf ze Tyrol etc. tun kunt | vnd veriehen
+<lb/>offenlich mit disem brief, daz wir vnsern getrew^n lieben . . dem
+<lb/>schulthaiszen dem rat vnd . . den burgern | ze Lenzburg von sundern
+<lb/>gnaden vnd zû ergetzung irr schêden, die si von der Gefellschaft
+<lb/>namen, vnd daz si ir stat nu | dester bas gebuwen mügen, die gnad
+<lb/>getan haben, daz si in der egenan[ten] irr stat von ainer schiben
+<lb/>saltzes zwen stebler | ze zoll nemen füllen, item von ainem saum
+<lb/>wins zwen stebler, item von ainem zenter* güts, welherlay das ist,
+<lb/>zwen | stebler, vnd ob yeman, der kaufmanschaft fürte, die strazz
+<lb/>durch die egen[ant] stat von des zolles wegen schîhen vnd miden|
+<lb/>wolt vnd für Rübiswil oder anderswa wolt varen, daz si von dem-
+<lb/>selben füllen den zoll nemen in aller mazz, als ob er | durch die stat
+</p>
+        <p><pb n="211" facs="0229"/><lb/>füre, vntz an vnsers lieben bruders hertzog <persName>Albrechts</persName>, vnser oder
+<lb/>vnserr erben widerrüffen. Mit vrkünd | ditz briefs, geben ze Baden
+<lb/>in Ergôw an suntag, so man singt Inuocanit in der vasten nach
+<lb/>Kristi gepurt drutzehen-|hundert jar darnach in dem nûn vnd sibent-
+<lb/>zigiftem jar.
+<lb/>Wernherus <persName>Schenk</persName> de Bremg[arten]<note>Die Unterfertigung »dûs p le« steht unter dem Falz. 2 sic!</note>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 29,3/17 cm (inbegr. 3,4 cm Falz) im Staatsarchiv Argau: Lenzburg 28; das herzogliche Siegel ist an Pergamentstreifen eingehängt, leicht beschädigt, die Schale abgefallen. Abschriften: Handveste | B. 28v—29r, II fol. 13. Druck: in modernisierter Sprache im Solot. Wochenblatt 1929 S. 701. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

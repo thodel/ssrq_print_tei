@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le tarif du Consistoire suprême</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-240.1-1</idno>
+        <idno type="uuid">42c560e1-3b73-468a-8d69-be3b5a59b06e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Le tarif du Consistoire suprême</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Tarif des émoluments du Consistoire suprême de Berne, imprimé en allemand et en français, sous la forme de placards.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1745-02-19" calendar="unknown">1745 février 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 669–670), Nr. 240a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="669" facs="0716"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="670" facs="0717"/>
+    </body>
+    <back>
+      <div>
+        <p>AEB gedrM I, 28, XXI, 4; XXVI, 94. </p>
+      </div>
+      <div>
+        <p><hi rend="italic">REMARQUE</hi> <hi rend="italic">Le 8.1.1756, le Conseil adresse une ordonnance à tous les baillis, disposant qu'il faut payer les</hi> <hi rend="italic">émoluments des consistoires dans un délai de quatorze jours. A défaut de paiement à l'échéance de</hi> <hi rend="italic">ce délai, les biens du fautif seront saisis</hi><hi rend="sup">1</hi>. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

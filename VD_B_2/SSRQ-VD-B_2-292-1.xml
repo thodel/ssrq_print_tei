@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le comte Amédée VI concède des franchises supplémentaires à Villeneuve. Ripaille</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-292-1</idno>
+        <idno type="uuid">a7fb9834-3f2a-42b6-a813-f3837afc3ecc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV P Villeneuve A 12</idno>
+          </msIdentifier>
+          <head>Le comte Amédée VI concède des franchises supplémentaires à Villeneuve. Ripaille</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1379-05-18" calendar="julian">1379 mai 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 321), Nr. 292; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="321" facs="0357"/>
+      <div>
+        <p><lb/>Tous les biens immobiliers, laïques et ecclésiastiques, doivent contribuer à
+<lb/>l'impôt. Le fontainier est exonéré de la chevauchée et de l'ost. Nul officier
+<lb/>seigneurial ne peut intenter de procès ni procéder à une enquête sans dépôt
+<lb/>préalable de caution. Réglementation de la vente de viande et de poisson. Nul ne
+<lb/>peut être arrêté ou détenu, s'il a versé une caution. Les marchandises doivent
+<lb/>être déposées dans la halle de ville et les taxes perçues le sont au profit de la vil-
+<lb/>le. Les habitants de la ville peuvent percevoir le droit de navigation sur le lac,
+<lb/>moyennant le versement au comte de 3 florins d'or.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC <placeName>Villeneuve</placeName>, actuellement (1996) aux ACV, P Villeneuve A 12, <hi rend="italic">parchemin original</hi> très altéré, 60 x 39,5 cm, sceau pendant d'Amédée VI. Le résumé ci-dessous se fonde sur l'analyse de Thurey dans son inventaire. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

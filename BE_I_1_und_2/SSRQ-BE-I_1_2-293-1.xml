@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bremgarte</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>2. Auflage bearbeitet von Hermann Rennefahrt unter Mitarbeit von Hermann</forename>
+            <surname>Specker</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_1_2-293-1</idno>
+        <idno type="uuid">0a55075e-95f8-4492-8c6a-af6157b1b544</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bremgarte</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1437-01-01" to-custom="1437-12-31" calendar="julian">ab 1437</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/1–2 (Das Stadtrecht von Bern I und II, S. 362–363), Nr. 293; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_1_und_2/BE_I_1_und_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="362" facs="0410"/>
+      <div>
+        <p><lb/>Anno domini etc. cccc<hi rend="sup">o</hi> vr<hi rend="sup">o</hi> in die beati Stepfani sammeten die zwei-
+<lb/>hundert gemeinlich, das, wêr der wêr<note>S der wêr fehlt.</note>, der einen vngezeichneten bôm, er
+<lb/>weri gross oder clein, in dem Bremgarten oder <placeName>Künitzberg</placeName> abschläge, oder
+<lb/>dehein ligent holtz, so bôm niderschlügin, oder von winde nider vielin,
+<lb/>oder dehein abholtz, das nit sin were, dannent fürte, das der uon iechlichem
+<lb/>stok vnd von iechlicher vart, so er des toten oder des ligenden holtzes dannan
+<lb/>fürte, an gnad leisten sol ein gantz jar vnd v C stöbler<note>B eine andere Hand schreibt am Rand ein monat vnd xxx ß.</note> ze einung geben,
+<lb/>doch sol diß nit rüren arm knecht, so ligent vnd tot holtz an irem hals oder
+<lb/>in burdinen vsser dem Bremgarten fürent vnd traget, denn allein die, so mit
+<lb/>rossen vnd wegnen<note>B Hinweis auf die Randbemerkung von anderer Hand vnd daruß fürer, es sye zwagen oder zrugk.</note> dar in farent.
+<lb/>Item die cc sammeten, dz der obgnanten einung von dißhin einen manod
+<lb/>sin sol, als ouch uor der brunst. Actum feria tertia festi Pasce anno etc.
+<lb/>xII<hi rend="sup">o</hi><note>B fügt eine andere Hand bei vnd ist dise satzung ernüwert vnd bestättet vff dem oster- mentag 1536 insunderheit des Künitzbergs halb.</note>.
+<lb/>S 262, B 263.
+<pb n="363" facs="0411"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1 P Darzů weler ôch denn buwe von dishin also in den vorgenanten hölzern holtz geben, wer denn deheinen (sic). 2 B abschläge – fürte gestrichen, dafür am Rand von anderer Hand schon nimpt vnd hinwegfür, das sol im nit schaden, souer wo buwhöltzer also niedergeschlagen wurdent, das die durch die banwarten in vnser werchhoff söllent gefürt werden. 3 P folgt sol bezalen als uor stat. 4 P Doch – wölten fehlt. 5 B fügt eine andere Hand bei vnd Khünitzberg, dyß ist die satzung nach der brunst hisnach wyderrüft, hienach stat der eesten halb.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

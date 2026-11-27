@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Imprimerie</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1381-1</idno>
+        <idno type="uuid">9d2af516-164f-4878-b1c6-eb67eee19789</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Imprimerie</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1607-08-17" calendar="unknown">17, 19 et 25. VIII. 1607</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 532–583), Nr. 1381; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="532" facs="0556"/>
+      <div>
+        <p><lb/>Est deffendu à tous, de quelle qualité qu'ils soyent, de dresser
+<lb/>doresnavant aucune imprimerie sans le congé de la Seigneurie.
+<lb/>R. C., vol. 103, fol. 179 v°.
+</p>
+        <p><lb/>Est deffendu à tous compagnons pressiers en l'imprimerie de
+<lb/>prendre et retirer aucunes tierces jusques à ce que l'œuvre soit
+<lb/>achevé.
+<lb/><hi rend="italic">Édits</hi> 6, fol. 121.
+</p>
+        <p><lb/>C. O., 25 août 1607<note>Cet arrêté ne figure pas au R. C. à cette date.</note>.
+</p>
+        <p><lb/>Est enjoint à tous imprimeurs de ne garder aucun correcteur qui
+<lb/>n'ait esté premierement presenté à monsieur le recteur pour estre
+<lb/>examiné de sa suffisance.
+<lb/>Aux imprimeurs de ne mettre aucun escrit ou livre sur la presse,
+<lb/>tant petit ou commun soit il, qu'il n'ait esté preallablement presenté
+<lb/>aux commis, lesquels, s'il n'y a difficulté ou qu'il ne soit de grande
+<lb/>importance, le permettront, autrement les renvoyeront à se pourvoir
+<lb/>par requeste devant Messieurs, à peine de confiscation dud. livre et
+<lb/>amende de 25 escus.
+<lb/><hi rend="italic">Ibidem.</hi>
+<pb n="583" facs="0557"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

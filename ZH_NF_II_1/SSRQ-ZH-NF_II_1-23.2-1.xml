@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Testament</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-23.2-1</idno>
+        <idno type="uuid">1e184c9e-1053-43fe-845f-c32b710c1fa5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH B XI Niederglatt 170 fol. 13v, Grundprotokoll</idno>
+          </msIdentifier>
+          <head>Testament</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1654-10-15" calendar="unknown">1654 Oktober 15</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 82), Nr. 23b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="82" facs="0110"/>
+      <div>
+        <p><lb/><persName>Hans Huber, amptsrichter von Oberhaßlen</persName>, schaffet und vermachet Hans Hein-
+<lb/>richen <persName>Peter</persName>, seinem lieben dochter Verena Huberen see[lig] sohn, so sy by m[ei-
+<lb/>ste]r Jacoben Peter uß der gemeind Engj ehelichen erzeüget, welichen er, ampts-
+<lb/>richter, dißen knaben ufferzogen und an kindtsstatt in die hußhaltung uff- und
+<lb/>angenommen, auch der knab gegen jhmme alle gebürende treiw und liebe mit
+<lb/>frů und spaater arbeit erzeigt und gethan. Mit nammen, das wan er, amptsrichter,
+<lb/>von gott dem allmächtigen solte berüfft werden, das dan dem knaben beforderist
+<lb/>das huß unersücht sampt gschiff und gschir wie auch 1/2 juchart reben zů <placeName>Under</placeName>-
+<lb/>moßen gelègen für ledig und eigen füraus und zů einem fortheil gentzlichen ge-
+<lb/>hören und verbleiben, jm überigen aber solle dißer knab sein liebe schwöster
+<lb/><persName>Anna Peter</persName>, weliche er, amptsrichter, auch ufferzogen, nach billichkeit und des
+<lb/>Neüwenampts bruch und rechten mit bett und kasten und anderem ußstühren
+<lb/>nach biderben leithen gut beduncken. Verner ist sein will und meynung, das der
+<lb/>knab seinen lieben vatter Jacoben Peter uff sein, des vatters, begeren solle zu
+<lb/>jhmme in die hußhaltung nèmnen und schalten und walten laßen wie ein vatter,
+<lb/>doch das er da nützit verthüyge.
+<lb/>Den 15. weinmonat 1654. Siglet herr statt[halter] Rahn.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAZH B XI Niederglatt 170 fol. 13v, Grundprotokoll. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

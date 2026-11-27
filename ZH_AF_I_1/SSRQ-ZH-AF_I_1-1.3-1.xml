@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Offnung, 1. Rezension</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-1.3-1</idno>
+        <idno type="uuid">544a9110-05ee-4ac6-a495-8d079e004d1f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Offnung, 1. Rezension</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1340-01-01" to-custom="1439-12-31" calendar="julian">Mitte 14. Jahrhundert</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon), Nr. 1; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="7" facs="0027"/>
+      <div>
+        <p><lb/>[1.] [D]is ist dz gericht ze <placeName>Adlikon</placeName>, dz halbs ünsers gotzhus
+<lb/>ist<hi rend="sup">1</hi> und öch halbs junker Wölflis des <persName>Brechter</persName> von <placeName>Zürich</placeName>.<hi rend="sup">2</hi>
+<lb/>[2.] Wir sölen öch da richten, als verr ir wisen und akker und
+<lb/>holtz stossen und umb alles, dz den pfenning gewinnen oder verlieren
+<lb/>mag, umb all fachen, denn dz dem man an sin hals gat, dz sol der
+<lb/>vogt von Kiburg richten.
+<lb/>[3.] Wir und der Brechter sölent dz gericht gemein han und
+<lb/>die besserung und die richt schilling und die vad büssen und die
+<lb/>holtz büssen.
+<lb/>[4.] Wir sond öch ünser offnung driftunt in dem jar tūn, eins
+<lb/>uf fant Waldburgs tag,<hi rend="sup">3</hi> dz ander vf fant Martis tag, der* drit
+<lb/>uf fant Hylariun tag.<hi rend="sup">4</hi>
+<lb/>[5.] Da sol öch menlich sin, witwen und weilen, der dar twing
+<lb/>hörig ist.<hi rend="sup">5</hi>
+<lb/>[6.] Dar nach sölent wir richten, als dik, als si sin notürftig sint.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

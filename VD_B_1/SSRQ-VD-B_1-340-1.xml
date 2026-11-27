@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Punition des vendeurs de vin étranger</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-340-1</idno>
+        <idno type="uuid">fad3c995-19f3-49ae-8736-d798f76fc230</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C IV 454</idno>
+          </msIdentifier>
+          <head>Punition des vendeurs de vin étranger</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1400-01-01" to-custom="1413-12-31" calendar="julian">1400-1413</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 340; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="572" facs="0604"/>
+      <div>
+        <p><lb/><persName>Mermod Pocteur dit Choudan</persName> est condamné à 60 sous pour avoir
+<lb/>amené du vin de <placeName>Féchy</placeName>.
+<lb/>Jaquet Pocteur est condamné à quatre amendes de 30 sous pour avoir
+<lb/>amené quatre tonneaux de vin de <persName>Genève</persName>.
+<lb/>Aymonod de Genève est condamné à une amende de 30 sous pour
+<lb/>avoir acheté un tonneau de vin à un marchand de Genève.
+<lb/><persName>Pierre Fouchat</persName> de <placeName>Moudon</placeName>, citoyen de Lausanne, est condamné à une
+<lb/>amende de 30 sous pour avoir amené à Lausanne un tonneau de vin
+<lb/>étranger.
+<lb/>Mermette, veuve de Jean Griser, est condamnée à une amende de
+<lb/>sous pour avoir amené à Lausanne un tonneau de vin <placeName>d'Echandens</placeName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C IV 454 (Copie sur cahier de papier de la fin du XV<hi rend="sup">e</hi> siècle) </p>
+      </div>
+    </back>
+  </text>
+</TEI>

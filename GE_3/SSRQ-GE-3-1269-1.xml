@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Passementiers</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1269-1</idno>
+        <idno type="uuid">27f518df-8122-4417-87f8-b691fa9d228b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Passementiers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1592-02-15" calendar="unknown">15. II. 1592</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 434–435), Nr. 1269; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="434" facs="0458"/>
+      <div>
+        <p><lb/>Sur la requeste des maistres jurés de l'estat de passementerie,
+<lb/>tant à leur nom que de tous les aultres maistres et compagnons de
+<lb/>l'estat, estant ouy le rapport des seigneurs commis pour ouyr lesdicts
+<lb/>supplians et aultres travaillans de l'estat, a esté arresté que dores-
+<lb/>navant nul ne puisse prendre aucunes filles pour apprendre dudict
+<lb/>estat, sinon qu'elles soient filles de maistres, lesquelles estans orphe-
+<lb/>lines pourront estre baillees aux femmes veuves des susdicts maistres
+<lb/>pour apprentisses. Et quant à celles qui sont pour le jourdhuy intro-
+<lb/>duictes audict estat, tant celles de l'Hospital et <orgName>Bourse des pauvres</orgName>
+</p>
+        <p><pb n="435" facs="0459"/><lb/>que aucunes qui ont faict leur apprentissage avant que le reigle-
+<lb/>ment fust establi sus l'estat, les susdicts maistres jurés feront tout
+<lb/>leur debvoir de les loger avec les maistres et maistresses d'icelluy
+<lb/>estat, sans totesfois qu'elles soient en liberté de travailler pour com-
+<lb/>pagnones, ains seront affermees pour avoir leur salaire selon ce qu'elles
+<lb/>meriteront.
+<lb/>R. C., vol. 87, fol. 87; — <hi rend="italic">Édits</hi> 7, p. 293.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

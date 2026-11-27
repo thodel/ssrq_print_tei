@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Städtische Ämter</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1898-01-01" to-custom="1898-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_1-337-1</idno>
+        <idno type="uuid">cde12bdc-7b81-452d-806d-9c5c9d0f9ab6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Städtische Ämter</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Regimentsbesatzung. Schultheiß und Kleiner Rat werden be- stätigt, letzterer ernennt den Unterseckler und Untereiniger, Räte und Burger setzen den Seckelmeister und Obereiniger.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1676-01-01" to-custom="1676-12-31" calendar="unknown">1676-05-05</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/1 (Das Stadtrecht von Aarau, S. 396–397), Nr. 337; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_1/AG_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="396" facs="0424"/>
+      <div>
+        <p><lb/>Volgende ämpter vnd diendt werdend jährlich aufgeben vnd nach
+<lb/>beschaffenheit der vmbstenden wider erlassen vnd bestetiget:
+<lb/>Bauwher,
+<lb/>Statschreiber,
+<lb/>Zügwaht,
+<lb/>Hanf samen zoller,
+<lb/>Salz zoller,
+<lb/>Großweybel,
+<lb/>Kleinweybel,
+</p>
+        <p><pb n="397" facs="0425"/><lb/>Cohrweybel sampt dem wagdienst,
+<lb/>Brugzoller,
+<lb/>Sigrist,
+<lb/>Kaufhausknechte (2),
+<lb/>Wörchmeister,
+<lb/>Burgervogt,
+<lb/>Reisgeldbeziecher,
+<lb/>Cohrrichter.
+<lb/>Mh die räht, ob die schon ämpter haben, mögen doch zu vol-
+<lb/>genden ämpteren dargeben werden, aber die von den burgeren, die
+<lb/>ämpter<hi rend="sup">1</hi> haben, nit:
+<lb/>Fleischschetzer (3)
+<lb/>Fridgschauwer (3)
+<lb/>Brotgschauwer (3)
+<lb/>Kernengschauwer (3)
+<lb/>Hirtonmeister (2)
+<lb/>Müligschauwer vnd Waldvogt (3)
+<lb/>Stürmeyer (4).
+<lb/>Disem nach sollen die gwonliche eyden, die mh. schultheis, räht
+<lb/>vnd burger, wie auch die richter, cohrrichter, seckelmeister, einiger
+<lb/>vnd weybel sollend schweren, abgelesen werden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Stadtarchiv Aarau: Ratsmanual 55. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

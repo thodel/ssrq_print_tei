@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Salz ausmessen</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-168-1</idno>
+        <idno type="uuid">76279ad8-1d6a-4305-885f-29c27a10de99</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU TA 1</idno>
+          </msIdentifier>
+          <head>Salz ausmessen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1432-09-27" calendar="julian">[wohl zwischen 1432 und 1437, möglicherweise erst zwischen 1452 September 27 und 1460 September 1]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 143–144), Nr. 168; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="143" facs="0193"/>
+      <div>
+        <p><lb/>Von der saltzlůten wegen.
+<lb/>[1] Jtem es sol nieman kein saltz Zürich vassen. Und was unser <persName>burger</persName> hie
+<lb/>vassend, die sol man halten wie und als die von <placeName>Zürich</placeName> jr burger haltend mit vas-
+<lb/>sen und zollen.
+<lb/>[2] Jtem man sol ein geswornen saltzmässer han, der sol den frõmden saltz
+<lb/>mässen und strichen. Und sol man jm dar umb lonen. Und sōlend die frõmden
+<lb/>nūt selber saltz mässen. Ouch ob ein <persName>burger</persName> nūt recht ald jn mässen messe, dz es
+<lb/>jeman dūchte, da sol der gesworn saltzmässer nachmässen. Und fund er es nūt
+<lb/>gerecht, sol man den dar umb straffen.
+<pb n="144" facs="0194"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU TA 1 (Allgemeine Abschiede A) fol. 128v: Undatierte <hi rend="italic">Aufzeichnung</hi> Johannes Dietrichs. </p>
+      </div>
+      <div>
+        <p>Druck: Schnyder, <hi rend="italic">Quellen zur Zürcher Wirtschaftsgeschichte</hi> 1, 622 Nr. 1093 (nur Art. 1, zu 1451 März 17). </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Die Aufzeichnung befindet sich auf der Rückseite des in Nr. 189 Bemerkung 4 erwähnten Blattes (dort auf dem Kopf stehend) und dürfte von Dietrich mehr oder weniger gleichzeitig mit dem </p>
+      </div>
+      <div>
+        <p>Tagssatzungstext auf der Vorderseite niedergeschrieben worden sein. Sie entstand deshalb wohl in der Zeit, als <persName>Dietrich</persName> Unterschreiber war (1432–1437). Ein weiterer Hinweis auf die Entstehungs- zeit ergibt sich daraus, dass in Nr. 277 das Amt des „Salzmessers“ bereits zu existieren scheint, während es hier (Art. 2) offenbar erst geschaffen wird. – Man muss jedoch einräumen, dass die Argumente, welche für Zeit zwischen 1432 und 1437 sprechen, nicht völlig schlüssig sind. Es bleibt durchaus möglich, dass das Blatt erst aus Dietrichs Stadtschreiberzeit stammt (1452–1460). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

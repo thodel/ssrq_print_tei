@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gerichtsstand für Malefiz</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-51.2-1</idno>
+        <idno type="uuid">734a5028-af14-47bc-b14f-0d7efd4af55f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 1a, Nr. 14</idno>
+          </msIdentifier>
+          <head>Gerichtsstand für Malefiz</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1669-01-01" to-custom="1669-12-31" calendar="unknown">14. Jänner 1669</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 141–142), Nr. 51; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="141" facs="0174"/>
+      <div>
+        <p><lb/>Zuo wüssen, daß über den rächttsspruch ritters Caspar von Mülynen auf einer
+<lb/>conferenz von denen vier orten, nämlich Schweitz und Glarus für sich, und
+<lb/><placeName>Zürich</placeName> und Zug in namen der fünf mitregierten orten des Sarganser lands,
+<lb/>in Lachen, den 14ten january 1669, ein erklärung geschehen, daß der
+<lb/>rächttsspruch beforerst in kräften bestehen, und dan die hiernach gesetzten
+<lb/>fähl als malefiz in die landvogtei des Sarganser lands gehören sollen, nämlich:
+<lb/>mörderey, todschlag, todschlag helfen begehen, sodomiterei, hexerei, selbst
+<lb/>eigene entleibung, blutschand im anderen grad und näher, und so einer einer
+<lb/>bösen tat halber, die leib und leben berührte, landsflüchtig wurde, notzwang,
+<lb/>so offenbar und erwiesen, freventlicher diebstal mit bösem vorsatz und sich über
+<lb/>zehen gulden belauft, falscher eid, so fürsetzlicher weis und wüssentlich be-
+<lb/>schicht, vatter und muter schlagen fürsetzlich, darbei kein unsinnigkeit, solle
+<lb/>alles in Sargansische vogtei zu bussen gehörig sein.
+<pb n="142" facs="0175"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kopie: im Staatsarchiv St.Gallen, Gaster, Fasz. 1a, Nr. 14. Dorsualaufschrift: extract spruchbriefs des ritters von Mülynen. Vgl. EA VI 1, S. 1276 ff. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

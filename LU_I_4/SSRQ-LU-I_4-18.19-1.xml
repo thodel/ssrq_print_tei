@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid eines Gerichtsschreibers auf dem Lande</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2012-01-01" to-custom="2012-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_4-18.19-1</idno>
+        <idno type="uuid">e9fa95a6-dd11-43ac-a214-476a6863b675</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU Akten 12/186: Aufzeichnung einer Hand des 18. Jh. auf einem separaten Doppelblatt</idno>
+          </msIdentifier>
+          <head>Eid eines Gerichtsschreibers auf dem Lande</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1700-01-01" to-custom="1799-12-31" calendar="unknown">[18. Jh.]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/4 (Stadt und Territorialstaat Luzern. Geschworener Brief, Eidbücher (16.–18. Jh.), S. 517), Nr. 18s; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_4/LU_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="517" facs="0563"/>
+      <div>
+        <p><lb/>Des gerichtschreibers eydt.
+<lb/>Ein gerichtschreiber schwöhrt, dem herren landtvogten, den richteren und
+<lb/>gericht gehorsamb zu seyn, dem gericht zu wahren da selbst, was urthel gibt,
+<lb/>umb welcherley am gericht und mit recht gehandlet wird, und nicht anders, zu-
+<lb/>gleich auch die gült und aufschläg, copeyen, beil-brieff und handtschrifften flei-
+<lb/>ßig, die kundtschaften aber umbständtlichen schreiben dem reichen wie dem
+<lb/>armen und das nit zu laßen, weder durch neid, haß, mieth noch miethwohn noch
+<lb/>durch keinerley ursachen willen, auch mit den gerichts büecheren mit treü und
+</p>
+        <p><pb facs="0564"/><lb/>wahrheit umb zu gehen, die selbe niemand hin zu tragen noch zu leichen ohne
+<lb/>vorwißen eines ehrsammen gerichts und zu leiden, was zu leiden ist, als sein ehr
+<lb/>und eydt weist.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU Akten 12/186: <hi rend="italic">Aufzeichnung einer Hand des 18. Jh. auf einem separaten Doppelblatt.</hi> </p>
+      </div>
+      <div>
+        <p>518 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

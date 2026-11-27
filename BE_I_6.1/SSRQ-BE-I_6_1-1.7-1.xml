@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kaiser Friedrich II. bekräftigt den Schiedsspruch (e hievor)</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1960-01-01" to-custom="1960-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_6_1-1.7-1</idno>
+        <idno type="uuid">5d702f35-11c3-4c13-be91-41cfbb6b8ad5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kaiser Friedrich II. bekräftigt den Schiedsspruch (e hievor)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1245-01-01" to-custom="1245-12-31" calendar="julian">1245</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/6.1 (Das Stadtrecht von Bern VI: Staat und Kirche, S. 8–9), Nr. 1g; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_6.1/BE_I_6.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="8" facs="0056"/>
+      <div>
+        <p><lb/>Kaiser Friedrich erklärt, quod frater Henricus de Hohenloch, venerabilis
+<lb/>magister hospitalis sancte Marie Thotonicorum (!) Jerosolimitani, fidelis
+<lb/>noster, culmini nostro quoddam scriptum, compositionem inter domum
+<lb/>suam et Johannem, venerabilem Lausanensem electum et capitulum eius
+<lb/>super ecclesia Chunicensi initam continens, presentavit, serenitati nostre
+<lb/>supplicans humiliter et devote, quatenus ipsam compositionem ratam
+<lb/>habere et confirmare de nostra gratia dignaremur, cuius tenor per omnia
+<lb/>talis est: --- (es folgt der Text des Schiedsspruchs vom 31. Mai 1243, e hievor).
+<lb/>Nos igitur attendentes fidem puram et devotionem sinceram, quam idem
+<lb/>magister ad excellentiam nostram et imperium gerit, nec non grata valde
+</p>
+        <p><pb n="9" facs="0057"/><lb/>et accepta servitia, que celsitudini nostre incessanter exhibet, et gratiora
+<lb/>inantea poterit exhibere, ipsius supplicationibus benignius inclinati, com-
+<lb/>positionem prescriptam huic nostro scripto de verbo ad verbum inseri
+<lb/>iussimus, ipsam, prout iuste ac rationabiliter facta est, de imperialis pre-
+<lb/>minencie nostre gratia confirmantes. Ad huius igitur nostre confirmationis
+<lb/>futuram memoriam et robur perpetuo valiturum presens scriptum fieri et
+<lb/>maiestatis nostre sigillo iussimus communi<hi rend="sup">1</hi>. ··· Datum <placeName>Verone</placeName> ···
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: St. Fach Deutscher Orden. Pergamens 29,5 × 34 cm und Falz 3,3 cm. Löcher für die Siegelschnur vorhanden, Siegel fehlt. Auf der Rückseite von später Hand Registraturvermerke aus Altschhausen. Druck: F II 261 N 246. </p>
+      </div>
+      <div>
+        <p>Bemerkung: Am 17. Juli 1245 erklärten das Konzil von Lyon und Papst Innozenz IV. den Kaiser Friedrich II. als abgesetzt (F II 263 N 248). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

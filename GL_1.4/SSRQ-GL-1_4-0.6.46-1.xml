@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rechnung usw</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_4-0.6.46-1</idno>
+        <idno type="uuid">7a599698-b540-413d-8819-093b6aa5c38d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Rechnung usw</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1782-01-01" to-custom="1782-12-31" calendar="unknown">1782</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1901), Nr. 92D; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1900" facs="0420"/>
+      <div>
+        <p><lb/>An der meyen gmeind 1782 ist ermehtret, das ein jewilliger tagmenvogt alle
+<lb/>jahr solle 4 wochen vor der tagmensrechnung die rechnung so wohl des innehmens
+<lb/>als ausgebens halben zusamen ziehen und dan eim jedtweden begehtenden
+<lb/>tagmenmann, wann er die rechnung begeirt einzusehen, schuldig seje
+<lb/>auszulifern oder einsehen zulassen ---.
+<lb/>Fehrner ist erkent, dz wan an einer mejen gemeind etwas erkent wird, es daß
+<lb/>ganze jahr hindurch dauern und in krefften verblieben solle.
+</p>
+        <p><pb n="1901" facs="0421"/><lb/>93 Funktionäre
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Gem. A Mollis Tagwensbuch 3 S. 513</hi> <hi rend="italic">Bemerkungen: Im 18. Jh. muss es in Mollis auch so etwas wie einen Tagwensrat gegeben haben.</hi> <hi rend="italic">Am 30. März 1774 wurde z. B. ein Geschäft der Tagwensversammlung den gnädigen herren räten</hi> <hi rend="italic">und vorgesetzten zur Erledigung überlassen (Tagwensprotokoll 4).</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Allgemeiner Spruch</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_6-48.2.2-1</idno>
+        <idno type="uuid">84cc69ec-597f-4462-b899-89834f3bb1ce</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Allgemeiner Spruch</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1483-01-01" to-custom="1483-12-31" calendar="julian">1483</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 323–324), Nr. 48b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="323" facs="0349"/>
+      <div>
+        <p><lb/>Die Räte der Erdgenoffen entscheiden den Streit zwischen der Stadt
+<lb/>Mellingen und dem Amt Rohrdorf, nachdem die von Mellingen hievor
+<lb/>in vergangenen jaren die höffe und hoffstett uswendig ir statt Mel-
+<lb/>lingen in unserm ampt Rordorff gelegen zů ir gemeinen statt handen
+<lb/>kouft hant und gemeint, dz an denen enden nieman nutzit buwen
+<lb/>noch keynerley behusung machen solte, und aber dawider die unsern
+<lb/>us dem ampte Rordorff meintent, dz sy an denen enden wol uff ir
+<lb/>eigen güter lechengewerd erplechen oder höffe zů ir notturfft buwen
+<lb/>möchtent, durch folgenden Spruch: sider und die graveschaft Baden
+<lb/>ein frye graveschaft ist, welherley dann gütere erplechen lechenge-
+<lb/>werde oder höffe, so die von Mellingen nit kouft, die unsern von
+<lb/>Rordorffer ampte yetz oder nachmáln an denselben enden oder us-
+<lb/>wendig der statt Mellingen im ampte habent, dz sy daruff und darinn
+<lb/>nach ir notturft wol huser und schüren uff solich ir güter lengewerde
+<lb/>erplechen und höffe fürbashin buwen und machen mögend und zů
+<lb/>beider site holz zeld wunn und weid und ander ir gerechtikeit gegen
+<lb/>einandern gebruchen, wie von alter harkomen ist, von menglichem
+<lb/>ungehindert, doch dz dieselben von Rordorff es sye denen von Mel-
+</p>
+        <p><pb n="324" facs="0350"/><lb/><placeName>lingen</placeName> oder andern, so jerlich zins daruff hand, solich zins wie bitz-
+<lb/>har usrchten und daby dem ampt Rordorff sin gerechtikeit ouch
+<lb/>gevolgen lassen follend.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. im Stadtarchiv Baden: Urk. 856. Druck: Die Urkunden des Stadtarchivs Baden hgg. v. F. E. Welzl II 876 n° 856. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

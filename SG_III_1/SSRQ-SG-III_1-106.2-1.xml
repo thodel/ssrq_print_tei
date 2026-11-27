@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tanzen, Spielen, Zechen</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-106.2-1</idno>
+        <idno type="uuid">7dd143aa-6718-4b9b-832e-4a8f1ad5d99e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 7, Nr. 3</idno>
+          </msIdentifier>
+          <head>Tanzen, Spielen, Zechen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1738-11-06" calendar="unknown">6. November 1738</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 204), Nr. 106; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="204" facs="0237"/>
+      <div>
+        <p><lb/>Die Abgeordneten der Landschaft Gaster bringen vor, wie daß ein wohllehr-
+<lb/>würdige geistlichkeit im Gaster disere landschaft sehr übell angeschwerzt, daß
+<lb/>namlich im schwang sie, daß die leüt bald ganze nächt eßen, trinken, spillen,
+<lb/>tanzen und das ihrige verschwänden, und lobl. stand <placeName>Schwyz</placeName> beigebracht zu
+<lb/>remedieren, eine zeit und stund anzusezen, wann abendst die wirthshäuser
+<lb/>sollen geraumet sein etc., mithin daß auch das schandtlische clausen gänzlich
+<lb/>abgeschaffet werde etc., worüber sie sich höchstens beschweren und verhoffen,
+<lb/>daß kein universal daraus gemacht werde; meine gnädige herren ersuchend
+<lb/>sie sonderlich, des wirtens wegen bei den [!] alten zu schüzen und zu schirmen,
+<lb/>und bei der gemachten remedur des clausens halber bleiben zu laßen, . . . und
+<lb/>entlich nach altem gebrauch an feiertagen nach dem heiligen gottsdienst kriesi
+<lb/>lesen zu mögen, die erlaubtnus weiters zu erteilen.
+<lb/>Glarus erkennet: . . . und lasen es derenthalben bei alter übung und gewohn-
+<lb/>heit so lang verbleiben, bis etwan die conferentz zwischen beiden lobl. ständen
+<lb/><placeName>Schwytz</placeName> und Glarus und ihr bischöfflich gnaden zu <placeName>Chur</placeName> verpflögen und das
+<lb/>mehrere gut befinden verfügt und angeordnet werden wirt. (Datum.)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St. Gallen, Gaster, Fasz. 7, Nr. 3; Unterschrift des Landschreibers Äbli. Vgl. das Visitationsdekret von 1733 («Kirchenfrieden») weiter vorn. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

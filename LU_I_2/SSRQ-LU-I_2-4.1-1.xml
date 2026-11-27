@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Erste Einsetzung</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-4.1-1</idno>
+        <idno type="uuid">ad583e04-500a-41c2-9f6d-3898f6556d63</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 90v</idno>
+          </msIdentifier>
+          <head>Erste Einsetzung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1426-04-08" to-custom="1426-05-06" calendar="julian">1426 April 8 – Mai 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 4), Nr. 4a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="4" facs="0054"/>
+      <div>
+        <p><lb/>Unser herren ret und hundert hant heimlicher gesetzt, dien man lonen sol, wenn
+<lb/>si ze sament gänt. Die sond allen sachen heimlich nach gän und bottten und kunt-
+<lb/>schaft enweg senden, der <placeName>statt</placeName> sach ordnenn, etc. – Die sint: jungkher Heinr. von
+<lb/><persName ref="per000590">Mos</persName>, Peter Goltssmit, Wernh. Keller, <persName>Werne Michelman, Werner</persName> Fuchs.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 90v (alt 61v): <hi rend="italic">Eintrag</hi> des Heinrich Golz nach 2<hi rend="sup">a</hi> post Quasi<hi rend="sup">a</hi> modo geniti = [1426] April 8, vor feria 2<hi rend="sup">a</hi> ante Assensionem = [1426] Mai 6. </p>
+      </div>
+      <div>
+        <p>Zitiert: von Segesser, Rechtsgeschichte 2,213 Anm. 3. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. <hi rend="italic">Registereintag des Heinrich Golz, RP 4 fol. 19r: Wie wir heimlicher gesetzt hant.</hi> 2. <hi rend="italic">Der Beschluss zur Einsetzung von Heimlichern wurde wenig später auf fol. 91v des RP 4</hi> <hi rend="italic">wiederholt (RQ LU 1/1 Nr. 317 Bemerkung 2). Möglicherweise dachte man damals daran, ihnen</hi> <hi rend="italic">Aufgaben im Bereiche des Münzwesens zuzuweisen.</hi> 3. <hi rend="italic">Die ersten drei Heimlicher gehörten der vom Juni bis zum Dezember amtierenden Rats-</hi> <hi rend="italic">hälfte an, die beiden anderen wohl den Hundert.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> q korr. aus p. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

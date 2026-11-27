@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schatzung des Weins</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-352-1</idno>
+        <idno type="uuid">a319ebc7-d77a-4c6b-a9a1-10f0fb97ba7b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schatzung des Weins</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1627-01-01" to-custom="1627-12-31" calendar="unknown">1627 XI 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 426–427), Nr. 352; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="426" facs="0450"/>
+      <div>
+        <p><lb/>Vf dem 23. tag nouembris 1627 ist durch den edlen vesten
+<lb/>frommen fürnemen wysen junckhern <persName>Frantz Peter von Perroman</persName>,
+<lb/>edelknecht, burger zu Fryburg, der zyt schultheiß zu Murten, ouch
+</p>
+        <p><pb n="427" facs="0451"/><lb/>myn herren räth vnd burger geordnet vnd beueltuet worden, das es
+<lb/>genzlich by der obgeschribnen fatzung<hi rend="sup">1</hi> des wyhns verbleyben söle;
+<lb/>betreffend allein der widerlosung, abzug vnd costens aber hienebent
+<lb/>ist geordnet vnd gesetzt worden, das der ansprächer vmb fyn schuld,
+<lb/>wahn es sechs kronen bringt vnd mehr, schuldig vnd verbunden ist,
+<lb/>wyhn an die schatzung ze nemen, wölicher wyhn soll durch die ge-
+<lb/>schwornen schetzern geschetzt werden, wie der wyhn fyn maag vnd
+<lb/>ist, doch dz derselb wärschafft sye vnd kein bösen traafft habe, vnd
+<lb/>fol der wyhn in dem wärth, dz er ist, gschetzt werden, es sye ein
+<lb/>maß ein batzen sechs erützer, zwen oder dry batzen, ye nach des
+<lb/>jars gstalt vnd louf; doch sol der den wyhn an die schatzung gibt dz
+<lb/>fäsli vnd gschirr darthün.
+<lb/>Erneuerte Murtensatzung von 1566 Bl. 187.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>¹ Bern bestätigt den Entscheid am 4. VI 1613 (a. O. 285 f). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

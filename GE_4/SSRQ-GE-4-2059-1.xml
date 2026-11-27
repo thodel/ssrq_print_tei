@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Marque des cuirs</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2059-1</idno>
+        <idno type="uuid">46ad5557-a12c-4924-8635-9d83ff495460</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Marque des cuirs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1656-01-21" calendar="unknown">21. I. 1656</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 246–247), Nr. 2059; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="246" facs="0286"/>
+      <div>
+        <p><lb/>Ayant esté advisé sur le surhaussement de la tariffe de la
+<lb/>marque des cuirs, les cuirs de boeufs et vaches en couche et sapin,
+<lb/>ci devant taxez à deux sols piece, ont esté mis à un florin.
+<lb/>Les cuirs de boeufs et vaches, moges et chevaux à l'esguille,
+<lb/>soit cuirs en blanc, taxez à un sol piece, ont esté mis à six sols.
+<lb/>Les moussins mis à trois sols.
+<lb/>Les peaux de veaux, taxez à un quart piece, mis à deux quarts.
+<lb/>Les peaux de porc, taxées à deux quarts, mis à un sol.
+<lb/>Les basanes mises à un quart.
+<lb/>Les vaches de <placeName>Roussy</placeName> et autres qui se trouvent chez les mar-
+<lb/>chands, taxés à un sol pièce, mis à trois sols.
+<lb/>Les cuirs <placeName>d'Auvergne</placeName> et autres, taxez deux sols, mis à un
+<lb/>florin.
+</p>
+        <p><pb n="247" facs="0287"/><lb/>Tous autres cuirs accoustrez venants de dehors doivent estre
+<lb/>menez aux hasles pour estre visitez et marquez; et doivent payer
+<lb/>à forme de la qualité ci dessus suivant l'ancien establissement.
+<lb/>R. C., vol. 156, p. 71.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

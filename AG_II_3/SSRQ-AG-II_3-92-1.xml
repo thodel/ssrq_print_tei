@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Von den Gerichten zu Veltheim</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_3-92-1</idno>
+        <idno type="uuid">f47b924f-ea0d-40fe-ac49-69cf05fbff9c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Von den Gerichten zu Veltheim</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1540-01-01" to-custom="1540-12-31" calendar="julian">um 1540<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/3 (Das Oberamt Schenkenberg, S. 184), Nr. 92; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_3/AG_II_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="184" facs="0194"/>
+      <div>
+        <p><lb/>Ein her zu <placeName>Wildenstein</placeName> hat zu Velthin ze richten vnd zu strafen
+<lb/>vmb all sachen vnd biß vf siben vnd zwenzig pfund vnd biß an lib
+<lb/>vnd läben, vßgesetzt was ein herlikeit antrift; die hochflück, ver-
+<lb/>borgen schätz, vneelicher lüten erb gehört minen gnedigen heren zu.
+<lb/>Item alle die, so vnder einem heren zu <placeName>Wildenstein</placeName> gesessen, sind
+<lb/>schuldig vnd pflichtig, einer oberherlikeit ze dienen, es sye mit reyßen
+<lb/>tauwen fürung stür tällen, vnd ander lest wie ander amptlessen ze
+<lb/>tragen vnd zu den landtagen, vmb selichs hat ein oberkeit inen zu
+<lb/>gebieten.
+<lb/>Schenkenberger Urbar 1 Bl. 48 im StAArgau.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Franchises</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-129-1</idno>
+        <idno type="uuid">9d677196-3050-4157-917e-9551846c8497</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Franchises</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1634-01-01" to-custom="1634-12-31" calendar="unknown">1634 II 5</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 164–165), Nr. 129; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="164" facs="0190"/>
+      <div>
+        <p><lb/>En Conseil général, le 5^e de février 1634.
+<lb/>Ayant le S^r banderet Haugunier fait d'entendre comme ce qu'il
+<lb/>auroit comparu par devant Leurs Excellences et présenté la suppli-
+<lb/>cation selon la volonté du balliage^1 tant pour choisisseur [?] prisonniers
+<lb/>que pour les offices dont Nos Sauveraints Seigneurs n'auroient donné
+<lb/>aulcune sentence, ains auroient dit qu'il ne vouloit desrogner aul-
+<lb/>cunement à nos franchises et que s'il a quelque S^r balliff qui les ne
+<lb/>allie rompre, qu'on alle faire plainte contre eux et dresser son action
+<lb/>formelle; ce qu'estre entendu, la communoz az ordonné que on ne
+<lb/>deboit rien demander de sentence en tant qu'il s'y pourroit trouver
+<lb/>quelque reserve laquelle pourroit porter préjudice à nos franchises,
+<lb/>mais que s'il a quelqu'ung qu'aye commis quelque offence qu'elle
+<lb/>s'adjuge par justice, ou qu'il saye à adresser auprès du banderet, et
+<lb/>lhorsque le S^r balliff voudroit emprisonner quelqu'ung personne, icelle
+<lb/>doibvrat demander cognoissance et ne doibvrat entrer aux prisons
+<lb/>qu'au préallable il ne soit jugé par cognoissance, à quoi debvrat donner
+<lb/>de l'ordre le S^r banderet qui seroit pour l'hors et assembler les S^rs
+<lb/>justiciers aux fins que l'observation et maintenance de nos franchises
+<lb/>soit faite et maintenue.
+<lb/>Est établie pour maison de franchise celle de <persName>Pierre Fabvre</persName>
+<lb/>proche de celle à Decrin, dans laquelle auront leur refuge ceux qui
+<lb/>perpétreron quelque homicide, ne povant aulcung desoub icelle ou
+<lb/>dedans estre choisy prisonnier^2.
+<lb/>Arch. de Gruyères, M. C. vol. E.
+<pb n="165" facs="0191"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^1 Voir ci-dessus n^o 125. ^2 Voir n^o 126 et note. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

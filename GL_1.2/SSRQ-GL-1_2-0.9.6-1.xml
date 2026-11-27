@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Keine festen Fürsprecher</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.9.6-1</idno>
+        <idno type="uuid">f9db2183-b655-4230-9b84-b3496f6bba19</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Keine festen Fürsprecher</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1556-01-01" to-custom="1556-12-31" calendar="julian">1556</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 23B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="773" facs="0265"/>
+      <div>
+        <p><lb/>--- erkennt der 3fachte raht über die frag, ob man zum landgericht for den
+<lb/>neuner bestimmte fürsprech welle geben, ist der schlüß, es solle bleiben wie von
+<lb/>alters her.
+<pb facs="0266"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Joh. Jakob Tschudi Allerley Landsachen (vor allem Auszüge aus Protokollen) LB N 137 S. 261. Der für diese Zeit in Frage kommende Band der GRP ist teilweise zerstört, dürfte aber im 18. Jh. noch lesbar gewesen sein. Im GRP 7 S. 165 findet man unter dem genannten Datum einen Beschluss des 3fRates, der sich anscheinend auf die vorgenannte Sache bezieht. Der fragliche Antrag geht auf einen Vorstoss der Neun zurück, welche im Februar des gleichen Jahres beschlussen hatten: Für die landsgemein zebringen, ob man fürsprecher welle orden vor den gerichten ze reden (GRP 7 S. 121, ergänzt durch J. J. Tschudi S. 261). Vgl. auch Nr. 20 G. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

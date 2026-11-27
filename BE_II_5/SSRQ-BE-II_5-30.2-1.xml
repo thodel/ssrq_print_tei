@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zehntrechte zu Laupen – b)</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1952-01-01" to-custom="1952-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_5-30.2-1</idno>
+        <idno type="uuid">64b6285e-a298-4018-89d9-96052427747a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zehntrechte zu Laupen – b)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1447-01-01" to-custom="1447-12-31" calendar="julian">1447</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/5 (Das Recht des Amtsbezirks Laupen, S. 41–42), Nr. 30b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_5/BE_II_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="41" facs="0109"/>
+      <div>
+        <p><lb/>Das Deutschordenshaus Köniz verkauft zu freiem ledigem Eigen dem
+<lb/>Henniggin Seman, Burger und gesessen zu Laupen, den Heu- und Werch-
+<lb/>zehnt zu Laupen innert folgenden Zielen: vom <placeName>Türlistock</placeName> am veld zu Wyden
+</p>
+        <p><pb n="42" facs="0110"/><lb/>hinab bis in die <placeName>Sense, der Sense</placeName> nach hinunter bis in die Saane bis dort, wo
+<lb/>der <placeName>Talbach</placeName> in die Saane geht, den Talbach hinauf bis in das Oberthal und
+<lb/>von dort wieder an den <placeName>Türlistock</placeName>. Kaufpreis 150 Rhein. Gulden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: St. Fach Laupen. Pergament 41 × 29 cm; der Landcommendur Burkart von <persName>Schellenberg</persName> siegelt mit dem Siegel der palye von <placeName>Swaben</placeName>, Bürgenden und Elsat (Umschrift: S. PROVINCIALIS <placeName>ALSATIE</placeName> ET <placeName>BVREGVNDIE</placeName>). Johanns Truchsäß, Commendur zu Köniz, siegelt für mich und den convent und von des conventes bitt wegen zu Könitz mit seinem Siegel; beide Siegel beschädigt. Abschrift: Laupenb. 1. 32 ff. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

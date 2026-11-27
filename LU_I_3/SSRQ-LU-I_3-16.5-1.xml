@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schneider (II)</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-16.5-1</idno>
+        <idno type="uuid">5cf0f611-e167-43e0-b962-dc06d120dffd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU SA 3562, beigelegtes Einzelblatt: Jüngere Aufzeichnung Melchior Russ d. Ä</idno>
+          </msIdentifier>
+          <head>Schneider (II)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1463-08-11" calendar="julian">1463 August 11, 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 23–24), Nr. 16e; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="23" facs="0071"/>
+      <div>
+        <p><lb/>Der schneider ordnung.
+<lb/>[1] Jtem dz ist der schneider lôn: Mann sol jnen gebenn von eim sidenen
+<lb/>wamsel xv ß. Und sust von eim wamsel, es sig<note>Am Rande nachgetragen (Hand Melchior Russ d. Ä.).</note> knôpflet oder nit, vj pla. Und
+<lb/>von eim par hossen ij pla., so einer fârw sint. Wel aber teilt hossen haben wellen,
+<lb/>do mogen die schneider ze lon nemenn, als sy gedecken jnenn fûglich sin.
+<lb/>[2] Jtem ouch gefalt jnenn, dz mann den schniderenn, so den lütten jn hûsrenn
+<lb/>werchet – die sôllen an gann ze werchen am morgen, so es fünffe geschlagen hat,
+</p>
+        <p><pb n="24" facs="0072"/><lb/>und am abent virraben haben, so die glog nūne geschlagen hatt. Und sol man eim
+<lb/>meister zum tag ze lon geben zwen pla., ouch eim meister knecht ij pla. und sust
+<lb/>eim knecht ij ß und eim knaben viij angster<note>Am Rande end (wohl von Hand Melchior Russ d. Ä.).</note>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU SA 3562, beigelegtes Einzelblatt: Jüngere <hi rend="italic">Aufzeichnung</hi> Melchior Russ d. Ä. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Das Blatt ist undatiert. Nach der verhältnismässig engen Schrift zu schliessen, dürfte Russ die Aufzeichnung nicht 1463, sondern erheblich später vorgenommen haben. 2. Der Art. 1 wird unten im ersten Absatz von Nr. 340 Art. 70 wiederholt (mit Ergänzungen). – Der Art. 2 entspricht Nr. 340 Art. 71. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

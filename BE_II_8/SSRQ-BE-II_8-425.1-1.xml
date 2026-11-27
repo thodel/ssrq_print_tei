@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rüderswil</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-425.1-1</idno>
+        <idno type="uuid">fc5c2c43-f61b-44af-a6b1-95b027a499a8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Rüderswil</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1766-07-30" calendar="unknown">1766 Juli 30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 723–724), Nr. 425a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="723" facs="0783"/>
+      <div>
+        <p><lb/>Der Landvogt zu Trachselwald urkundet, dass die Gemeinde Rüderswil eine
+<lb/>Ordnung aufgesetzt habe, weil in besorgung ihrer gemeinsgeschäften seit einer
+<lb/>geraumen zeit verschiedene nachläßigkeiten und mißbräuche eingerißen hät-
+<lb/>ten. Der Landvogt bestätigt die Ordnung:
+<lb/>I. Allemahl, wenn gewohntermaaßen zu der monatgemeine gebotten wird,
+<lb/>sollen sich die sämptlichen vorgesetzten dabey einfinden und derselben behö-
+<lb/>rig beiwohnen. Inmaßen, wenn jemand davon ausgeblieben wäre, so soll ein
+<lb/>solcher ohne anders das erste mahl um zwey und das zweite mahl um vier
+<lb/>pfund buß verfallen seyn. Es sey dann sach, daß er vergnüglich darthun
+<lb/>könnte, daß ihn leibsnoth oder herrengeschäfte verhindert und abgehalten ha-
+<lb/>ben.
+<lb/>II. Wenn jemand von der gemeine ausgeschoßen werden muß, so soll sol-
+<lb/>ches in dem kehre umgehen und allemahl diejenigen oder derjenige, den es
+<lb/>solchermaßen betreffen mag, sich willig dazu verstehen laßen, das ihm von
+<lb/>der gemeine dabey aufgetragene fürdersamst und genau ausrichten und ihr
+<lb/>den bericht darüber wiederum zu behöriger zeit abstatten. Wenn er aber alles
+<lb/>dieses wegen ihm sich eräugnenden vorfällen nicht selbst verrichten könnte,
+<lb/>so soll er in seinen eigenen kösten einen tüchtigen man an seinen platz stellen.
+<lb/>Gestalten, wenn in dem eint oder dem andern etwas verabsäumt würde, der
+<lb/>fehlbare ohne schonen zu abtrag alles daraus erwachsenen schadens gehalten
+<lb/>werden soll.
+</p>
+        <p><pb n="724" facs="0784"/><lb/>III. Derjenige, der von der gemeine ihrer geschäften wegen ausgeschoßen
+<lb/>wird, soll zu seiner besoldung haben, was folgt: Wenn er allemahl, da er des
+<lb/>morgens von hause geht, des abends wieder heim kommen mag, mehr nicht
+<lb/>als 1 ℔ per tag. So er aber den gleichen tag nicht wieder nach hause kehren
+<lb/>kann, mehr nicht als für jeden tag 2 ℔.
+<lb/>IV. Der jeweilige allmosner sol verbunden seyn, die kraft ersten artickels
+<lb/>allfällig verfallenden bußen zu handen der gemeine fleißig einzuziehen und
+<lb/>ihr dieselben behörig zu verrechnen.
+<lb/><hi rend="italic">Siegelvermerk, Datum.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABern, BezA Trachselwald, Ktrprot. Trachselwald, 46 S. 136–138. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

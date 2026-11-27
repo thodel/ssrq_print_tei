@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Beherbergung von Landstreichern</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-180-1</idno>
+        <idno type="uuid">22eee0ee-2dbb-4f12-8201-f595146b174d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 2v: Eintrag Egloff Etterlins mit der Überschrift Consules et c zu 4a post Cant</idno>
+          </msIdentifier>
+          <head>Beherbergung von Landstreichern</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1432-05-21" calendar="julian">1432 Mai 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 152), Nr. 180; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="152" facs="0202"/>
+      <div>
+        <p><lb/>Wir sint über ein komen, dz nieman
+<lb/>kein stirnenstössel mer denn ein nacht
+<lb/>herbergen sol, weder jn unser statt noch
+<lb/>jn unsern emptern. Diss sol man jn der
+<lb/>kirchen verkünden. Und die vögt söl-
+<lb/>lent es jn den emptern ouh verkünden.
+<lb/>Rât und hundert sind überein ko-
+<lb/>men, daz nieman kein stirnenstössel
+<lb/>mer denn ein nacht herbergen sol, we-
+<lb/>der jn unser statt noch jn unsern
+<lb/>emptren. Dis sol man jn der kilchen
+<lb/>verkünden. Und die vögt sölleind es jn
+<lb/>den emptren och verkünden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 2v: <hi rend="italic">Eintrag</hi> Egloff Etterlins mit der Überschrift Consules et c zu 4<hi rend="sup">a</hi> post Canta- te = [1432] Mai 21 (Druck, linke Spalte). – StALU RP 4 fol. 173v (alt 144v): <hi rend="italic">Eintrag</hi> des Johannes Dietrich zu quarta post Cantate = [1432] Mai 21 (Druck, rechte Spalte). </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Hans Kiel, RP 4 fol. 24v: Dz nieman keinen stirnenstössel mer denn ein nacht herbergen sol. 2. StALU RP 5A fol. 1v, gestrichener <hi rend="italic">Eintrag</hi> Egloff Etterlins zu oder nach 4<hi rend="sup">a</hi> post M[ise- ricord]ia dominj = [1432] Mai 7: Für die hundert: Von stirnenstösseln wegen. Und auch von kil- winen wegen, ob man die verbieten welle, etc. – Vgl. unten Nr. 266. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kamine und Feuerstellen</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_4-0.3.90-1</idno>
+        <idno type="uuid">9c802247-f1bd-46a1-b2ba-83f98c3e0212</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kamine und Feuerstellen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1711-01-01" to-custom="1711-12-31" calendar="unknown">1711</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1913), Nr. 99C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1913" facs="0433"/>
+      <div>
+        <p><lb/>Anno 1711 den 24 brachmonath hat ein ehrsammer tagwen erkent, weil man
+<lb/>biß dahin mit den camminen und feürstätten so liederlich umgehe und gantze
+<lb/>sechten in den heüseren mache, daß ins künftig ein jeder nachbaur und tag-
+<lb/>wenmann, wann er etwas dergleichen gefährliches sicht, jeweiligem herrn tag-
+<lb/>wenvogt bym glübd anzeigen solle, und wanns geklagt ist, so sol her tagwen-
+<lb/>vogt alsbald den fehlbaren mahnen, daß alles eilends gemacht werde, und
+<lb/>wanns über acht tag nit völlig gemacht ist, solls her tagwenvogt grad bahr
+<lb/>machen und ders auf annahmen nit gmacht, 1 kronen buß geben.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Gem. A Mollis Tagwensbuch 3 S. 166</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Bemerkungen: 1736 wurde den Bäckern das Backen bei Föhnwetter ohne Erlaubnis durch einen</hi> <hi rend="italic">Ratsherrn verboten (ebenda S. 210), 1752 untersagte man das Sechten bei Föhnwetter im Secht-</hi> <hi rend="italic">haus im <placeName>Oberdorf</placeName> (ebenda S. 537) und vermutlich 1747 das Feuern bei Föhnwetter aufbergen und</hi> <hi rend="italic">gütern (ebenda S. 539). 1795 erhielt ein Kaminfeger den Auftrag, alle defekten Kamine zu melden,</hi> <hi rend="italic">und wenn diese nicht innert acht Tagen gemacht seien, soll sie der Tagwenvogt auf Kosten der</hi> <hi rend="italic">Fehlbaren machen lassen (ebenda S. 335).</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

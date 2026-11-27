@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance sur les Juifs</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-0.1.3-1</idno>
+        <idno type="uuid">b09fc0b7-023f-456f-a550-2c84a89d41cd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordonnance sur les Juifs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1403-05-18" calendar="julian">[1403 mai 18]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 101), Nr. 130 et 134; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="101" facs="0114"/>
+      <div>
+        <p><lb/>Pour les jueirs
+<lb/>Item, est ordeneiz per avoyé, consel, LX<hi rend="sup">ta</hi> et II<hi rend="sup">c</hi> de Fribor que dix ore in avant
+<lb/>tuit li jueirs et jueres qui seront et converseront in Fribor soent segniez furs
+<lb/>deis cristiens d’un rolle in la forsalle, dimiez blan et dimie roge, et quel seraz con-
+<lb/>seguz sains sa ensegnie soit inchisuz a tottes les foyz por X escuz d’or sain mer-
+<lb/>cy, a recouvreiz per lo burgermeister coment les eygnons per clamme ou per
+<lb/>nostece [!].
+<lb/>Item, ne devont tochier ne maneyer vitalies quelles que elles soient que il
+<lb/>achiataent de lour mains forsque d’une verge, sus la peine in / bant de X s. a tottes
+<lb/>les foyz a recouvreir per lo burgermeister coment dessus.
+<lb/>Item, nuls masaleirs ne autre ne lour laissoit tueir beste se il ne pregnient totte
+<lb/>et li demorent qui lour remandra se vende furs dou masel ou autre part. Et li quel
+<lb/>qui feraz lo contraire est a tottes les foyz por XX s. a recovreir coment dessus per
+<lb/>lo burgermeister. Item, nulle persone vende porret forsque que il soient eschaval-
+<lb/>laz sus peine de X s. coment dessus. Datum ut supra. <note>Cancellé. – A droite du titre, main de F. Gurnel: Wider die juden. – Au-dessus du dernier pa- ragraphe (fol. 34), main de F. Gurnel: Metzger.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Ed.: R.D., n° 354. Litt.: C. Agustomi, M. Colliard et H. Foerster, Les Juifs en pays de Fribourg, Fribourg, 1987. </p>
+      </div>
+      <div>
+        <p>a La suite du texte (n° 134), à laquelle le lecteur est renvoyé par une croix et une main au doigt pointé, figure au milieu du folio suivant, ce qui conduit à penser que toute cette ordonnance a été ajoutée postérieurement par Pierre Cudrefin.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

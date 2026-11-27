@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Réceptions bourgeoisiales</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1932-01-01" to-custom="1932-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_2-154-1</idno>
+        <idno type="uuid">e2be8e5d-569a-4a4b-ac29-432ebf6e88c0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Réceptions bourgeoisiales</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1623-01-01" to-custom="1623-12-31" calendar="unknown">1623—1716</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 231–232), Nr. 154; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="231" facs="0253"/>
+      <div>
+        <p><pb n="232" facs="0254"/><lb/>1657 VIII 28, IX 1: amende à <placeName>Montbrelloz</placeName> (Arch. d'Estavayer, M. C. vol. 16,
+<lb/>fol. 43 v°).
+<lb/>1682 VIII 28: défense à <placeName>Rueyres</placeName> (Arch. d'Estavayer, M. C. vol. 22, fol. 35).
+<lb/>1716 VI 4: lettre testimoniale envoyée à <placeName>Forel</placeName> (Arch. d'Estavayer, M. C. vol. 36,
+<lb/>fol. 193).
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1623 XI 24: annulation de réception par Aumont (Grangier Annales mns IV 20 35 p. 27, d'après le M. C. vol. perdu). 1623 XII 10: amende à <placeName>Franex</placeName> (Grangier Annales mns IV 20 p. 27, d'après le M. C. vol. perdu). </p>
+      </div>
+      <div>
+        <p>30 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

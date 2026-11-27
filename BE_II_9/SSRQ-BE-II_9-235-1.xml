@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bickigen. Pfandeinlösung und Kraftloserklärung des verlorenen Schuldbriefs um eine Schupose</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-235-1</idno>
+        <idno type="uuid">4fcc4314-2d9b-40f3-be9f-595970d784a9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bickigen. Pfandeinlösung und Kraftloserklärung des verlorenen Schuldbriefs um eine Schupose</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1357-02-23" calendar="julian">1357 Februar 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 343), Nr. 235; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="343" facs="0452"/>
+      <div>
+        <p><lb/><persName>Johannes von Bickigen</persName>, Bv Burgdorf, gibt Hentz von <persName>Arnoltzhein</persName>, Kirchherrn von
+<lb/>Wimmis, zuhanden des Klosters <placeName>Selz</placeName> um 20 Pfund Pfennige Burgdorfer Münze
+<lb/>eine Schupose zu Bickigen zurück. Und wand ich den brief verloren han, den ich
+<lb/>darumb hatte, so gesprich ich an disem brieve, wa daz were, daz von dizhin de-
+<lb/>hein brief von mir oder von minen erbon funden und usgetzogen wurde, der inen
+<lb/>deheinen schaden bringen möchte an der selben schüppossen, daz si noch nüt
+<lb/>erlöset were, daz der brief sol gentzlich absin und einhein kraft me haben sol.
+<lb/>Zeugen: <persName>Johans</persName> von Winingen, <persName>Rülman Muntzmeister</persName>, <persName>Erhart von Igliswile</persName>,
+<lb/>Bv Burgdorf. Siegelvermerk. Datum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: StABE, F. Burgdorf, Perg. 19,5 x 9 cm, Siegel Peters von Mattstetten, Schultheiß von Burgdorf, eingehängt. Druck: Fontes VIII 183 Nr. 505. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kaufbrief um die Hälfte der Vogtei</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-15-1</idno>
+        <idno type="uuid">2756440e-d131-4348-8153-cb4c939318a3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH Urk. St. und L. n° 3125</idno>
+          </msIdentifier>
+          <head>Kaufbrief um die Hälfte der Vogtei</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1495-04-01" calendar="julian">1495 April 1</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 50), Nr. 15; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="49" facs="0067"/>
+      <div>
+        <p><lb/>Margareta, Äbtissin, und die Klosterfrauen des Gotteshauses Rat-
+<lb/>hausen verzihten gegenüber BM. und R. der Stadt Zürich um 300 fl.
+<lb/>Rhein. auf alle Rechtungen an dem halben Teil der Vogtei zu Birmensdorf
+</p>
+        <p><pb n="50" facs="0068"/><lb/>und Urdorf,<note>Heinrich von Hunwil war der Bruder von Margaretas Mutter, also ihr Oheim (avunculus), letztere die Gattin des Zürcher Bürgers Jakob Brun. 2 Zum Inhalt vgl. n° 13 und 15. — Birmensdorf und Urdorf bildeten fortan eine zürcher. Vogtei. Erster Vogt ward 1487 Heinrich Pfister. Rats- und Richtbücher, B VI 236, fol. 396b. Hiezu der Eintrag ebend. fol. 383b: Ist an büssen gefallen XIII ß VIII S. Hat ingenomnen Ludwig Hoisch und die minen herren bezalt dornstag nach Ülrici [Juli 9.] anno etc. LXXXIX.</note> die ihnen zufolge der Vergabung des <placeName>Luzerner</placeName> Schultheissen
+<lb/><persName>Heinrich</persName> von Hunwil zukamen.
+<lb/>Es siegeln die Äbtiffin, der Konvent und der Rat der Stadt Luzern.
+<lb/>Uff mittwuchen nach dem sonntag Letare in der vasten 1495.
+<lb/>Sämtliche Siegel hängen.
+<lb/>Dorsualvermerk des 16. Jahrhunderts: „Koufbrieff des halbteils umb Birmentorf
+<lb/>und Urdorf 1495.“
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 27|36 cm. St. A. Z., Urk. St. und L. n° 3125. Kopie: Corp. dipl. nov. XV, 605. </p>
+      </div>
+      <div>
+        <p>Rechtsquellen des K. Zürich. II. 4 <note>30</note> <note>35</note> <note>25</note> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

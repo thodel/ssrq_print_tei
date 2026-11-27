@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Metzger</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-77-1</idno>
+        <idno type="uuid">d31a34b2-f862-4479-9066-c2e595c82a7c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Metzger</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1398-01-01" to-custom="1398-12-31" calendar="julian">1398 VI 22</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 107–108), Nr. 77; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="107" facs="0131"/>
+      <div>
+        <p><lb/>Item, statutum est et ordinatum per <persName>Oddoninum Afinerii domi</persName>-
+<lb/>cellum, aduocatum Mureti, consules et communitatem Mureti XXII
+<lb/>die mensis iunii anno domini millesimo CCC<hi rend="sup">mo</hi> nonagesimo octauo,
+<lb/>quod nullus debeat vendere feu ponderare carnes in macello de Mureto
+<lb/>nisi inferius notati, qui iuramentum super subscriptis inde prestiterunt.
+<lb/>Qui vero contrarium fecerit, committit totiens quotiens contingerit
+<lb/>bannum quinque solidorum lauf.
+</p>
+        <p><pb n="108" facs="0132"/><lb/>Presentibus predictis in stupa ville Mureti <persName>Johannes</persName> dictus car-
+<lb/>nifex, <persName>Guillerms</persName> carnifex, Vldrisetus Gourraffod, Cüntzinus Büchers
+<lb/>et <persName>Mermetus Picard, carnifices</persName>, juraerunt super sancta dei euangelia,
+<lb/>abhinc usque ad proximum festum beati Martini yemalis non vendere
+<lb/>aliquas carnes pro aliis, sicuti carnes ovinas pro castroninis, uel con-
+<lb/>simili modo de aliis. Item, statutum est prout supra, quod nullus
+<lb/>dictorum carnificum debet ponderare splenem seu iecur, et debent
+<lb/>cindere quodlibet capud<note>Datum nach Ordnungenbuch V S. 87.</note> per rectam iuncturam de la copeta. Qui
+<lb/>vero ipsorum contrarium secerit tociens quociens<hi rend="sup">2</hi> committit bannum
+<lb/>quinque solidorum lauf. et debent vendere per eorum iuramentum ut
+<lb/>supra inde prestitum quafibet carnes pro iusto precio super hoc
+<lb/>statuto et ordinato. Et quod lingua ponderis pendet duobus digitis
+<lb/>a parte librarum. Item, dicti carnifices debent ponderare les rognions
+<lb/>atout la graiffy, videlicet castronum et ovium, et non remouere debent
+<lb/>pinguedinem tam ovium quam castronum sub banno quinque soli-
+<lb/>dorum quocienscunque secerint.<hi rend="sup">3</hi>
+<lb/>Satungen IV S. 34<hi rend="sup">4</hi>.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

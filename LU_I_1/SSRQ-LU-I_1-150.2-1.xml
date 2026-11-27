@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Nachtwache</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-150.2-1</idno>
+        <idno type="uuid">5faaf562-e9a2-463f-b484-c17eddca9b43</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 3 fol. 35r: Eintrag des Heinrich Golz zu oder nach Consules, centenarii, feria 2a post</idno>
+          </msIdentifier>
+          <head>Nachtwache</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1417-10-18" calendar="julian">1417 Oktober 18 oder kurz danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 251–252), Nr. 150b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="251" facs="0327"/>
+      <div>
+        <p><lb/>Unser herren hant ein wacht geordnet: Dz all nacht von reten und hunderenten sont
+<lb/>iiij wachen und ij von der gemeinde. Und sont die weibel wachen, untz x slât.
+<lb/>Und denn sont die wechter harus gan und sont wachen, untz dz die glogg iiij oder
+<lb/>iiij slât. – Und sol nieman nachtz blüwen.
+<pb n="252" facs="0328"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 3 fol. 35r: <hi rend="italic">Eintrag</hi> des Heinrich Golz zu oder nach Consules, centenarii, feria 2<hi rend="sup">a</hi> post Galli = [1417] Oktober 18 (Druck). – StALU COD 1245 von 1573, fol. 83r: <hi rend="italic">Paraphrase</hi> Renward Cysats mit der Überschrift Der wacht halb jn der statt. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG <hi rend="italic">Eintrag des Heinrich Golz, RP 3 fol. 62r, zu Consules, centenarii, feria 2^{a} post Verene = [1419]</hi> <hi rend="italic">September 4: Decretum: Dz all nacht ein weibel sol wachhen^{a}. Und der sol ouch lon nen alz ander</hi> <hi rend="italic">wechter. – Zur Entlöhnung der Wächter auch die Nr. 292.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> <hi rend="italic">wach hen (verschrieben für wach han?).</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

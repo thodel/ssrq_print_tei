@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zoll</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1909-01-01" to-custom="1909-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_4-106.2-1</idno>
+        <idno type="uuid">25f8e74e-8e73-48c8-b3bb-0f16fe80e4ee</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zoll</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1734-01-01" to-custom="1734-12-31" calendar="unknown">1734</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg, S. 361–362), Nr. 106; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_4/AG_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="361" facs="0379"/>
+      <div>
+        <p><lb/>Wir schultheiß und rat der statt Bern thund kund hiemit: dem-
+<lb/>nach jenige streitigkeit, so da zwüschen den ehrfahmen vnseren lieben
+<lb/>und getreüwen schultheiß und raht zu Lenzburg an einem und
+<lb/>denen mülleren und hodleren der graffschaft Lenzburg am anderen
+<lb/>theil waltet, umb zu wüssen, ob die müller oder hodler von jenigem
+<lb/>getreid, so in vnseren landen sy auf gewinn und quëst und selbiges
+<lb/>außert lands wieder zuverkaufen erhandlen und durch jenigem<note>sic!</note> bezirk,
+<lb/>so in a<hi rend="sup">o</hi> 1370 von herzog <persName>Leopold</persName> der statt Lenzburg angewiesen
+<lb/>worden, von den mülleren durchgeführt wird, der statt den zoll, ohn-
+<lb/>geacht die durchfahrt der statt Lenzburg sy ausweichen thüyen, auch
+<lb/>zubezahlen haben sollind oder nicht; vor vns gelanget und gestalt-
+<lb/>samme dieser sachen wir gnugsahm undersuchen und vns hinter-
+<lb/>bringen lassen, daß daraufhin wir hiemit befunden und erkeut,
+<lb/>daß dasjenige getreyd, so im land auf wiederkauf außert lands er-
+<lb/>handlet wird, den gewohnten zoll bezahlen und in specie diesere
+<lb/>müller und hodler, ohngeacht die grosse straß sy durch die statt
+<lb/>Lenzburg weisen thäte, wann dennoch sy dieselbe abmeiden und deren
+<lb/>vorby fahren wurden, denzmahlen auch der statt Lenzburg den zoll
+<lb/>darvon abzuführen und zubezahlen haben sollen, volgbarh die müller
+<lb/>vollends am vnggrund dißfahls seyen. Die darauf gangene cösten
+<lb/>aber wollend wir von bestens wegen wettgeschlagen haben. Dessen
+<lb/>zu vrkund gegenwärtige erkantnuß mit vnser statt secret-einfigel
+<lb/>verwahrt worden. So beschehen den 15. Junii 1734.
+<pb n="362" facs="0380"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Papier mit Wasserzeichen CND im Stadtarchiv Lenzburg: Urk. 142. Das Siegel ist aufgedrückt. Abschrift: Handveste I<hi rend="sup">2</hi> 50r.v. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

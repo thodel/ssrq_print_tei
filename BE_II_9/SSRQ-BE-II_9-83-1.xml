@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tarif des Burgdorfer Emmenzolls</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-83-1</idno>
+        <idno type="uuid">acd386f9-89ea-43be-909b-4f485eb437a6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Tarif des Burgdorfer Emmenzolls</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1585-01-01" to-custom="1585-12-31" calendar="unknown">1585</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 194–195), Nr. 83; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="194" facs="0303"/>
+      <div>
+        <p><lb/>Der Emmenn zoln zů Burgdorff
+<lb/>Von dryenn grossenn holtzerenn lxx schů lang, minder oder mehr, ane
+<lb/>gferd – viij ß
+<lb/>Von einem helbling floß – vj ß
+<lb/>Von einem phättinnen floß – v ß
+<lb/>Von einem müselen floß – v ß
+<lb/>Von einem schügigen floß – v ß
+<lb/>Von einem spängigen floß – iiij ß
+<lb/>Von einem trämel floße – iiij ß
+<lb/>Von einem estrich laden floß – iiij ß
+<lb/>Von einem dünnen laden floß – ij ß
+<lb/>Von einem raffen floß – ij ß
+<lb/>Von einem tonnboum [!] – xvij d.
+<lb/>Von einem hundert lattenn – j ß
+<lb/>Von einem stuben laden – vj d.
+<lb/>Von einem thusent schindlenn – iiij d.
+<lb/>Von einem hundert reiff – j ß
+<lb/>Von einem hundert rächenstil – j ß
+<lb/>Von einem hundert scheyen – j ß
+<lb/>Von einem maß ancken – 1 ß
+<lb/>Von einem stifeli – ij d.
+<lb/> Von einem schif – viij ß, weidlig ijß<note>Von anderer Hand hinzugefügt.</note>
+<lb/>Sunst hartz und khäß sol man dem zolner in der stat anzeigenn. 1585.
+<pb n="195" facs="0304"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: StABE, F. Burgdorf, Perg. 10,5 x 39,5 cm, unbesiegelt. Abschrift: BAB, F 15, 233 (17. Jh.). </p>
+      </div>
+      <div>
+        <p>BEMERKUNG 1622 September 25. SchuR von Bern geben an die Amtsverwaltungen Trachselwald, Signau, Brandis und Burgdorf ihr Verbot des Flößens auf der Emme bekannt. An Schultheiß und Rat in Burgdorf: Sollindt sich berhaten, mitt was kumligkeit ein ketten zu spannen, das sy mitt den flößen nitt fort kommen mögindt und mngh ihres gutbefindens berichten (StABE, A II 355, 199). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Charpentiers</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2748-1</idno>
+        <idno type="uuid">d1ef7baf-f7ae-4585-a375-36a7b73cf31e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Charpentiers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1692-04-24" calendar="unknown">24. IV. 1692</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 574–575), Nr. 2748; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="574" facs="0614"/>
+      <div>
+        <p><lb/>A été convenu dans l'assemblée [des maîtres charpentiers] que
+<lb/>les ouvriers ne mettront que demi heure à déjeuner et autant à goûter;
+<lb/>et en outre leur a été ordonné de n'emporter ni permettre à leurs
+<lb/>compagnons et apprentifs d'emporter aucun bois ni buchilles quand
+<lb/>ils quittent leur travail à la fin de la journée ou pour prendre leur
+<lb/>repas, à peine d'en répondre en leur propre et de vingt cinq florins
+<lb/>d'amende contre les contrevenans aux susdits articles.
+<lb/>Lefort, Chabrey.
+<lb/><hi rend="italic">Recueil J. De Lacorbière, p. 238.</hi>
+<pb n="575" facs="0615"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Le livre d'où est tirée cette ordonnance la fait suivre de l'article suivant qui ne porte ni date ni signature: «Nul maître ne pourra prendre aucun apprentif, qu'il ne paye en premier lieu trois florins pour droit à la boîte, et six sols chaque année de son apprentissage, comme aussi de payer une bageoire aux maîtres jurés pour être inscrit sur le livre de la dite maîtrise, pour servir en son tems au cas qu'il voulut être admis à la maîtrise, afin d'y avoir tel égard que de raison». </p>
+      </div>
+    </back>
+  </text>
+</TEI>

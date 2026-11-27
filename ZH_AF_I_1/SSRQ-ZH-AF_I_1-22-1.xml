@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzugbrief</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-22-1</idno>
+        <idno type="uuid">d396a2d5-76c8-4778-99b7-43f5782bf5ac</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Einzugbrief</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Der frühere Brief von 1540 (oben no 18) wird fast wörtlich wiederholt und in der Hauptsache bestätigt, das Einzugsgeld für zürcherische Angehörige beibehalten (12 fl), für Eidgenossen auf 20 fl fixiert.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1560-01-13" calendar="julian">1560 Januar 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 236), Nr. 22; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="236" facs="0256"/>
+      <div>
+        <p><lb/>Was frömbder aber usserhalb einer Eidtgnosschaft über Ryn
+<lb/>oder andern orten har kommend und sich by inen zu setzen under-
+<lb/>stüenden, die föllend sy anzunehmen nit schuldig syn, sy thüeigind
+<lb/>es dann gern, und so sy dieselben annömmen, föllend sy sich mit
+<lb/>inen, der gmeind, umb den inzug nach irem gueten benügen be-
+<lb/>tragen, daran sy wol kommen des zusriden fyn mögen und sy, die
+<lb/>gmeind, im fälbigen ir hand frig offen haben, alles ungefarlich.
+<lb/>geben sampstags den dryzehenden tag Jenner 1560.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Abschrift im Kopialband F (I<hi rend="sup">a</hi> 16, fol. 83<hi rend="sup">b</hi>–85. — Vgl. die Ratserkenntnis von diesem Tage im U. M. 1560 II. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

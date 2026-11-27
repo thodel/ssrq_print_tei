@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sperrstunde</title>
+        <editor>
+          <persName>
+            <forename>Pascale</forename>
+            <surname>Sutter</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2007-01-01" to-custom="2007-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-II_2_1-131.3-1</idno>
+        <idno type="uuid">ce25f06e-42fd-47ea-9f5f-ad0b31561ea3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Sperrstunde</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1546-02-01" calendar="julian">1546 Februar 1</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG II/2/1 (Rechtsquellen der Stadt und Herrschaft Rapperswil (mit den Höfen Busskirch/Jona, Kempraten
+    und Wagen), S. 385), Nr. 131c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_II_2_1/SG_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="385" facs="0459"/>
+      <div>
+        <p><lb/>Über acht tag die wirt <hi rend="sup">a</hi>- und winschenken-<hi rend="sup">a</hi> al beschicken und sagen, dz sy
+<lb/>nachtz nach 9 nieman mer win weder jm huß noch daruß zegebenn, es were dann
+<lb/>frömbd lüt oder wandler lüt vorhanden, denen man ere antätte, das sol vorbe-
+<lb/>halten sin.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Rats-, Gerichtsprotokolle: StadtARap, Bd. B 1, fol. 90r, Pap. 21,5/22 x 32 cm. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Wiederholung der Ordnung: 1594 November 22. (StadtARap, Bd. B 4, fol. 4r). – Zur Nachtruhestörung vgl. Nr. 145; 168, Art. 28; 201 c und d. 2. Nach 20 Uhr durfte niemand mehr ohne Licht auf die Gasse (Ratsprotokolle: StadtARap, Bd. B 2, S. 36; vgl. auch B 4, fol. 106v; B 33, S. 231; B 38, S. 152; B 39, S. 462; B 41, S. 119; B 47, S. 1; Mandate: StadtARap, Bd. B 95, Nr. 54; 103; 124; 126; B 96, Nr. 47). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

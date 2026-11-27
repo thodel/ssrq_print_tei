@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Monnaie</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-916-1</idno>
+        <idno type="uuid">c3b2bc1c-691f-47e9-8c03-a12437cd490c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Monnaie</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1554-07-09" calendar="julian">9. VII.-2. VIII. 1554</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 21–22), Nr. 916; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="21" facs="0045"/>
+      <div>
+        <p><lb/>Icy est esté tenu propos de la monnoye et comment le billion est 35
+<lb/>fort aussy, tant que l'on ne peult plus faire de solz ny de monnoye
+</p>
+        <p><pb n="22" facs="0046"/><lb/>icy, si l'on n'y porvoit. Et pourtant est esté monstree une ordonnance
+<lb/>escripte pour faire des taller et des pieces de troas solz. Et estant
+<lb/>veu l'escript des dictz taller et pieces de troys solz icy copiee, est
+<lb/>esté arresté que soyt faictz des tallers et des pieces de troys solz
+<lb/>jouxte ledict escript. Et d'une part soit myst Jesus et de l'autre
+<lb/>l'armoyrie de la Ville etc. Pieces de 3 s. soient à 5 d. 6 gr. fin en
+<lb/>loy, et en poids 15 quernes 1/4; et auront de remede en loix 2 gr. et
+<lb/>en poids 3 d. etc.; pour le seigneurage 6 d. et pour le brassaige 7 s.
+<lb/>6 d. Les remèdes tant en loix que en poids seront à la Seigneurie.
+<lb/>Les taller seront à 10 d. 18 gr fin en loix, en poyds 8 pieces et 2/3;
+<lb/>et auront de remede en loix 2 gr. fin, en poiz 3 d. de marc pour
+<lb/>mar; et pour le seigneurage 6 d., et pour le brassaige 7 s. 6 d. Plus
+<lb/>tous les remedes tant en loix que en poiz seront à la Seigneurie.
+<lb/>Plus le maistre poyera aux marchans pour marc de fin 33 ff. 4 s.
+<lb/>R. C., vol. 48, fol. 86.
+</p>
+        <p><lb/>C. O., 2 août 1554.
+</p>
+        <p><lb/>Icy est esté parlé que la monnoye de ceste cité auroit plus de
+<lb/>ovre et de course si l'on faisoit des demy solz. Et pour ce est esté
+<lb/>arresté que l'on en batte jouxte l'ordonnance aujourduy exhibee, à
+<lb/>scavoir iceulx demy gros seront à trois deniers de fin en loy, et en
+<lb/>poids 54 quernes; et auront de remede en loy 2 gr. et en poiz
+<lb/>3 pieces; et pour la Seigneurie 6 d., et pour le brassaige 7 s. 6 d.
+<lb/>R. C., vol. 48, fol. 99.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Voir pour les monnaies genevoises l'ouvrage très complet <persName>d'Eugène Demole</persName>: <hi rend="italic">Histoire</hi> <hi rend="italic">monétaire de Genève de 1535 à 1792</hi>, dans M. G., série in-4, t. 1er. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

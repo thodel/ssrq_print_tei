@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Grafschaft Burgdorf. Galzleramt</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-493-1</idno>
+        <idno type="uuid">46859119-f04e-40ef-814a-1ef8db208e45</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A I 338, 571</idno>
+          </msIdentifier>
+          <head>Grafschaft Burgdorf. Galzleramt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1539-07-02" calendar="julian">1539 Juli 2</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 685), Nr. 493; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="685" facs="0794"/>
+      <div>
+        <p><lb/>StuR der Stadt Bern urkunden, daß sie <persName>Jost</persName> Dahinden die weyd des galtzlens in
+<lb/>gemeldter unser graffschafft Burgdorff, so wytt sich dieselbige erstreckt, geli-
+<lb/>chen und zügelassen haben, also das er sölliche weyd bis uff unser widerrüffen
+<lb/>inhabe und bruche mitt gedingen, das er die biderben lütt dermal mitt dem galtz-
+<lb/>len des vychs versäche und versorge, das sy unclagbar syend. Uff söllichs so ge-
+<lb/>pietten wir allen und ieden unsern amptlüten und underthanen bemeldter unser
+<lb/>graffschafft Burgdorff, das sy gedachten Jost Dahinden by verwaltung und inhal-
+<lb/>tung söllicher weyd blyben und by inen wercken lassind und besonders unser
+<lb/>amptlütt ine daby handhaben und niemands anderm gestatten, darinn zefaren
+<lb/>noch in diser lichung einichen inbruch, schaden oder ingryff zethün, sondern ine
+<lb/>daby umbeschwecht blyben lassind, dann er ouch söllich ampt, als sich gepürt,
+<lb/>gelobt und versprochen hatt, getrůwlich ze verwalten, darzů jårlichen zů handen
+<lb/>unserer kilchmeyern alhie xv ß pf. zins uff sant Martis tag von sollicher weyd
+<lb/>wegen zegeben und uszerychten an allen abgang.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABE, A I 338, 571. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. 1544 April 23. Auf Bitte der Gemeinden Kirchberg, Koppigen, Seeberg, Wynigen, Lotzwil und Thörigen und jenen, die auf der andern Seite der Emme sitzen, wird <persName>Melcher Zimmermann</persName> von Zofingen das Galzleramt als Nachfolger <persName>Maritz Brands</persName> übertragen; Zins 1 Pfund (StABE, A I 341, 316 f.). 2. Weitere Verleihungen: 12. März 1579 (StABE, A I 355, 622); 6. September 1609 (StABE, A I 363, 346). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

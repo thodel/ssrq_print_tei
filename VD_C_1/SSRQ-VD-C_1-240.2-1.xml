@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Révision du tarif des émoluments du Consistoire suprême</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-240.2-1</idno>
+        <idno type="uuid">8a3439b1-3408-40d9-9cc8-ca60ebbb72f8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 9, 2</idno>
+          </msIdentifier>
+          <head>Révision du tarif des émoluments du Consistoire suprême</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Révision du tarif du 19.2.1745, réimprimée sous forme de livret, en allemand et en français.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1780-03-22" calendar="unknown">1780 mars 22</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 670), Nr. 240b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="670" facs="0717"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">ACV Ba 9, 2. Autres références: AEB gedrM XXI 4; ACV Ba 11, 11, p. 220; Ba 23, 10, p. 2 ss; Ba</hi> <hi rend="italic">30, 4, p. 115 ss; Ba 39, 320. Vers. all. publiée dans SDS BE VI, 2, p. 789.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">REMARQUE</hi> <hi rend="italic">Le 21.3.1786, le Conseil s'adresse à tous les <placeName>baillis</placeName> et à toutes les villes du Pays allemand et ro-</hi> <hi rend="italic">mand, leur faisant parvenir des instructions sur la façon de procéder dans les cas de défaut de paie-</hi> <hi rend="italic">ment des émoluments dus au Consistoire suprême. Prochainement, le Consistoire suprême fera</hi> <hi rend="italic">parvenir aux baillis une liste des personnes du bailliage qui doivent des émoluments. En règle</hi> <hi rend="italic">générale, les baillis sont tenus de poursuivre en justice les personnes aisées qui refusent de verser</hi> <hi rend="italic">les émoluments. Mais si les baillis estiment qu'une personne est incapable de verser les émoluments</hi> <hi rend="italic">pour raison d'indigence, ils sont tenus d'en informer le Consistoire suprême</hi><hi rend="sup">2</hi>. </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Cf. l'ordonnance du 8.1.1756, ACV Ba 14, 8, p. 236–238; Ba 16, 7, fol. 168–168vo; Ba 23, 7,</hi> <hi rend="italic">p. 246–247 et Ba 30, 3, p. 666.</hi> 2 <hi rend="italic">Cf. l'ordonnance du 21.3.1786, ACV Ba 21, 9, p. 48–49; Ba 23, 10, p. 168; Ba 24, 6, p. 61–62</hi> <hi rend="italic">et Ba 24, 8, p. 263–264.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

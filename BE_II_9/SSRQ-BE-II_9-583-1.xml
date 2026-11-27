@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hasle. Konzession für eine Büchsenschmiede</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-583-1</idno>
+        <idno type="uuid">be3e8ae7-ee27-4dba-bb6d-d261d712fbb0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Hasle. Konzession für eine Büchsenschmiede</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1746-09-06" calendar="unknown">1746 September 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 787–788), Nr. 583; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="787" facs="0896"/>
+      <div>
+        <p><lb/><hi rend="italic">Vor SchuR von Bern legt <persName>David Locher</persName> von Hasle dar, wie er die profession eines</hi>
+<lb/><hi rend="italic">büchsenschmidts nicht nur ehrlich erlehret, sonder auch seit langer zeit er darauf</hi>
+<lb/><hi rend="italic">gewandert und nun vorhabens wäre, alß ein solcher sich zu gedeüttem Haßl zu</hi>
+<lb/><hi rend="italic">sezen und allda mit dießem seinem handtwerk sein brodt zu verdienen mit der</hi>
+<lb/><hi rend="italic">Bitte, ihm dazu eß und feür-recht zu bewilligen.</hi>
+<lb/>Daß darauffhin und nachdeme wir demselben von sothaner seiner wißen-
+<lb/>schafft in unßerem allhießigen zeughauß die erforderliche prob abzustatten auf-
+<lb/>gelegt, solche auch nach unß heüt beschehener relation zum vernügen außgefal-
+<lb/>len, wir kein bedenkes getragen, ihme, Locher, in besagt seinem begehren zu
+<lb/>willfahren und die verlangte eß zu seinem büchsenschmidt handwerk hiemit zu
+<lb/>gestatten. <hi rend="italic">Siegelvermerk. Datum.</hi>
+<lb/><hi rend="italic">StABE, A I 428, 222 f.</hi>
+<pb n="788" facs="0897"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>BEMERKUNG 1746 September 17. SchuR von Bern erteilen <persName>Jakob Krämer von Hasle</persName> die Koncession für eine Sensenschmiede in Hasle, da das Gesuch zum gemeinen nuten und vortheill gereichet, viel der- gleichen wahren dann bißhiehär von außen herro eingebracht und dardurch das sonsten im land bleibende geldt entaußeret worden. Der schmiten satz <hi rend="italic">berechtigt Krämer nur zu schmidung</hi> sägeben, sichlen und tringelen [...], alle schloßer, schmidt- und büchßen schmid arbeit zu machen verboten seye. <hi rend="italic">Bei Zuwiderhandlung wird die Concession entzogen (StABE, A I 428, 230–232).</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

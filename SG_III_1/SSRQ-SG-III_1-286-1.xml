@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bewilligung des Gottesdienstes im Frauenkloster während eines Interdiktes</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-286-1</idno>
+        <idno type="uuid">f14b8312-7aa9-4e88-8c64-89805165beea</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bewilligung des Gottesdienstes im Frauenkloster während eines Interdiktes</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1306-04-20" calendar="julian">20. April 1306</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 399–400), Nr. 286; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="399" facs="0432"/>
+      <div>
+        <p><lb/>Noverint universi presentem paginam inspecturi, quod nos Sifridus, dei
+<lb/>gratia episcopus <placeName>Curiensis</placeName>, ad instantiam et petitionem religiosorum virorum
+<lb/>fratrum ordinis predicatorem domus <placeName>Curiensis</placeName>, religiosis personis et devotis
+<lb/>omnibus hanc gratiam facimus specialem, quod videlicet ubicunque in nostra
+<lb/>dioecesi, ubi forte ecclesia sub interdicto posita est, personam aliquam reli-
+<lb/>giosam cuiuscunque sexus contingeret ex hoc seculo transmigrare, quod uni-
+<lb/>versis decanis, prepositis ac universis ecclesiarum prelatis, plebanis, vice-
+<lb/>plebanis ac ceteris ecclesiarum <persName>rectoribus</persName> tam religiosis quam secularibus
+<lb/>licet corpus, non obstante interdicto, ecclesiastice tradere sepulture et divina
+<lb/>officia celebrare, dummodo persona defuncti excommunicata non fuerit aut
+<lb/>causam dederit interdicti. Preterea quemcunque aliquem sacerdotem tam
+<lb/>religiosum quam secularem propter devotionem seu renovationem eucharistie
+<lb/>celebrare contingerit [!], ibi quamcunque personam religiosam et devotam
+<lb/>cuiuscunque sexus, dummodo excommunicata vel interdicta non sit aut cau-
+<lb/>sam dederit interdicti, exclusis excommunicatis et interdictis, admitti licet
+<lb/>ad divina et nichilominus ecclesiastica sacramenta ministrare. Datum Curie,
+<lb/>anno domini M^oCCC^oVI^o, XII^o kal. maji.
+<pb n="400" facs="0433"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^1 Loch. </p>
+      </div>
+      <div>
+        <p>Original im Archiv des Klosters Wesen. Pergament 11×14 cm. Siegel: Bruchstück des obern Theiles hängt an Pergamentstreifen. Rückseite: Litera generaliter religiosorum. <hi rend="italic">Vidimus</hi> des Bischofs <persName>Johannes</persName> II. von Chur, vom 1. Februar 1380 (Vgl. Nr. 279 hievor). Dieses <hi rend="italic">Vidimus</hi> enthält noch einen zweiten Brief des Bischofs Sifridus, ebenfalls vom 20. April 1306, worin der Bischof den Freiheitsbrief seines Vorgängers <persName>Berthold</persName> II., vom 23. Oktober 1291, seinem Inhalt nach bestätigt sowie noch Ablassprivilegien erteilt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

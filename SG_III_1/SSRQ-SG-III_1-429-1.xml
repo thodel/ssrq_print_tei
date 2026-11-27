@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tanzlaube - Knabenschaft</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-429-1</idno>
+        <idno type="uuid">321d69be-a3f1-4096-b5b2-7aeb2254a0bb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Tanzlaube - Knabenschaft</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1755-08-31" calendar="unknown">31. August 1755</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 575), Nr. 429; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="574" facs="0607"/>
+      <div>
+        <p><lb/>Den 31. augst 1755 jar, an der Frena gmeind, hat her lantrichter <persName>Conrad Jud</persName>,
+<lb/>in namen der ledigen knaben des hofs Kaltbrunnen, geöffnet und vortragen, wie
+<lb/>daß diese knaben von her hauptman Johannes Egidy Dieffenauwer blatz zuo
+<lb/>einer dantzlauben bekomen, und halten an, daß die gnoßenleüt uß ihrer gno-
+<lb/>ßame ihnen zuo diser lauben nötiges, doch gnuogsam, holz verehren, welches
+<lb/>ihnen durch ein mehr verwiliget worden. Darüber hin haben diese knaben die
+<lb/>gmeind oder gnoßenlüt angesprochen, daß sey die hand an disre sach anlegen
+<lb/>und solches an ihrer stat übernähmen. Sey wohl . . . ale handarbeit wägen
+<lb/>holzhauwen und ruch abschlagen und führen uf den gehörigen platz, nicht
+<lb/>sumselig sein, sondern übernähmen, auch in bauwung diser lauben ale hilf an-
+<lb/>wänden, wan der dagman nur die 20 fl. so sey dem her hauptman anerboten,
+<lb/>geben, und den bauwschilig, und was wägen diser lauben an gält cösten gebe,
+</p>
+        <p><pb n="575" facs="0608"/><lb/>übernähme; auch selbige lauben die gmeind zuo aln zeiten in ehren erhalte, aber
+<lb/>ihnen, ledigen knaben des hofs Kaltbrunnen, zuo aln zeiten, so gewöndliche
+<lb/>dantztäg einfaln, ohn einiges fragen und ohngehindert, darinen dantzen
+<lb/>mögen. Über solches hat ein versamlete gmeind durch ein mehr dieses ange-
+<lb/>nommen, und also diser platz lut kaufzedels von den ledigen knaben dem dag-
+<lb/>manvogt zuogestelt worden.
+<lb/><persName>Jacob Heinrich</persName> Steiner, hofschreiber.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Verschrieb für subditis. <hi rend="sup">2</hi> Verschrieb für venerabilis. </p>
+      </div>
+      <div>
+        <p>Original im Archiv der Ortsgemeinde Kaltbrunn, Fasz. XXIX, Nr. 282, Papier. Anmerkung: Am 17. August 1755 hatten die ledigen Knaben, vertreten u. a. durch die «spillmeisteren», von Tagmanhauptmann Tiefenauer den Bauplatz erworben. Erwerbeurkunde ebendaselbst. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

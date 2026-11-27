@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wort über frid</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-1.23-1</idno>
+        <idno type="uuid">17dcb22e-422b-42b1-98f1-5a6df7cabba0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Wort über frid</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1500-01-01" to-custom="1500-12-31" calendar="julian">1500</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 1.23; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="560" facs="0052"/>
+      <div>
+        <p><lb/>Welcher in unsserm land zu dem andern under ougen und über frid spricht, du
+<lb/>rethst ein zersch<note>zersch ist von späterer Hand gestrichen.</note> lug oder du rethst nit die warheit, der ist von jedem wortt zu
+<lb/>rechter buß den lantlüten verfallen umb fünff pfund wie obstatt und umb die
+<lb/>vorigen wortt ouch gschryben statt.
+<pb facs="0053"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Blatt 5 A, Bl Nr. 19, Heer Nr. 16</hi> </p>
+      </div>
+      <div>
+        <p>a Der ganze Artikel ist gestrichen, und am Rand steht die Bemerkung ist auffgehebt. Er ist im Exemplar des Landsbuchs von 1610 noch enthalten, 1680 nicht mehr. Nach der Schrift muss die Eintragung um 1500 erfolgt sein. Der Artikel ist nicht nachgeschrieben. Es ist auffällig, dass auf Blatt 5 A oben diese nicht von der ersten Hand stammende Eintragung sieht. Da Blatt 5 auch anderweitig keine Eintragungen von erster Hand aufweist, wollte hier der Schreiber Nr. 1 offensichtlich Platz für spätere Nachträge offen lassen.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

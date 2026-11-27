@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment du lieutenant</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-150-1</idno>
+        <idno type="uuid">68e5dbd0-4cc7-43fc-891f-5c0cbe39933c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment du lieutenant</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1640-01-01" to-custom="1640-12-31" calendar="unknown">1640</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 183), Nr. 150; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="183" facs="0209"/>
+      <div>
+        <p><lb/>Les lieutenants des seigneurs chastelains et ballifs jurent estre
+<lb/>fèals et léals à messeigneurs de Frybourg, semblablement à leur ballifs
+<lb/>et chastellains, procurer leur honneur et proffit, éviter leur dommage,
+<lb/>d'estre obéissans aux commandements qui de la part dudict ballif ou
+<lb/>chastelain leur seront faits à cause de leur office et charge, notam-
+<lb/>ment en administration de la justice, de sorte que personne soit riche
+<lb/>ou pauvre n'ait à s'en plaindre, et sans respects, dons, ny guerdons,
+<lb/>faveur ou autre chose qui le pourroit distraire de la sincérité de sa
+<lb/>charge, semblablement de révéler auxdits ballifs ou chastelains tous
+<lb/>les droits à mesdits seigneurs appartenans, soient offences, lods et
+<lb/>autres obventions, en tant qu'ils en peuvent avoir notice, sans fraud
+<lb/>et cautèle, et de n'assembler le conseil de leur ville et communauté
+<lb/>que l'officier de messeigneurs n'y soit appellé.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Transcription: Arch. d'Etat, Fribourg, Livre du château de Gruyères vol. I fol. 11. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

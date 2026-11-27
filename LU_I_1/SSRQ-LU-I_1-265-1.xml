@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wirte, Weinschank, Weinsticher</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-265-1</idno>
+        <idno type="uuid">12aa3ac3-6650-446f-85f7-266470f44934</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 44r</idno>
+          </msIdentifier>
+          <head>Wirte, Weinschank, Weinsticher</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1423-08-23" calendar="julian">1423 August 23 oder kurz danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 351), Nr. 265; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="351" facs="0428"/>
+      <div>
+        <p><lb/>Von der wirten wegen.
+<lb/>[1] Jtem wir haben erkent und ufgesetzt, das kein gast und sunder die von
+<lb/><placeName>Strosburg</placeName> niēnamt in unser statt zeren noch ze herberg ligen sōnd denn an offen
+<lb/>wirten. Da sōnd sy auch die mål essen und nit selb kochen noch kouffen, bi j lib.,
+<lb/>so dik es geschikt, <hi rend="sup">a–a</hi> von ieklichem <note>Mit hellerer Tinte, wohl nachgetragen.</note>.
+<lb/>[2] Es sol niemannt in unser statt und ampt win schenken, weder man noch
+<lb/>frow, er si denn vor burger, by j lib. von iegklichem vaß.
+<lb/>[3] Winsticher <note>W korr. aus J (für Jtem).</note>: Der sol am zistag den win anstechen, so man ze morgen
+<lb/>geysset, so es burgern und gesten gemein sy, denn sol er anheben ze trincken ge-
+<lb/>ben. Und die wil er ze trincken git, so sol niemann, weder burger noch gest, kein
+<lb/>win köffen, untz dz der winsticher umb kunt. Denn sol iederman kouffen, ver-
+<lb/>süchenn und trincken, wo er wil.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 44r (alt xvij): <hi rend="italic">Eintrag</hi> des Heinrich Golz mit dem Hinweis Consules, centenarii zu oder nach vigilia Bartholomei = [1423] August 23. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereinträge des Heinrich Golz, StALU RP 4 fol. 16v: Das iegklicher gast sol an offen wirten zeren. – Das nieman win schenke, er si denn burger. – Von dem winsticher ampt. Dort am Rande statuta. 2. Zu Art. 2 vgl. die Nrn. 118b, 131, zu Art. 3 die Nr. 68 und Nr. 214b Art. 1. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

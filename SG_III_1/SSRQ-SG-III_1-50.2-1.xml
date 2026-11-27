@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Vogtrechnungen</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-50.2-1</idno>
+        <idno type="uuid">42092dc1-128f-40d5-91d5-23106dace7ff</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 6, Nr. 4</idno>
+          </msIdentifier>
+          <head>Vogtrechnungen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1669-01-01" to-custom="1669-12-31" calendar="unknown">5. Jänner 1669</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 141), Nr. 50; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="141" facs="0174"/>
+      <div>
+        <p><lb/>Wir landamman und rat zue Schwytz urkunden und bekennen hiermit:
+<lb/>Demnach wir berichtet worden, was maßsen im Gaster der vogtskinderen rech-
+<lb/>nung nit alle jahr, wie aber sein solte, bescheint und geben werden, waraus [!]
+<lb/>den vogtskinderen großen schaden und nachteil (wie vill proben am tag) er-
+<lb/>volgen und etwan verursachen tuet, – deme vorzsesorgen haben wir als vätteren
+<lb/>der wittwen und weisen hiermit alles ernsts erkendt, das alle die vögt der
+<lb/>wittwen und weisen, niemandts ausbedinget, alle jahr continuierlich die rech-
+<lb/>nung ihrer vogtspfleg specificierlich an seinem gehörnden ort dergestalten ab-
+<lb/>legen und bescheinen sollen, das man deroßelben vernüegt sein möge; widerigen-
+<lb/>fahls werden jewilige landvogt [!] mit den ungehorsamben die gebür zuereden
+<lb/>wüssen, damit diser unser bevelch in <placeName>schuldiger</placeName> observantz gehalten sie.
+<lb/>(Schlußformel.)
+<lb/>Landschreiber Betschert.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 6, Nr. 4; Papier. Siegel aufgedrückt, unter Papierdecke. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

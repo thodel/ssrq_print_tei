@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Restliche Verpflichtungen an der Pfarrkirche</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1983-01-01" to-custom="1983-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_1-0.4.44-1</idno>
+        <idno type="uuid">d05b362d-492e-45c8-90ab-c2887cf6555e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Restliche Verpflichtungen an der Pfarrkirche</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Vorbemerkungen: Wegen dieser Ablösung und dem Verzicht der Äbtissin auf den Kirchensatz und das Pfarrlehen (siehe unter D) war jahrelang gestritten worden, wobei sich auch der Rat verschiedentlich damit zu befassen hatte (vgl. GRP 16 vom 21. April 1590, 17 vom 19. März 1592, 18 vom 31. März 1601 und vom 15. Februar 1602).</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1605-01-22" calendar="unknown">1605 Januar 22</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.1 (Urkunden, Vereinbarungen und Gerichtsordnungen), Nr. 140C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.1/GL_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="363" facs="0415"/>
+      <div>
+        <p><lb/>Da wegen der Verpflichtungen Niederurnens gegenüber der Kirche Schänis
+<lb/>offtermallen in gespann, irung und myßverstand gewachsen, kam man
+<lb/>überein, das gedachte von Niderurnen unns dem pfaarherr unnd kilchgnoßen
+<lb/>von unser pfarkirchen aller stüren unnd brüchen unnd für alle unnd jeder
+<lb/>gerechtigkeit und ansprach wegen einhundert münz guldi inn einem brief
+<lb/>unnd zechen münz guldi an barem gelt usrichten, weren und bezallen söllend.
+<lb/>Abgelöst wurden die Verpflichtungen an die Kosten am Gebäudeunterhalt,
+<lb/>cerremonyen unnd kilchenzierden --- sampt erlegung pfärlicher rechten, der
+<lb/>vver opfer<note>Die vier Opfer und die pfärlichen recht waren bereits 1543 abgelöst worden (vgl. unter B).</note> unnd sygersten lon.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Gem. A. Niederurnen, Orig. Perg. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

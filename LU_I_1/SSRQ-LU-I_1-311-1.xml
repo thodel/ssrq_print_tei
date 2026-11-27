@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Muttermasse, Eichung</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-311-1</idno>
+        <idno type="uuid">78da4b95-c119-4c71-940b-b53276a2e8e6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 85r</idno>
+          </msIdentifier>
+          <head>Muttermasse, Eichung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1425-10-10" calendar="julian">1425 Oktober 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 389), Nr. 311; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="389" facs="0466"/>
+      <div>
+        <p><lb/>Wir haben den stummen und dz vechten bevollen Peter Goltsmid und Hensli
+<lb/><persName>Vasbint</persName> dem jungen. Und sol Peter Goltsmid dz gehalten. Und<note>Folgt gestrichen Peter Go. b Bricht ab.</note> <persName>Hans</persName> Scherer het
+<lb/>dz zeichen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 85r (alt 56r): <hi rend="italic">Eintrag</hi> des Heinrich Golz zu feria quarta ante Galli = [1425] Ok- tober 10. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Peter Goldschmied war ein Mitglied des Rates, Hensli Vasbint der Hundert. Hensli Vasbint wird auf der Ämterliste von 1421 als wägmeyster an der <placeName>Egg</placeName> aufgeführt (StALU RP 1 fol. 278v, alt 1B fol. cxv'). 2. Eintrag des Heinrich Golz, StALU RP 4 fol. 84r (alt 55r) zu feria sexta, ipsa die Crucis = [1425] September 14: Für den alten rât: Wie man besorg die wägenn und gewiht und eln steb. Und wie der lb.–zol wirt undergeslagen uf der louben und –<hi rend="sup">b</hi>. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

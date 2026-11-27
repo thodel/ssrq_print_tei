@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pfändung des Soldes</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-135-1</idno>
+        <idno type="uuid">bde90c57-8634-4a35-9d9c-a09a0adc2794</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 418r: Eintrag Melchior Russ d. Å. vor oder zu mendag post Anthony jm lxxvj jâr</idno>
+          </msIdentifier>
+          <head>Pfändung des Soldes</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1476-01-22" calendar="julian">1476 Januar 22 oder davor</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 160–161), Nr. 135; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="160" facs="0208"/>
+      <div>
+        <p><lb/>Wira, rått und hundert, hant gesetzt und geordnett, dz nieman dem andren sinen
+<lb/>sold verheften noch verbietten sol, der soldner sig jm veld old da heimen. Des
+</p>
+        <p><pb n="161" facs="0209"/><lb/>glich sol niemann dem anderen sin sold ze pfand nemen, es sig dann sach, dz es
+<lb/>eins soldners wil sig, und sust nitt.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 418r: <hi rend="italic">Eintrag Melchior Russ d. Å. vor oder zu mendag post Anthony jm lxxvj</hi> <hi rend="italic">jâr = 1476 Januar 22.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Der Text wird unten in Nr. 339 Art. 71 wiederholt und weiter ausgeführt. 2. Den Anlass für die Verordnung dürfte der Feldzug der Eidgenossen in die <placeName>Waadt</placeName> vom Oktober 1475 geboten haben, an dem sich mehr als 2000 Luzerner beteiligt hatten. Die Brand- schätzungsgelder, welche dabei <placeName>Genf</placeName> und <placeName>Lausanne</placeName> auferlegt wurden, konnten erst im März 1478 verteilt werden. Vgl. unten Nrn. 139, 165. 3. StALU RP 5A fol. 424r, <hi rend="italic">Eintrag Melchior Russ d. Å. zu oder nach mendag vor Pfingsten anno</hi> <hi rend="italic">etc. lxxvj^o = 1476 Mai 27, vor oder zu fritag vor dem Pfingstag = [1476] Mai 31:</hi> <persName>Hentz Sutter</persName> von <placeName>Rottenburg</placeName> hat geschworen, wz er erobren^b mag, es sig mit kûffen oder jn kriegen, dz sol er den bûtmeisteren geben, so lang untz dz er sin schuld bezalt. Und ob er mit der bezallung sümig wurd und die verziehen und min herrem dz bedunct, so haben sy jnen selbs vorbehalten, jn hert- ter ze binden, da mit die bezallung beschiht. </p>
+      </div>
+      <div>
+        <p>^a Auf dem linken Rande, wohl nachgetragen (Hand Russ). ^b er von Russ über der Zeile nachgetragen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

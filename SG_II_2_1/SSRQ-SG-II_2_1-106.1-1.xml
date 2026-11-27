@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Formular der Rapperswiler Urfehden</title>
+        <editor>
+          <persName>
+            <forename>Pascale</forename>
+            <surname>Sutter</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2007-01-01" to-custom="2007-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-II_2_1-106.1-1</idno>
+        <idno type="uuid">b7885ee7-ead2-4b66-b2fb-8027064f7298</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Formular der Rapperswiler Urfehden</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1500-01-01" to-custom="1500-12-31" calendar="julian">[um 1500, ohne Datum]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG II/2/1 (Rechtsquellen der Stadt und Herrschaft Rapperswil (mit den Höfen Busskirch/Jona, Kempraten
+    und Wagen), S. 311), Nr. 106a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_II_2_1/SG_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="311" facs="0385"/>
+      <div>
+        <p><lb/>Urfech form: Du solt schweren din fengknuß, handell und sach, was sich darin,
+<lb/>darunder ald darvor begeben hatt, gegenn minn herren, schulth[ei]s und ratt,
+<lb/>gmein jr burgern, hofflüten und ver wandten und allenn denen, so an diner
+<lb/>fengknuß schuld, hilff, ratt und that than hand, zů argem niemer mer gedenken,
+<lb/>ånden, åffren, rächen noch melden, weder mit worten, werkken, råten, thåtten,
+<lb/>heimlich, offentlich, durch dich selbs noch jemandts andren schaffen, gethan
+<lb/>werden und hiemitt ein uffrecht, redlich urfeh halten und haben, ietz und her-
+<lb/>nach.
+<lb/>Du sôlt uff ietz künfftig zu erster ratz zitt für min hern kommen und er-
+<lb/>schinen, alda witter jr erkantnuß erwarten.
+<lb/>Den eid also: Heb uff din hand, du hast wol gehört, was ich dir vor geoffnet
+<lb/>han, das solt war und ståt halten, trüwlich und on all geferd, also bitestu [!]ᵃ, das
+<lb/>dir gott helff und die helgen. Amen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Konzept?: StadtARap, A XXXIIb 2 1, Pap. 22 x 32 cm, an den Faltstellen gerissen, weshalb die Stellen über dem Falt zum Teil schwer lesbar sind. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Im Rapperswiler Stadtarchiv sind die losen Delinquenzakten zum Teil nach Delikten (A XXXIIa) und zum Teil nach Urteilen geordnet (A XXXIIa enthält Blutgerichtsffälle und Todesurteile, A XX–XIIb Urfehden und Urfehden begleitet mit Ehrenstrafen, A XXXIIc Verhörprotokolle ohne Urteil). Verhörprotokolle wurden wohl in jedem Fall angefertigt. Die Delinquentinnen und Delinquenten wurden von speziell vom Rat dazu verordneten Examinatoren, teils mit und teils ohne Folter, verhört. Diese Verhöre wurden vom Stadtschreiber protokolliert und wohl später zum Teil ins Reine geschrieben. Aus den Ratsprotokollen lässt sich schliessen, dass diese Verhörprotokolle dem Rat bei der Verhandlung vorgelegt wurden. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

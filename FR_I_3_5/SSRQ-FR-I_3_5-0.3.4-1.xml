@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Item transcripcio litterarum</title>
+        <editor>
+          <persName>
+            <forename>Albert</forename>
+            <surname>Bruckner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1958-01-01" to-custom="1958-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_5-0.3.4-1</idno>
+        <idno type="uuid">5588321d-d41c-4211-87f1-7baba965531c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Item transcripcio litterarum</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1410-01-01" to-custom="1437-12-31" calendar="julian">1410-1437</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/5 (Das Notariatsformularbuch des Ulrich Manot, S. 689), Nr. CCLXXIV; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_3_5/FR_I_3_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="689" facs="0705"/>
+      <div>
+        <p><lb/>// Q. nobis sedentibus pro tribunalib tali anno domini etc. in
+<lb/>curia nostri decanatus<hi rend="sup">c</hi> etc. nobis exibuerat quasdam litteras domini
+<lb/>nostri pape Clementis uno sigillo suspendente cum filis seraceis rubri
+<lb/>et crocei coloris more curie Romane bullatas, non rasas etc. supplicans
+<lb/>quatenus dictas litteras transcribi, exemplificari et in transcriptum re-
+<lb/>digi faceremus, tam propter viarum discrimina locorumque distancias,
+<lb/>quam propter alios casus fortuitos, periculosos et inopportunos, qui
+<lb/>eisdem litteris apostolicis possent pluribus modis obviare. Nosque de-
+<lb/>canus predictus ad supplicationem dictorum fratrum necnon ad perpe-
+<lb/>tuam rei memoriam dictas litteras apostolicas vidimus et de verbo ad
+<lb/>verbum perlegimus diligenterque inspeximus et easdemque in presenti
+<lb/>forma transcribi et exemplificari fecimus diligenter, quarum quidem
+<lb/>litterarum apostolicarum tenor sequitur etc.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Spruch</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_5-2.3-1</idno>
+        <idno type="uuid">51394d7e-1254-440b-b184-4d1e886bdd45</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Spruch</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>2. Spruch: die Gemeinde hat das Wucherrind zu stellen, das Stift aber 9 Viertel Kernen jährlich auszurichten.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1367-07-21" calendar="julian">1367 VII. 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/5 (Grafschaft Baden. Äussere Ämter, S. 256–257), Nr. 2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_5/AG_II_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="256" facs="0270"/>
+      <div>
+        <p><lb/>Bischof Heinrich von Konstanz erklärt, die Chorherren von Zurzach
+<lb/>hätten den frühern Spruch als gar wider recht vnd vngenuͦcklich an-
+<lb/>gesprochen vnd giengen über ir brief vnd ir stift hantvelsi vnd
+<lb/>funden da einen brief, den si vns nach ... vñserm vsspruch zögteut,
+<lb/>der also geschriben stat, daz si der vorgenanten geburschaft ze
+<lb/>Tötttingen nit gebunden wärint, daz wücherrint da ze haben, vnd
+<lb/>hettin wir den selben brief vor ... vñserm vsspruch gesehen, wir
+</p>
+        <p><pb n="257" facs="0271"/><lb/>möhtint den selben vffpruch der von <placeName>Töttingen</placeName> halb nach dem rechten
+<lb/>nit also haben getan. Er habe darauf beide Teile angegangen, daz si
+<lb/>die sach, wie si von des selben wücherrindes wegen vntz vff difen
+<lb/>hüttigen tag gelössen vnd gewandelt ist, vff sns gesetz hant, also
+<lb/>das snfer vf spruch . . . vnd öch all ander brief, klag vnd ansprach,
+<lb/>so vmb das selb wücherrint geben vnd beschehen sint, gantzlich vnd
+<lb/>alleklich ab sont sint vnd ân all kraft vnd das wir vmb das selb
+<lb/>wücherrint einen andern nüwen vffpruch solent tün. Er geht dahin,
+<lb/>daz die stift vnd snfer korherren Zurzach vnd all ir nachkomen dem
+<lb/>dorf vnd der geburschaft ze Töttingen ewklich vff ir kornhus ze
+<lb/>Clingnow jârlich ze sant Martins tag nūn viertal kernen Clingnower
+<lb/>mess vngeuarlich geben sont, vnd sol die egenant geburschaft daz
+<lb/>dorf ze Töttingen nv von diz hin besorgen mit einem wücherrint
+<lb/>nach ir nutz vnd notdurft des selben dorfes an allen andern schaden
+<lb/>der stift vnd der korherren Zurzach.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">a</hi> hier ist Zurzach gestrichen. </p>
+      </div>
+      <div>
+        <p>Original: Perg. 38,1/19,5 cm (inbegr. 2 cm Falz) im StAArgau: Stift Zurzach; das Siegel ist eingehängt, beschädigt. Abschrift: Urbarium decimarum 601 im Stiftsarchiv Zurzach. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

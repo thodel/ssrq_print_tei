@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Cudrefin</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-0.1.43-1</idno>
+        <idno type="uuid">6ecbb2a1-4448-4163-86ce-209965b2a4b9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Cudrefin</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 478), Nr. Paragraphe 11; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="478" facs="0514"/>
+      <div>
+        <p><lb/>Cudrefin et le Vully appartenaient déjà vers l'an 1000 aux évêques de Sion qui
+<lb/>les vendirent en 1246 au comte Pierre de Savoie. Dès lors Cudrefin et son terri-
+<lb/>toire formèrent une châtellenie savoyarde. A la mort de Pierre en 1285, Cudrefin
+<lb/>fut compris dans la baronnie de Vaud. En 1311, Louis II le remit à Pierre de
+<lb/>Grandson et il ne revient à la maison de Savoie qu'après la confiscation des
+<lb/>biens d'Othon de Grandson en 1397. Ce fut en 1403 l'apanage du bâtard Hum-
+<lb/>bert de Savoie, en 1460 du comte Jacques de Romont. Les Fribourgeois
+<lb/>l'occupèrent pendant les guerres de Bourgogne. En 1536, la ville se soumit
+<lb/>volontairement aux Bernois. La ville possédait des franchises confirmées le 8
+<lb/>octobre 1471 par le comte de Romont, envoyait des députés aux Etats de Vaud,
+<lb/>avait le droit de tenir deux foires par an, et depuis 1495, celui d'avoir un marché
+<lb/>hebdomadaire<note>cf. doc. 402 ci-dessous.</note>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">1358 [st. nat.] février 7. s. l.</hi> <hi rend="italic">Arch. de Cour, Baronnies de Vaud, X/Chavornay 2, parchemin double original, 42 x 26,5 cm,</hi> <hi rend="italic">sceaux pendans annoncés et manquants de François de La Sarraz, bailli de Vaud pour le comte de</hi> <hi rend="italic">Namur et de Pierre et Antoine de Goumoëns.</hi> </p>
+      </div>
+      <div>
+        <p>Bibliographie: DHS – DHV.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

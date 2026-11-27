@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Crie: Étuves</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-965-1</idno>
+        <idno type="uuid">38a9ff14-e701-42a9-ae58-5c086bdbb5f5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Crie: Étuves</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1558-03-07" calendar="julian">7. III. 1558</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 80), Nr. 965; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="80" facs="0104"/>
+      <div>
+        <p><lb/>15 ... Item que doresnavant ceulx on celles qui voudront aller
+<lb/>aux esteuves y aillent en toute honesteté, les hommes appart des
+<lb/>femmes et les femmes appart des hommes, assavoir les hommes aux
+<lb/>esteuves à <placeName>Sainct Gervais</placeName> et les femmes aux esteuves de Longemalle.
+<lb/>Et que ausd. esteuves ne se facent auculnes insolences, à peyne
+<lb/>d'estre raprys et chastiez jouxte l'exigence du cas.
+<lb/>Item que nul ny nulle, de quel estat ou condition qu'ilz soient,
+<lb/>ne soient si ausez ny si hardis de contrevenir à ceste crie ny d'aller
+<lb/>aux esteuves: les hommes à Longemalle ny les femmes à Sainct
+<lb/>Gervais; ny les maistres des esteuves à les y recepvoir, à peyne de
+<lb/>soixante solz payables tant par celluy ou celle qui ira contre ceste
+<lb/>ordonnance que par le maistre ou maistresse qui les recepvront, pour
+<lb/>une chacune fois et d'estre chastiez jouxt l'exigence du cas.
+<lb/>R. publ. 2, fol. 135.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

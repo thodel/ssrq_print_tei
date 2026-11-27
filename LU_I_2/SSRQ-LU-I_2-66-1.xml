@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Erbrecht</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-66-1</idno>
+        <idno type="uuid">4b87e6d0-c1e3-4296-a8a4-081b77e43b5a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 124r</idno>
+          </msIdentifier>
+          <head>Erbrecht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1428-05-12" calendar="julian">1428 Mai 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 50–51), Nr. 66; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="50" facs="0100"/>
+      <div>
+        <p><lb/>Von erbs wegen.
+<lb/>Ret und hundert versinnent sich einhelliklich, das unser statt recht ist und wir
+<lb/>von alter langzit also harkomen sind und es jn der Kapelle mit einer gantzen ge-
+</p>
+        <p><pb n="51" facs="0101"/><lb/>meinde einhelliglich wart ufgesetzet<note>Wohl RQ LU 1/1 Nr. 45a (dessen Art. 2 allerdings nicht wesentlich älter sein kann als der hier vorliegende Text).</note>, das geswistergitkind, es syen swesterkind
+<lb/>oder brüderkint, glich erben sôllen. Aber da fürhin sol vatter mäg für gån untz an
+<lb/>das vierde glid und an dem selben glid ouch. Und da fürhin sôllent aber vat-
+<lb/>termâgen und müttermagen, die glich nach sind, glich erben. Weder teil aber an
+<lb/>den glidern necher jst, der sol vor gån an dem erbe.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 124r (alt 95r): <hi rend="italic">Gestrichener Eintrag Johannes Fründs zu 4^{a} post Vocem jocun-</hi> <hi rend="italic">ditatis = [1428] Mai 12.</hi> </p>
+      </div>
+      <div>
+        <p>Zitiert: <hi rend="italic">von Segesser, Rechtsgeschichte 2,529 Anm. 2.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Die Streichung und das Fehlen eines Registereintrages bedeuten wohl, dass die Satzung schon bald wieder aufgehoben wurde. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

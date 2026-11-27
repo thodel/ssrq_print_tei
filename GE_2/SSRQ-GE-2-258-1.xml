@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lettres reversales d'Amédée IX, duc de Savoie</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-258-1</idno>
+        <idno type="uuid">9375ba34-97eb-4749-bb00-b7120bdf7b5b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Lettres reversales d'Amédée IX, duc de Savoie</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1469-01-13" calendar="julian">13. I. 1469</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 30–31), Nr. 258; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="30" facs="0054"/>
+      <div>
+        <p><lb/>Amedeus dux Sabaudie, Chablasii et Auguste, sacri Romani im-
+<lb/>perii princeps vicariusque perpetuus, marchio in <placeName>Ytalia</placeName>, princeps Pede-
+<lb/>moncium <persName>Nycieque</persName>, <placeName>Vercellarum</placeName> ac Friburgi etc. dominus. Universis
+<lb/>serie presencium fiat manifestum quod cum nos intendimus in civitate
+<lb/>Gebennarum seu ejus suburbiis aliquamdiu residere, ob quam resi-
+<lb/>denciam, ad nostri postulacionem, illm. ac re. in Christo pater et frater
+<lb/>noster carissimus, dominus Johannes Ludovicus de Sabaudia, Geben-
+<lb/>narum episcopus, nobis licenciam et territorium exercendi jurisdictionem
+<lb/>nostram in subditos nostros infra predictam civitatem ejusque subur-
+<lb/>bia liberaliter concessit, nos enim propterea atestamur et volumus
+<lb/>quod hujusmodi licencia et territorii concessio ac exercicium nostre
+<lb/>jurisdictionis dicto episcopo et sue ecclesie Gebenn. eorumque jurisdictioni
+<lb/>nullum imposterum possint prejudicium quomodolibet generare. Datum
+<lb/>Gebennis, die tresdecima mensis januarii, anno Domini millesimo
+<lb/>quatercentesimo sexagesimo nono.
+<lb/>Per dominum, presentibus dominis: r. Jo. de <persName>Compesio, episcopo</persName>
+<lb/>Thaurinensi; A. domino Viriaci; Philiberto de Palude, domino Sancti
+<lb/>Jullini; P. de Sancto <persName>Michaele; M. de Canalibus</persName>; Jo. de <persName>Lestelley</persName>, ma-
+<lb/>gistro requestarum; Oldrardo <persName>Canavoxii</persName>, advocato fiscali; et Johanne
+<lb/><persName>Locterii</persName>, thesaurario. <persName>Peclot</persName>.
+<pb n="31" facs="0055"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: A, parch. 25.7&gt;&lt;45.5 cm.; Arch. de Genève, P. H., n° 677. Sceau: cire rouge sur simple queue. Vidimus: B, du 5 janvier 1583, par les notaires <persName>Pierre Dossier</persName> et <persName>Jean Jovenou</persName>; ibidem. Copie: C, Arch. de Genève, Ms. h. 75, fol. 63. Impr.: extrait dans Le Citadin de Genève, p. 287. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

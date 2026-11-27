@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ansetzer</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_3-0.6.3-1</idno>
+        <idno type="uuid">31466f79-3868-4e5b-9cd8-3b7c95d14ee5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ansetzer</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1686-01-01" to-custom="1686-12-31" calendar="unknown">1686</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate), Nr. 15D; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1038" facs="0064"/>
+      <div>
+        <p><lb/>Es ist nach gethanem anzug erkendt und wohlmeindlich beschlossen worden,
+<lb/>als wenn einer frech und muotwilliger weis ehrliche leuth ansetzen thete, solle
+<lb/>ein solche person by dem gemachten landts articul im grossen landtsmandat
+<lb/>und landsbuoch ohne gnad abgestrafft werden und zumahlen dann ein solche
+<lb/>persohn von andern ehrlichen leuten solte zur kundtschaft sag, es were vor
+<lb/>rath old gericht weder von den herren richteren noch aber von dem jeweilligen
+<lb/>herrn landtamman nit angehöret sondern nebend sich gestelt werden sollen, das
+<lb/>by ihren eiden und dero darauf gesetzeten ohnachlasslicher buoss.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>LGPIS. 41 Bemerkungen: Am 21. Mai/2. Juni bestimmte die Landsgemeinde, dass auch ein Fallit nicht kundtschaftstauglich sei, so lang nemlich bi er solches ab ihm gethan habe (LGPIS. 170). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Die Auflagen in den Tagwensseckel</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_4-0.3.75-1</idno>
+        <idno type="uuid">c798e7cf-ab48-404f-928f-c9e9667fc4ce</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Die Auflagen in den Tagwensseckel</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1788-01-01" to-custom="1788-12-31" calendar="unknown">1788</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften), Nr. 85F; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1868" facs="0388"/>
+      <div>
+        <p><lb/>In Anbetracht der schweren Schuldenlast wurde beschlossen, dass die Auflagen,
+<lb/>so von dem land nahen fallen, dem Tagwen gehören sollen, soweit sie den das
+<lb/>Tagwenrecht nutzenden Tagwensbürgern zukommen. Belangende dei jungen
+<lb/>knaben, so landts genüß beziehen, ist erkännt, diese entweder zu beziehen oder
+<lb/>dahin zu legen mit der Bedingung, dass die Knaben das Tagwenrecht nicht
+<lb/>antreten dürften, bis sie alle rückstehenden zahlungen, so ein jeder tagwens
+<lb/>genosß bezalt hat, sei auch erlegt haben werden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Gem. A Linthal Tagwen Matt Tagwensbuch I 1744 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Freie Leute</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-1.7-1</idno>
+        <idno type="uuid">1ec1bcd5-bed0-47cc-8b57-b4452113aa87</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Freie Leute</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1238-02-17" calendar="julian">1238 II. 17.-1239 III. 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 156), Nr. 1; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="156" facs="0176"/>
+      <div>
+        <p><lb/>Nacheilungsbrief zwischen den Grafen Albrecht und <persName>Rudolf</persName> II. von
+<lb/>Habsburg: die Grafen schwören, den Schiedsspruch von sechs Herren
+<lb/>zu halten, worauf diese auf ihren Eid u. a. erkennen: Graue Albrecht
+<lb/>het mit den vrien lüten ze Ergöwe nüt ze tünne noch niene da si
+<lb/>in der graschefte sint ze Ergöwe, wan daz si sine lantage leisten sun.
+<lb/>— — Die turne ze Bremegarten vnd ze Brugge die sint del graven
+<lb/>Albrechtes ledic vnd het graue <persName>Rüdolf</persName> nüt dermitte ze tünne. Die
+<lb/>lüte, die ze Mvre hören, vber die graue <persName>Rüdolf</persName> vogt ist, die svn
+</p>
+        <p><pb facs="0177"/><lb/>vür den abbet gan ze gedinge zwirunt in deme iare, vnd sol fle nie-
+<lb/>man nivtel da twingen wande der abbet.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> dies ein Nachtrag zum Stadtrecht von Lenzburg; die einschlägigen Stellen über die einzelnen Gerichte usw. folgen unten. </p>
+      </div>
+      <div>
+        <p>Original: Ferg. im StABern: Fach. Argau. Drucke: Herrgott Gen. dipl. II<hi rend="sup">2</hi> 255; Trouillat Mon. I 549; Kopp Geschichtsblätter I 54 (mit Facsimile); Font. rer. Bern. II 182. Regest: Oechali. Die Anfänge d. schweiz. Eidg. 29<hi rend="sup">*</hi> n<hi rend="sup">o</hi> 87. </p>
+      </div>
+      <div>
+        <p>Es handelt sich um die Teilung nach dem Tode des Grafen <persName>Rudolf</persName> des alten von Habsburg (tot 10. IV. 1232) zwischen seinen Söhnen Albrecht, dem Vater des spätern Königs <persName>Rudolf, und Rudolf</persName> dem Schweigsamen dh. zwischen der ältern Linie der Habs- burger und dem Hause Habsburg-Laufenburg (vgl. Kopp Gesch. d. eid z. Bünde II<hi rend="sup">10</hi> 585 ff); den Anteil des Laufenburger Zweiges erwarb dann Graf <persName>Rudolf</persName> kurz vor seiner Wahl zum Könige (vgl. die Regesten, auch F. von Wyß Abhandl. z. Gesch. d. schweiz. öffentl. Rechts. 1892, S. 208 ff). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

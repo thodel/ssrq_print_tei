@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Winterweg</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-320-1</idno>
+        <idno type="uuid">5d1ff21b-ce36-4832-9707-0c248049f79d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Winterweg</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Balthasar Mad, Landvogt in der Herrschaft Windegg, Wesen und Gastel, ent- scheidet in einem Rechtsstreit um den Winterweg über das Gut des Wernher Büeler auf Autis:</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1610-01-01" to-custom="1610-12-31" calendar="unknown">7. Christmonat 1610</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 451), Nr. 320; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="451" facs="0484"/>
+      <div>
+        <p><lb/>daß gesagter <persName>Wernher</persName> Büeller sölle beid winterlugen widerumb uftün und
+<lb/>winterzits mit schliten lassen uf und aben faren, mit hoüw, ströuwe, buw oder
+<lb/>holz, was ein jeden ze füeren hat uf dem schliten; aber was in den hou-
+<lb/>welderen gehouwen wirt, sol man keinerlei uf der syten aben füeren, weder
+<lb/>uf dem schliten noch sonst; allein was in denen güoteren und im <placeName>Kapfenberg</placeName>
+<lb/>loubholz gehouwen wirt, sol jeder burger gewalt han aben ze füeren uf dem
+<lb/>schliten; aber am <placeName>Gunten</placeName> und uf dem <placeName>Redig</placeName> sol man keinerlei holz aben
+<lb/>füeren, es werde im Kapfenberg oder in gemelten güoteren gehouwen, sonder
+<lb/>uf diser siten mit aben faren. Was den schliten anbelangt, sol gesagter Wernher
+<lb/>Büeller jeden lassen faren, wie obengemelt, zwüschent sant Martins tag und
+<lb/>mitem Merzen, nach lut dem artikkel im burgerbüch, solliches ungeirt und
+<lb/>ungewert, ohne einiche widerred, jedoch mit minstem schaden. Und söllend
+<lb/>die anstöß uf diser siten den weg ufhan, daß man denselbigen wol mit schliten
+<lb/>und holz faren köne, nach notturft etc. Und welliche uf diser siten holz aben
+<lb/>füerend, die söllend auch uf diser siten mit den leren rossen widerumb ufen
+<lb/>faren . . .
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Ortsarchiv Wesen. Pergament 32 × 42 cm + 1,2 cm Falz. Siegel des Mad hängt nur mehr Bruchstück und abgeschliffen. Kopie aus dem 17. Jahrhundert ebendort, Papier, stark zerrissen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

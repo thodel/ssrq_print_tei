@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Erstes Verbot</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-86.1-1</idno>
+        <idno type="uuid">31a1ee72-8e40-45c7-80de-28ab2af08fc1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 2 fol. 46v: Eintrag des Johannes Recher zu feria quarta ante Leodegarii = [1411] Sep-</idno>
+          </msIdentifier>
+          <head>Erstes Verbot</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1411-09-30" calendar="julian">1411 September 30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 189–190), Nr. 86a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="189" facs="0264"/>
+      <div>
+        <p><lb/>Dominica proxima publicum edictum debet fierj per preconem consulum, quod
+<lb/>nullus concivium nostrorum per iuramentum nequaquam debet meare ad Lon-
+<lb/>bardiam ad litem et querram pro nunc ibidem existentem. Si autem quis extra-
+<lb/>neorum de oppido nostro se illuc transferret<note>Kürzungszeichen für ra korr.</note>, ille<note>Davor gestrichen illum.</note> emendabitur in reversione
+<lb/>iuxta decretum consulum.
+<pb n="190" facs="0265"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 2 fol. 46v: <hi rend="italic">Eintrag des Johannes Recher zu feria quarta ante <persName>Leodegarii</persName> = [1411] Sep-</hi> <hi rend="italic">tember 30.</hi> Druck: H. von Liebenau, Gesch. des Gotthardweges (ASG 18) 256 f. Nr. 13 (zu 1415). – Zitiert: von Segesser, Rechtsgeschichte 2,404 Anm. 2 (zu 1415). </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Das Verbot bezog sich wohl auf die Vorgänge im <placeName>Val d’Ossola</placeName> („Eschental“), dessen Einwohner am 11. Juli 1411 zusammen mit den Gemeinden Vigesso, <placeName>Maggia</placeName> und <placeName>Verzasca</placeName> dem Vertreter des Herzogs von <placeName>Savoyen</placeName> huldigten, nachdem sie im Jahr zuvor unter eidgenössische Herrschaft ge- fallen waren (Tanner, Der Kampf ums Eschental 364 f.). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Marque des cuirs</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1295-1</idno>
+        <idno type="uuid">c29a2d6c-9674-4729-85a9-aa43235e1c36</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Marque des cuirs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1596-12-15" calendar="unknown">15. XII. 1596</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 463–464), Nr. 1295; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="463" facs="0487"/>
+      <div>
+        <p><lb/>Les s^rs commis en la <orgName>Chambre des Comptes</orgName>, ayant advisé le jour
+<lb/>d'hyer à la taxe des gabelles, ont advisé d'admodier la marque des
+<lb/>cuirs à la taxe suyvante:
+<lb/>Pour la marque du bœuf, six solz;
+<lb/>Pour la vache, quatre solz;
+<lb/>Pour la moge, trois solz;
+<lb/>Pour la douzaine de peaux de veau et de pourceau, six solz;
+<lb/>Pour les chevres, un florin de la douzaine.
+<lb/>Sur quoy estant deliberé, icy, a esté arresté qu'on se tient ausd.
+<lb/>taxes, à la charge totefois qu'il sera proposé au Conseil des Deux Cens.
+<lb/>R. C., vol. 91, fol. 237 v°.
+<pb n="464" facs="0488"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

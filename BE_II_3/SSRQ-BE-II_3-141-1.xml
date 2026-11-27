@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Abzug</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1942-01-01" to-custom="1942-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_3-141-1</idno>
+        <idno type="uuid">267eef23-4c01-49aa-99ca-ccbb4bace8ab</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Abzug</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1699-03-15" calendar="unknown">15. März 1699</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/3 (Das Statuarrecht der Landschaft Saanen bis 1798, S. 373), Nr. 141; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_3/BE_II_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="373" facs="0453"/>
+      <div>
+        <p><lb/><hi rend="italic">Teütsch Seckelmeister und Venner der Stadt Bern erkennen auf eine</hi>
+<lb/><hi rend="italic">Beschwerde hin, die Ausgeschossene der Landschaft Saanen vor Schultheiß</hi>
+<lb/><hi rend="italic">und Räten angebracht haben und die an sie zur Überlegung überwiesen</hi>
+<lb/><hi rend="italic">worden war: „Daß niemand einiche abzüg bezahlen solle, es seye dann</hi>
+<lb/><hi rend="italic">sach, daß er sein gut samt der person weggziehe und sich under</hi>
+<lb/><hi rend="italic">frömde herrschafft begebe; in solchem fahl aber sollend die von Saa-</hi>
+<lb/><hi rend="italic">nen gleich anderen burgeren und unterthanen den abzug gebührender</hi>
+<lb/><hi rend="italic">maßen abzustatten schuldig seyn, deß verstandes, daß die abrichtung</hi>
+<lb/><hi rend="italic">der bestimmten vier pfenningen von denen personen, der abzug aber</hi>
+<lb/><hi rend="italic">von denen mitlen oder güterenn sich verstehen und erheben solle.“</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Manual der deutschen Venner Cammer, Nr. 50 S. 506. Abschriften in den Landbüchern, jedoch mit dem irrigen Datum 14. März 1699, 30 A 358, B und C 247. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

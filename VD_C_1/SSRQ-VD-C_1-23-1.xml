@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>L'assistance aux pauvres</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-23-1</idno>
+        <idno type="uuid">571aac4b-6c06-4259-b723-42b041fa1b2f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 14, I, fol. 37vo–38</idno>
+          </msIdentifier>
+          <head>L'assistance aux pauvres</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Instructions du Conseil pour le bailli de Lausanne. Il ordonnera aux paroisses du bailliage d’assister les pauvres qui sont sujets de LL.EE. Berne aidera les pa- roisses qui ne disposent pas de moyens suffisants. Ordre d’expulser les pauvres étrangers.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1545-08-05" calendar="julian">1545 août 5</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 94–95), Nr. 23; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="94" facs="0140"/>
+      <div>
+        <p><lb/>Schultheis unnd radtt zů Bernn, unnsereinn grůtz zůvor, lieber lanndtvogtt, alls
+<lb/>wir din zwifach schribenn, [...]<note>Premier passage portant sur des problèmes concernant les héritiers du châtelain d’Evian.</note> unnd der armenn lůttenn halb verstandenn,
+<lb/><note>fol. 37vo, al. 1</note>
+<lb/>[...]<note>Instructions concernant le premier passage, cf. ci-dessus, n. 1.</note>, so denne der lestenn halb, ist unnser will, daz du inn alle kilchspell / diner
+<lb/><note>fol. 38, al. 1</note>
+<lb/>amptverwaltung ermannungenn ußgann lassest, jedes nach sinem vermigen
+<lb/>denn armenn nottwendigenn das best unnd hanndreichungen ze thůnd, es sye,
+<lb/>das sy inn der kilchenn uffnemmind unnd sunst mitt meldung, woliches eini-
+<lb/>chenn dürfftigen mangels halb harus uff unns wachseinn lannd, das wir dann wi-
+<lb/>der in des kilchspalls costenn hinyin vertigenn lassenn. Darzů welllest ouch die
+<lb/><note>fol. 38, al. 2</note>
+<lb/>fol. 38, al. 2
+</p>
+        <p><pb n="95" facs="0141"/><lb/>vonn der statt zum trungenlichostenn vermanenn, das best ze thünd etc., unnd
+<lb/>alle frömde wider hinder sich wisenn heissenn unnd demnach du unners theils
+<lb/>wie bißhar nach nodtturfft ußtheillenn.
+<lb/>Datum 5 augusti 1545.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 14, I, fol. 37vo–38. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

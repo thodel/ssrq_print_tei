@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wochenmarkt zu Schänis</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-69.2-1</idno>
+        <idno type="uuid">643300a6-4a20-4b09-9cff-68b094266bde</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fass. 7, Nr. 2</idno>
+          </msIdentifier>
+          <head>Wochenmarkt zu Schänis</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>a) Der Landschreiber im Gaster, Johann Rudolf Glaus, urkundet: Die Landschaft Gaster hatte die beiden Schirmorte gebeten, sie mit einem wochenmarkt, uf einen komlichsten tag und gelägneten ort . . . begaben zu wollen, da alle unser benachbarente örter und landschaften zu dero befürderung und besten nutzens komlichkeit mit ordinary wochenmärkten versähen sind. Glarus lehnte ab; Schwyz stimmte zu, daß wir in dem hauptfläcken Schänis an einem donstag wochenmärkt halten mögen und fürderhin gwalt haben solten . . . Der Landvogt Josef Franz Erler von Schwyz gibt zum Schwyzer Entscheid seinen Beifall.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1694-05-21" calendar="unknown">21. Mai 1694</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 154), Nr. 69; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="154" facs="0187"/>
+      <div>
+        <p><lb/>b) Erkantnis des gasterischen Landrats:
+<lb/>Wegen vichs auftreibung solle am donstag vor hl. creüztag angefangen wer-
+<lb/>den, dannethin alle 14 tag bis donstag vor st. Nicolaus tag.
+<lb/>Item donstag vor st. Antoni märcht, am donstag vor der alten faßnacht und
+<lb/>am donstag vor mitfasten; jedoch soll niemand aufzutreiben gezwungen wer-
+<lb/>den.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St. Gallen, Gaster, Fass. 7, Nr. 2; Papier. Siegel des Landvogts Erler aufgedrückt, unter Papierdecke. Unterschrift des Landschreibers Glaus. </p>
+      </div>
+      <div>
+        <p>Rückseite: Extract aus dem gasterischen ratsprotocoll den wochenmarkt zu Schänis betreffent, auf verlangen der gemeind Kaltbrunnen aufgesucht und ausgezogen. (1765.) Zettel im Staatsarchiv St. Gallen, Gaster, Fass. 7, Nr. 2. Anmerkung: 1762, Oktober 23., wurde der Wochenmarkt durch einen Entscheid von <placeName>Schwyz</placeName> Kaltbrunnen bewilligt. Siehe Nr. 121. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

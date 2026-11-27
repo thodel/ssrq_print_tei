@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verfangenschaft</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1898-01-01" to-custom="1898-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_1-126-1</idno>
+        <idno type="uuid">66b21ad2-b492-474e-9c2e-0c68a4794d2c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Verfangenschaft</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1546-01-01" to-custom="1546-12-31" calendar="julian">1546-07-07</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/1 (Das Stadtrecht von Aarau, S. 210–211), Nr. 126; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_1/AG_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="210" facs="0238"/>
+      <div>
+        <p><lb/>[Mitwůchen nechtst nach Vlrict.]
+<lb/>Es habend sich mine herren die bůrgere erlůtheret von wågen
+<lb/>der verfangenschaft, wie die ererbt werden sõlle, namlich in den
+<lb/>ligenden gůtern<note>sic!</note>, so den blůmen tragend, vnd vatter vnd mütter
+<lb/>nechtst an der ernde oder hõuwet sterbend, also nemlichen das ein
+<lb/>yede verfangenschaft sõlle geerbt werden, wie fy valle, doch wellend
+<lb/>es mine herren in ir hande behalten, ye zů ziten, wan es sich also
+<lb/>ze nechtst an dem hõwet oder an der ernde valt, nach gelågenheit
+<lb/>der zit vnd nach vermõgen der billigkeit dorinnen ze handlen.
+<pb n="211" facs="0239"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Stadtarchiv Aarau: Ratsmanual 26 fol. 238. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

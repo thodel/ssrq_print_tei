@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pflicht zur Verzeichnung des Vermögens Ortsabwesender</title>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_1-142-1</idno>
+        <idno type="uuid">7b565b7b-6de5-484d-bb49-c1ba094abc97</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU Akten 11/– Landvogtei Weggis, Vormundschaft und Erbsachen, Sch. 594</idno>
+          </msIdentifier>
+          <head>Pflicht zur Verzeichnung des Vermögens Ortsabwesender</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1783-05-14" calendar="unknown">1783 Mai 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 337), Nr. 142; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="337" facs="0406"/>
+      <div>
+        <p><lb/>Schultheiss und Rat von Luzern erkennen auf Vorstellung der Geschworner von Weg-
+<lb/>gis und einen Bericht des Landvogts, dass sich auch das Amt Weggis dem Mandat von
+<lb/>1775 Juli 21 unterzuordnen habe, das die Rechnungsablegung über das Vermögen abwe-
+<lb/>sender und bevogteter Personen vorschreibt. Es sollen jedoch ledigklich der Vogt und ein
+<lb/>Verwandter anwesend sein.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kopie: 1. StA LU Akten 11/– Landvogtei Weggis, Vormundschaft und Erbsachen, Sch. 594; Papier unterschrieben von X [aver] L [eopold] Amrhyn, Ratsschreiber. – Kopie/Ausfertigung für Weggis: KoA Weggis, Mappe 1, Papier wie oben </p>
+      </div>
+    </back>
+  </text>
+</TEI>

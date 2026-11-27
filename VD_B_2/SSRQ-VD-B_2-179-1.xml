@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>L'empereur Albert confirme et renouvelle le pardon accordé par Rodolphe de Habsbourg aux habitants de Payerne. Halle</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-179-1</idno>
+        <idno type="uuid">99aad40e-37cc-4f0b-8455-94054c3b0a5c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>L'empereur Albert confirme et renouvelle le pardon accordé par Rodolphe de Habsbourg aux habitants de Payerne. Halle</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1299-02-03" calendar="julian">1299 février 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 205–206), Nr. 179; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="205" facs="0241"/>
+      <div>
+        <p><lb/>Nos <persName>Albertus</persName> dei gratia Romanorum rex semper augustus ad universorum sacri
+<lb/>Romani imperii fidelium noticiam cupimus pervenire quod nos iram et rancorem
+<lb/>indignationis regie quam et quem providi viri burgenses de Paterniaco, pro eo
+<lb/>quod opidum Paterniacum dictum ab eo tempore quo divina disponente clemen-
+<lb/>cia thronum regni Romani conscendimus contra voluntatem nostri culminis
+<lb/>usque ad hec tempora tenuerunt, de benignitate solita eamdem iram et indigna-
+</p>
+        <p><pb n="206" facs="0242"/><lb/>cionem mansuetudine regia temperantes ipsis ex animo relaxamus, recolligentes
+<lb/>eos in finum nostri favoris et gracia specialis ac volentes eosdem in eisdem favo-
+<lb/>re, gracia et promotione gaudere quibus temporibus recolende memorie serenis-
+<lb/>simi domini Rudolphi Romanorum regis genitoris nostri karissimi sunt gavisi.
+<lb/>In cuius relaxacionis et indulisionis evidens testimonium presentes litteras
+<lb/>maiestatis nostre sigillo iussimus insigniri.
+<lb/>Datum in Hallis tercio nonas februarii anno domini millesimo ducentesimo
+<lb/>nonagesimo nono indictione duodecima regni vero nostri anno primo.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC Payerne, E 1/2, <hi rend="italic">parchemin original</hi>, 22 x 15,5 cm, que pour le sceau annoncé, manquant. – <hi rend="italic">Copie et traduction</hi>: AC Payerne, E 7, no. 4. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

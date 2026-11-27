@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einsetzung eines Sondergerichts bei Totschlag</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_11-26-1</idno>
+        <idno type="uuid">feff553c-e0e0-4e34-8e31-e00aaaf30ac9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Einsetzung eines Sondergerichts bei Totschlag</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Sch, RuB von Bern erteilen den Rittern und Herren Johann von Bubenberg, d. Ä., Heinrich von Resti und Peter Schwab, BvBern, sowie Ulrich Halter und Ruf Kesli, BvThun, Vollmacht, einem oder dem meren teile under inen der stössen und misshelli, so da gesin ist zwisschent uns und der stat von Thuno, mit namen von der Húingerren wegen umbe den totslag ir brüders seligen. Und denne daz Peter selig von Herblingen erslagen ist von Peter Lamlin und von Balmer und von dien Húingerren.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1365-08-11" calendar="julian">1365 August 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 110–111), Nr. 26; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="110" facs="0213"/>
+      <div>
+        <p><lb/>Und wie die vorgenanten fünf oder der merteil under inen die vorgenanten
+<lb/>stösse und misshelli usrichtent, daz lobe wir stette ze hanne für úns und únser
+<lb/>nachkomen bi güten trüwen ane geverde. <hi rend="italic">Jeder Burger oder Angehörige der</hi>
+<lb/><hi rend="italic">Stadt Bern, der die Vereinbarung nicht hält, der sol von úns und von únser stat</hi>
+<lb/><hi rend="italic">recht gescheiden sin und süllen den dar nach nit me schirmen als von der vor-</hi>
+<lb/><hi rend="italic">genanten sache wegen. Datum.</hi>
+<pb n="111" facs="0214"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: BAT, K 144, Perg. 32 x 11 cm, Falz 2 cm, kleines Stadtsiegel von Thun an beschriebenen Pergamentstreifen. Druck: Fontes VIII 636 Nr. 1586. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

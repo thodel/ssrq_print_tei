@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hasle. Bürgschaftsrecht</title>
+        <editor>
+          <persName>
+            <forename>Josef</forename>
+            <surname>Brülisauer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_7-7-1</idno>
+        <idno type="uuid">5b4d1d22-02ff-46bd-99a7-5670a0680f02</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Hasle. Bürgschaftsrecht</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Johannes vom Steinhaus und Margaretha seine Schwester verkaufen dem Klo- ster Interlaken vier Grundstücke zu Wengen und ihre Anteile an zwei Alpen. Für ihre Währschaft ernennen sie verschiedene Bürgen.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1303-09-11" calendar="julian">1303 September 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/7 (Das Recht des Amtes Oberhasli, S. 7), Nr. 7; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_7/BE_II_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="7" facs="0051"/>
+      <div>
+        <p><lb/>[– – –] Unt hein inen och geseitzt unfürschedenlich ze recten gisseln dis ërberen lüte
+<lb/>mit namen Johansen den vogt von Rinchenberg ein jungherren, Burcharden von
+<lb/><persName>Schertzlingen</persName>, <persName>Philippen von Meyringen</persName>, <persName>Rüdülf Stürin</persName>, <persName>Burcharden Bapsten</persName> und
+<lb/>Johansen den Burger von Esche under disen gedingen: wie es sich kein weg vüge,
+<lb/>daz wir Johans und Margareta sin svestir old unser eirben der vorgeleiter züwein-
+<lb/>ziger unt hundert phundon schuldig werden unt si müt ricten inrunt dem manode
+<lb/>svën dein von deis hin die selben gisle gemant werden von dem .. bropte ut dem
+<lb/>capitle deis gotteshus von Inderlappön old von iron gewissem bottin, daz si sich
+<lb/>dën än allen ufzug und an alle vare legen in giselschaft ze vëlem güte na der gewon-
+<lb/>heit zu Undersewen än Johansen den Burger, der sol ligen na der gewonheit von
+<lb/>Hasle [– – –]. Datum: an der mitwuchon na unser vrowon mes ze hërbesten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABern, Fach Interlaken. Original. Pergament. 46×29.5, Bug 2.5. Siegel: an Pergamentstreifen angehängt. 1. Walter von <persName>Eschenbach</persName>. 2. Johann von Ringgenberg. 3. Gemeinde Unterseen. Alle hängen. Druck: F IV. 160 N 130. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

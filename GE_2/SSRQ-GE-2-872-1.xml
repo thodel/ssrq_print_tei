@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Crie: Anneaux pour mesurer les monnaies</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-872-1</idno>
+        <idno type="uuid">19ba1fe8-ddac-4b93-a70e-9382d1780e34</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Crie: Anneaux pour mesurer les monnaies</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1550-05-22" calendar="julian">22. V. 1550</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 557–538), Nr. 872; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="557" facs="0561"/>
+      <div>
+        <p><lb/>L'on vous faict à scavoir, de la part de noz tres redoubtés sⁱ
+<lb/>syndiques et conseil, que tous ceux, de quelque estat et condition
+</p>
+        <p><pb n="538" facs="0562"/><lb/>qu'il soyent, que hont riere eulx des bocles ou cercles, soyt fert, lo-
+<lb/>thon, chuyr, thole au aultre, de quelque matiere que ce soit faictz,
+<lb/>pour faire passer et mesurer des solz de roy, que iceulx, incontinant
+<lb/>après avoir aoy la presente crie, les viennent apporter en la Maison
+<lb/>de la ville es mains de noz tres redoubtés s^re syndiques, pour sus
+<lb/>icelles adviser, à poenne d'estre chastié en cas de faute.
+<lb/>Arch. de Genève, R. publ 1, p. 68.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>¹ En marge: «Decreté 20 maii 1550. — Ja. Nycolas Yuliet a referu avoir crié.» 35 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

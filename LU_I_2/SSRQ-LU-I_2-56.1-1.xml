@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Spreuerbrücke, Mauer beim Niedertor</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-56.1-1</idno>
+        <idno type="uuid">c88a76c6-f708-4f4c-b72e-eb43424ffc6c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 120r</idno>
+          </msIdentifier>
+          <head>Spreuerbrücke, Mauer beim Niedertor</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1428-01-09" calendar="julian">1428 Januar 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 43–44), Nr. 56a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="43" facs="0093"/>
+      <div>
+        <p><lb/>[1] -Wir sint über ein komen, das man die ziegel ab der Sprüwer brugg sol ne-
+<lb/>men an der statt, da si gehenk ist. Und sol man si mit schindlen teken, etc. Und
+</p>
+        <p><pb n="44" facs="0094"/><lb/>sol man die alten stüdlen usziehen und nit absagen<note>Gestrichen.</note>. – Dis ist wider abge-
+<lb/>setzt<note>Nachtrag Egloff Etterlins.</note>.
+<lb/>[2] Wir sind über ein komen, das man zwüschent dem Nidern tor die alten
+<lb/>mur sol abslissen und ussrenthalb ein nüwe mur machen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 120r (alt 91r): <hi rend="italic">Eintrag Johannes Fründs mit der Überschrift Bed ret zu sexta post</hi> <hi rend="italic">Epiphaniam = [1428] Januar 9.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Zu Art. 2 Registereintrag des Hans Kiel, RP 4 fol. 21r: Von der mur wegen zum Nidern tor. 2. Vgl. Glauser, in: <placeName>Spreuerbrücke</placeName> S. 23, 34. – StALU RP 4 fol. 122v (alt 93v), <hi rend="italic">Eintrag Jo-</hi> <hi rend="italic">hannes Fründs mit der Überschrift Bed ret zu 2^{a} post Agathe = [1428] Februar 9: Man sol die</hi> <hi rend="italic">ziegel nit nemen ab der Spruwer brugg. Und sol man si uf die alten stüdlen underbuwen, untz dz</hi> <hi rend="italic">man si aller ding nüw gemache. Wes man denn ze rât werd, das beschehe. – Dazu Registereintrag</hi> <hi rend="italic">des Hans Kiel, RP 4 fol. 21r: Von der ziegeln wegen, so uff der Sprüwer brugg ligen.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

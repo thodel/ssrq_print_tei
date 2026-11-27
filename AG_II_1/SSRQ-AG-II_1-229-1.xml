@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weidgang, Feldfahrt und Acherum</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-229-1</idno>
+        <idno type="uuid">f52957c8-b9d3-4dbc-ad6b-0c16ad4d8195</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weidgang, Feldfahrt und Acherum</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1553-12-02" calendar="julian">1553 XII. 2</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 571–572), Nr. 229; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="571" facs="0591"/>
+      <div>
+        <p><lb/>Niclaus von und zu <persName>Dießbach</persName>, Landvogt der Graschaft Lenzburg,
+<lb/>und <persName>Rudolf Müller</persName> zu Niederlenz, Graschaftsuntervogt, sprechen <placeName>zwischen</placeName>
+<lb/>der <placeName>Stadt</placeName> Lenzburg und dem Dorfe Othmissingen wegen des Weidgangs,
+<lb/>der Feldfahrt und der Atzung des Acherums im <placeName>Lindholz</placeName>, zumal des
+<lb/>die <placeName>Stelli</placeName> genannten Kopfes ob Othmarsingen, nachdem ein Vermittlungs-
+<lb/>versuch des Berner Schultheißen Hans Franz Negin und des Säckel-
+<lb/>meisters <persName>Anthoni Tillger</persName> ohne Erfolg geblieben, dahin, daß das <placeName>Lindholz</placeName>
+<lb/>nach iedes theyls wüte, dwing vnd lachen vnderscheyden gesondert
+<lb/>vnd getheilt werde mit einem güten zun oder fridgraben, den sy
+<lb/>einandren sölen helfen machen jeder theyl nach marchzal syner wüte
+<lb/>vnd lachen; damit ist die gemeinsame Nutzung im Lindholz aufgehoben
+<lb/>und jede Partei auf ihren Teil einzig angewiesen. Verirrt sich Vieh
+<lb/>durch den Hag in des andern Teil vngewarlich, soll es nicht geleidet
+<lb/>werden, wohl aber, wenn es gefährlich dorthin getrieben würde. Die Ge-
+<lb/>richtskosten haben die Streitenden vnuerscheidentlich zu tragen, die
+<lb/>Parteistatten sind wetgeschlagen.
+<pb n="572" facs="0592"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. im Stadtarchiv Lenzburg: Urk. 75, das Siegel des Landvogts ist beschädigt. Abschriften: Handveste I 79<hi rend="sup">v</hi>, II 167 daselbst. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

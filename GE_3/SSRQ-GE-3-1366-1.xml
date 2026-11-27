@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Monnaie</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1366-1</idno>
+        <idno type="uuid">6a6f0826-4808-4827-bbb5-7b70220d5aa3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Monnaie</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1607-02-06" calendar="unknown">6. II. 1607</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 512–513), Nr. 1366; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="512" facs="0536"/>
+      <div>
+        <p><lb/>A esté advisé — sur la proposition qui avoit esté cy devant faite
+<lb/>pour trouver de la prime monnoye, et estant veu l'advis des mar-
+<lb/>chands oüis en la <orgName>Chambre des Comptes</orgName> portant que quant à present
+<lb/>et par provision on doibje briser le ducaton outre les pieces de florins
+<lb/>et de six solz à pieces de trois solz, comme aussi pour la difficulté
+<lb/>qu'il y a de trouver du billon attendu la coursse des grosses especes
+<lb/>de monnoye qu'est à fort hault prix, tant ici qu'ailleurs, et par con-
+<lb/>sequent ne se pouvant battre des menues, veu led. hault prix de
+<lb/>billon, — que le maistre de monnoye pourra remonoier les carts appellés
+<lb/>gringalets et les rebatre au coing des nouveaux carts faits despuis,
+<lb/>pour leur donner mise et coursse en la ville, à la charge que n'en
+<lb/>puisse delivrer à personne plus de cinq florins, sauf à m<hi rend="sup">r</hi> le thre-
+<lb/>saurier, qui les delivrera en detail aux ouvriers de la Seigneurie,
+<lb/>afin que le peuple en puisse estre accommodé; ne pouvant aussi led.
+<lb/>maistre de monnoye tirer ni prendre autre pour sa peine ou despense
+<lb/>en ce que dessus que ce qu'il gagne en l'achetpt d'iceux.
+<lb/>C C, même jour.
+<lb/>A esté arresté qu'on se tient aud. advis, avec declaration que
+<lb/>led. maistre de monnoye debvra reblanchir desd. gringalets tant seule-
+<lb/>ment à trois cens escus.
+<lb/>R. C., vol. 103, p. 31 v<hi rend="sup">o</hi> et 33 v<hi rend="sup">o</hi>.
+<pb n="513" facs="0537"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Ce recueil est conservé aux <orgName>Archives d'État</orgName>, sous la cote <hi rend="italic">Édits</hi> 8. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

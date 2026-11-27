@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance d'Amédée IX, duc de Savoie, en faveur de la juridiction de l'official de Genève</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-249-1</idno>
+        <idno type="uuid">c9cae938-e252-42e2-99e8-a162c4382fec</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordonnance d'Amédée IX, duc de Savoie, en faveur de la juridiction de l'official de Genève</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Ces lettres, délivrées à la requête de François de Menthon, agis- sant comme vicaire général de l'évêque Jean-Louis de Savoie, sont</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1465-09-24" calendar="julian">24. IX. 1465</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 8–9), Nr. 249; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="8" facs="0032"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="9" facs="0033"/>
+    </body>
+    <back>
+      <div>
+        <p>identiques à celles données par le duc Louis, le 4 avril 1455. — Voir ci-dessus, t. I, p. 408, n° 200. </p>
+      </div>
+      <div>
+        <p>Original: perdu. Vidimus: B, du XVe s., par les notaires <persName>Gigerii</persName> et <persName>Sostionis</persName>; Arch. de Genève, P. H., n° 656. Impr.: en tête d'un placard en caractères gothiques de Louis <persName>Cruse</persName> dit Guerin, qui contient en outre les confirmations ultérieures de ce même acte (21 mai 1485, 15 février 1487, 14 décembre 1489, 26 novembre 1490, 27 mai 1497 et 18 août 1518; P. H., nos 660, 878bis et 894). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

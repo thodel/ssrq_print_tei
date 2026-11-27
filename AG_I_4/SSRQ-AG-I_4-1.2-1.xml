@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lenzburg als Markt unter der Herrschaft Kiburg</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1909-01-01" to-custom="1909-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_4-1.2-1</idno>
+        <idno type="uuid">0c6b8da9-4f81-473e-b5e2-16cca71445c1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Lenzburg als Markt unter der Herrschaft Kiburg</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>a) Aus dem Kiburger Urbar 1261–1264. b) Aus dem Habsburgischen Pfandrodel von 1281.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1261-01-01" to-custom="1264-12-31" calendar="julian">1261-1264</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg, S. 196), Nr. 1; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_4/AG_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="196" facs="0214"/>
+      <div>
+        <p><lb/>Hii sunt reditus ad officium Lentzburg pertinentes:
+<lb/>Lentzburg scoposse 6 siliginis mod. 24. — In foro salis mod. 18,
+<lb/>porcos 4 quilibet β 5. — De censu ℔ 1.
+<lb/>Molendinum in Lentzburg tritici mod. 6, porcos 2 uterque β 6.
+<lb/>Item molendinum Lentzburg tritici mod. 5.
+</p>
+        <p><lb/>¶ Dis sint die güter, die zu Lentzburg hören, die min her graf
+<lb/><persName>Hartman von Kiburg</persName> bracht vntz an sinen tod.
+<lb/>Des selben guotes hat her Walt[h]er vnd <persName>Hartman von Hallwil</persName>
+<lb/>zwentzig mütt rossen gELTS, die li[gen]t an dem <placeName>Santweg</placeName> vnder der
+<lb/>purg.
+<lb/>¶ Her Hartman von Baldwil hat ouch ze pfand zu Lentzburg
+<lb/>x mütt rossen vnd ix β den.
+<lb/>¶ Her <persName>Werner² von Hallwil</persName> hat ouch von einer müli zu Lentz-
+<lb/>burg vi mütt kernen vnd ii swin, gelten xii β.
+<lb/>H[artman] de Kiburg³ hat zu pfand den markt zu Lentzburg,
+<lb/>der giltet xvii mütt saltzes vnd ein fiertel vnd iii swin, die gelten
+<lb/>i ℔, vnd von hofftettentzinsen i β vnd i ℔ gELTS.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Druck: Habab. Urbar hgg. v. Maag II⁴ 4 f. </p>
+      </div>
+      <div>
+        <p>Druck: Geschichtsfreund V 10; Habab. Urbar II⁴ 96 f., vgl. 531 N. 2. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

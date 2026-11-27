@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weinordnung</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.3.64-1</idno>
+        <idno type="uuid">6b4b1f9b-586f-4522-95d9-8bd8d37d83db</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weinordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1578-01-01" to-custom="1578-12-31" calendar="julian">1578</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679, S. 992), Nr. 143C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="992" facs="0484"/>
+      <div>
+        <p><lb/>Mannath uf jetzt sonntag verkündt werden, das niemand ein maass Velthliner
+<lb/>thürer gen sölle dan umb VI Luzerner ß.
+<lb/>Der andern nüwen winen halb für min herren die nün, underdannen sol
+<lb/>niemand khein nüwen win bis uff witteren bscheid und erkhenntnus ver-
+<lb/>kouffen.
+<lb/>Sol gen <placeName>Schwytz</placeName> gschriben werden von des wins und ordnung wegen.
+<lb/>Der ürthen halb sol ein wirt ein mal nit thürer dan umb VIII ß gen, ürthen und
+<lb/>schlafrunck bim alten.
+<lb/>Die wirt im land besckicht unnd befragt werden, wer dings zeert.
+<lb/>Umb das die wirt in unserm land Velthliner glich koufft und unglich widerumb
+<lb/>verkoufft, sol khundschafft ingnommen werden und wider für min herren
+<lb/>kommen.
+<lb/>GRP13 S. 230
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bemerkungen: Am 2. November 1578 bestimmte vermutlich der Montagsrat, dass Wirte, die den Velthiner noch teurer gekauft hätten, denselben nach der allten ordnung verkaufen könnten (GRP13 S. 233). Am 11. Dezember 1578 beschloss der GgRat, dass alle Wirte vor den Landammann oder Statthalter zitiert werden sollten, um auf die neue Ordnung zu schwören (GRP13 S. 272). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wer für ratt geleidet wirtt</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-1.70-1</idno>
+        <idno type="uuid">30e71574-8f36-478e-88b8-27181c0a1768</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Wer für ratt geleidet wirtt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1448-01-01" to-custom="1448-12-31" calendar="julian">1448 oder vorher</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 1.70; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="583" facs="0075"/>
+      <div>
+        <p><lb/>Item welcher umb ein eimung oder buß geleidettt wirtt für ein aman und ratt, so
+<lb/>sol der, so da geleidettt wirtt, die bußen by sinem eid hinder ein aman legen als
+</p>
+        <p><pb facs="0076"/><lb/>bald er wirtt geleidett, untz das man sich erkenn, ob er die verschultt hab oder
+<lb/>nitt, und wenn man sich darumb erkennen wil, so sol der aman die buß mit im
+<lb/>pringen; hatt er sy dann verschultt, so sol er die dem seckler<note>Mit seckler kann kaum der spätere Seckelmeister gemeint sein, da dieses Amt erst 1517 geschaffen wurde (vgl. Nr. 6). Eventuell amteite vorher ein blosser Gehilfe des Landammanns.</note> gen, ist, das er si
+<lb/>nitt verschult hatt, so wirtt sy einem wider.<note>Am Rand Bleistiftnotiz gilt nith.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Blatt 15 A, Bl Nr. 66, Heer Nr. 46</hi> </p>
+      </div>
+      <div>
+        <p>a Vgl. Nr. 66 Anm. a. In spätern Ausgaben ist dieser Artikel mit 1465 datiert.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Das Hühnergeld: Eine Steuer der Landesverwaltung pro Haushaltung oder Feuerstatt</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_10-167.1-1</idno>
+        <idno type="uuid">9f8d2db5-79af-41a8-bbbb-0127f76356fd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG AA/4259, Fasz. 3, Papierrodell oblong</idno>
+          </msIdentifier>
+          <head>Das Hühnergeld: Eine Steuer der Landesverwaltung pro Haushaltung oder Feuerstatt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1730-01-01" to-custom="1730-12-31" calendar="unknown">1730</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/10 (Die Freien Ämter III: Die Ämter Meienberg und Meerenschwand, S. 301), Nr. 167a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_10/AG_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="301" facs="0401"/>
+      <div>
+        <p><lb/>Hüenergellts innzugrodell der haushaltungen im ambt Meyenberg pro 1730
+<lb/>durch den Freyen Embter laüffer [...] ingezogen. Verzeichnuß aller haußhaltigen
+<lb/>in dem ambt Meyenberg. Es folgen die „Gemeinden“ <placeName>Brunnwil</placeName>, Brand, <placeName>Wigg</placeName>-
+<lb/><placeName>wil, Beinwil</placeName>, <placeName>Wallenschwil</placeName>, <placeName>Rüstenschwil</placeName>, Auu, Reußegg, <placeName>Sins, Sinser</placeName> Höfe,
+<lb/>(Ober-)Rüti, Dietwil, <placeName>Doselee</placeName>, <placeName>Gerenschwil</placeName>, Fenkrieden, Abtwil, Holderstock,
+<lb/><placeName>Egg</placeName>, <placeName>Wiestal</placeName>, Hanen, <placeName>Winterhalden</placeName>, <placeName>Bachtal</placeName>, <placeName>Wannen</placeName>, <placeName>Kalchtaren</placeName>, Aet-
+<lb/>tenschwil, Meienberg, Unter-Alikon, Ober-Alikon, <placeName>Fuchshalden</placeName>, <placeName>Berg</placeName>, <placeName>Maria</placeName>-
+<lb/>halden, <placeName>Horben</placeName>, <placeName>Sonneri</placeName>. Die einzelnen Haushaltungen zahlen für das in Geld
+<lb/>abgelöste Feuerstattuhun mehrheitlich 6 Schilling.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAAG, AA/4259, Fasz. 3, Papierrodell oblong. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

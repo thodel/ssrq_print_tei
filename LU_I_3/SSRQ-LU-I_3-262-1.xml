@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Festlegung der Preise für Schankwein</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-262-1</idno>
+        <idno type="uuid">f5e39abf-dc35-4cb2-82c3-0f6ca9314a77</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 6 fol. 86v: Eintrag Johannes Schillings, wohl zu fritag nach Galli = [1485] Oktober 21</idno>
+          </msIdentifier>
+          <head>Festlegung der Preise für Schankwein</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1485-10-21" calendar="julian">1485 wohl Oktober 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 269–270), Nr. 262; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="269" facs="0317"/>
+      <div>
+        <p><lb/>Von winschetzens wegen ordnung.
+<lb/>[1] Rått und hundert hat<note>So RP 6.</note> sich bekent, dz nieman jn unnser statt dheinerley
+<lb/>wins anstechen noch schencken sol, er sye jnen dann vorhin durch unnser ge-
+</p>
+        <p><pb n="270" facs="0318"/><lb/>schworn winschetzer geschetzt. Und wie die ye den win schetzend, dem sôllend
+<lb/>die wirt gehorsam sin, den schencken und nit türer gebend, alles by eim pfund zů
+<lb/>bûs ôn alle gnad, so dick sy dz übersechend.
+<lb/>[2] Und welher den win nit also harusgeben wolt oder türer schanckte oder
+<lb/>den yeman verseit, so dick das beschiht, sol man sy durch die weibel ôn gnad
+<lb/>umb j lb. pfenden und dz ôn gnad von jnen nemenn.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 6 fol. 86v: <hi rend="italic">Eintrag Johannes Schillings, wohl zu fritag nach <persName>Galli</persName> = [1485] Oktober 21.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. oben die Nr. 199a und die dort in der Bemerkung zitierten Stücke. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

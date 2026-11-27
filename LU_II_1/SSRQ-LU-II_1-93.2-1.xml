@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schleifsteine</title>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_1-93.2-1</idno>
+        <idno type="uuid">204610a5-ab1f-479f-9c5f-6fa31f4e4726</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 64, fol. 298r</idno>
+          </msIdentifier>
+          <head>Schleifsteine</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1645-01-27" calendar="unknown">1645 Januar 27</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 238), Nr. 93b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="238" facs="0307"/>
+      <div>
+        <p><lb/>Dennach uff hüt dato für u.g.herren ihr burger <persName>Heinrich Krugel</persName> sich gestelt und für
+<lb/>tragen lasßen, was gestalten er gute schlißstein im Horber und Wegiser kilchgang ze gra-
+<lb/>ben finde, jst uff sin flisiges pit ihme bewilliget, solche ein jar lang daselbsten zu suochen
+<lb/>und zehauwen, iedoch one menigklichen kosten und schaden, auch ein rath by der
+<lb/>alten polierig, die selbigen zu schlißen, ze machen vergünstiget uff form und wys, das
+<lb/>die andern räder kein nachtheil oder ungelegenheit liden müssen, sol auch mit dem schliß-
+<lb/>stein hauwer von Malters accordieren, das er sich nit zu beklagen habe.
+<lb/>Und habent m.g.herren deseen ein inspectoren und uffseher ernambset, ihren mit
+<lb/>raat herren <persName>Jacob</persName> Harttman. Nach verflossenem jar sol er sich wider für m.g.herren und
+<lb/>oberen stellen und ihre witere anornung erwarten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StA LU RP 64, fol. 298r </p>
+      </div>
+    </back>
+  </text>
+</TEI>

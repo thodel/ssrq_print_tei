@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rémunération des maîtres des arbalètes</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-447-1</idno>
+        <idno type="uuid">efb57370-6114-4df5-84c2-9a1629e68b7c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Rémunération des maîtres des arbalètes</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1436-01-05" calendar="julian">[1436 janvier 5]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 354), Nr. 447; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="354" facs="0367"/>
+      <div>
+        <p><lb/>Pour le maistre deis arbelestes
+<lb/>Est ordonné ou jour, en l'an et per les quelx dessus que ensi <hi rend="italic">comment</hi> l'on donne
+<lb/>per ung chascon an a maistre <persName>Schöbli</persName>, maistre deis arbelestes, XX <hi rend="italic">florins</hi> et sa
+<lb/>roba, hont ordonné que l'on ne ley donmeit dixorenavant forsque XX lib. <hi rend="italic">per</hi> an
+<lb/>et sa roba et ou jouvene maistre deis<note>Suivi de arbes biffé. b Cancellé. – A droite du titre, main de F. Gurnel: Armbrister.</note> arbelestes C s. <hi rend="italic">per</hi> an <hi rend="italic">pour</hi> une robe.<hi rend="sup">b 1</hi>
+<lb/><hi rend="italic">Reg.: R.D., 8, p. 224.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Voir AEF, CT 67 (1436, 26 janvier – 14 juin), p. 54: Item, a Hans armbrester jovenoz maistre</hi> <hi rend="italic">deis arbelestes ensi comment messeignieurs hont ordonney que l'on ley ballies C s. pour une</hi> <hi rend="italic">robe, ensi ley ha ballié le borsier: C s.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

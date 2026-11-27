@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le comte Edouard de Savoie ordonne à ses officiers de ne pas mettre les scellés sur les immeubles quand il y a des biens meubles suffisants à saisir. Vevey</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-233-1</idno>
+        <idno type="uuid">00859307-29f4-4d4a-bd91-c9f465ffee4b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Le comte Edouard de Savoie ordonne à ses officiers de ne pas mettre les scellés sur les immeubles quand il y a des biens meubles suffisants à saisir. Vevey</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1323-02-20" calendar="julian">1323 février 20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 262–263), Nr. 233; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="262" facs="0298"/>
+      <div>
+        <p><lb/>Edduardus comes Sabaudie dilectis fidelibus nostris ballivo, iudici et castellano
+<lb/><placeName>Turris Viviaci</placeName>, qui nunc sunt et qui pro tempore fuerint, salutem et dilectionem
+<lb/>sinceram. Ex parte burgensium et communitatis ville Turris Viviaci nobis exitit
+<lb/>conquerendo monstratum quod aliquando vos et alii officiales nostri hostia domorum suarum et celariorum suorum sigillatis et clauditis in pignorationibus
+<lb/>faciendis, cum ipsi habeant extra domos et celaria eorum alia bona sufficientia
+<lb/>ad pignorandum. Quo circa vobis et vestrum cuiilibet precipimus et mandamus
+<lb/>quatenus cessetis a clausura sigillatione et barracione domorum et celariorum
+<lb/>ipsorum ac bonorum ibidem existentium dum tamen habeant aliunde alia bona
+<lb/>sufficientia de quibus pignorari possint secundum quantitatem bonorum seu
+<lb/>debitorum pro quibus ipsos vos oportuerit pignorari et contra hoc mandatum
+<lb/>nostrum facere nullatenus presumatis.
+<lb/>Datum Viviaci vicesima die mensis februarii anno a nativitate domini millesimo tercentesimo vicesimo quarto.
+<pb n="263" facs="0299"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC La Tour-de-Peilz, Série Parchemins, P11, <hi rend="italic">parchemin original</hi>, 24,5 x 13,5 cm, sceau pendant du comte de Savoie. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

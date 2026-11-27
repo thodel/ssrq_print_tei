@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Administration de la justice</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-609-1</idno>
+        <idno type="uuid">cd39b3c7-6aa8-4354-b94f-555214324ace</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Administration de la justice</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1528-02-28" calendar="julian">28. II. 1528</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 256–257), Nr. 609; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="256" facs="0280"/>
+      <div>
+        <p><lb/>Pro justicia ministranda fuit edictum quod assistat unus ex sin-
+<lb/>dicis pro audiendis differenciis, et eligantur duo de consilio ordinario,
+<lb/>duo de consilio L<hi rend="sup">rio</hi> et duo de ducentenario, et quod teneant bis in
+<lb/>ebdomada scilicet Lune et Jovis.
+</p>
+        <p><pb n="257" facs="0281"/><lb/>Item fuit edictum quod qui fuerit condemnatus quod habeat
+<lb/>solvere tres grossos qui reponuntur in uno alabostro, pro sustentione
+<lb/>administratorum dictie justicie. Et quando petitiones partium mitiga-
+<lb/>buntur, quod quelibet pars habeat dare sex quartos.
+<lb/>Item quod quando aliquis fuerit petitus ad comparandum et fuerit
+<lb/>contumax, quod solvat unum grossum, pro secunda vice unum alium
+<lb/>grossum; et quod secretarius habeat registrare relationes predictas;
+<lb/>et si fuerint contumaces pro tercia vice, quod interim paciantur
+<lb/>carceres.
+<lb/>Hec capitula sunt edicta cum ceteris jam factis<note>Aymé de Gingins, abbé de Bonmont, avait été élu évêque de Genève, par le Chapitre, en 1513, mais non reconnu par le pape; il devint plus tard vicaire de cet évêché.</note>.
+<lb/>R. C., vol. 23, fol. 11 (t. XI, p. 12).
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

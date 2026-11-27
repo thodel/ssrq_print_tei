@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schiedspruch betreffend den Holzhau im Honrein (Hohnert) und in "Vereden"</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-5.14-1</idno>
+        <idno type="uuid">0ce47b0a-9d24-4c85-ad9e-6010e33d6497</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schiedspruch betreffend den Holzhau im Honrein (Hohnert) und in "Vereden"</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>5. Abt Heinrich III. und der Konvent von Wettingen und Rudolf von Wartensee, Propst, und Kapitel von Zürich urkunden, dass in einem Anstand zwischen der Propstei und andern Bürgern der Stadt, die Güter in Nieder-Urdorf besitzen, einer-, und dem Gotteshaufe Wettingen anderseits von der berge und der höltzer wegen, dú man nêmt Honrein und Vereden,^3 und was der höltzer ist difent der * sic.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1347-07-08" calendar="julian">1347 Juli 8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten), Nr. 5; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="351" facs="0369"/>
+      <div>
+        <p><pb facs="0370"/><lb/>Rebtysch<hi rend="sup">1</hi> uf, wie du genemt fint, do das gotzhus ze <placeName>Wettingen</placeName>
+<lb/>twing und bönne über hatt,<hi rend="sup">2</hi> durch ein Schiedgericht einhellig erkannt
+<lb/>worden, dass alle, so uf ünsern (der Propstei) gütern ze Nideru-
+<lb/>Urdorf geseffen fint, höwen und holtzen fülen in disen bergen und
+<lb/>holtzern allen mit dien von Dietinkon und öch in allem dem recht
+<lb/>als öch die von Dietinkon.
+</p>
+        <p><lb/>1347 Juli 8.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^1 Dieser Hof war ein Leibgeding der <persName>Anna</persName> von Liebegg, der Gattin des Ritters Rudolf von Glarus. Am 15. Oktober d. J. entsagte sie aber aller Ansprüche darauf zu gunsten Wettingens. Or. St. A. A. Arch. Wettingen n° 414. ^2 Der Meierhof, mit der mülstat und mit dem Genürüte gieng erst 1342 Oktober 7 ebenfalls durch Kauf an Wettingen über. Or. l. c. n° 426. Hiezu der Verzicht- 35 brief Annas von Liebegg, dat. 1342 November 9. Or. l. c. n° 427. ^3 Vgl. oben n° 2. </p>
+      </div>
+      <div>
+        <p>Or. Perg. St. A. Z., Urk. Propstei n° 303; Doppel St. A. A., Arch. Wettingen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Spruch betr. die Weibelgarben</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-8.7-1</idno>
+        <idno type="uuid">32ebb48a-362f-4404-8a37-e578b7673993</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH A. 131. 15</idno>
+          </msIdentifier>
+          <head>Spruch betr. die Weibelgarben</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1619-09-27" calendar="unknown">1619 September 27</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 410), Nr. 8; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="410" facs="0430"/>
+      <div>
+        <p><lb/><persName>Hans Ulrich</persName> Wolf, Seckelmeister, <persName>Melchior Maag</persName>, <persName>Hans</persName> Conrad
+<lb/>v Escher und <persName>Jakob Hafner</persName>, sämmtliche des Rats der Stadt Zürich, er-
+<lb/>kennen in einem Streit zwischen der Gemeinde <placeName>Bassersdorf</placeName> und etlichen von
+<lb/><placeName>Dietlikon</placeName> wegen der Entrichtung der Weibelgarben ab den im Bassersdorfer
+<lb/>Bann gelegenen Gütern der letztern wie folgt: <hi rend="sup">1</hi>
+<lb/>wann und so dick die fraglichen in der Basserstorfferen zechen-
+<lb/>den, stür und brüchen liggende <placeName>güter</placeName> gebuwen werden und mit
+<lb/>früchten haft find, da söllind fy — die von Dietlikon — uß kraft
+<lb/>deren von Basserstorff offnung von dem roub, <hi rend="sup">2</hi> so uff jetzt er-
+<lb/>nanten iren güteren geschnitten wirt, allwägen und also fortan, so
+<lb/>oft dieselben, ire güter, frücht tragend, dem weybel zu Basserstorff
+<lb/>— wer der je zun zytten fyn wirt — jeder ein weybelgarben ze
+<lb/>antworten und ze geben schuldig und verbunden fyn, und was also
+<lb/>uff sy dryg . . . föllicher weybelgarben halber kombt, das sölle sich
+<lb/>nit weniger erstrecken uff ire nochkommen, so angeregte ire in der
+<lb/>Basserstorfferen zechenden, stür und brüchen liggenden güter
+<lb/>erkouffend, ertuschend ald ererbend.
+<lb/>Es siegeln die vier Ratsherrn.
+<lb/>den siben und zwentzigsten tag herpstmonats 1619.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kanzleiabschrift, St. A. Z., A. 131. 15. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

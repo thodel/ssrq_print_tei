@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Störung des Gottesdienstes</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-81.17-1</idno>
+        <idno type="uuid">e289115c-a5cb-4e15-b972-9af8412e3cb9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU „Ratsprotokollfragment I“ in COD 1240 fol. 12v: Eintrag Johannes Rechers</idno>
+          </msIdentifier>
+          <head>Störung des Gottesdienstes</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1409-08-21" calendar="julian">1409 August 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 185–186), Nr. 81q; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="185" facs="0260"/>
+      <div>
+        <p><lb/>Räte, nüwe und alt, und die hundert sint einhentlich über ein komen dem^a
+<lb/>almechtigen got und dem heiligen ampt der messe: Wer der ist, es si man oder
+<lb/>wip, der, die wil man singet und mes sprichet, jn dem kor oder zwüschent dem
+<lb/>kor und des heiligen Crütz altar, redet oder swetzet oder jn das sygoltor oder uf
+<lb/>den kantzelt sitzet oder stât, der ist än gnade verfallen ze geben vj d. Und sol dis
+<lb/>büs den weiblen werden. Actum feria iiij^a ante Bartholomei 1409.
+<pb n="186" facs="0261"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU „Ratsprotokollfragment I“ in COD 1240 fol. 12v: <hi rend="font_change">Eintrag</hi> Johannes Rechers (Druck). – StALU COD 1245 von 1573, fol. 65r: <hi rend="font_change">Abschrift</hi> Renward Cysats mit der Überschrift Wär jn der kirchen zwischen der meß schwetzt oder nit an gebürendem ort stat. Druck: Cysat, Collectanea (ed. Schmid) 2/I, 138, aus COD 1245. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. die Nr. 262. </p>
+      </div>
+      <div>
+        <p>^a Davor gestrichen wer der ist. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

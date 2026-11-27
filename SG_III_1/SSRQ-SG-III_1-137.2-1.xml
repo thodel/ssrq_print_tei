@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bestätigung der Freiheiten</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-137.2-1</idno>
+        <idno type="uuid">cab7639a-ae07-4611-ada2-39a43499343b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 1a, Nr. 36</idno>
+          </msIdentifier>
+          <head>Bestätigung der Freiheiten</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Landammann und ganz gesöffner Landrat zu Schwyz bestätigen auf den Wunsch der Untertanen die alten Freiheiten: Wir bestätigen, bekräftigen und confirmieren hiemit ofterwähnten land- und burgerschaft im Gaster ihre alte befreiungen, rechtsamen, land- und mandatenbücher laut dero inhalt durchaus und haben dabei auch einmüthig erkent: Das die Gasterische alpen, häuser, ligende güter, an niemand anders als an Gasterische landleute oder burger zu</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1789-02-18" calendar="unknown">18. Hornung 1789</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 233), Nr. 137; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="233" facs="0266"/>
+      <div>
+        <p><pb facs="0267"/><lb/>Weesen verkauft oder verlehnnet, und wan selbe erbs, zinsfällig<hi rend="sup">1</hi> oder auf was
+<lb/>immer für eine art auswärts fallen täten, von niemand anders als von land-
+<lb/>leüten im Gaster und burgern in Weesen genuzet, bearbeitet und bestoßen
+<lb/>werden sollen und mögen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1. Original im Staatsarchiv St.Gallen, Gaster, Fasz. 1a, Nr. 36. Siegel aufgedrückt, unter Papierdecke. 2. Original im Ortsarchiv Weesen. Siegel aufgedrückt, unter Papierdecke. Konzept im Staatsarchiv Schwyz, Fasz. 117. Im Staatsarchiv St.Gallen (Gaster, Fasz. 6, Nr. 1b) befindet sich noch die Kopie (der Kanzlei Schwyz) eines Befehls an <persName>Landvogt Strüby</persName>, dafür Sorge zu tragen, daß obiger Erkanntnus nach- gelebt werde, und die darwider handelnde gebührend geahndet werden sollen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eewib bevogten</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-98-1</idno>
+        <idno type="uuid">c002e4a4-2b6c-42b6-9963-a0d9dda02e8f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Eewib bevogten</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1564-02-01" to-custom="1564-02-29" calendar="julian">Hornung 1564</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 70), Nr. 98; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="70" facs="0103"/>
+      <div>
+        <p><lb/>98. Wie man einem sin eewib bevogten mag.
+<lb/>Man sol keinem sin eelich wib bevogten, es sige dann mit sinem willen, es
+<lb/>were dann, das ein fründschaft oder die frouw des begerte oder sunst ein vogt
+<lb/>und rat von nöten bedunkte. So soll es an einem vogt und rate<note>Uznach: ammann, untervogt und gericht.</note> stan.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1 Uznach: aus ihrem gut. 2 Wesen: dem gericht; Uznach: land ist oder sitzet. 3 Wesen: uß dem gericht; Uznach: und seiner frauen gut vom land. 4 Wesen: iren geerbten fründen. 5 Uznach: ammann und gericht. 6 Wesen: ein vogt und rat; Uznach: ammann und gericht.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

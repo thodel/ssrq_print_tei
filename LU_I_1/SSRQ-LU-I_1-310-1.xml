@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Blasphemien</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-310-1</idno>
+        <idno type="uuid">e38323ab-6ad9-4658-8994-6fb766dc788c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 84v</idno>
+          </msIdentifier>
+          <head>Blasphemien</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1425-09-19" calendar="julian">1425 September 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 388–389), Nr. 310; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="388" facs="0465"/>
+      <div>
+        <p><lb/>Von swerrens wegen hant ret und hundert sich geeninbert und ufgesetzt also:
+<lb/>Wer fürdishin swert ungewonlich, alz der gesworn brief wist<note>Nr. 4 Art. 20, Nr. 5 Art. 19.</note>, den sol man also
+<lb/>büßen.
+<lb/>Wer aber swert, es si man oder wib, ungewonlich bi unsern herren, sim liden
+<lb/>oder marter oder bi sinen wunden oder bi unser frowen gelider oder ungewonlich
+<lb/>von den helgen, den sol und wil man in dz halsisen stellen und smemenn<note>Wohl verschrieben für swemem, davor gestrichen stra.</note>. Wer
+<lb/>aber, dz iemann vast, übel und so groblich swür, den wölt man ouch darnach
+<lb/>sträffen an sim lib, als denn ein<note>e korr.</note> rät düchte. – Und dis alles ist reten und hunder-
+<lb/>ten bi ir eiden gebotten ze leiden.
+<pb n="389" facs="0466"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 84v (alt 55v): <hi rend="italic">Eintrag</hi> des Heinrich Golz mit dem Hinweis Consules, centenarii zu feria quarta ante Mathei = [1425] September 19. Zitiert: von Segesser, Rechtsgeschichte 2,658 f. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Am linken Rande statutum. – Registereintrag des Heinrich Golz, StALU RP 4 fol. 19r: Von swerrens wegen, wie dz verbotten ist. Dort ebenfalls am Rande statutum. 2. Vgl. Nr. 9 Art. 130. – Eintrag des Heinrich Golz, StALU RP 4 fol. 98r (alt 69r) nach feria quarta ante <persName>Katherine</persName> = [1426] November 20: Alle vögt sônd all die pfenden, so vor gericht swe- rent, umb die iij ß. Die sond si ze stund nemen. – Vgl. dazu auch die Nr. 110. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

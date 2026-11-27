@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schirmbrief Herzog Leopolds von Österreich für das Stift</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-152.2-1</idno>
+        <idno type="uuid">a06d7b68-b5f2-48e5-8f5d-46da61791f6b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schirmbrief Herzog Leopolds von Österreich für das Stift</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1369-08-01" calendar="julian">1. August 1369</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 247), Nr. 152; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="246" facs="0279"/>
+      <div>
+        <p><lb/>Wir Leupolt von gotes gnaden, herzog ze Östereich, ze <placeName>Steyr</placeName>, ze Kernden
+<lb/>und ze <placeName>Krain</placeName>, herre auf der Wiandischen March und ze Portnow, graf ze Habs-
+</p>
+        <p><pb n="247" facs="0280"/><lb/>purg, ze <placeName>Tyrol</placeName>, ze <placeName>Phirt</placeName> und ze <placeName>Kiburg</placeName>, marichgraf [!] ze <placeName>Burgow</placeName> und landgraf
+<lb/>in <placeName>Elsass</placeName> . . . (Übereinstimmend mit Nr. 150 hievor, Schirmbrief Herzog <persName>Rudolfs</persName>,
+<lb/>von 1359, Jänner 7.) . . . wie dikke si oder ire gewüssen boten oder amptlüte
+<lb/>von irn wegen das an úch vordernt, wann inen únsier lieber brüder, herzog
+<lb/>Rüdfol selig, auch vormals seinen brief darumb gab. Mit urchunt ditz briefs,
+<lb/>der geben ist ze <placeName>Wesen</placeName> an sant Peters tag ze ingeendem ougsten, nach Christus
+<lb/>gepurde drewzehenhundert jar, darnach in dem neun und sechtzigsten jare.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> sic; Codex 1718 der Stiftsbibliothek St.Gallen: diser. </p>
+      </div>
+      <div>
+        <p>Kopie: Chronik Gilg Tschudis, Mskr. A 58 der Zentralbibliothek Zürich, S. 857. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

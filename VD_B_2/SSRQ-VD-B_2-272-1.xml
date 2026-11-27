@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jean de Blonay, coseigneur de Vevey, autori levée de certaines taxes au profit de la ville et la nomination de syndics pour leur gestion</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-272-1</idno>
+        <idno type="uuid">e4490662-1524-4aea-9fa9-7f5dcef8eb75</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Jean de Blonay, coseigneur de Vevey, autori levée de certaines taxes au profit de la ville et la nomination de syndics pour leur gestion</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Jean de Blonay reprend textuellement la concession de François de La Sar- raz, coseigneur avec lui de la ville de Vevey, de la fin du mois de mars 1356, publiée au no 272 supra.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1356-04-12" calendar="julian">1356 avril 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 295), Nr. 272; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="295" facs="0331"/>
+      <div>
+        <p><lb/>Nos <persName>Iohannes de Blonay</persName> condominus Viviaci miles notum facimus universis
+<lb/>quod expositione burgensium et habitancium ville Viviaci nostrorum dilectorum
+<lb/>nobis facta ex audito quod ipsi burgenses eo quia aliquod commune non habent
+<lb/>pro necessitatibus ville cum casus accidit faciendis et supportandis sepe gravan-
+<lb/>tur nec possunt ville ut deceret necessitatibus providere unde multociens dampna
+<lb/>ernoma<note>lisez enorme.</note> recipiunt maioraque recipere formidant in futurum, volentes igitur ad
+<lb/>eorum supplicationem et requisicionem eis super expositis gratiam facere
+<lb/>specialem actentis nobis impensis, serviciis per eosdem ipsorum future indem-
+<lb/>nitati providere, de laude, voluntate et consensu Henrici et Iohannis filiorum no-
+<lb/>strorum ipsis burgensibus et incolis harum serie litterarum pro nobis et nostris
+<lb/>heredibus inquantum nostra interest perpetuo concedimus et largimus cupientes
+<lb/>quod ipsorum burgensium et ville negocia de die in diem in melius reformentur
+<lb/>proserumque recipiant incrementum annuimus [...].
+</p>
+        <p><lb/>Quaterplicita est [littera].
+<lb/>Ista est pro communitate.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">AC Vevey, E Bleu 6, parchemin double original; exemplaire de la communauté de Vevey, 56,5 x</hi> <hi rend="italic">56,5 cm, sceau pendant de la cour de justice du Chablais et Genevois.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

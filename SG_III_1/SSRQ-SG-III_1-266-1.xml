@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Erneuerung der Alpmarchen</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-266-1</idno>
+        <idno type="uuid">590c6455-57cd-4a9a-9e05-bd40694c2ad8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Erneuerung der Alpmarchen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1587-07-04" calendar="unknown">4. Juli 1587</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 382), Nr. 266; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="382" facs="0415"/>
+      <div>
+        <p><lb/>Aus einem Schiedsspruch entzweüschent denen usem Turthal in ernenner
+<lb/>grafschaft Toggenburg, als den gemeinen alpgnossen zu <placeName>Gollach</placeName> und Per-
+<lb/>fyren, an einem, sodann denen ab Amman, von wegen irer alpen Cly Allsichen,
+<lb/><placeName>Matt</placeName> und am Stock, am andern teile, umb und von wegen der heegen, ouch
+<lb/>marchen und laachungen zwüschent angerüerten vier alpiggen:
+<lb/>Und damit künftige spän und irrung vermiten, und man diser oberzellten
+<lb/>alt- und nüwgemachten laachungen und marchen halber nit mer in vergessen-
+<lb/>heit kome, so ist hierinnen von beiden teilen begert, ouch luter beschlossen und
+<lb/>abgredt worden, das fürhoin die geordneten alpmeister in den dickvermelten
+<lb/>alpiggen deren im Turthal und uf Aman schuldig und verbunden sin söllen, nach
+<lb/>verschynung der nechst nach dato komenden zechen jaren, lüt von alpgnossen
+<lb/>zu beiden teilen zu inen ze nemen und einandern söliche marchen inmassen
+<lb/>vorstat widerumb helffen ernüweren. Volgendts dannethin dieselbigen alle
+<lb/>zechen jar einmal miteinandern zu besuchen und zu eroffnen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Ortsarchiv <placeName>Amden</placeName>. Pergament 53 × 73 cm + 9 cm Falz. Siegel des Obmannes <persName>Albrecht Fröwler</persName>, des Rats zu Glarus und Landvogt im Gaster, hängt in geschlossener Holz- kapsel; das zweite Siegel des Georg Reding von Schwyz, Landvogt der Grafschaft <placeName>Toggenburg</placeName>, ist abgefallen. Kopie im Staatsarchiv Schwyz, Urk. Nr. 1188, und im Ortsarchiv Amden (von 1810). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

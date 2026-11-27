@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verzeichnis der Eigenleute des Stiftes Embrach</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-2.8-1</idno>
+        <idno type="uuid">aa503185-855a-4725-a51a-0a3bdacf9056</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Verzeichnis der Eigenleute des Stiftes Embrach</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1370-03-12" calendar="julian">1370 März 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 182), Nr. 2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="182" facs="0200"/>
+      <div>
+        <p><lb/>§ Hic notandum homines pertinentes ad curiam in Berg.
+<lb/>[In] <placeName>Rorbos</placeName>:
+<lb/>Primo in Rorbos Hans <persName>Hug</persName> solus.
+<lb/>Item <persName>Ŭlr. Tûber</persName> et uxor sua.
+<lb/>Item dictus Gancz et frater sus in <placeName>Thûsrieder</placeName>.<note>TöBriedern, unterhalb der Einmündung der TöB in den Rhein. Topogr. Atl. Bl. 27.</note>
+<lb/>Item C. Weber et pueri.
+<lb/>Item Hans Büchher et pueri de Thüffen.<note>Teufen.</note>
+<lb/>[In] Berg:
+<lb/>Primo Ru. <persName>Füsler</persName>, uxor et pueri und ir schwefter kint.
+<lb/>Item C. Scherrer et pueri.
+<lb/>Item C. <persName>Amwesen</persName> et pueri.
+<lb/>Item <persName>Anna Fâsis</persName> et pueri.
+<lb/>Item H. im Hof et pueri.
+<lb/>Item uxor Ru. Fûhslis et pueri.
+<lb/>Item H. <persName>Thâland</persName> et uxor sua.
+<lb/>Item C. in <placeName>Obernhof</placeName> et pueri.
+<lb/>Item Ŭlr. Amwesen et pueri.
+<lb/>In Büch:
+<lb/>Item Joh. <persName>Müller</persName> im Willer<note>Wiler, nördlich von Buch. Topogr. Atl. Bl. 27.</note> ze Büch.
+<lb/>Item des Büllers kind im Willer.
+<lb/>Item Gelasper und kind ze Büch.
+<lb/>Ŭlr. Jacob et pueri et uxor fratis sui et . . et mater eius und
+<lb/>ir ett.
+<lb/><persName>Gerli Keller</persName> et pueri.
+</p>
+        <p><pb facs="0201"/><lb/><persName>Hans</persName> <persName>Hodel</persName> von Dorf<note>Berg am Irchel. Vgl. Bd. I, 478.</note> et uxor et pueri eorum.
+<lb/>Item H. de <persName>Sala</persName> et uxor.
+<lb/>Item Bür. <persName>Berger</persName> de Büch.
+<lb/>Item Albrechtz sün.
+<lb/>Item der Hertzzog et s . .
+<lb/>Item Johannes de Sala et pueri.
+<lb/>Item <persName>Thannar</persName> de Folk[en].<note>Rorbos, nordöstlich von Bülach.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Dieselbe Hs. wie XXX n° 1. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

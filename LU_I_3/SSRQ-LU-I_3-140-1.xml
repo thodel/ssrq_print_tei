@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hosenpreise für die Büchsenschützen</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-140-1</idno>
+        <idno type="uuid">ee545b59-9ce5-4db9-9189-54f3ff1bb382</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 423v: Eintrag Johannes Schillings</idno>
+          </msIdentifier>
+          <head>Hosenpreise für die Büchsenschützen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1476-05-13" calendar="julian">1476 Mai 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 165–166), Nr. 140; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="165" facs="0213"/>
+      <div>
+        <p><lb/>Hantbüchszen schützen.
+<lb/>Uff mendag nach Cantate<note>[1476] Mai 13. 2 1469 Mai 15.</note> hant sich beid râte bekent, dz man aber dis jar
+<lb/>jnen die hosen geben sol, doch dz ein jeglicher, der darumb schüsst, sin eigen
+<lb/>büchszen sol han und ouch die jn unsern nöten jns veld tragen. Sy sollen ouch ir
+<lb/>eigen pulver und stein haben und nieman us entlechneten büchszen umb die
+<lb/>hosen schiessen lassen<note>la gestrichen (möglicherweise sollte das ganze Wort gestrichen werden). b Lesung unsicher, vielleicht selbezen oder selbenen.</note>, sunder wer darumb wil schiessen, der sol sin eigen
+</p>
+        <p><pb n="166" facs="0214"/><lb/>büchszen han. Sust wil man nieman die hosen geben. Und ob yeman by jnen us
+<lb/>entlechneten büchszen oder anderm, die nit sin werend, schusse, die sollend ye
+<lb/>einer den andern by dem eyd leyden, damit man wisse, wem man die hosen
+<lb/>geben solle ôder nit.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 423v: <hi rend="italic">Eintrag Johannes Schillings.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. StALU RP 5A fol. 173v, <hi rend="italic">Eintrag Melchior Russ d. Ä.:</hi> Jtem uff mendag vor Pfingstenn jm lxi x<hi rend="sup">2</hi> hant min herrenn die rât den emperen den schützen aber schürlitz tûch us geben ze schiessen, wie vor beschechen ist. 2. StALU RP 6 fol. 264v, <hi rend="italic">Eintrag <persName>Petermann Etterlins</persName> zu fritag vor sant Othmars tag = [1488]</hi> <hi rend="italic">November 14 oder evtl. zu mentag näch sant Othmars tag = [1488] November 17:</hi> Die büchszen schützen. – R. und c hand sich erkent, dz niemantz die hosen sôll gewünne an zweyen enden, dz jst mit dem armbreist und mit der büchszen, sunder wellicher mit dem armbreist schüst, der mags da selber en<hi rend="sup">b</hi> gewünne, und wellicher mit der büchszen schüst, der mags mit der büchszen gewünne und sust nit witter. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

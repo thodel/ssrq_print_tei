@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Emolumente</title>
+        <editor>
+          <persName>
+            <forename>Ernst</forename>
+            <surname>Werder</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1950-01-01" to-custom="1950-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_4-68.4-1</idno>
+        <idno type="uuid">dee0c865-8769-4913-95d8-f431b9f373b8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Emolumente</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1597-01-01" to-custom="1597-12-31" calendar="unknown">1597</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/4 (Das Recht des Landgerichts Konolfingen, S. 117–118), Nr. 68d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_4/BE_II_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="117" facs="0187"/>
+      <div>
+        <p><lb/>Erstlichen welcher gericht anstelt, der soll dem weibel fünf
+<lb/>schilling für sein lohn geben. Demnach, welcher das rácht brauchen
+<lb/>wil und einen fürsprächen nimmt, der soll dem gericht geben fünf
+</p>
+        <p><pb n="118" facs="0188"/><lb/>schilleg. Welcher nun fürthin die vierer brauchen will, der soll
+<lb/>ihnen für ihre belohnung geben 2 batzen.
+<lb/>Wie zu a hievor S. 41.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

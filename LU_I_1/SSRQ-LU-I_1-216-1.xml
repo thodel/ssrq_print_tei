@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Marktsperre gegen Zug</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-216-1</idno>
+        <idno type="uuid">55527b49-abd5-4ad5-bc67-46630d797709</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 3 fol. 71r: Eintrag des Heinrich Golz, mit dem Hinweis Coram centenariis zu feria quar</idno>
+          </msIdentifier>
+          <head>Marktsperre gegen Zug</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1421-02-12" calendar="julian">1421 Februar 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 308), Nr. 216; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="308" facs="0384"/>
+      <div>
+        <p><lb/>Decretum, sid die von <placeName>Zug</placeName> sint verkön, dz wir nüt under<note>Davor gestrichen von inen so.</note> inen sond kouffen, dz
+<lb/>ouch si under uns nüt sond kouffen noch die jren. Dz ist inen verkünt.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 3 fol. 71r: <hi rend="font_change">Eintrag</hi> des Heinrich Golz, mit dem Hinweis Coram centenariis zu feria quar- ta post Invocavit = [1421] Februar 12. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Den Anlass für die wechselseitigen Massnahmen bot wohl der Konflikt um Meierskappel, der im Winter 1420/1421 Gegenstand von Verhandlungen war. Vgl. EA 1,233 f. Nr. 486; UB Zug 1,293, 295 f. Nnn. 601, 608; W. Schnyder, Nachträge EA 1 (zu 1420 Dezember 21). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

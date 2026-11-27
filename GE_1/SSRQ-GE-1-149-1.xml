@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Filles du lupanar. — Étuves</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-149-1</idno>
+        <idno type="uuid">9d5dbf81-7540-426c-973c-9ad327a0370e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Filles du lupanar. — Étuves</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1428-10-01" calendar="julian">1. X.1428</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460, S. 314–315), Nr. 149; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="314" facs="0336"/>
+      <div>
+        <p><lb/>Dictus dominus episcopus ordinavit:
+<lb/>Quod filie postubili compellantur moram trahere loco sibi ordi-
+<lb/>nato, ita quod non faciant alibi mansionem suam infra civitatem.
+</p>
+        <p><pb n="315" facs="0337"/><lb/>Item quod non vadant in bastubas, nisi semel in una eddomada
+<lb/>videlicet Sabbati si velint, sed aliis diebus non, pro scandalis victandis.
+<lb/>R. C., vol. 2, fol. 10 (t. I, p. 99).
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> En date du 18 juin 1428, <persName>Pierre de Quincy</persName>, l'un des procureurs désignés par 30 l'évêque pour prendre possession de l'évêché en son nom, avait déjà prêté serment aux <persName>franchises</persName> (P. H., n° 472; impr. dans M. D. G., t. II, p. 229). <hi rend="sup">2</hi> Suit la souscription du notaire François Moënne. <hi rend="sup">3</hi> François de Mies, évêque de Genève 1426–1440. <hi rend="sup">4</hi> Pro excoratorio animalium macelli faciendo, fuit emptus ortus a Stephano 35 Veramolini extra muros civitatis a parte venti supra <placeName>crestum</placeName> Palacii, precio e fl. (R. C., t. I, p. 98, 28 septembre 1428). <hi rend="sup">5</hi> Voir l'analyse de cet acte dans <persName>Jacques Godefroy</persName>, Matériaux pour l'histoire de Genève, ms., vol. V, anno 1428 (Arch. de Genève). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

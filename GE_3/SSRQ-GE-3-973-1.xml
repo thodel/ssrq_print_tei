@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Cries: Vendanges</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-973-1</idno>
+        <idno type="uuid">0f3675c7-ac7a-45cb-9f2a-d24540c31244</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Cries: Vendanges</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1558-09-12" calendar="julian">12. et 23. IX. 1558</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 85–86), Nr. 973; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="85" facs="0109"/>
+      <div>
+        <p><lb/>L'on vous faict à scavoir, de la part de noz tres redoubtez sei-
+<lb/>gneurs syndiques et Conseil de ceste cité, que nul de quel estat ou
+<lb/>condition qu'il soit ne soit si ozé de vendanger ou faire vendanger
+<lb/>ou façon manière¹ que ce soit que premierement il n'aient obtenu
+<lb/>de nosd. seigneurs license et congé; et ce sur poenne de soixante
+<lb/>solz et tenir prison troys jours en pain et eau pour une chesquine fois.
+<lb/>R. publ. 2, fol. 142.
+</p>
+        <p><pb n="86" facs="0110"/><lb/>Vendredi 23 septembre 1558.
+<lb/>L'on vous faict à scavoir, de la part de noz tres redoubtez sei-
+<lb/>gneurs sindics et Conseil de ceste cité, qu'il est permis de vendenger
+<lb/>aux lieux dictz de <placeName>Sainct Jehan</placeName> et <placeName>Costaroz</placeName> à lundy prochain, et aux
+<lb/>lieux de <placeName>Chastelaine</placeName>, <placeName>Secheyron</placeName> et <placeName>Cornavin</placeName> à mecredy suyvant, et
+<lb/>à <placeName>Collognier</placeName> et aultres lieux au lundy après, et non aultrement, à
+<lb/>poenne d'estre repris et chastié, et à poenne de soyxante solz et
+<lb/>tenir prison trois jours en pain et eau pour une chaschune fois.
+<lb/>Ibidem, fol. 141.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>¹ Lisez: en façon ou manière. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

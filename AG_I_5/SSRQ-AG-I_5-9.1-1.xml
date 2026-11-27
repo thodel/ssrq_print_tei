@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Auftrag zur Investitur des zu wählenden Leutpriesters vom 2. VI. 1279</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-9.1-1</idno>
+        <idno type="uuid">1c36e96e-dc81-4d0c-9f50-54298016e63b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Auftrag zur Investitur des zu wählenden Leutpriesters vom 2. VI. 1279</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1279-06-02" calendar="julian">2. VI. 1279</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 15–16), Nr. 9a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="15" facs="0035"/>
+      <div>
+        <p><lb/>R. dei gratia Constantiensis episcopus dilecto in Christo magistro
+<lb/><persName>Burchardo</persName> secularistico sancti Petri Basiliensis et canonico | Zouingensi
+<lb/>salutem in domino. Sua nobis honorabiles viri in Christo dilecti . .
+<lb/>prepositus et capitulum ecclesie Zouingensis relatione | monstrarunt,
+<lb/>quod ipsis secundum antiqua sua priuilegia liberum et plenum ius
+<lb/>competat, sibi et ecclesie sue alium, quem | expedire viderint, eligere
+<lb/>in prepositum et alterum in plebanum; et cum^c in contrarium ali-
+<lb/>quotiens fit factum, ipsi nunc et deinceps | dicta priuilegia intendunt
+<lb/>fideliter obseruare. Ideoque tue committimus discretioni, quatinus,
+<lb/>si post cessionem seu resignacionem | dicti prepositi de plebanatu
+<lb/>Zouingensi, quem nunc tenet, prefati prepositus et capitulum Zouingense
+<lb/>concorditer ydoneam personam in sacerdotio constitutam dicte fue
+<lb/>ecclesie esse in plebanum, tu sibi auctoritate nostra curam ani-
+<lb/>marum commit|tas ecclesie prenotate et de plebanatu ipsum inuestias
+</p>
+        <p><pb n="16" facs="0036"/><lb/>fupradicto ipsumque inducas in corporalem posfessionem ecclesie se|
+<lb/>pesate. Datum Constantie anno domini m° cc° lxxvijj iiij° non.
+<lb/>junii, indictione vijª.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^a de Ifental fehlt im Doppel. ^b Doppel et alii quam plures. über der Zeile, doch von gleicher Hand. 20 </p>
+      </div>
+      <div>
+        <p>Original: Perg. 19/11,5 (bzw. 11) cm im Staatsarchiv Argau; Zolingen Stift 11. Zier5 liche kleine Schrift. Das Siegel, abhangend, ist wohl erhalten. Druck: Solot. Wochenblatt 1830 S. 486 n° 42 (fehlerhaft). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

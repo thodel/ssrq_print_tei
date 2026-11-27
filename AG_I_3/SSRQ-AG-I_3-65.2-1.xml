@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verleihung der Metzg</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1905-01-01" to-custom="1905-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_3-65.2-1</idno>
+        <idno type="uuid">14345e75-cba3-4abf-aa25-7ccd5aaa5232</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Verleihung der Metzg</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Hans Grebel, Vogt zu Klingnau, tut kund, dass vor ihm und dem Gericht zu Klingnau erschienen seien Hans Tüfel mit seinem Bruder Georg Tüfel, einerseits, und die vier Räte der Stadt Klingnau, Cunrat Wegelin, Uly Weiß, Heinrich Senn und Kleinhans Cüentzy, anderseits. Hans Tüfel klagt durch seinen Fürsprecher Kleinhans Kappaler von Zur- zach, dass die von Klingnau ihre neue Metzbank einem Fremden ver- liehen, ihm selbst aber das Metzgerhandwerk weiter zu betreiben untersagt hätten, trotzdem er ein Burger sei und sein Handwerk viele Jahre hin- durch in der Stadt ausgeübt habe. Die Stadt antwortet durch Thoma Mülibach von Döttingen, ihren Fürsprecher, dass der Kläger selbst durch ordnungswidriges Verhalten die Verleihung der Bank an einen andern veranlasst habe, sie besitze im übrigen das Recht, ihre Metzg von Jahr zu Jahr neu zu vergeben an wen sie wolle und anerbiete sich das us- zebringen mit iren alten burgeren. Das Gericht beschliesst die Kund- schaft zu verhören, sie ergibt:</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1522-01-01" to-custom="1522-12-31" calendar="julian">1522, 9. V</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/3 (Die Stadtrechte von Kaiserstuhl und Klingnau, S. 309–310), Nr. 65; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_3/AG_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="309" facs="0325"/>
+      <div>
+        <p><lb/>sig der statt Clingnow bruch, recht vnd alt harkomen, ir metzig
+<lb/>ze setzen vnd zu entsetzen vnd verlihen von einem jar an das ander,
+</p>
+        <p><pb n="310" facs="0326"/><lb/>wie inen geliebt vnd eben ist, so oft inen not wirt sin, ane menschlichs
+<lb/>intrag vnd irung, vnd mögens einem oder zweien lihen, burgern oder
+<lb/>fremden, die der statt nutzlich vnd togenlich sigen vnd, so das jar
+<lb/>vs ist, vor ostern widervmb pitten, vnd sy abgestellt vnd sy beschicht
+<lb/>t vnd lauffen bitten vnd inen ir ordnung vorgelesen vnd die oder der
+<lb/>also angenomen worden, solhis vertresten vnd verbirgen, also das
+<lb/>jar metzgen vnd menschlichen also versehen mit fleisch nach ir ordnung.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Pergamenturkunde mit sehr beschädigtem Siegel des Hans Grebel im StAKlingnau. Abschriften aus dem 17. Jahrhundert 1) im StAKlingnau, 2) im Staatsarchiv Argau. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Concession d'un battoir et d'un moulin à Lucens</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-413-1</idno>
+        <idno type="uuid">335a4357-240a-4eb6-945f-efbec8e8bb46</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C IV 231</idno>
+          </msIdentifier>
+          <head>Concession d'un battoir et d'un moulin à Lucens</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1330-01-01" to-custom="1330-12-31" calendar="julian">8 XI 1330</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 413; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="656" facs="0688"/>
+      <div>
+        <p><lb/>Ego Iaquetus de Lestra mugnerius de Lucens confiteor me debere
+<lb/>construere unum bacterium iuxta aquam Cergyolo et constructum tenere
+<lb/>ad censum a domino episcopo Lausanne pro me et meis heredibus sub
+<lb/>annuo censu quindecim solidorum Lausanne solvendorum ab isto anno in
+<lb/>antea quolibet festo beati Andree in castro dicti loci de Lucens per me
+<lb/>et per dictos heredes meos.
+<lb/>Item confiteor me debere tenere ab eodem domino episcopo molen-
+<lb/>dinum suum eiusdem loci per duodecim annos ceptos die prima predicti
+<lb/>mensis maii sub censu quinque modiorum frumenti ad mensuram ipsius loci
+<lb/>tali facto quale solvi consuevit pro molendino solvendo, quatuor autem
+<lb/>temporibus, quolibet tempore quartam partem. Et si burgum fieret ipso
+<lb/>loco tunc eisdem terminis solverem modios sex ; et finitis predictis duodecim
+<lb/>annis, debeo dimittere molendinum ipsum in eo vel meliori statu quo nunc
+<lb/>est, bene molens.
+<lb/>Ad quorum molendini et bacterii factionem et manutentionem pos-
+<lb/>sim capere marrinum competens in nemoribus ipsius domini episcopi...
+<lb/>Datum et actum Lausanne die octava mensis novembris anno Domini
+<lb/>millesimo trecentesimo trigesimo.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C IV 231 (Parchemin original) </p>
+      </div>
+      <div>
+        <p>Fragment du sceau de l'official. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

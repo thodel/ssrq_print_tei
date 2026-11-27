@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance sur la vente au détail des produits (identique à l’ordonnance 366)</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-378-1</idno>
+        <idno type="uuid">49236dfb-6e4d-4b2a-8a67-55fb56bec4ec</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc001060" xml:lang="de">Fribourg</settlement>
+            <repository xml:lang="de">Staatsarchiv Freiburg</repository>
+            <idno xml:lang="de">StAFR Législation et variétés 5 a</idno>
+          </msIdentifier>
+          <head>Ordonnance sur la vente au détail des produits (identique à l’ordonnance 366)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1428-12-13" calendar="julian">[1428 décembre 13]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 289), Nr. 378; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="289" facs="0302"/>
+      <div>
+        <p><lb/><note>fol. 105</note>Contre les revendiours
+<lb/>Remembrance que ou jour, en l'an<note>Logiquement la date à laquelle le lecteur est renvoyé est celle de l'acte précédent, soit le 7 octobre 1421. Mais la même ordonnance copiée sous 366 renvoie, quant à elle, à la date du 13 décembre 1428. Il existe donc une incertitude pour les ordonnances dont la date ne figure pas en entier dans le texte.</note> et en la presence deis quels dessus, est con-
+<lb/>cordablemant ordunaz per conseil et LX que nul revendiour, estrange ou privaz,
+<lb/>non devraz achitaz en nostre ville aucounnes frites 'por revendre', le sambady
+<lb/>forque après mye jour. Et ly revendiour des frumages, de seray ou de buro non
+<lb/>devront auxi achitey pour revendre forque lo sambady après meye jor. Et ly quel
+<lb/>qui feroyt le contraire doit estre condamptey, tantes foy quantes foy ly contraire
+<lb/>avendroyt, ou ban de XX s. laus. a recovrer per le burgermeister per clamme ou
+<lb/>notesce.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>B<hi rend="sup">1</hi>: AEF, Législation et variétés 5 a (dite 1<hi rend="sup">ère</hi> collection des lois), fol. 105, n° 378. Autre copie, fol. 103, n° 366. Reg.: R.D., 7, p. 258. </p>
+      </div>
+      <div>
+        <p>a Cancellé. – Au-dessus du titre, main de F. Gurnel: Grempler, furkouffer. – Dans la marge gauche, d'une autre main: Scripta est in folio precedenti.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

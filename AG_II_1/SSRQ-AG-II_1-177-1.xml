@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sönderung des Weidgangs mit Rupperswil</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-177-1</idno>
+        <idno type="uuid">1d09de5e-d114-414a-99da-415d2ce6361b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Sönderung des Weidgangs mit Rupperswil</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Spruch zwischen den gmeinden Sur, Buchs vnd Ror, fo alles ein gmeind, sowie der gmeind Hutzenschwil einerseits und der gmeind Rubenschwyl andererseits, die im Weidgang mit den Nachbarn etwas</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1606-08-28" calendar="unknown">1606 VIII. 28./IX. 7</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 459–460), Nr. 177; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="459" facs="0479"/>
+      <div>
+        <p><pb n="460" facs="0480"/><lb/>vortheils haben vnd bruchen möchte, dahin gehend, daß die klagenden
+<lb/>Gemeinden eines Theils vnd die beklagte Gemeinde andern Theils aller
+<lb/>dingen irer thwing vnd baann in holtz vnd veld mit den schwynen
+<lb/>in acharum old anderen zytên, deßglichen mit gehürntem vech hie-
+<lb/>mit von einanderen gefünderet vnd vnderscheiden fyn, einanderen
+<lb/>in jedese thwing vnd circk nit ze weyden haben, sunder jeder theil
+<lb/>vff dem fynen blyben solle. Folgen Bestimmungen über die vnder-
+<lb/>hagung old grabens vnd die Unterhaltspflicht des wärschafften hags.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 70,5/50,2 cm im Gemeindearchiv Sur; das Siegel des Landvogts <persName>Peterman</persName> von Wattenwyl ist — stark beschädigt — eingehängt, Unterfertigung von <persName>Marx Bäfchlin</persName>, Landtschryber zu Lenzburg. Doppel im Gemeindearchiv Ruppertsil. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

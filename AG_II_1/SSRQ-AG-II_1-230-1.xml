@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weidgang</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-230-1</idno>
+        <idno type="uuid">5183dce0-9df7-4961-bc91-6ef5fadffdb7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weidgang</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Hans Meyer, Schultheiß zu Lenzburg, mit sechs aus dem Rate als Bevollmächtigte der Stadt und Christoph Esinger, Herr zu Wildegk und Möriken, mit dem Untervogt Ulrich Buman und drei Geschwornen des Dorfes Möriken namens desselben vertragen sich wegen der Nutzung des Lindholzes, zwischen Lenzburg, Möriken und Otmarsingen gelegen, da- hin, daß Holz und Feld ausgesondert und verzäunt werden soll nach begriff beider marchsteinen vnd lachen und daß jede Partei nur noch ihren Teil weiden und nutzen soll. Die Strecken, die jeder Ort zu zäunen hat, werden im einzelnen festgestellt und bestimmt, wie ein Teil den andern verhalten soll, die Zäune in guten Stand zu versetzen.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1555-02-11" calendar="julian">1555 II. 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 572), Nr. 230; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="572" facs="0592"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. im Stadtarchiv Lenzburg: Urk. 76; die Siegel der Stadt und Effingers hängen. Auf der Rückseite findet sich ein Nachtrag vom 16. III. 1599: Lenzburg 15 und <placeName>Möriken</placeName> setzen den Einung für überweidendes Vieh auf einen halben Batzen vom Haupt fest, wovon 4 Haller dem Forster und der Gemeinde 1 Schilling werden soll, Schadenersatz vorbehalten. Abschriften: Handveste I 82, II 173 daselbst. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

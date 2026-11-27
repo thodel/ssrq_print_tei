@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Herrschaft Strättligen. Die Stadt Bern behauptet ihre Hochgerichtsbarkeit in der Herrschaft Strättligen</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_11-568-1</idno>
+        <idno type="uuid">24bc20d0-b69a-4e4b-83b5-73fa56c9a75c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A II 4</idno>
+          </msIdentifier>
+          <head>Herrschaft Strättligen. Die Stadt Bern behauptet ihre Hochgerichtsbarkeit in der Herrschaft Strättligen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1469-12-11" calendar="julian">1469 Dezember 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 973), Nr. 568; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="973" facs="1076"/>
+      <div>
+        <p><lb/>Im Rat von Bern: Dannacher nam man für die sach gegen den von <persName>Bübenberg</persName>
+<lb/>und von <persName>Stein</persName> der herrschaft Strettligen halb [...] Haben min herren gerâten und
+<lb/>beslossen, das si bi den hohen gerichten der herrschaft Strettligen wellen be-
+<lb/>liben, doch usgescheiden die hohen gericht zů <placeName>Wattenwyl</placeName>, so verr die giend,
+<lb/>dabi si min herren wellen lassen beliben.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABE, A II 4 (Nr. 5), 155. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Nachdem beim Verkauf der Adelsherrschaft Strättligen 1411 (s. Nr. 549) nur die Niedergerichtsbarkeit (Twing und Bann) verurkundet wurde, anders als bei der Herrschaft Wattenwil mit hoher und niederer Gerichtsbarkeit, erscheinen in der Verkaufsurkunde um den Herrschaftsteil der Brüder vom Stein 1467 (s. Nr. 566, a) in der summarischen Aufzählung plötzlich Stock und Galgen generell unter den Herrschaftsrechten. Vermutlich machte auch <persName>Adrian von Bubenberg</persName> Hochge- richtsrechte geltend, zumal beim Verkauf der Herrschaft durch den Sohn Adrian 1499 (Nr. 580) dieselbe summarische Aufzählung Stock und Galgen allgemein anzuzeigen scheint. Gegen diese Aufwertung wendet sich der Rat von Bern, der ab 1388 die Hochgerichtsbarkeit im Landgericht Seftigen, der ehemaligen Landgrafschaft Aarburgund, ausübte, zu der auch die Herrschaft Strätt- ligen gehörte. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Accord avec Berne et Fribourg au sujet d'un gibet dressé entre Faoug et Avenches</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-52-1</idno>
+        <idno type="uuid">55b281fe-f3fe-4900-92b8-129ba9ad2390</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C IV 683</idno>
+          </msIdentifier>
+          <head>Accord avec Berne et Fribourg au sujet d'un gibet dressé entre Faoug et Avenches</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1520-01-01" to-custom="1520-12-31" calendar="julian">30 XI 1520</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 52; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="51" facs="0083"/>
+      <div>
+        <p><lb/>Nos <persName>Sebastianus de Montefalcone</persName> episcopus lausannensis et princeps
+<lb/>etc ex una et nos scultheti et consules urbium bernensis et frybourgensis
+<lb/>altera parte presentium tenore notum facimus universis quod cum inter nos
+<lb/>dissensiones et controversie forent exorte occasione cujusdam patibuli
+</p>
+        <p><pb facs="0084"/><lb/>prope villagium de Foz per officiaros nostri prefati episcopi lausannensis
+<lb/>noviter erecti et deinde a nonnullis singularibus personis oppidi Mureti
+<lb/>destructi et abscisi. Evenit ut nos cupientes errores quoscunque cohibere et
+<lb/>in bona et amicable vicinitate permanere, huiusmodi officiariorum et sub-
+<lb/>ditorum nostrorum innovata et atemptata invicem compensare et eadem
+<lb/>pristinum et antiquum in statum reducere volumus. Ita ut id totum nulli
+<lb/>nostrarum partium circa pretensam et assertam querelam et iurisdictionem
+<lb/>nihil preiudicii, damni seu lesionis inferre quinymo huiusmodi attemptata
+<lb/>et innovata que circa nostrarum partium tanquam superiorum consensum
+<lb/>et voluntatem processerunt, nullam firmitatem, robur et efficaciam habere.
+<lb/>Verum nos ambe partes nostrarumque subditi invicem pro antiquo more
+<lb/>et consuetudine hactenus observata procedere et conversare debemus omni
+<lb/>dolo et fraude exclusis.
+<lb/>In vim presentium literarum sigillis nostrarum antedictarum partium
+<lb/>munitarum, datarum ultima novembris anno Domini millesimo quingen-
+<lb/>tesimo vigesimo.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C IV 683 (Parchemin original) </p>
+      </div>
+      <div>
+        <p>51 </p>
+      </div>
+      <div>
+        <p>Sceaux manquants de l'évêque et de <placeName>Fribourg</placeName>. Fragment du sceau de Berne. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

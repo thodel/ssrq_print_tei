@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzug</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-4.6-1</idno>
+        <idno type="uuid">fd7b3672-c91c-47f5-925f-813c1ece3b81</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Einzug</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1570-01-01" to-custom="1634-12-31" calendar="unknown">1570-1634</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 154), Nr. 4; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="154" facs="0172"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb facs="0173"/>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Die Gemeinde Brüsten scheint um 1570 einen Einzugbrief erhalten zu</hi> <hi rend="italic">haben, der ein Einzugsgeld von 6 fl. vorschrieb. Dem Wortlaut nach ist er</hi> <hi rend="italic">nicht überliefert. Vgl. Akten „Einzugsachen“ im St. A. Z., A. 99. 1.</hi> <hi rend="italic">Ein neuer Brief ward ihr 1587 April 19. erteilt: Der zürcherische</hi> <hi rend="italic">Angehörige und der frühere Gemeindegenoffe entrichten fortan 20 ß, der</hi> <hi rend="italic">nichtzürcherische Eidgenoffe 40 ß zu Einzug, letzterer überdieß ebensoviel</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Ende von Blatt 5. ^{b} sic. Verschrieben für geschwornen.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Ein gleiches geschah 1632 1^{er}bruar 18. Ebend. fol. 18.</hi> </p>
+      </div>
+      <div>
+        <p>dem Landvogt auf Kiburg als Schirmgeld (Kanzleiabschrift, St. A. Z., A. 99, 1). Am 4. Dezember 1634 sodann wurde von BM. und R. der Stadt Zürich das Einzugsgeld auf 80, bezw. 160 fl. erhöht (Konzept, ebend. A. 99. 1). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

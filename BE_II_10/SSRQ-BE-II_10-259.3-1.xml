@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Madiswil</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_10-259.3-1</idno>
+        <idno type="uuid">ca5ea87c-c9e6-4177-bfbf-13b63e631dc8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A I 413, 788</idno>
+          </msIdentifier>
+          <head>Madiswil</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1672-10-15" calendar="unknown">1672 Oktober 15</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/10 (Das Recht im Oberaargau. Landvogteien Wangen, Aarwangen und Landshut, Landsvogtei
+    Bipp, S. 486–487), Nr. 259c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_10/BE_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="486" facs="0567"/>
+      <div>
+        <p><lb/>SchuR erteilen den Erben des verstorbenen Jakob Anderegg auf deren Begehren
+<lb/>das Tavernenrecht, in ansechen derselbe bei seiner lebzeiten daselbsten wirt-
+</p>
+        <p><pb n="487" facs="0568"/><lb/>schafft gehalten und seine behausung darzu eingerichtet und weilen durch unsere
+<lb/>ao. 1628 außgangne oberkeitliche wirthen ordnung und reformation daselbst zu
+<lb/>Madißweil ein wirtschafft zügelassen wirt [...] Tavernenzins ein Gulden jährlich
+<lb/>ans Schloss Aarwangen. Datum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABE, A I 413, 788. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Weitere Tavernenrechte: 1641 September 27. SchuR von Bern haben, wylen <persName>Hanß</persName> Büttiger zum würten unthugentlich, dem <persName>Felix Holenwäg</persName> bewilliget, zue Dunstetten zewirten [...] (StABE, A II 394, 120); 1648 Januar 10. Tavernenrecht für Melchnau (StABE, A II 410, 12); 1667 Okto- ber 19. Das am 24. Juli 1667 erteilte Tavernenrecht in Roggwil wird, dieweilen verstandner maßen er [Lantz] mehrers nit als das pintenschenk recht begehrt und bereits eine Taverne am Ort existiert, kanzelliert, im übrigen aber ihne bey dem pintenschenk rechten ohne außhenkenden schildt einfaltig verbleiben zelaßen (StABE, A II 467, 303); 1692 April 22. Dem Abt von St. Ur- ban wird von SchuR von Bern das Tavernenrecht zu Murgenthal bestätigt gegen den Anspruch des Landvogts von Aarburg (Original: StA Luzern, URK 635/12647); 1748 Juni 14. Auf Ersu- chen des Herrschaftsherrn von Thunstetten, <persName>Peter Thierry</persName>, des Rats von Müllhausen, wird das zu Thunstetten albereits errichtete pintenschenk[recht] von SchuR von Bern bestätigt und neu konzes- sioniert [...] (StABE, A I 413, 788 f.; Abschrift: GdeA Thunstetten, Dokumentenbuch 19. Jh., S. 11 f.). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

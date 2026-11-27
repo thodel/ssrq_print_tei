@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Keine Geistlichen als Bürger</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-264-1</idno>
+        <idno type="uuid">4ab2c0f6-bee9-456c-8919-812c4f2ad744</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 107r: Eintrag Egloff Etterlins zu 6^{a}, que^{a} fuit vigilia beatorum Petri e</idno>
+          </msIdentifier>
+          <head>Keine Geistlichen als Bürger</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1437-06-28" calendar="julian">1437 Juni 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 241–242), Nr. 264; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="241" facs="0291"/>
+      <div>
+        <p><lb/>Uff hütt hant ret und hundert, da si gesamlot by ein andern waren, von bett we-
+<lb/>gen der von <placeName ref="loc000566">Underwalden nid dem wald</placeName> und ouch von <persName>Arnoltz</persName> amm Stein wegen,
+<lb/><persName>Heinr</persName>. amm Stein, der hern Hansen Fryen ze tod erschlagen hatt, <hi rend="sup">1</hi> unsre statt und
+<lb/>gericht erlöst, also dz er mag jn <hi rend="sup">1</hi> unser statt und gerichten wandlen, doch mit der
+<lb/>bescheidenheit, wenn der jung, Ulis Fryen seligen sun, ze sinen tagen kumpt, dz
+<lb/>jm denn sin recht vor sol behalten sin nach unser stattrecht und unsers geschwor-
+<lb/>nen brieffs sag, etc.
+</p>
+        <p><pb n="242" facs="0292"/><lb/>Und hant sich ouch da by erkent ret und hundert, dz wir keinen pffaffen noch
+<lb/>münch für unser bürger nit haben wellen, und versinnent sich ouch, dz si vor untz
+<lb/>her ouch jn unser statt nie für burger gehebt sint.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 107r: <hi rend="italic">Eintrag Egloff Etterlins zu 6^{a}, que^{a} fuit vigilia beatorum Petri et Pauli =</hi> <hi rend="italic"> [1437] Juni 28.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> Davor gestrichen an. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

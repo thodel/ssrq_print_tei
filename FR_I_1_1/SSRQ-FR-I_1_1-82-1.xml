@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Citation vor Gericht</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-82-1</idno>
+        <idno type="uuid">863be207-83e6-4941-a6d5-7a3a52f54e13</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Citation vor Gericht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1400-01-01" to-custom="1400-12-31" calendar="julian">1400 I 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 147–148), Nr. 82; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="147" facs="0171"/>
+      <div>
+        <p><lb/>Terciadecima die mensis ianuarii anno domini millesimo CCC<hi rend="sup">mo</hi>
+<lb/>nonagesimo nono statutum est per <persName>Oddoninum Asinerii</persName>, domesellum,
+<lb/>aducatum Mureti, consulesque et communitatem predicti loci, quod
+<lb/>quislibet potest euocari ad iudicium seu placitum de Mureto et citari
+<lb/>ad quamlibet diem, salua dominica, et consequenter clamare super
+</p>
+        <p><pb n="148" facs="0172"/><lb/>citato; dum tamen clama fit ratione debiti uel conuentionum pro
+<lb/>facto hereditatis, debetur placitare prout hactenus consuetum est. Et
+<lb/>est duraturum prefens statutum donec ad proximum festum episphaniæ
+<lb/>domini tantum.<note>mercari wiederholt. 2 sic; vor avenam ist ad gestrichen.</note>
+<lb/>5
+<lb/>Satzungen IV S. 36.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

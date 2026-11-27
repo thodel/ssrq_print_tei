@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Censuré des imprimés</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-977-1</idno>
+        <idno type="uuid">c159788d-fe1a-4530-9205-1c4153db7c94</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Censuré des imprimés</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1559-01-16" calendar="julian">16. I. 1559</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 87), Nr. 977; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="87" facs="0111"/>
+      <div>
+        <p><lb/>Sur ce que par l'organe de maistre <persName>Loys Henoc</persName>, ministre, et
+<lb/>mons^r de Beze a esté proposé que les impressions qui sortent de
+<lb/>ceste cité ont grande authorité partout où [il y] a des fideles, mais
+<lb/>qu'il y a du dangier, car des aucuns corrigeans mettent des erreurs
+<lb/>et choses mauvaises. Pour à quoy obvier il seroit bon que ceux que
+<lb/>presenteront des copies les signent et qu'elles soient communiquees
+<lb/>aux ministres, qui commettront la vision à deux ou troys qui en rap-
+<lb/>porteront et les signeront, à peyne de la vie, s'il plaist à MM. qu'il
+<lb/>s'en face ainsi. Arresté que quant aux livres on s'en tient à leur
+<lb/>advys, et soit ainsi fait pour l'advenir.
+<lb/>R. C., vol. 54, fol. 357 v^o.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

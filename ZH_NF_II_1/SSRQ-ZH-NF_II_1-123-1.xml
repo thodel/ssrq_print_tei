@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Übergabe des niederen Gerichts an die Stadt Zürich</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-123-1</idno>
+        <idno type="uuid">b6834556-06e4-4eac-843f-52428d572d8c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH B VI 252 fol. 49, Ratsbuch</idno>
+          </msIdentifier>
+          <head>Übergabe des niederen Gerichts an die Stadt Zürich</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Regest: Egli, Actensammlung, S. 840, Nr. 1722.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1530-11-24" calendar="julian">1530 November 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 291), Nr. 123; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="291" facs="0319"/>
+      <div>
+        <p><lb/>Es sind vor minen herren erschinnen gemeiner caplanenn der gestifft zum
+<lb/>Grossen Munster ersam vollmechtig anwelt unnd habent jnenn jre nidem gericht
+<lb/>zû Oberglatt, so sy vormaln von j[unker] <persName>Jacob</persName> Meyßenn sampt dem zechendenn
+<lb/>erkoufft luth eins rodels, fur eigen ubergeben unnd zûhanden gestelt, mit pitt, die
+<lb/>biderben luth alweg zum bestenn und jn gnaden zûbedenckenn. Daruff mine her-
+<lb/>ren die gericht gütlich angenommenn unnd den gesanten der capplanenn des
+<lb/>fruntlichenn danck gesagt, mit erpieten, das umb si sampt und sonders mit wil-
+<lb/>lenn zûbeschuldenn.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAZH B VI 252 fol. 49, Ratsbuch. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

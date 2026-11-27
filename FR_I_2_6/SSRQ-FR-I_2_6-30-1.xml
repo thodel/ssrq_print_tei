@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance relative à la taxe sur le vin</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-30-1</idno>
+        <idno type="uuid">bd9ab3f4-15db-4978-8376-4a13fae6de56</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordonnance relative à la taxe sur le vin</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1368-11-26" calendar="julian">1368 novembre 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 37), Nr. 30; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="36" facs="0049"/>
+      <div>
+        <p><lb/>Que li vin que un descharge dix un cher sus l’autre
+<lb/>Remembrance que li advoyé, li consed, li LX et li II<hi rend="sup">c</hi> de Fri bor hont ordoney la
+<lb/>dymeinge après la Sainte Katherine, en l’an LXVIII<hi rend="sup">o</hi>, que li quez de nostre vile
+<lb/>ou de nostre seignyorie descharge vin dix ‘un’ cher sus autre dedant nostre vile et
+<lb/>nostre termeyne, qu’il payet incontinant les melles de sel vin.
+</p>
+        <p><pb n="37" facs="0050"/><lb/>Item, li quez de nostre vile et segnyorie de Fribor amoyne vin et lo layse I jor
+<lb/>et une noyt en nostre vile ou nostres termeinos et puis lo moyne furs de nostre
+<lb/>segnyorie, qu’il ausy payet les melles de cel vin qu’il inmenere. <note>Cancellé. – Dans la marge gauche, main de 1466: Vacat.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Ed.: R.D., n° 226. </p>
+      </div>
+      <div>
+        <p>Litt.: E. Seewer, Die Bedeutung des Weins im spätmittelalterlichen Freiburg im Uechtland, dans FG, 64, 1985/86, p. 7–106, notamment p. 47 à propos des „melles“. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

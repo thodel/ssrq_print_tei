@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fischenzen in der Limmat</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-16.3-1</idno>
+        <idno type="uuid">f5c59b5c-8d99-4ccf-9c95-de0ec4f15ac1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Fischenzen in der Limmat</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Die Gemeinde Altstetten erkaufte 1584 Oktober 31. u. a. von Hans Nötzli zu Höngg, Simons sel. Sohn, dessen fischenzen in der Limmat, stosst oben an Hansen Frytag in Höngg fischenzen, nebenhald an mülligiesen,2 unden an Üli und Anderes der Zwyflen fischenzen und überhin an Lien- harten Vögelis Augustyner und Altstetter güter (Or. G. A. Altstetten).</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1584-10-31" calendar="unknown">1584 Oktober 31</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon), Nr. 16; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="305" facs="0325"/>
+      <div>
+        <p><pb facs="0326"/><lb/>Später, 1600 Mai 29., erwarb sie von <persName>Andreas Zweifel</persName> auch dessen
+<lb/>Fischereigerechtigkeit in der <placeName>Limmat</placeName> — stoßt oben an deren von <placeName>Altsteten</placeName>,
+<lb/>unten an des <orgName ref="org007811">closter Far</orgName> vischentzen — sowie die vischentzen in dem <placeName>mülli</placeName>-
+<lb/>gießen<note>Vgl. den Entscheid von B. M. und R. dat. 1569 Dezember 7., oben n° 12 S. 298.</note> (Kopie, G. A. Altstetten). Beide waren Lehen vom Stifte <placeName>Wettigen</placeName>.<note>Vgl. die folgende Anm. Rechtsquellen des K. Zürich 1. 20</note>
+<lb/>Durch ein Abkommen mit Fahr ward 1677 September 1. das Lanzen-
+<lb/>reimer wuhr<hi rend="sup">3</hi> als Grenze bestimmt und diese uf beiden syten an der Limmat
+<lb/>gradwerts vor einandern überhin durch gehauwene marchstein kennlich ge-
+<lb/>macht (St. A. Z., A. 83).
+<lb/>Die Altstetiner Limmatfischenz ging 1892 an den Staat über.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

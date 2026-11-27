@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Erster Eintrag</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-141.1-1</idno>
+        <idno type="uuid">41dfbdc9-f266-48cb-8052-694c41b92bf1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 426r: Eintrag Melchior Russ d. Ä. nach fritag vor Marie Magdalenen anno etc. l</idno>
+          </msIdentifier>
+          <head>Erster Eintrag</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1476-07-19" calendar="julian">1476 Juli 19 — August 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 166–167), Nr. 141a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="166" facs="0214"/>
+      <div>
+        <p><lb/>Den varenden frôwenn jst gonnen, die unverschamitten frôwen, so offenlich
+<lb/>dirnen sint und umb dz pfenwert werchenn mogen, jn dz frôwen hus ziechen,
+<lb/>doch nit e und vor dz sy minen herrenn zû erkoneu geben, wel die sint. Bedunckt
+<lb/>dann min herrenn, dz sy schuld haben und jnen das erloupt wird, so mogen sy die
+<lb/>selben jn dz frôwen huß züchen. Doch sollen sy von sômlichen frôwen usser dem
+<lb/>hus dehein zinß – und dann alssou laussen sitzenn. Als<note>Wohl verschrieben für also. b Bricht ab. c Davor gestrichen tag.</note> ist jnen jettz gonnen die
+<lb/>jung <persName>Voglerin</persName> und –<note>entsprechen inhaltlich der Nr. 47 (oben). Vgl. auch oben Nr. 90 Art. 1, Nr. 120 und unten Nr. 305.</note>.
+<pb n="167" facs="0215"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 426r: <hi rend="italic">Eintrag Melchior Russ d. Ä. nach fritag vor Marie Magdalenen anno etc.</hi> lxxvj<hi rend="sup">o</hi> = 1476 Juli 19, vor sant Partlomes abent<hi rend="sup">c</hi> = [1476] August 23. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Die Nrn. 141a,</p>
+      </div>
+    </back>
+  </text>
+</TEI>

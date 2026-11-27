@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Revendeurs. — Marchands de fromages</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2469-1</idno>
+        <idno type="uuid">4a872a29-725c-4300-aef0-0cfac2e2c5f7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Revendeurs. — Marchands de fromages</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1678-11-09" calendar="unknown">9. et 15. XI. 1678</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 455–456), Nr. 2469; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="455" facs="0495"/>
+      <div>
+        <p><lb/>A esté mandé à monsieur le lieutenant d'empescher que tant les
+<lb/>revenderesses que les hostes et cabaretiers ne viennent aux marchés
+<lb/>jusqu'après dix heures et de ne souffrir aux vendeurs de fromages
+<lb/>de se trouver aux places publiques ny y exposer cette denrée en
+<lb/>vente.
+<lb/>R. C., vol. 178, p. 361.
+</p>
+        <p><lb/>C. O., 15 novembre 1678.
+</p>
+        <p><lb/>Arresté qu'on demeure à la derniere resolution qui ne regarde
+<lb/>que les vendeurs de fromages qui n'ont point de boutiques establies
+<lb/>et qu'il sera mandé au seig^r lieutenant de marquer une place comme
+<lb/>il jugera à propos à ceux qui n'ont point de boutiques, pour y vendre
+<lb/>leurs denrées, en tant qu'ils ne les survendront pas et n'useront
+<lb/>d'acapparrements ni acheter des fromages dans la ville, à forme de
+<lb/>l'arrest de 1667^1.
+<lb/>R. C., vol. 178, p. 365.
+<pb n="456" facs="0496"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^1 Arrest du 16 novembre 1667 (R. C., vol. 167, fol. 105 v^o) permettant aux fromagers de vendre leurs fromages sur des chariots au Molard. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

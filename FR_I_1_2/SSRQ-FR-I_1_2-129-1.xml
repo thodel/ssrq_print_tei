@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Vente du vin</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1932-01-01" to-custom="1932-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_2-129-1</idno>
+        <idno type="uuid">fea27331-ae8b-4c7c-86d7-3d59064729b4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Vente du vin</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1558-01-01" to-custom="1558-12-31" calendar="julian">1558 X 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 204–205), Nr. 129; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="204" facs="0226"/>
+      <div>
+        <p><lb/>Apres disné au dit jour [le vendredi apres la feste sainct Gall]
+<lb/>lesdictz seigneurs bourgeois et conseilliers de la dicte ville estants
+<lb/>congregés ensemble pour metre ordre au bien publicque de la ville,
+<lb/>fut reassemblé ledit conseil et fut faict par eulx les ordonnances
+<lb/>soubz dictes:
+<lb/>Premierement que nul hoste de ladite ville ne du ressort d'icelle
+<lb/>ne doibje vendre pot de vin du vin de <placeName>Font</placeName> plus haut de neuf
+<lb/>denyers, le vin de la costa de <placeName ref="loc007785">Neufchastel</placeName> dix denyers le pot, et le
+<lb/>pot de vin de la <placeName>Vaux</placeName> xiii denyers, soubz la poyine d'encorir le
+<lb/>ban d'estatu.
+<lb/>Item a esté ordonné que nult hoste de la dicte ville et ressort
+<lb/>d'icelle ne doibje vendre vin de la Vaux et de pays ensemble estans
+<lb/>en vng mesme cellier, sinon estant a part, soubz le ban acoustumé,
+<lb/>et en vendant ledit vin que lesdits hostes ne le doibjent mecler sinon
+<lb/>vendre jouxte ce qui sort de la bosse, soubz la poyine d'enchesir
+<lb/>audit ban.
+<lb/>Arch. d'Estavayer, M. C. vol. 4, fol. 44.
+<pb n="205" facs="0227"/></p>
+      </div>
+    </body>
+  </text>
+</TEI>

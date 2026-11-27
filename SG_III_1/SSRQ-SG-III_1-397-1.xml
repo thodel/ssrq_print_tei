@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Formula praesentandi capellanum</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-397-1</idno>
+        <idno type="uuid">5569b959-cc6d-43d5-9356-5cd0424048f4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Formula praesentandi capellanum</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1682-02-12" calendar="unknown">12. Februar 1682</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 543), Nr. 397; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="543" facs="0576"/>
+      <div>
+        <p><lb/><persName>Augustinus</persName>, monasterii Einsidlensis abbas et sancti Romani imperii prin-
+<lb/>ceps, hisce notum facimus, nos honorabilem et devotum sacerdotem saecu-
+<lb/>lare, dominum <persName>Georgium Lampert</persName>, praevia sui parochialis beneficii in Gau-
+<lb/>ven, Curiensis dioecesis, commutatione cum <persName>Mauritio Volmlin</persName>, Constantiensis
+<lb/>dioecesis sacerdote et in Caltbrunnen antehac capellano, facta, ad capellaniam
+<lb/>curatam in Caltbrunnen mensae nostrae abbatiali unitam dicto modo vacan-
+<lb/>tem omni meliori forma et iure nobis competente deputasse et constituise. Et
+<lb/>quia praefatae capellaniae ex fundatione incumbit, ut parocho ibidem cons-
+<lb/>tituto in cura animarum assistat, praefatum a nobis deputatum sacerdotem
+<lb/>Georgium Lampert illustrissimo ac reverendissimo domino, domino episcopo
+<lb/>Constantiensi, eiusve in spiritualibus vicario generali pro admissione ad illud
+<lb/>beneficium una cum facultate ad sacramentorum administrationem necessa-
+<lb/>ria, hisce praesentamus. (<hi rend="italic">Schlußformel.</hi>)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Konzept</hi> im Stiftsarchiv Einsiedeln, H·Q 14; ein erstes <hi rend="italic">Konzept</hi> ebendort, ursprünglich schon gesiegelt und mit der Unterschrift des Abtes Augustin versehen. Diese erste Formulierung wurde dann abgeändert. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

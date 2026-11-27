@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Vente de droits à Bussigny et Ecublens à l'évêque</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-161-1</idno>
+        <idno type="uuid">bea0cdff-276f-4170-8d3a-d14eaf6cc0ee</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Vente de droits à Bussigny et Ecublens à l'évêque</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>161. Vente de droits à Bussigny et Ecublens à l'évêque de Lausanne, Sébastien de Montfalcon. 5 avril 1520</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1520-01-01" to-custom="1520-12-31" calendar="julian">5 IV 1520</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 161; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="165" facs="0197"/>
+      <div>
+        <p><lb/>Nos Ludovicus et Petrus de <persName>Russino</persName> fratres condomini de Boctens ...
+<lb/>vendidimus et quilibet nostrum in solidum vendimus ... titulo perpetue ac
+<lb/>simplicis venditionis prout melius fieri potest ... reverendissimo in Christo
+<lb/>patri et domino, domino Sebastiano de Montefalcone miseratione divina
+</p>
+        <p><pb facs="0198"/><lb/>Lausanne episcopo et principi ... iurisdictionem, homines, servitia, homa-
+<lb/>gia, census, directa laudemia, banna, clamas et alia nobis et predecessoribus
+<lb/>nostris quoque modo pertinentia et pertinere debentia in villagiis et territoriis
+<lb/>de <placeName>Bussignyez</placeName> et d'Escublens, in quibuscunque existant et quocunque
+<lb/>nomine nuncupentur, cum suis fondis, iuribus, actionibus, titulis, proprie-
+<lb/>tatibus, iuhanciis, pertinentiis et appendenciis universis et hoc pro bono,
+<lb/>iusto et legitimo precio duorum millium et tercentum florenorum, parvi
+<lb/>ponderis, quolibet floreno valente duodecim solidos Laus. ...
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AVL CV EE 321 (Copie sur papier contemporaine) </p>
+      </div>
+      <div>
+        <p>165 </p>
+      </div>
+      <div>
+        <p>166 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

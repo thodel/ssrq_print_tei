@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weide</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-48-1</idno>
+        <idno type="uuid">7a711718-b362-4cac-b30c-79d06f7167c5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weide</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1381-01-01" to-custom="1381-12-31" calendar="julian">1381 IV 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 72–73), Nr. 48; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="72" facs="0096"/>
+      <div>
+        <p><lb/>Electi super facto pascuorum presente aduocato terminandorum XXI<hi rend="sup">a</hi>
+<lb/>die aprilis anno domini millesimo CCC<hi rend="sup">mo</hi> octogesimo primo, consules:
+<lb/><persName>Franciscus Girardi</persName>, Anthonius multoris, Jo. <persName>Bûbo</persName> et Hugonetus
+<lb/>carnifex; communitas: Nicholetus Roffel, Henricus <persName>Changierre</persName>, Jo.
+<lb/><persName>Zigerli</persName>, Vlfchi de Altavilla et Petrus Nonans.
+<lb/>Statutum est et ordinatum in capella per aduocatum . . consules
+<lb/>et communitatem Mureti, quod quicunque contra prenomisatos verba
+<lb/>iniuriiosa uel contra ipsorum ordinationem maledicendo uel contra-
+<lb/>dicendo secerit, quocienscunque continget, committit bannum XX<hi rend="sup">u</hi>
+<lb/>solidorum lauf. et tenetur iniuriator verbis uel factis, si sit de villa
+<lb/>exat<note>sic.</note> villam per XV dies, si sit de extra villam intret villam per
+<lb/>XV dies, et recuperentur banna sine misericordia.
+<lb/>Item, die et anno predictis statutum est per predictos et ordi-
+<lb/>natum, quod cuiusque prenomisati per preconem preceperint, quod
+<lb/>remoueant sepes de supra pascnam, cum ipsis videbitur esse de pascna,
+<lb/>et non remouerint infra octo dies, postquam preco sibi preceperit,
+<lb/>elapsis octo diebus inobediens pro qualibet die sequente, sepe non
+<lb/>remota, committit bannum XX<hi rend="sup">u</hi> solidorum lauf.; et qui non remouerit
+<lb/>falces consimiliter.
+</p>
+        <p><pb n="73" facs="0097"/><lb/>Item, qui non remouerit domum de supra palceam, facto precepto
+<lb/>ut supra, infra XV dies, ex tunc committit bannum ut supra.
+<lb/>Satungen I S. 5.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1 uel — inducie über dem gestrichenen si possunt.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

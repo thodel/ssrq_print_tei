@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wuhrpflicht am Steinenbach</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-386-1</idno>
+        <idno type="uuid">5d0a6a26-a61a-4898-bbc4-cc2813abbda0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Wuhrpflicht am Steinenbach</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Aus einem Schiedsspruch zwischen den Gemeinden Kaltbrunn und Buchberg eines Teils und denen ab der Steinenbruck am andern Teil:</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1635-06-08" calendar="unknown">8. Brachmonat 1635</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 533), Nr. 386; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="532" facs="0565"/>
+      <div>
+        <p><lb/>[3] Zum dritten, diewil die ab der Steinenbruck und ihre fordern [!] ein
+<lb/>gewisse abteilung ihrer hüsern, gütern und wisen gemacht, so an der grossen
+<lb/>wuhrr und auch darunder, uf der <placeName>Auw</placeName> siten der Steinen, schuldig ze weehrn [!],
+<lb/>lutt ihrem Steinenrodell, so die zween Steinenvögt jederwilen bi handen:
+<lb/>Solchen hand wir auch für recht, creftig und notwendig erkennnt, und daß alle
+<lb/>die jetzmaln hierin verzeichnet und mit ihren hüsern, gütern und wisen ver-
+<lb/>schrieben stand oder auch die künftigen inhaber derselben, wo die immer ge-
+<lb/>sessen oder in welcher gmeind si wonhaft wern, und die zween <placeName>Steinenvögt</placeName>
+<lb/>notwendig sin bedunkte ze weehrn, ze wuhren oder die wuhrr zu beschirmen,
+<lb/>und daß dero jeder sine uferleite tagwerk sölle schuldig sin zu verrichten, nach
+<lb/>vermög des Steinenrodels, allmal bi zwei pfunden buß; und das der halb teil
+<lb/>einem landvogt und den landlüten, das ander halb teil den zweien Steinen-
+<lb/>vögten, zü der puren an der bruck eignen handen [, gehören.]
+<pb n="533" facs="0566"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Ortsarchiv Benken. Pergament 33 × 67 cm + 6 cm Falz. Siegel des Obmannes <persName>Johannes Müller</persName>, Landvogt im Gaster, hängt au Pergamentstreifen in Holzkapsel. Ein zweites Original im Ortsarchiv Kaltbrunn. Kopie im Staatsarchiv Schwyz, Fasz. 114, Nr. 83. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

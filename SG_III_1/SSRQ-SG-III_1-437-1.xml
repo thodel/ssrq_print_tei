@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zehntenverleihung</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-437-1</idno>
+        <idno type="uuid">3ebacd22-5fb3-41b0-8f1b-8f5819956319</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zehntenverleihung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1792-02-13" calendar="unknown">13. Hornung 1792</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 581), Nr. 437; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="581" facs="0614"/>
+      <div>
+        <p><lb/>Auf das Anhalten der Hofleute verleiht Abt <persName>Beat</persName> den großen und kleinen
+<lb/>Zehnten zu Kaltbrunn auf 6 Jahre Hofamann <persName>Martin</persName> Tiefenauer, Landrichter
+<lb/>Christian Zweifel und Landrichter <persName>Rudolf</persName> Tiefenauer, unter Solidarhaft, um
+<lb/>jährlich 400 Gulden, zahlbar je auf den zweiten tag hornungs, als an dem
+<lb/>heiligen liechtmeß fest, dergestalten, daß im falle die hofleute das geld, so man
+<lb/>zu bestreitung des alljährlichen zinses auf die zehendpflichtige güter legen wird,
+<lb/>nicht abstatten würden, so mögen alsdann die eingangs bemelten drei bürg
+<lb/>und zahlere den zehenden in natura für sich sammeln . . .
+<lb/>Sollend vorennannte 3 zehend beständern nach ihrem heute gemachten
+<lb/>teüren versprechen und eigenem anerbieten nebst gedachten 400 fl lehenzins
+<lb/>unter diesen sechs lehen jahren soviel baares geld annoch zusammenlegen, daß
+<lb/>daraus ihre pfarrkirchen zu Oberkirch anständig renoviret und verbesseret
+<lb/>werden könne.
+<lb/>Schließlich haben wir ihnen heute deutlich und ausdrücklich angezeigt, daß
+<lb/>nach verflossenen sechs lehen jahren die fürstl. stift (wir mögen alsdann leben
+<lb/>oder nicht) den zehenden in natura ohne einige nachsicht selbst ein-
+<lb/>ziehen lassen werden, ohne all fernern einwendungen und anhalten. (Schlußformel.)
+<pb facs="0615"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Stiftsarchiv Einsiedeln, H·YA 36. Siegel aufgedrückt, unter Papierdecke. Kopie ebendort. </p>
+      </div>
+      <div>
+        <p>Anmerkung: Vgl. Nr. 415 hiervor (1714, November 6.) und sodann in diesem Zusammenhang die Einkünfte des Stiftes bzw. des Pfarrers aus der Verleihung der Pfarrhofgüter (Lehenbrief von 1793, Wintermonat 9., Original im Stiftsarchiv Einsiedeln, H·M 25). Über den Zehntenloskauf von 1815 siehe Stiftsarchiv Einsiedeln, H. Y' A. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Dîmes</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2207-1</idno>
+        <idno type="uuid">fa7c1cf0-5859-49e9-831c-429d67fed3cc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Dîmes</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1666-06-11" calendar="unknown">11. VI. 1666</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 337–338), Nr. 2207; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="337" facs="0377"/>
+      <div>
+        <p><lb/>Ayant esté délibéré des propositions concernant les dîmes et
+<lb/>premierement sur les cautions, arresté que l'on ne recoive aucune
+<lb/>caution que les quatre commis en la <orgName>Chambre</orgName> n'y soyent; et s'il y
+<lb/>en a des parents et recusez, que l'on en subroge d'autres pour l'examen
+<lb/>des cautions, sur lesquels ayant à hesiter, il en soit fait rapport au
+<lb/>Conseil.
+<lb/>Que pour empescher les monopoles, il n'est permis d'estre plus
+<lb/>de quatre participes à un dîme, pour grand qu'il soit; et que, lors
+<lb/>que les dîmes se crieront pour estre expediés, messieurs les syndics
+<lb/>le declarent tout haut, afin que personne n'en pretendre cause d'igno-
+<lb/>rance; voire mesmes que personne ne pourra traicter moyennant
+<lb/>argent, paille, grain ou autrement comme que ce soit, pour empescher
+<lb/>de miser, à peine d'estre tenu pour monopoleur et comme tel chastié.
+<lb/>Et qu'en la Chambre des Comptes on fasse declarer par serment aux
+<lb/>22
+</p>
+        <p><pb n="338" facs="0378"/><lb/>admodiataires quels sont leurs associez et s'il y en a point qui s'en
+<lb/>soit sorti.
+<lb/>R. C., vol. 166, fol. 93.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

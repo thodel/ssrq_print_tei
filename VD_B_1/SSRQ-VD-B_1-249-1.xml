@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment du métral</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-249-1</idno>
+        <idno type="uuid">12fd55db-f158-4a6c-8c3d-34ce42fa4256</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment du métral</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1496-01-01" to-custom="1496-12-31" calendar="julian">25 II 1496</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 249; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="453" facs="0485"/>
+      <div>
+        <p><lb/>Anno Domini millesimo quatercentesimo nonagesimo quinto die vero
+<lb/>iovis festi sancti Mathei, vigesima quinta februarii, ... <persName>Iordanus Pignar</persName>
+<lb/>mistralis reportavit in consilio mensuras videlicet potum et dimidium potum
+<lb/>metalli pro vino vendendo ad tabernam; item pondus videlicet in lotono
+<lb/>scilicet pondus de <placeName>Troyes</placeName> completum. Item quinque sigilla cum manibrio
+<lb/>nemoris pro sigillando mensuras, videlicet sextum poti, quartum et tertium
+<lb/>unius poti et potum et dimidium potum. Item unum sigillum pro sigillando
+<lb/>eminetas molendinorum, item sigillum pro sigillando <hi rend="italic">leis livraul</hi>, item unum
+<lb/>sigillum pro sigillando mensuras potorum stangui, item sigillum pro quarte-
+<lb/>ronis et bichetis nemoreis sigillandis et iustificandis.
+<lb/>Que omnia promisit totiens quotiens opus fuerit et fuerit requisitus
+<lb/>per gubernatores et consilium apportare et presentare in consilio confitens
+<lb/>ipsa tenere et habere a communitate Lausanne et promisit nulli expedire
+<lb/>sine consensu consilii et sindicorum.
+<pb facs="0486"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AVL D 4, pp. 51 52 </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Cf. dans le même sens AVL D 4, pp. 303 et 521, 1502 et 1507, AVL D 6, pp. 2059-61, 1502. </p>
+      </div>
+      <div>
+        <p>453 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

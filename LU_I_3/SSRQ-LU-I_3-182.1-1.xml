@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Erster Eintrag</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-182.1-1</idno>
+        <idno type="uuid">89ff9941-ed63-4009-90aa-aa4519e3b1f3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 334r: Eintrag Melchior Russ d. Ä</idno>
+          </msIdentifier>
+          <head>Erster Eintrag</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1479-05-21" calendar="julian">1479 Mai 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 203), Nr. 182a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="203" facs="0251"/>
+      <div>
+        <p><lb/>Von der metzger und fleisch verkouffens wegen.
+<lb/>Uff fritag vor <persName>Urbane</persName> jm lxxviii<hi rend="sup">o</hi> jar hant rât und hundert den metzgerenn
+<lb/>untz uff jr wider rüffen gonnen und erloupt, dz sy mogen geben gůt veis ochssen
+<lb/>fleisch, so ein usbund jst, umb vij hlr. und gůt kalben old jung ochssen fleisch,
+<lb/>so ein usbund ist, ein pfund umb vj hlr., des glich kalb fleischs, so ein usbund ist,
+<lb/>ein pfund umb vj hlr., ob es<note>Davor gestrichen j.</note> alles als gůt ist und die schetzer dz alssso schetzzenn,
+<lb/>dann die fleisch schetzer sond gewalt haben, dz fleisch ze schetzen nach dem es
+<lb/>jst, ein pfund umb vij, vj, v, vier old iij hlr. old – ist es als bôs, dz es des mercktz
+<lb/>nit wirdig ist – heisen dannenn tragenn. Und rât und hundert wellen ouch die
+<lb/>fleisch schetzzner, wie sy dz fleisch schetzzenn, dar by hanthaben und schirmenn.
+<lb/>Mann sol jnen ouch by jren eiden gebietten, dz fleisch ze schetzen nach dem es
+<lb/>gůt old arges ist, als ob stâd. – Und sômlchs sol bestann bis uff unser wider
+<lb/>rüffen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 334r: <hi rend="italic">Eintrag Melchior Russ d. Ä.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Wiederholt unten in Nr. 338 Art. 64 (dort im Anschluss an die Abschrift von oben Nr. 108). – Zu den Fleischpreisen zuletzt oben Nrn. 169, 177, vgl. unten Nrn. 232, 276. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

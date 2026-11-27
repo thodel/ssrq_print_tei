@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>„Eherecht“</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-65-1</idno>
+        <idno type="uuid">59112672-5527-4503-bdb6-809b746dd6d2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU COD 3655</idno>
+          </msIdentifier>
+          <head>„Eherecht“</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1400-01-18" calendar="julian">1400 Januar 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 154–155), Nr. 65; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="154" facs="0229"/>
+      <div>
+        <p><lb/>Die rete, die hundert und ein gemeinde sint einhelleklich überein komen, daz für
+<lb/>dihin weder ein man sin erecht in sins elichen wibes gūt noch ein frōwe ir erecht
+<lb/>in irs elichen mannes gūt nüt e sol nemen, denne so ietweders rechten gelten
+<lb/>vergulden wirt. Actum dominica proxima ante Conversionem sancti <persName>Pauli</persName> anno
+<lb/>domini m<hi rend="sup">o</hi> cccc<hi rend="sup">o</hi>.
+<pb n="155" facs="0230"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU COD 3655 („Ältestes Bürgerbuch“) fol. 51r: <hi rend="italic">Eintrag Johannes Forschers (Druck).</hi> – StALU COD 1245 von 1573, fol. 51v: <hi rend="italic">Abschrift / Paraphrase Renward Cysats mit der Überschrift</hi> <hi rend="italic">Umb eerechten wybs- oder mannspersonen, 1400.</hi> </p>
+      </div>
+      <div>
+        <p>Druck: P. X. Weber, Bürgerbuch (Gfr. 75) 128 Nr. 60. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. von Segesser, Rechtsgeschichte 2, 452 Anm. 2, ferner die Nrn. 51, 77. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

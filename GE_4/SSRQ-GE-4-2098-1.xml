@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Chambre de la Reformation</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2098-1</idno>
+        <idno type="uuid">b60938a5-7203-4f75-acf3-74078c4c8e89</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Chambre de la Reformation</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1658-02-01" calendar="unknown">1 et 5. II. 1658</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 263–264), Nr. 2098; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="263" facs="0303"/>
+      <div>
+        <p><lb/>A esté arresté que les seig^rs commis en la Chambre de la Re-
+<lb/>formation facent le serment en ces termes: «Nous promettons et
+<lb/>jurons de nous acquitter du devoir de nostre charge et de faire ob-
+<lb/>server les ordonnances sur le luxe et excez, en habits et festins, au-
+</p>
+        <p><pb n="264" facs="0304"/><lb/>tant qu'en nous sera». Item qu'on publie que defences et inhibitions
+<lb/>tres expresses sont faites à toutes personnes de porter aucunes den-
+<lb/>telles de soye, filet ou gase, soit en coiffures, colets, habits ou autre-
+<lb/>ment, à la reserve de celles qui sont permises par les ordonnances,
+<lb/>comme aussi tout port d'or et d'argent. Et au surplus, enjoint à
+<lb/>chacun de se conformer ausd. ordonnances sous les peines y contenues.
+<lb/>R. C., vol. 158, p. 39 et 43.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

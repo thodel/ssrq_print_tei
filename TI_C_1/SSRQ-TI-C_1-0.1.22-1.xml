@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Note</title>
+        <editor>
+          <persName>
+            <forename>Elsa</forename>
+            <surname>Mango-Tomei</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-TI-C_1-0.1.22-1</idno>
+        <idno type="uuid">183f8e7f-ae0b-4fe6-a65c-0ab4508d8780</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Note</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="it"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ TI C 1 (Formulari notarili, S. 410), Nr. Note; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/TI_C_1/TI_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="410" facs="0410"/>
+      <div>
+        <p><lb/>[c. 203r.]
+<lb/>I. Quid requiritur in instrumento dotali quod / celebratur elapso mense post
+<lb/>matrimonium.
+<lb/>R. Requiritur assistentia iudicis seu eius delegati et / iuramentum tam mariti
+<lb/>quam uxoris quod ipsum / instrumentum sit verum, iustum et non fictitium nec
+<lb/>factum in / fraudem alicuius persone, et hoc ultra solitum iurame/ntum mariti
+<lb/>et habere ratum et non contravenire.
+<lb/>I. Minoritas quantum durat.
+<lb/>R. Usque ad vigissimum annum secundum decre/tta illustrium dominorum no-
+<lb/>strorum <hi rend="sup">5</hi>.
+<lb/>I. Que requiruntur in venditione seu / alienatione minorum.
+<lb/>R. Quatuor: videlicet necessitas vendendi, assistentia / iudicis seu decretum,
+<lb/>interventus curatoris et conversio / pretii.
+<lb/>I. Que differentia est inter codicillum et testamentum.
+<lb/>[c. 203v.]
+<lb/>R. Testamentum est ultima voluntas cum institutione / heredis vel heredum et
+<lb/>codicillus est ultima voluntas / absque institutione heredis seu heredum.
+<lb/>I. Que differentia est inter codicillum ante / testamentum et codicillum post te-
+<lb/>stamentum.
+<lb/>R. Codicillus ante testamentum est ultima voluntas / absque institutione here-
+<lb/>dum prout supra et codicillus post testamentum / est ultima voluntas absque in-
+<lb/>stitutione heredum ut supra, sed / testator potest sminuire et accrescere legata.
+<lb/>I. Qui testari non possunt.
+<lb/>R. Masculus minor quatuordecim annis, femina / minor annis duodecim, furio-
+<lb/>sus, filius familias, / surdus mutus naturaliter, servus, damnatus ad / mortem,
+<lb/>condemnnatus de crimine fammoso, hereticus, / qui comissit crimen lese mae-
+<lb/>statis et filius prodigus.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1. Lugano, com., distr. omonimo. 2. Cfr. <hi rend="italic">Statuta civ. 1441</hi> (Lugano), cit., cap. CLVI. 3. Cfr. <hi rend="italic">Statuta civ. 1441</hi> (Lugano), cit., cap. CLXXXVXVIII. 4. Cfr. <hi rend="italic">Statuta civ. 1441</hi> (Lugano), cit., cap. CLVI. 5. Cfr. A. HEUSLER, <hi rend="italic">Rechtsquellen des Kantons Tessin. Dekrete der zwölf Orte für die vier gemeinen Vog-</hi> <hi rend="italic">teien Lauis, Mendris, Luggarus und Maienthal</hi>, in ZSR, 34, NF. 12 (1893), nr. 392 § 5, 8, p. 173. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

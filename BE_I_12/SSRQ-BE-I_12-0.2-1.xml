@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Decretum de stipendio</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1979-01-01" to-custom="1979-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_12-0.2-1</idno>
+        <idno type="uuid">dfa0419a-61d0-4521-b50d-fae734105ad9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Decretum de stipendio</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1665-01-01" to-custom="1665-12-31" calendar="unknown">1665</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/12 (Das Stadtrecht von Bern XII: Bildungswesen, S. 26), Nr. 9ab; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_12/BE_I_12.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="26" facs="0038"/>
+      <div>
+        <p><lb/>SchuR bestätigen das Erkenntnis des Konvents, daß ein academicus dz
+<lb/>stipendium aufs lengst 4 jahr, minder aber nit als 3 jahr, wan einer schon
+<lb/>ein examinat were, draußen haben und nießen sölle, nach seiner widerkunft
+<lb/>aber behalten, biß er auf ein pfründ promovirt werde --- 1. weil einer
+<lb/>draußen, neben dem stipendio, großen kosten leiden müße; 2. weil mancher
+<lb/>armmütig, und wan ihm nach seiner heimkunft daß stipendium genom-
+<lb/>men wurde, so hette er gar nichts, welches nit billich were; 3. weil die col-
+<lb/>legiani mrgh beneficia in collegio nießen, biß sie ein pfründ bekommen;
+<lb/>⟦15⟦ warumb solten nit auch die academici daß stipendium biß auf <placeName>erlangte</placeName>
+<lb/>promotion nießen. ---
+<lb/>B III 112.1391.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bemerkung 1667 Oktober 22: Decretum conventus de academicis jam examinatis: Academici jam ante discessum ad s. ministerium examinati, reversi ab academicis, habita disputatione et concione denno explorandi sunt per colloquium cum illis instituendum coram toto coetu, ut omnibus patescat eorum in studiis profectus. --- (B III 112.1571). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

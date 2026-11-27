@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Marchés de Bulle et de Gruyères</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-43-1</idno>
+        <idno type="uuid">d8fc84b0-80b5-4f1c-8a9c-cd3a72b6f617</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Marchés de Bulle et de Gruyères</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1537-01-01" to-custom="1537-12-31" calendar="julian">1537</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 62–63), Nr. 43; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="62" facs="0088"/>
+      <div>
+        <p><lb/><hi rend="italic">LL. EE. de Fribourg demandent au comte de Gruyère^{1} de leur</hi>
+<lb/><hi rend="italic">prêter serment de fidélité pour la Tour-de-Trême, le bois de <placeName>Bouleyres</placeName></hi>
+<lb/><hi rend="italic">et le territoire de <placeName>Untremey</placeName>, comme l'on fait les comtes Pierre III^{2} en</hi>
+<lb/><hi rend="italic">1310 et <persName>Rodolphe</persName> IV^{3} en 1370, et pour <placeName>Pringy</placeName> comme l'a fait le comte</hi>
+<lb/><hi rend="italic">Pierre III.</hi><note>Hommage prémentionné du 29 décembre 1341.</note>
+<lb/><hi rend="italic">Item demandent nousdicts magnifiques seigneurs par ledict sei-</hi>
+<lb/><hi rend="italic">gneur comte de Gruyère estre laisser et habandonner le marchié de</hi>
+</p>
+        <p><pb n="63" facs="0089"/><lb/>Gruyère et tenir, garder et observer le marché de Bule, au contenues
+<lb/>des lettres comment ses predecesseurs seigneurs comte de Gruyère
+<lb/>ont promys et jurer.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1 Il s'agit ici vraisemblablement du comte Jean II. En effet, l'acte porte le titre Buloz et cette requête doit avoir été faite peu après la conquête de Bulle en 1536/1537. Jean II prêta fidélité à Berne pour Aubonne, Bourjod, Pailly, Vuarens, Corsier, St. Saphorin et Thierrens le 17 mai 1537 (MDR 1e série XXIII p. 257 n° 306). 2 Hommage envers l'évêque de Lausanne du 5 novembre 1310 (MDR 1e série XXII p. 80 n° 70). Pierre III prêta encore un pareil hommage, en y ajoutant Pringy, le 29 décembre 1341 (MDR 1e série XXII p. 134 n° 98). 3 Hommage envers l'évêque de Lausanne du 6 octobre 1370 (MDR 1e série XXII p. 505 n° 303).</p>
+      </div>
+      <div>
+        <p>Original(?): papier 20,5/31,5 cm.; Arch. d'Etat, Fribourg, titre de Gruyères n° 437. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

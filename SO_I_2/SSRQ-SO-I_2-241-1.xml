@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid des Seckelschreibers</title>
+        <editor>
+          <persName>
+            <forename>Charles</forename>
+            <surname>Studer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1987-01-01" to-custom="1987-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SO-I_2-241-1</idno>
+        <idno type="uuid">f3802098-c9fd-49c5-bc1a-117174b1ff00</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Eid des Seckelschreibers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1547-01-01" to-custom="1547-12-31" calendar="julian">s. d. 1547</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SO I/2 (Mandate, Verordnungen, Satzungen des Standes Solothurn von 1435 bis 1604, S. 333–334), Nr. 241; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SO_I_2/SO_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="333" facs="0341"/>
+      <div>
+        <p><lb/>Der seckelschryber sol geloben und schweren der statte Solothurn
+<lb/>nutze unnd frommen zeschaffen und zefürdern, iren schaden zewarnen
+<lb/>und zewänden, minen herrn den seckelmeistern gehorsam zesinde unnd
+<lb/>* der pestilenz an den Rand geschrieben.
+</p>
+        <p><pb n="334" facs="0342"/><lb/>getrüwlich zewarten, und was im von inen bevollen wurd, zeschryben,
+<lb/>dasselb geflissenlich zethünde, desgelichen der statte Solothurn schul-
+<lb/>den, es sye böß pfennig, umb gelt und anders helffen zen vordern unnd
+<lb/>inzebringen, miner herren gelte nyemande ufzegäben, anders den mit der-
+<lb/>selben miner herren, der seckellmeystern, wüssen unnd willen, und sonst
+<lb/>in sölliche ampte das zethunde unnd zu erstatten, so demselben ampte
+<lb/>von alther hatte zügestanden, uffrecht, erbarlich und ungevarlich, alls
+<lb/>im Gott soll helffen und die helgen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Unterschrieben ist das Eidesformular: Urs Graff seckelschryber zu Solothurn Er erklärt, er habe den Eid abgeschrieben, damit er ihn by mir und täglich vor ougen hätte. Copiae AB 2.27 (33) S. 3. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

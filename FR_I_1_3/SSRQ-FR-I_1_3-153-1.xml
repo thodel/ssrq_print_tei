@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Denier de réception à la bourgeoisie</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_3-153-1</idno>
+        <idno type="uuid">46e34166-4175-484e-b680-4d1a0813ebcf</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Denier de réception à la bourgeoisie</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1774-01-01" to-custom="1774-12-31" calendar="unknown">1774 IV 20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/3 (Le droit de Bulle, S. 144–145), Nr. 153; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_3/FR_I_1_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="144" facs="0160"/>
+      <div>
+        <p><lb/>Entendu la lecture de la présente requête, Leurs Excellences
+<lb/>mes souverains seigneurs et supérieurs du Conseil privé ont corroboré
+<lb/>et confirmé pour toujours la fixation du prix de la réception ci-dessus
+<lb/>mentionnée, scavoir que la dite Bourgeoisie recevra ceux qui auront
+<lb/>épousé une de leurs bourgeoises pour la somme de mille écus petits,
+<lb/>et ceux qui seront forains pour celle de 1500 écus. Bien entendu
+</p>
+        <p><pb n="145" facs="0161"/><lb/>que les uns et les autres devront acquitter leur réception ou en argent
+<lb/>comptant, ou payer une cense modérée sous une assurance suffisante
+<lb/>pour le capital; et qu'au cas que le récipiendaire aye famille, il n'y
+<lb/>aura qu'un des fils receu avec luy, qu'il devra nommer dès la date
+<lb/>de sa réception en six ans, s'il est mineur, et s'il est majeur, il devra <hi rend="sup">5</hi>
+<lb/>le nommer dans l'instant ou dès la première année de sa majorité,
+<lb/>si l'y entre pendant les six ans. Donné ce 20<hi rend="sup">e</hi> d'avril 1774.
+<lb/><persName>Laurent Bourgknecht</persName>,
+<lb/>Secrétaire du Conseil de Fribourg.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: perdu. Copie: Arch. de Bulle, M. B. vol. V in fine. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

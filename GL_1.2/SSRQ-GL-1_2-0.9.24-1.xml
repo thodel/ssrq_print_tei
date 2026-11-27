@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zigerkraut</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.9.24-1</idno>
+        <idno type="uuid">096a178a-bb0b-4933-b580-1c5a73360e01</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zigerkraut</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1617-01-01" to-custom="1617-12-31" calendar="unknown">1617</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 132C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="973" facs="0465"/>
+      <div>
+        <p><lb/>1617 Juli 17 GgRat
+<lb/>Uff anzug, daß minen herren fürkhommen, wie hin und widern im landt lüth
+<lb/>sigend, die dz ziger krutt sollend verfelst haben und andere unrächte krütter
+</p>
+        <p><pb facs="0466"/><lb/>hier under erfältscht, daruff habend mgh sich erkhent, daß solle ein mandatt
+<lb/>erkündt werden und ist für hin sollicher trug und faltschheit verbotten by X
+<lb/>pfund zbuoß . . .
+</p>
+        <p><lb/>GRP 22
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bemerkungen: Die Ausfuhr von Zigerkraut war bald gestattet, bald verboten. Am 9. September 1595 wurde ein Verbot erlassen (GRP 17), das gleiche geschah 1627 (GRP 25). 1637 wurde es wieder aufgehoben, vorbehalten das Zugrecht (GRP 29). Am 27. Juli 1657 fasste der GgRat folgenden Beschluss: Das ziger cruth mag usert das landt, wo man kan verkauft und darus erlöst werden, so vil muglich, jedoch ist dem landtman der zug zuthun zugelassen (GRP 37). 1735 dagegen verbot der Rat bei 50 Talern Busse die Ausfuhr (GRP 58 Juli 24/August 4). Heute wird das Zigerkraut aus der <placeName>March</placeName> bezogen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

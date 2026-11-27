@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Trostungsbruch</title>
+        <editor>
+          <persName>
+            <forename>Charles</forename>
+            <surname>Studer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1987-01-01" to-custom="1987-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SO-I_2-32-1</idno>
+        <idno type="uuid">93e95d30-cbe9-4f8a-9fe7-0fcbadda5bc2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Trostungsbruch</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1490-01-01" to-custom="1490-12-31" calendar="julian">1490-08-09</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SO I/2 (Mandate, Verordnungen, Satzungen des Standes Solothurn von 1435 bis 1604, S. 86–87), Nr. 32; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SO_I_2/SO_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="86" facs="0094"/>
+      <div>
+        <p><lb/>Sch. &amp; R. hand umb frid und rüw willen gemeiner statt richer
+<lb/>und armen hinfür zü ewigen zitten zü hallten einhellencklich erkennt und
+<lb/>angesehen:
+<lb/>[1] Wer der ist, der trostung bricht mit wortten, das derselb der statt
+<lb/>sol verbessren zechen pfund.
+<lb/>[2] Wer aber fuss oder messer zuckt ald sust gewapnett hand macht
+<lb/>und nitt wundet oder plutrunß macht, der selb sol der statt verbessren
+<lb/>zwentzig pfund.
+<lb/>[3] Welicher aber nach trostung einen plutrunß machtt und wundett,
+<lb/>der ist der statt verfallen und sol bessren viertzig pfund.
+<lb/>[4] Sticht einer einen zu tod über trostung, derselb brüchig soll an gnad
+<lb/>uff ein rad bekennnt werden.
+<lb/>[5] Und welicher also trostung pricht, der ist allweg einem schultheissen
+<lb/>zwifallten fräfell verfallen, dz ist drü pfund alles landtloiffiger münz.
+</p>
+        <p><pb n="87" facs="0095"/><lb/>Und ist diese satzung ernüwertt von <persName>Peters Schuchmachers</persName> und Frid-
+<lb/>richs <persName>Tischmachers</persName> wegen, die an ein andren trostung gebrochen hand in
+<lb/>der zunfft zu den zimmerlüten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Weissbuch S. 1 c.</hi> RM rot 1 1468/92 S. 131 mit dem Titel: Trostungsbruch zwuschent Pettern Schüch- macher und Fridrichen dem tischmacher, Friesenbergs tochterman. <hi rend="italic">Druck: SWB 1819 S. 72, WFVG 1845 S. 10.</hi> PETER R. WALLISER, Das Bürgschaftsrecht in historischer Sicht, Basel + Stuttgart 1944, S. 82ff., insbes. S. 96 <hi rend="italic">Vgl. ferner CHARLES STUDER, Trostung und Urfehde im alten Solothurnischen Recht, 10</hi> <hi rend="italic">Jahrbuch für Solothurnische Geschichte 1984, S. 203ff.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

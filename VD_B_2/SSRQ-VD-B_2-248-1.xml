@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le comte Amédée VIII de Savoie transforme une aide due par feu en une contribution collective et forfaitaire. Bourg[-en-Bresse]</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-248-1</idno>
+        <idno type="uuid">14042702-6dec-49f5-9f65-870853e55f66</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Le comte Amédée VIII de Savoie transforme une aide due par feu en une contribution collective et forfaitaire. Bourg[-en-Bresse]</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1403-02-02" calendar="julian">1403 février 2</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 275–276), Nr. 248; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="275" facs="0311"/>
+      <div>
+        <p><lb/>Nos Amedeus comes Sabaudie [...] notum facimus universis quod cum nostri
+<lb/>parte peteretur a dilectis fidelibus nostris sindicis et universitate ville nostre Tur-
+<lb/>ris de Peil prope Viviaccum, videlicet unum scutum auri pro quolibet foco nobis
+<lb/>graciose concedi in subventionem precii acquirimenti per nos facti de comitatu
+<lb/><placeName>Gebennensi</placeName> expensarumque per nos fiendarum pro iocundo proximo adventu il-
+<lb/>lustris consortis nostre carissime comitisse Sabaudie, tandem facta nobis super
+<lb/>hiis humili supplicatione per ipsos sindicos et universitatem, ut eisdem de dicto
+<lb/>dono nostram gratiam facere dignaremur specialem. Quorum supplicationi fa-
+<lb/>voribus graciosis annuentes, eosdem sindicos et universitatem de predicto dono
+<lb/>nobis ut supra fiendo ex nostra gracia speciali solvimus et quictamus per presen-
+<lb/>tes pro centum florenis auri parvi ponderis [...].
+</p>
+        <p><pb n="276" facs="0312"/><lb/>Datum <placeName>Burgi</placeName> die secunda februarii anno domini millesimo quatercentesimo ter-
+<lb/>cio sub signeto nostro c[ancellari]<note>trou.</note>o absente [...].
+<lb/><persName>Iacobus Boubat</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC La Tour-de-Peilz, Série Parchemins, P63, <hi rend="italic">parchemin original</hi>, 33 x 20 cm, fragment de sceau pendant du comte Amédée VIII. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

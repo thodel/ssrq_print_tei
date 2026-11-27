@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Abstöße in Lauwi und Sardens</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-171.2-1</idno>
+        <idno type="uuid">a3bb655a-191a-4e53-8c64-61461e386474</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Abstöße in Lauwi und Sardens</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Landammann und Rat zu Schwyz bestätigen den Entscheid der Gesandten der Schirmorte Schwyz und Glarus im Rechtsstreite zwischen dem Stift Schänis und einigen Alpgenossen aus Gaster um die Alpstöße auf Lauwi und Sardens (im Sarganserland), wonach erkannt wurde: daß ein gotthausß Schennis fürterhin</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1641-02-04" calendar="unknown">4. Februar 1641</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen), Nr. 171; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="268" facs="0301"/>
+      <div>
+        <p><pb facs="0302"/><lb/>und allezeit in die alp Lauwy triben möge drissig stöß, und uf die alp Sardenß
+<lb/>einhundertzwenundfünfzig stöß, doch daß sye beideteil alwegen mit einandern
+<lb/>uf- und abfahren sollen. Und sollen dan aber jederwil die drissig obgedachte
+<lb/>stöß in die auch obbemelte einhundert und fünfzig<note>Verschrieb für Wonhusen?</note> stöß gerechnet, und also
+<lb/>von wolernanntem gottshauß Schennis in dise beide alpen Lauwi und Sardenß
+<lb/>überal nit mehrdan einhundertzwen und fünfzig stöß getrieben werden sollen
+<lb/>noch mögen . . .
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv Schwyz, Urk. Nr. 1352. Siegel aufgedrückt, teilweise abgefallen Siehe unter Schönis 1615, Mai 16., hievor. – Über den Streit zwischen Sargans und Stift Schönis um diese beiden Alpen vgl. den Entscheid von Schultheiß und Rat der Stadt <placeName>Luzern</placeName>, 10 von 1647, Oktober 25. (Original im Staatsarchiv St. Gallen, Gaster, Fasz. 11a, Nr. 5.) </p>
+      </div>
+    </back>
+  </text>
+</TEI>

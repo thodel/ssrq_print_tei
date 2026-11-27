@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Stadtbach</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-80-1</idno>
+        <idno type="uuid">5444aef8-c608-43e5-b638-c271c4a055fa</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Stadtbach</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1440-01-01" to-custom="1440-12-31" calendar="julian">um 1440<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 123–124), Nr. 80; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="123" facs="0143"/>
+      <div>
+        <p><lb/>Es ist ze w̄ssen, dz ein schultheis vnd r̄t sich erkannt hand
+<lb/>von der statt bach wegen von M̄<placeName>lital</placeName>, das den nieman vffler sinem
+<lb/>rechten furt slahen fol; wer dz tete, der were komen ån gnad vmb
+<lb/>ein pfund, als dick vnd als vil einer das t̄tt.
+<pb n="124" facs="0144"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Gleichzeitige Aufzeichnung im Stadtarchiv Zofingen: Stadtbuch Bl. 19v. </p>
+      </div>
+      <div>
+        <p>^a <hi rend="italic">sic!</hi> ^b <hi rend="italic">Zusatz mit blasserer Tinte von wenig sp̄terer Hand: vnd ist abgesprochen.</hi> ^c <hi rend="italic">Zwei Zusätze von etwas sp̄terer Hand betr. Nichtüberbauen dreier seit dem letzten</hi> <hi rend="italic">Brande d. h. demjenigen vom 24. II. 1434 (oder 16. X. 1462) leer steherder Hofst̄tten</hi> <hi rend="italic">(n̄mlich <persName>Hans Richharts</persName> hoffstatt, daruff sin hus vor dem lesten brand st̄nd, n̄bent</hi> <hi rend="italic">am ratzhus, darunder die fleischschal ist, und zweyer hufhoffstett hinder der zweyer 35</hi> <hi rend="italic">fr̄melter h̄sern) werden hier nicht ausführlich mitgeteilt.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

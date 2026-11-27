@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid des Schultheißen</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_6-37.2-1</idno>
+        <idno type="uuid">192614c8-fe9e-4da1-ac6f-d3fdafa179d4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH Stadtbuch Vb fol. 20r</idno>
+          </msIdentifier>
+          <head>Eid des Schultheißen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1451-01-01" to-custom="1451-12-31" calendar="julian">1451</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 313), Nr. 37; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="313" facs="0339"/>
+      <div>
+        <p><lb/>Der eid, den jerlich ein nüwer schultheiss ze Mellingen vor uns
+<lb/>burgermeister und rätten tün und swerren sol.
+<lb/>Item ein nüwer schultheiss ze Mellingen, welicher je zü zitten
+<lb/>jerlich schultheiss daselbs wirt, sol vor uns burgermeister und rätten
+<lb/>der statt Zürich swerren uns und gemeinen unsern eidgnossen trüw
+<lb/>und warheit, unser aller nutz und ere ze fürdren und schaden ze
+<lb/>wendent, so verr er kan und mag, getrüwlich und ungevarlich.
+<lb/>Item und wenn ein schultheiss also jerlich den obgenanten eid
+<lb/>gesworen hat, dann darnäch libet im ein burgermeister Zürich das
+<lb/>schultheisenampt
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Staatsarchiv Zürich: Stadtbuch V<hi rend="sup">b</hi> fol. 20<hi rend="sup">r</hi>. Druck: Die Zürcher Stadtbücher des XIV. und XV. Jhdts. hgg. v. H. Zeller-Verd- müller und H. Nabholz III 191 n<hi rend="sup">o</hi> 95. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

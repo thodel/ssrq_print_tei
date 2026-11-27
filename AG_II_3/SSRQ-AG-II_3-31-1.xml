@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rechte der Herrschaft in Talheim</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_3-31-1</idno>
+        <idno type="uuid">ef4da2a5-8a31-49ce-9a83-970095335d64</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Rechte der Herrschaft in Talheim</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1540-01-01" to-custom="1540-12-31" calendar="julian">um 1540<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/3 (Das Oberamt Schenkenberg, S. 66–67), Nr. 31; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_3/AG_II_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="66" facs="0076"/>
+      <div>
+        <p><lb/>Die gmeind zů Dalhin ist schuldig ze thün wie ander ampt-
+<lb/>lessen; vnd so mangel an wasser zů bruchlicher noturft in dem schlos
+</p>
+        <p><pb n="67" facs="0077"/><lb/>fin wurd, find sy verbunden vnd schuldig, waßer hinuf in das
+<lb/>schloß ze führen.
+<lb/>So dan git ein jedes hus oder welcher mit dem pflug buwt zů
+<lb/>Dalhin jerlich ein fůder mist oder buw, den selben buw land min
+<lb/>gnedig horen zů irm <placeName>wingarten</placeName> am Schenkenberg führen, den selben
+<lb/>sol dan ein rãbman zů dem nutzlichen in den wingarten thun in
+<lb/>sinem kosten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^a Vorlage von! ^b Vorlage im! </p>
+      </div>
+      <div>
+        <p>Schenkenberger Urbar I Bl. 254–255 im StAArgau. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

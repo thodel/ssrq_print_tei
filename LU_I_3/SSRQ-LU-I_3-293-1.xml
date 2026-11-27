@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ausfertigung, Besiegelung und Einhaltung des eidgenössischen Münzvertrags</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-293-1</idno>
+        <idno type="uuid">429c17b2-a87e-4993-8df6-81fc7825de88</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 6 fol. 207r: Eintrag Melchior Russ d. Ä. zu oder nach mendag nach Aller helgen tag = [</idno>
+          </msIdentifier>
+          <head>Ausfertigung, Besiegelung und Einhaltung des eidgenössischen Münzvertrags</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1487-11-05" calendar="julian">1487 November 5 oder kurz danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 296–297), Nr. 293; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="296" facs="0344"/>
+      <div>
+        <p><lb/>Mūntz.
+<lb/>Rātt und hundert hant sich geeinbert, dz sy den mūntz brieff uf richtten und
+<lb/>siglen wellen. Des glich wellen wir die von ortt ze ortt ze besiglen schicken. Und
+<lb/>sōmlichs wellen wir haltten und die būs åne gnäd von jedermann nemen.
+<pb n="297" facs="0345"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 6 fol. 207r: <hi rend="italic">Eintrag Melchior Russ d. Ä.</hi> zu oder nach mendag nach Aller helgen tag = [1487] November 5. Druck: Haas, Münzgeschichte (1897) 123 Nr. 86. – Zitiert: von Segesser, Rechtsgeschichte 2,290 Anm. 2. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Den auf den 31. März 1487 datierten Münzvertrag zwischen Zürich, Luzern, <placeName>Uri</placeName>, <placeName>Schwyz</placeName>, Ob- und <placeName ref="loc000566">Nidwalden</placeName>, <placeName>Glarus</placeName>, <placeName>Zug</placeName> (EA 3/1 S. 721 ff. Beilage 21) haben wahrscheinlich nur Luzern und Zürich ratifiziert: Es scheinen lediglich drei Originalausfertigungen überliefert zu sein, welche alle in Luzern liegen. Von einem der Originale (StALU URK 433/7770) wurde nachträglich links ein Stück abgeschnitten. Dieses Exemplar war vermutlich nie besiegelt worden (es weist jedoch Schlitze für sieben Pergamentstreifen auf). An den beiden anderen Originalen (StALU URK 433/7771, 433/7772) hängen die Siegel von Zürich und Luzern; für die Siegel der übrigen fünf Orte zog man Pergamentstreifen ein, doch gewinnt man nicht den Eindruck, dass an den Streifen jemals Siegel befestigt worden seien. – Vgl. dazu auch Schnyder, Quellen zur Zürcher Wirtschaftsge- schichte 2 S. 826 ff. Nr. 1439. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

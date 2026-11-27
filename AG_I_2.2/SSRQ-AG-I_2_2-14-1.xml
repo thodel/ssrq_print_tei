@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Städtische Aemter im Jahre 1446</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1899-01-01" to-custom="1899-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_2_2-14-1</idno>
+        <idno type="uuid">016fbc25-466c-4a99-93c2-7f8c41222b58</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Städtische Aemter im Jahre 1446</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1446-01-01" to-custom="1446-12-31" calendar="julian">1446</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/2.2 (Das Stadtrecht von Brugg, S. 33–34), Nr. 14; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_2.2/AG_I_2.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="33" facs="0047"/>
+      <div>
+        <p><lb/>Weybel (1),
+<lb/>schulthos (1),
+<lb/>die rât (8),
+<lb/>die zwentzig (20),<note>1447 und folgende Jahre erscheinen die Zwölf statt der Zwanzig.</note>
+<lb/>flüffel zum nidern tor (2)
+<lb/>flüffel zum obern tor (2)
+<lb/>flüffel zum thürin (2),<note>seit 1448 wieder besetzt. Rechtsquellen des K. Argau I, 2, 2. 35</note>
+<lb/>brotfchetzer (3),
+</p>
+        <p><pb n="34" facs="0048"/><lb/>fleyschschetzer (3),
+<lb/>brunnmeister v̄ber den <placeName>obern brunnen</placeName> (1),
+<lb/>brunnmeister v̄ber den nidern <placeName>brunnen</placeName> (1),
+<lb/>bannwart oben uͤ (1)<hi rend="sup">3</hi>,
+<lb/>bannwart niden uͤ (1)<hi rend="sup">3</hi>,
+<lb/>bannwart v̄ber die Krepssnen (1),
+<lb/>fürstucher tags (3),
+<lb/>fürstucher nachts (2),
+<lb/>bufchetzer (3),
+<lb/>vischschowwer v̄ber tod visch, egli vnd der glich (2),
+<lb/>vndergenger (4),<hi rend="sup">4</hi>
+<lb/>vnzlichter (1),
+<lb/>diss fond v̄<placeName>ber</placeName> das wetter lüten (12),<hi rend="sup">5</hi>
+<lb/>rechtsprecher vom rat (2),
+<lb/>rechtsprecher von der gemeind (13),
+<lb/>zum mergt niden in der statt fond lügen (2),
+<lb/>zum mergt oben in der statt (2),
+<lb/>geschirrsechter (3),
+<lb/>humeister (1),
+<lb/>seckelmeister (1),
+<lb/>winschetzer,
+<lb/>fridschowwer der garten (2).<hi rend="sup">6</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StA Br.: Maienrotel I. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

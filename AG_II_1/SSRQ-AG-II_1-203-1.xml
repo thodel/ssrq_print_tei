@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kirchenbaupflicht</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-203-1</idno>
+        <idno type="uuid">7d93b2d0-45d3-4bae-b81b-f18872d21140</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kirchenbaupflicht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1757-04-02" calendar="unknown">1757 IV. 2</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 494–495), Nr. 203; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="494" facs="0514"/>
+      <div>
+        <p><lb/>Bern entscheidet den Streit zwischen der Gemeinde Entfelden und
+<lb/>dem Mareschallat Halwil als Collatoren über die Baupflicht für eine Er-
+</p>
+        <p><pb n="495" facs="0515"/><lb/>weiterung der bestehenden Kirche oder, da sie den Einsturz droht, einen
+<lb/>Neubau dahin, daß der ganze bauw derselbigen dem marechallat nicht
+<lb/>obliegen, wohl aber, gleich wie folches von den herrschafts herren,
+<lb/>die collaturen besitzen, zu geschehen pfleget, mehrgemelte herrschaft
+<lb/>Hallwyl die unkösten zu erbauung des chors übernahmen folle, die
+<lb/>übrigen bauwkosten die <placeName>gemeind</placeName> zu bestreiten gehalten feye, wobei
+<lb/>ein Beitrag Berns in Aussicht gestellt wird.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Abschrift aus dem Berner Ratsmanual im StAArgan: Lenzb. Aktenbuch M 889 (hier auch S. 885–898 die bezüglichen Akten; Bern leistete einen Beitrag von 1000 Gl.), vgl. auch Aktenbuch Q 386–417. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

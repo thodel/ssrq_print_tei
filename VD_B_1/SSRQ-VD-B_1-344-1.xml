@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance sur la police des mœurs</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-344-1</idno>
+        <idno type="uuid">8a935a4a-b9c1-455a-80a6-ce1239859706</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Bf. 11, f. 101 v. et s</idno>
+          </msIdentifier>
+          <head>Ordonnance sur la police des mœurs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1455-01-01" to-custom="1455-12-31" calendar="julian">21 III 1455</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 344; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="577" facs="0609"/>
+      <div>
+        <p><lb/>1. Les blasphémateurs doivent s'agenouiller et dire un Ave et un
+<lb/>Pater. S'ils ne le font, qu'ils soient mis au pilori pendant une journée. Si
+<lb/>le délit s'avère exceptionnel, le coupable peut se racheter en versant dix
+<lb/>sous, ou trois, s'il est de condition modeste. Le revenu de ces amendes
+<lb/>doit servir à des œuvres pieuses.
+<lb/>2. Interdiction des jeux de cartes.
+<lb/>3. Le lundi et le mercredi, les hommes et les prostituées n'ont pas
+<lb/>le droit de se rendre aux bains, réservés aux femmes honnêtes, sous peine
+<lb/>d'un ban de soixante sous.
+<lb/>4. Autorisation pour les hommes de se rendre aux bains le mardi
+<lb/>et le jeudi.
+<lb/>5. Interdiction pour les prostituées de résider dans les maisons de
+<lb/>bains.
+<lb/>6. Interdiction d'ouvrir les boutiques et de commercer les jours de
+<lb/>fête religieuse.
+<lb/>7. Si une fête religieuse tombe sur un samedi, le marché aura lieu
+<lb/>le vendredi qui précède.
+<lb/>8. Pour éviter que les Lausannois ne se ruinent en banquets, inter-
+<lb/>diction de dépenser plus de trois sous.
+<lb/>9. Cette règle vaut également pour les mariages.
+<lb/>10. Suppression des festivités à l'occasion des mariages.
+<lb/>11. Les femmes ne doivent pas visiter les accouchées pour faire des
+<lb/>réjouissances.
+<lb/>12. Restriction des festivités le dimanche des Bordes.
+<pb facs="0610"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Bf. 11, f. 101 v. et s. (Copie sur cahier de papier du XVIe siècle) (Publié in MDR VII, pp. 582 et s.) </p>
+      </div>
+      <div>
+        <p>37 577 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

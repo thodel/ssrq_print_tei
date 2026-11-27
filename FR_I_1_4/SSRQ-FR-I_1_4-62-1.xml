@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Clôture des terres</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-62-1</idno>
+        <idno type="uuid">79c189c9-c9bb-4f52-850f-7f2e020d0d25</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Clôture des terres</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1581-01-01" to-custom="1581-12-31" calendar="julian">1581 X 12, 1582 I 30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 80–81), Nr. 62; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="80" facs="0106"/>
+      <div>
+        <p><pb n="81" facs="0107"/><lb/>L'avoyer et Conseil de Fribourg confirment la précédente autorisation,
+<lb/>ce ensuite de plainte des gens de la <placeName ref="loc007862">Tour-de-Trême</placeName>, <placeName>d'Enney</placeName> et de
+<lb/><placeName>Lessoc</placeName>. — 1582 I 30.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: parch. 52,5/24 cm.; Arch. de Gruyères n° 120 (annexé à l'acte du 30 janvie, 1582, voir ci-dessous). Sceau: détruit. Transcription: Arch. d'Etat, Fribourg, R. E. vol. 16 fol. 166 v°. Copies: 1° papier, double feuillet 21/32,5 cm.; Arch. de Gruyères n° 120 a. 2° Papier 5 double feuillet 20/32 cm.; Arch. de Gruyères n° 120 b. Impr: Rechtsquellen und alte schweizerische Rechtsliteratur, dans ZSR 1e série XXII p. 69 n° 17. </p>
+      </div>
+      <div>
+        <p>Original: parch. 45,5/23 cm.; Arch. de Gruyères n° 120. (annexé à l'acte du 12 octobre 1581, voir ci-dessus). Sceau: détruit. Transcription: Arch. d'Etat, Fribourg, R. E. vol. 16 fol. 231. Copies: 1° papier double feuillet 21/32,5 cm.; Arch. de Gruyères n° 120 a. 2° Papier double feuillet 20/32 cm.; Arch. de Gruyères n° 120 c. </p>
+      </div>
+      <div>
+        <p>Remarque: ensuite de plainte des gens de <placeName>Grandvillard</placeName>, la même décision fut prise le 2 septembre 1583 (Arch. d'Etat, Fribourg, R. E. vol. 17 fol. 330). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

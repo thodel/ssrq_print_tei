@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance sur les constructions en bardeau qui ne sont plus autorisées</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-396-1</idno>
+        <idno type="uuid">0c73e5f4-9a0d-4dac-b0c9-6a5b3f39e8c4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc001060" xml:lang="de">Fribourg</settlement>
+            <repository xml:lang="de">Staatsarchiv Freiburg</repository>
+            <idno xml:lang="de">StAFR Législation et variétés 5 a</idno>
+          </msIdentifier>
+          <head>Ordonnance sur les constructions en bardeau qui ne sont plus autorisées</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1432-11-25" calendar="julian">[1432 novembre 25]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 300–301), Nr. 396; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="300" facs="0313"/>
+      <div>
+        <p><lb/>a-Contre les mantallemant d'encello
+<lb/>Item, est ordonna per conseil, LX, II° que didant la Sain Martin¹ prochainne tuyt
+<lb/>ly mantallemant d'encello estent eis maisons permie la ville soent ostaz et se fa-
+<lb/>sont les parey de terra ou de carron. Et ly quel qui didant celluy terme cen non
+<lb/>hauroit accomplir soit enchisuz au ban de C s. a recoverer per lo burgermeister per
+<lb/>clamma ou per notesce.
+<lb/>Auxi que l'on fasse commandemant eis chappuis 'et que lour jurant' que
+<lb/>dixoravant lour non fasont tel mantallemant.
+<lb/>Item, que auxi l'on fasse commandemant eis chappuis que touttes les levires
+<lb/>que leur feront dixoravant, que leur les fassont en magniere que elles puissent
+<lb/>porter tiolla b-a
+<lb/>c-Donney com dessus. c
+<pb n="301" facs="0314"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>B¹: AEF, Législation et variétés 5 a (dite 1ère collection des lois), fol. 106 bv, n° 396. – B²: AEF, Législation et variétés 6 (dite 2ème collection des lois), fol. 22. – B³: AEF, Législation et variétés 21, fol. 13 (résumé). Reg.: R.D., 8, p. 219. </p>
+      </div>
+      <div>
+        <p>a-a Addition d'une autre main que celle du texte précédent. – A droite du titre, main de F. Gurnel: Schindel mentalen. – Dans la marge gauche, main de 1466: Vide. f. f. b Suivi de auxi eis maczon que leur fasont mur qui puissent porter tiola biffé. c-c Ajouté d'une autre main. </p>
+      </div>
+      <div>
+        <p>1 Soit le 11 novembre. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

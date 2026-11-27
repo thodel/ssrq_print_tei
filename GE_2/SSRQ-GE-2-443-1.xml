@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment de l'official</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-443-1</idno>
+        <idno type="uuid">e827803e-bfa6-4fdb-9274-68c710a8a9f4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment de l'official</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1496-09-20" calendar="julian">20. IX. 1496</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 131–132), Nr. 443; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="131" facs="0155"/>
+      <div>
+        <p><lb/>M° iiije lxxxxvj et die xx septembris, idem ipse dominus Amblardus
+<lb/>[<persName>Goyeti</persName>], veluti officiali scurie Gebenn., solitum prestitit juramentum
+</p>
+        <p><pb n="132" facs="0156"/><lb/>in manibus dominorum sindicorum . . . , presentibus honorabilibus
+<lb/>viris . . . , consiliariis.
+<lb/>Decrosa.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1 On lit dans le Registre du Conseil, en date du 15 mai 1493: « Domini syndici et consiliarii vadant usque ad pontem Areris deferendo claves civitatis quas [domino nostro episcopo] presentent. Deinde insunt quod juret franchesias supra altari Sancti Petri, ut moris est. » (R. C., t. V, p. 113). 2 D'après le R. C. (t. V, p. 335), c'est <persName>Amblard Goyet</persName> qui prêta le serment comme official 35 le 20 septembre 1496. Voir ci-dessus n° 390 et ci-après n° 443. </p>
+      </div>
+      <div>
+        <p>Arch. de Genève, Livre des Franchises (Ms. h, n° 62), fol. 61 v°. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

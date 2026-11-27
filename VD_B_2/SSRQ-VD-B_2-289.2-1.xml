@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Supplique des habitants de Villeneuve au comte de Savoie sur un partage de bois émoluments de justice et le respect des franchises. Réponse comtale – b)</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-289.2-1</idno>
+        <idno type="uuid">12a1437b-2fd9-4c58-b525-c63497b34a8b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV P Villeneuve A 8</idno>
+          </msIdentifier>
+          <head>Supplique des habitants de Villeneuve au comte de Savoie sur un partage de bois émoluments de justice et le respect des franchises. Réponse comtale – b)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1346-04-21" calendar="julian">1346 avril 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 318–319), Nr. 289b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="318" facs="0354"/>
+      <div>
+        <p><lb/>[1] Amedeus comes Sabaudie dilectis nostris baillivo et iudici <placeName>Chablaisii</placeName> et
+<lb/>castellano Chillionis salutem. Attento tenore presentis supplicacioni agnexe<note>sic.</note>
+<lb/>vobis baillivo et iudici auctoritate tutorum nostrorum commictimus per presen-
+<lb/>tes quatenus super contentis in prima parte supplicacionis predicte debitas di-
+<lb/>visiones si partes consenciant alias vocate evocandum quod iustum fuerit facia-
+<lb/>tis.
+<lb/>[2] Super parte vero secunda nolumus sed pocius inhibemus quod ex nunc do-
+<lb/>nec duxerimus revocandum quod alique inquisiciones fiant in dicta villa seu par-
+</p>
+        <p><pb n="319" facs="0355"/><lb/>rochia eiusdem sine denunciante nisi in casibus a iure permissis et criminali-
+<lb/>bus quibuscumque. Super autem solutione copiarum inquisitionum et scriptu-
+<lb/>rarum curie nostre volumus quod statuta Sabaudie comitatus inviolabiliter obser-
+<lb/>ventur.
+<lb/>[3] Item super terciam et ultimam partem vobis [...] precipimus et mandamus
+<lb/>quatenus libertates et franchisias quas noscuntur dicti supplicantes a nostris pre-
+<lb/>decessoribus obtinere eisdem firmiter observetis cum bonis consuetudinibus
+<lb/>eorundem nichil in contrarium facientes.
+<lb/>Datum Chillionis sub sigillo consilii <placeName>Chamberiaci</placeName> die vicesima prima mensis
+<lb/>aprilis anno domini millesimo tercentesimo quadragesimo sexto.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC <placeName>Villeneuve</placeName>, actuellement (1996) aux ACV, P Villeneuve A 8, <hi rend="italic">parchemin original</hi>, 30,5 x 15 cm, sceau annoncé manquant. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

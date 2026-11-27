@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kath. Standessiegel</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_3-0.3.29-1</idno>
+        <idno type="uuid">bd44a648-391c-4b1e-87d0-6cbec8379b72</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kath. Standessiegel</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1688-01-01" to-custom="1688-12-31" calendar="unknown">1688</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate), Nr. 37A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1109" facs="0135"/>
+      <div>
+        <p><lb/>Zugleich soll man inen [den evangelischen] anzeigen, dz, weilten sie uns bei
+<lb/>underschiedenlichen mahlen das landtsigill abgeschlagen als bei besiglung der 2
+<lb/>landrächtsbrieffen und der zweien concessions uhrkunden der recruewärbung
+<lb/>halber, so begerend wir nochmahlen zue wüssen, ob sie uns wegen disen
+<lb/>sachen das landtssigel geben oder lehnen wollend oder nit. Und was sie
+<lb/>antwortend überen letzteren puncten soll es wider für rath kommen. Und ist
+<lb/>erkhent, das man unser seits ein aignes cathol. landtsigil machen lassen solle,
+<lb/>und sollend disere puncten bei nächst gemeinem landt rath öffentlich unsern
+<lb/>mitlandleuten vorgetragen wärden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>KRP 4 </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Der Beschluss auf Anschaffung eines eigenen kath. Standessiegels scheint damals nicht ausgeführt worden zu sein, vermutlich, weil den Katholiken das Landessiegel dann zur Verfügung gestellt wurde. Im Detail sind wir darüber nicht orientiert, weil das GRP dieser Zeit fehlt und auch im ERP kein Eintrag ist. Im KLGPI vom 22. April 1688 findet man auf S. 54 eine Bemerkung, und auch am 14. Mai 1688 lag das Einverständnis der Evangelischen für die Überlassung des Siegels noch nicht vor (KRP 4). </p>
+      </div>
+      <div>
+        <p>Zur Anschaffung eines eigenen Siegels des kath. Standes kam es dann aber 1702, weil der ev. Landammann Zwicky die Übergabe des Landessiegels an den kath. Landschreiber anscheinend verschiedentlich verweigert hatte. So beschloss der kath. Rat am 11. Dezember 1702 neuerdings, dass ein eigenes landessiegel ganz gleich dem gemeinen mit der Umschrift Cathol. Glarus angeschafft werden solle (KRP 7). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

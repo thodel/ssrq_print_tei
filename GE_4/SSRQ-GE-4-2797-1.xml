@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Vin</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2797-1</idno>
+        <idno type="uuid">77d6fc5c-ab18-400b-9b02-868dbffc7454</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Vin</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1694-11-30" calendar="unknown">30. XI. 1694</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 595), Nr. 2797; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="595" facs="0635"/>
+      <div>
+        <p><lb/>Il a été dit que defenses sovent faites aux vendeurs de liqueurs
+<lb/>de vendre ou debiter aucun vin, sous quelque pretexte que ce soit.
+<lb/>Il a été arrêté que les revendeurs de vin ne pourront tenir dans leur
+<lb/>cave aucun vin qui leur appartienne en propre; qu'ils ne pourront
+<lb/>vendre que du vin des citoyens et bourgeois, dont ils devront prêter
+<lb/>serment dans la <orgName>Chambre du Vin</orgName>, et qu'ils n'en pourront vendre pour
+<lb/>plus de trois particuliers à la fois. Concernant les declarations que
+<lb/>font les particuliers de leur vin, il a été dit que les commis en la
+<lb/>Chambre du Vin ne recevront aucune declaration par billet, sinon de
+<lb/>ceux qui pourroyent être malades ou en semblable cas de necessité,
+<lb/>et qu'ils n'admettront point les femmes à declarer pour leurs maris.
+<lb/>R. C., vol. 194, p. 356.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

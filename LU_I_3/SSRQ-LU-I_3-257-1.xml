@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verleihung der Mühlen</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-257-1</idno>
+        <idno type="uuid">8d03e9a0-f165-4a49-9192-d1f38df34eb4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 6 fol. 71r: Eintrag Johannes Schillings zu mendag vor Pfingsten = [1485] Mai 16</idno>
+          </msIdentifier>
+          <head>Verleihung der Mühlen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1485-05-16" calendar="julian">1485 Mai 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 266–267), Nr. 257; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="266" facs="0314"/>
+      <div>
+        <p><lb/>Der statt mūlinen jerlich zelichen.
+<lb/>Beid rāte sind zū rāt worden mengerley gebrestens halb, so unser gemeind
+<lb/>bitz har von unsern mūlinen begegnet ist, dz sy nū fürbashin jerlich alle ir mūli-
+<lb/>nen lichen wöllend. Und sollend alle unser müller alle jar unser mūlinen einist
+<lb/>vor uns uff geben und erwarten, wie wir die wider lichend, jnen oder andern. Und
+<lb/>wem wir unser mūlinen von dishin lichend, die alle sollend uns für zyns und
+<lb/>unbuw vertrōsten.
+<pb n="267" facs="0315"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 6 fol. 71r: <hi rend="italic">Eintrag Johannes Schillings zu mendag vor Pfingsten = [1485] Mai 16</hi>. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Vgl. RQ LU 1/2 Nr. 273, oben Nr. 59a Bemerkung 2, unten Nr. 338 Art. 101 (bei Anm. 3), Art. 102. 2. In RP 6 geht auf fol. 71r voraus (zum gleichen Tag): <placeName>Fridlis mūli</placeName>. – <persName>Hansen, dem müller</persName> von <persName>Malters</persName>, hand wir die mūli geluchen, die Claus <persName>Frydli</persName> gehept hatt. Und ist Hans von <persName>Manzet</persName> für zins und unbuw sin trostung gegen uns. Und wil man jnn ein jar versūchen. – Vgl. ebenda fol. 74r zu oder nach fritag antte Vitte et Modestij = [1485] Juni 10: Klaus <persName>Fridli</persName> ist wegen seiner Mühle bei der Stadt verschuldet. Räte und Hundert schenken ihm die Hälfte der Schuld; den Rest soll er in Raten von jährlich 2 Gulden abbezahlen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

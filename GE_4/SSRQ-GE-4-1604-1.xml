@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Accapareurs</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-1604-1</idno>
+        <idno type="uuid">46a8a7fe-5b67-4aab-b7cf-e52a4f7f59b7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Accapareurs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1624-11-20" calendar="unknown">20. XI. 1624</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 25), Nr. 1604; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="25" facs="0065"/>
+      <div>
+        <p><lb/>A esté donné charge à mr le conseiller <persName>Dupuys</persName> et au maistre
+<lb/>des hasles d'avoir inspection sur ceux qui achepteront au marché
+<lb/>ou transmachèront hors la ville quantité d'huile de noix, beurre,
+<lb/>formages et autres denrées ou qui les acapareront en quelque façon
+<lb/>que ce soit, mandans qu'ils ayent à reveler fidèlement ceux qui
+<lb/>auront fait tel acaparement, lesquels seront irremissiblement chas-
+<lb/>tiez par confiscation de leur marchandise et par amende telle que
+<lb/>le cas le requerra, applicable les trois quarts au fiske et l'autre
+<lb/>quart au revelateur; et ce pour empescher les abus qui se commettent
+<lb/>en cela au grand prejudice de tout le peuple.
+<lb/>R. C., vol. 123, fol. 223.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Neuordnung mit Bezug auf die Festmähler</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2012-01-01" to-custom="2012-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_4-7.4-1</idno>
+        <idno type="uuid">1f6d9bd3-ec4e-422b-aa3a-e53e7efd71cc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 41 fol. 422r: Eintrag Renward Cysats zu 1589 frytags nach Omnium sanctorum = November</idno>
+          </msIdentifier>
+          <head>Neuordnung mit Bezug auf die Festmähler</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1589-11-03" calendar="unknown">1589 November 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/4 (Stadt und Territorialstaat Luzern. Geschworener Brief, Eidbücher (16.–18. Jh.)), Nr. 7d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_4/LU_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="130" facs="0176"/>
+      <div>
+        <p><lb/>Der gmeinen mäleren halb, so die zytt har von der statt wegen, ettliche von alltem
+<lb/>bruch har, ettliche aber sonst gehallten und darinn aber ettwas unordnunger und
+<lb/>mißbruch yngerisen, wöllichs der statt hußhab ze schwär werden wöllen, jst
+<lb/>volgende lütrung und ordnung gemacht, nämlich:
+</p>
+        <p><pb facs="0177"/><lb/>Volgende mäler sollen blyben und gehallten werden wie von altem har jn
+<lb/>der statt kosten: Beide s. Johans tag mäler sampt beiden mälern der rhatsbesat-
+<lb/>zung an s. Johanß abent ze sunngichten und ze Wiehnacht. Doch sol allwegen
+<lb/>ein seckelmeister und großweybel allwegen dieselbigen verdingen und über die
+<lb/>malzytt kein nachtrunck geben werden-<note>Nachtrag von der Hand Renward Cysats.</note>.
+<lb/>Volgende mäler sind gar abgestellt: seckelmeisters, buwmeisters, spittalmei-
+<lb/>sters, ratsrichters – auch sin, deß ratsrichters, ußgab usserhalb dem ratsgelt.
+<lb/>Und sonst sol man auch jn gemeinen sachen, so man von der statt wegen
+<lb/>ettwas zu verrichten hatt, kein mal noch zäch uff die statt thun, es wölle es dann
+<lb/>jemand uß dem sinen zalen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>130 </p>
+      </div>
+      <div>
+        <p><hi rend="italic">StALU RP 41 fol. 422r: Eintrag Renward Cysats zu 1589 frytags nach Omnium sanctorum =</hi> <hi rend="italic">November 3.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Es handelt sich um den letzten von vier Beschlüssen, welche die Räte und Hundert auf Antrag von</hi> <hi rend="italic">verordneten zu der statt sachen fassten. Die Verordneten hatten am Tag zuvor getagt. Bei den vier</hi> <hi rend="italic">Massnahmen ging es stets darum, Kosten einzusparen.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

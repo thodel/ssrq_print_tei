@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Distribution du livret contre les tentations sataniques</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-102.7-1</idno>
+        <idno type="uuid">e3805388-e62b-4e31-b0d7-d110a7e8e03f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 23, 2, p. 340</idno>
+          </msIdentifier>
+          <head>Distribution du livret contre les tentations sataniques</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Le 28.8.1665, Berne fait distribuer aux classes des pasteurs romands un livret d'instruction contre les tentations sataniques.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1665-08-28" calendar="unknown">1665 août 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 350–351), Nr. 102g; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="350" facs="0396"/>
+      <div>
+        <p><lb/>Schultheiß und rath der statt Bern, wir habend der auß unserem anseken und be-
+<lb/>velch aufgesetzten und inn truk verfertigten instruction und unterrichtbüchlin
+<lb/>wider die satanische tentationen, zum abfahl, in die claß Lausanne sechshundert,
+<lb/>und der übrigen claßen in jede vierhundert exemplar verordnet, und hiemit die-
+<lb/>selben den herren dekanen zubringen laßen, dieselben der nothurft nach durch
+<lb/>die kilchendiener under daß gemeine volck, so solcher instruction manglet, also
+<lb/>außzetheillen, daß junge und alte deren participieren mögint; mit hinzußthuyung
+<lb/>der anweisung, wie solche durch die vorred den predicanten und schullmeisteren
+<lb/>vorgetragen und überlaßen wirt, daß hastu hiemit auch zu dem end zu vernem-
+<lb/>men, daß du zugleich über diß underweisungswerk die nothwendige inspection
+<lb/>ze halten und darzu daß deinige, so vil an dir gelegen, beizutragen wüßest. Gott
+<lb/>verleihe darzu sein krefftiges gedeihen.
+<lb/>Datum 28 augusti 1665.
+<pb n="351" facs="0397"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 23, 2, p. 340. Autre référence: ACV Ba 28, 2, p. 151 et SDS BE VI, 1, p. 688 (citée à la date du 8.8.1665). </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Il s'agit d'un rappel de l'ordonnance du 16.5.1609 (cf. ci-dessus, No 70 d, p. 221), rendu le 24.2.1634, cf. ACV Ba 14, 2, p. 15–19 et Eugène OLIVIER, Médecine et Santé au Pays de Vaud, 1ère partie, II, p. 644, n. 3. <hi rend="sup">2</hi> Cf. Jacques-François BOYVE, Remarques, p. 344. <hi rend="sup">3</hi> Cf. Jean-Georges PILLICHODY, Essai, p. 184. <hi rend="sup">4</hi> Allusion au règlement de procédure du 29.12.1651, cf. No 102 d, p. 345. <hi rend="sup">5</hi> Cf. ACV Ba 21, 1, p. 492–496; Ba 28, 2, p. 137 et s. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

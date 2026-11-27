@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Marché aux fromages</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-474-1</idno>
+        <idno type="uuid">6f63f468-898f-4c6b-b59a-2f50c017fbdb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Marché aux fromages</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1503-11-16" calendar="julian">16. XI. 1503</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 165–166), Nr. 474; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="165" facs="0189"/>
+      <div>
+        <p><lb/>Quod mercatum caseorum in loco solito suo in esse remaneat,
+<lb/>videlicet in et ante platheam Domine Nostre Nove, actenta consuetu-
+<lb/>dine longeva qua obstante non foret licitum mercatum ipsum in alium
+<lb/>transferre locum.
+<lb/>R. G., vol. 15, fol. 95 (t. VI, p. 158).
+<pb n="166" facs="0190"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Cette décision a fait l'objt d'un procès verbal détaillé, dressé le même jour par le notaire Louis <persName>Montyon</persName> (Arch. de Genève, P. H., n° 824); elle a été confirmée par une bulle du pape Jules II, en date du 28 février 1505 [1506 n. s.] (P. H., n° 833). Ces deux 30 pièces sont imprimées dans M. D. G., t. III, p 460—466. Par une autre bulle du même jour le pape confie l'exécution de cette décision aux officialités de <placeName>Vienne</placeName>, de Lyon et de Genève (Arch. de Genève, P. H., n° 833). Sur cette exécution, voir aussi P. H., n° 829. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

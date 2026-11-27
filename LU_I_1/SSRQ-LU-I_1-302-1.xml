@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der Eid der Weinküster</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-302-1</idno>
+        <idno type="uuid">37cc6dc9-f6c7-427b-99dd-080f2805ce59</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 77r</idno>
+          </msIdentifier>
+          <head>Der Eid der Weinküster</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1425-01-15" calendar="julian">1425 Januar 15 oder danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 382–383), Nr. 302; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="382" facs="0459"/>
+      <div>
+        <p><lb/>Umb win.
+<lb/>Wir hant win küster gesetzt: <persName>Hansen Yberg</persName>, <persName>German</persName> Russen und Wernher
+<lb/><persName>Fuchs</persName>. Die hant gesworn, untz sant Johans tag<note>Gemeint ist wohl der Tag Johannes des Täufers (24. Juni), an oder nach dem die Ämter jeweils neu bestellt wurden. Die drei Namen figurieren auch auf der erneuerten Ämterliste von Ende Juni 1425 (StALU RP 4 fol. 82v).</note> den win allen ze küsten und uf-
+</p>
+        <p><pb n="383" facs="0460"/><lb/>zetü̯nt, iegklichen<note>Erstes e über der Zeile.</note> als er ist und als sy ir eid und ere wist, nach ir bedunken, nie-
+<lb/>man ze lieb noch ze leid durch miet, vientschaft noch dur früntschaft. Und wie si
+<lb/>yeklichen win schenken heissent, also sol mann jnn gen, bi j lb. Doch sol mann
+<lb/>kein über nūn angster genn. – Alles uf ein widerrüffen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 77r (alt 49r): <hi rend="italic">Eintrag des Heinrich Golz zu oder nach feria 2^{a} post Hilarij =</hi> <hi rend="italic">[1425] Januar 15.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Heinrich Golz, StALU RP 4 fol. 18v: Wie wir winküster gesetzt hant. 2. Vgl. die Nr. 227 (mit ähnlichem Inhalt). – <persName>Hans Iberger</persName> war ein Mitglied der nach dem Tage Johannes des Täufers, <persName>German</persName> Russ der nach Weihnachten amtierenden Ratshälfte. Wernher <persName>Fuchs</persName> zählte zu den Hundert. Er übte von 1416 bis 1423 das Amt des Weinstichers aus (vgl. die Bemerkungen zu Nr. 68). Gleichzeitig fungierte Fuchs als Wachmeister (1412–1413, 1416–1423) und gehörte dem Stadtgericht an (1416–1419 jeweils in einer Jahreshälfte, 1420–1423 in beiden Jahreshälften, 1424–1426 wieder jeweils in einer Jahreshälfte). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

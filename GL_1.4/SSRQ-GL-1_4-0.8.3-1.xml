@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Beschlüsse der Lichtmess- und Maientagwen</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_4-0.8.3-1</idno>
+        <idno type="uuid">03a0077a-66d0-4446-8d5f-a1a7e19e2cf7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Beschlüsse der Lichtmess- und Maientagwen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1744-01-01" to-custom="1744-12-31" calendar="unknown">1744</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften), Nr. 11C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1549" facs="0069"/>
+      <div>
+        <p><lb/>Demnach hat herr tagwenvogt vorgestelt, daß weilen er betrachtet habe, daß
+<lb/>man alle jahr an den lichtmes- und meytagwen die besten und vornehmsten
+<lb/>artikel behandle, so funde er, daß man es dan alle zeit ein jahr lang darbey
+<lb/>gentzlich verbleiben lassen und in der zwischenhdt zeit nichts mehr daran ende-
+<lb/>ren sollte, damit ein jeweiler tagwen vogt sich könte darnach richten, welcher
+<lb/>meinung einhelig beifahl geben worden.
+<pb facs="0070"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Gem. A Glarus Erkantnusbuch 1736 S. 77v. Bemerkungen: 1783 wurde nochmals bestätigt, dass nur die maien und liechtmess tagwen vor haupttagwen gehalten werden sollen (Tagwensprotokoll 1758–1786 S. 234ff.). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

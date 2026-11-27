@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Octroi d’un terrain à un particulier</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-0.4.7-1</idno>
+        <idno type="uuid">7a82f582-562d-4e35-b4d4-5e2e57d7aa91</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Octroi d’un terrain à un particulier</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1436-02-27" calendar="julian">[1436] février 27<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 319), Nr. 426 b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="319" facs="0332"/>
+      <div>
+        <p><lb/>^a–Est outreyé per messeigneurs <hi rend="italic">conseil</hi> et LX le lendemain des Bordes <hi rend="italic">que</hi> se <placeName>Wil</placeName>-
+<lb/>liz Ogueys^1 veult havoir lo terraul dou <placeName>Leidocek</placeName> dessus son jor dil por XX s. <hi rend="italic">que</hi>
+<lb/>l'on ley presteit sauva lo chemin de la fontanna et quant messeigneurs le vou-
+<lb/>dront 're'havoir, <hi rend="italic">que</hi> lour le haent.^–a
+<lb/>Reg.: R.D., 8, p. 224.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^a–a <hi rend="italic">Addition cancellée en bas de page, d'une autre main que celle de l'ordonnance précédente.</hi> </p>
+      </div>
+      <div>
+        <p>^1 Williz Ogueys, fils de feu Otton originaire d'Asti, reçut la bourgeoisie de son père le 26 mars 1428, assignée sur sa maison dans le quartier du Bourg, AEF, Deuxième livre des bourgeois, fol. 46. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

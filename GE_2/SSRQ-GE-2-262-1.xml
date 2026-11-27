@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment de Jean de Montchenu, vicaire général</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-262-1</idno>
+        <idno type="uuid">d9c71ac6-ea11-4f47-9a6e-11bb07bbce17</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment de Jean de Montchenu, vicaire général</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1471-09-18" calendar="julian">18. IX. 1471</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 37–38), Nr. 262; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="37" facs="0061"/>
+      <div>
+        <p><lb/>Juramentum per r. dominum Johannem de Montecanuto, vica-
+<lb/>rium generalem sedis episcopalis Gebenn., prestitum.
+<lb/>Anno Domini m° iiij° lxx primo et die xviiij° mensis septembris,
+<lb/>prefatus r. d. Johannes de Montecanuto, preceptor Ranversii, adhipis-
+<lb/>cendo possessionem dicti vicariatus officii juravit super sacro canone,
+<lb/>ad requestam honorabilis viri <persName>Mermeti de Nanto</persName>, consindici, nomine
+<lb/>tocius communitatis requirentis, et more antecessorum suorum, fran-
+<lb/>chesias, immunitates, usus et libertates hujus civitatis suprainsertas
+<lb/>tenere, manutenerre, actendere et inviolabiliter de puncto ad punctum
+<lb/>observare; nec ullum pretextu hujus officii indebite opprimere. Et de
+<lb/>hiis dictus consindicus peciit per me subscriptum notarium has litteras
+<lb/>testimoniales sibi fieri. Datum infra navem majoris ecclesie beati
+<lb/>Petri, prope magnum altare, die et anno premissis, presentibus ibidem
+<lb/>venerabilibus viris dominis <persName>Guillelmo de Lornay</persName>, <persName>Johanne Clyssy</persName>,
+</p>
+        <p><pb n="38" facs="0062"/><lb/>canonicis, et domino <persName>Johanne Brochuti</persName>, officiali Gebenn., ac Claudio
+<lb/><persName>Viennesii</persName>, secretario etc.
+<lb/><persName>Roget</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: perdu. Copie: XV^e siècle, Livre des Franchises (Arch. de Genève, Ms. h, n° 62), fol. 63 r°. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

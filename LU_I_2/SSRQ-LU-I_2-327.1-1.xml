@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einziehen der Guthaben durch die Stadtrechner</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-327.1-1</idno>
+        <idno type="uuid">ebe6eb2f-352d-4371-b31d-c92163b5facb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 60r: Eintrag Johannes Etterlins mit der Überschrift Consules et c zu 4a post Q</idno>
+          </msIdentifier>
+          <head>Einziehen der Guthaben durch die Stadtrechner</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1445-04-07" calendar="julian">1445 April 7</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 290), Nr. 327a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="290" facs="0340"/>
+      <div>
+        <p><lb/>Man sol den rechnern gebieten by jren eiden, den si dem rat und der statt gesworn
+<lb/>hand, das si jnziechent die schulden, die man uns schuldig ist. Und wer nit pfe-
+<lb/>ning hab, das si den pfendent und die pfender verkouffent, bis dz si bezalt wer-
+<lb/>den, und das si dem sollent nach gan hinnent ze Pfingsten<note>[1445] Mai 16.</note>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 60r: <hi rend="italic">Eintrag</hi> Johannes Etterlins mit der Überschrift Consules et c zu 4<hi rend="sup">a</hi> post Quasimodo geniti = [1445] April 7. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Hans Kiel, RP 5B fol. 1v: Dz die rechner die schulden, so man minen herren schuldig ist, jnziechen söllend. 2. Zu den Stadtrechnern oben Nr. 144 Vorbemerkung, Nr. 284. – Vgl. auch Nrn. 223, 255, Nr. 303 Art. 4. 3. StALU RP 5B fol. 82v, <hi rend="italic">Eintrag</hi> Egloff Etterlins mit der Überschrift Consules et c zu 6<hi rend="sup">a</hi> post Bartholomei = [1446] August 26: Jtem Antoni Russ, Johannes Fuchs, <persName>Hans</persName> Piegger und Hans <persName>Heintzen</persName> sint dar zů geordnet, dz si söllent unser herren schulden jn ziehen. Und ist jnen gebotten by den eiden, so si der statt und dem rât gesworn hant, dz si jr bestz und jr wegstes dar jnn tûgent, etc. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

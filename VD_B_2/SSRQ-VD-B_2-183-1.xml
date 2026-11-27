@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Concession de l'avouerie de Payerne à Huguet dit Malet</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-183-1</idno>
+        <idno type="uuid">6a96cf7f-0e9c-4d80-91ca-50d94696a276</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Concession de l'avouerie de Payerne à Huguet dit Malet</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1305-06-23" calendar="julian">1305 juin 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 208–209), Nr. 183; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="208" facs="0244"/>
+      <div>
+        <p><lb/>Nos, Otto comes de <persName>Strazberg</persName>, serenissimi domini <persName>Alberti</persName> dei gratia Romanorum
+<lb/>regis semper augusti ballivus per Burgundiam generalis, notum facimus univer-
+<lb/>sis tam presentibus quam futuris quod nos scienter et prudenter spontaneeeque tra-
+<lb/>didimus, cedimus et concedimus pro nobis et successoribus nostris irrevocabliliter
+<lb/>Hugueto dicto <persName>Malet</persName> burgensi de <placeName>Paterniaco</placeName> dilecto amico nostro tamquam bene
+<lb/>merito et eius heredibus advocatiam de Paterniaco cum omni dominio, iure, uti-
+<lb/>litate, iuanciis, serviciis et pertinentiis dicte advocatie universis a data presenti-
+<lb/>um litterarum usque ad festum beati Iacobi apostoli proximo venturum et exinde
+<lb/>in unum annum continuum et completum usque ad ipsius anni revolutionem in-
+<lb/>tegram et perfectam.
+<lb/>Promittentes pro nobis et successoribus nostris bona fide nostra dicto Hugue-
+<lb/>to et eius heredibus, eisdem ubicumque et quocienscumque eis et cuilibet ipso-
+<lb/>rum necesse fuerit nos dictam advocatiam et omnia et singula supradicta ad
+<lb/>dictam advocatiam spectantia manutenerere per dictum tempus et defendere et
+<lb/>bene et legitime guerentire et contra ea vel ex eis aliquid non venire ullatenus in-
+<lb/>fra terminum prelibatum.
+<lb/>In cuius rei testimonium sigillum nostrum presentibus litteris dignum duxi-
+<lb/>mus apponendum.
+<lb/>Datum feria quarta proxima ante festum beati Iohannis Baptiste anno domini
+<lb/>millesimo tercentesimo quinto.
+<pb n="209" facs="0245"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC Payerne, E 1/3, <hi rend="italic">parchemin original</hi> 22,5 x 15 cm, fragment de sceau pendant du comte Otto de Strassberg. – <hi rend="italic">Copie et traduction</hi>: AC Payerne, E 7, no. 8. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Donnes. — Mendiants</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2418-1</idno>
+        <idno type="uuid">823b47e9-be7f-4cca-bca6-a7893e5c35b8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Donnes. — Mendiants</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1676-02-25" calendar="unknown">25. II. 1676</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 438–439), Nr. 2418; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="438" facs="0478"/>
+      <div>
+        <p><lb/>Veu le renvoy du Venerable Consistoire, tendant à mettre ordre
+<lb/>qu'il ne se face aucune assemblée de pauvres au devant des maisons
+<lb/>des decedés, et qu'on ne leur face aucuns dons, comme il se pratique
+</p>
+        <p><pb n="439" facs="0479"/><lb/>dans la superstition, et sur ce opiné, arresté qu'on fasse publier des
+<lb/>defences à toutes personnes, non seulement de faire de semblables
+<lb/>donnes, mais encore de donner par la ville ni dans les maisons,
+<lb/>aux pauvres qui vont mendians, à peyne de cinq florins d'amende
+<lb/>contre les contrevenans pour chaque fois, et aux pauvres qui seront
+<lb/>trouvés mendians d'estre chassés de la ville; ordonnant à ceux qui
+<lb/>voudront faire quelques liberalités de s'adresser à <orgName>l'Hospital</orgName> et aux
+<lb/>bourses pour les faire.
+<lb/>R. C., vol. 176, p. 65.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

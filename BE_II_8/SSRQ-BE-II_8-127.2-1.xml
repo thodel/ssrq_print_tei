@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schultheisseneid</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-127.2-1</idno>
+        <idno type="uuid">360e1582-b866-4f07-b1ce-d037e71df61e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schultheisseneid</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1550-01-01" to-custom="1550-12-31" calendar="julian">s.d. [um 1550]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 154–155), Nr. 127b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="154" facs="0214"/>
+      <div>
+        <p><lb/>Schwert der schultheis zu Huttwyl, der statt Bernn trüw und warheit zuley-
+<lb/>stenn, irenn nutz zufürdern und schadenn zuwennnden, mrgk verpottenn und
+<lb/>gepottenn gehorsam zusind. Und ob er ützit säche, horte oder vernäme, das
+<lb/>wider ein stat Bern sin möchte, söllich an min herren zubringen, ouch der her-
+<lb/>schafft recht zubehallten und getrůwlich züsüchen, rechte gmeyne gericht zufü-
+<lb/>renn, dem armen alls dem rychen, und das durch dheynlerley sachenn wil-
+<lb/>lenn unnderwagen zelassenn, die fräveln und bussenn, so mngk zůhörennd,
+</p>
+        <p><pb n="155" facs="0215"/><lb/>fürzugäbenn und zuvertigenn und dheins wegs zuverthädigen, damit minen
+<lb/>herrenn ir gerechtickeyt nit verschyne, unnzucht, gwalt und mutwillenn ge-
+<lb/>strafft werdinnd, sunst ouch alles das zethun, das dem ampt nach allter ge-
+<lb/>wonheit zustat und der statt Bernn nutz und eer ist, alle geverd vermitten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABern Eidbuch 4 S. 261. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Spruch betr. die Fischerei im Kemptenerbach</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-2.13-1</idno>
+        <idno type="uuid">2a528d91-1930-4a54-be57-7effb6b26a68</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Spruch betr. die Fischerei im Kemptenerbach</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1490-05-27" calendar="julian">1490 Mai 27</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon), Nr. 2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="319" facs="0339"/>
+      <div>
+        <p><lb/>B. M. und R. der Stadt <persName>Zürich</persName> erkennen in einem Spann zwischen
+<lb/>denen von Auslikon und <persName>Bernhard</persName> Blaarer zu Kempten von wegen
+</p>
+        <p><pb facs="0340"/><lb/>der vilchentzen im <placeName>Kemptenbach</placeName>,<hi rend="sup">1</hi> dass erstere darin, soweit er durch ihre
+<lb/>Güter fliesst, usserhalb des gemelten Blaarers gericht und ban, mit der
+<lb/>angelfchnur, mit der zeinen<hi rend="sup">2</hi> und dem storrberen<hi rend="sup">3</hi> und fuss keinem anderen züg
+<lb/>für ihren Hausbedarf, nicht aber für den Verkauf fischen mögen.<hi rend="sup">4</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kopie, St. A. Z., Urk. Greifensee n° 132. </p>
+      </div>
+      <div>
+        <p>¹ Bliggenswil, Pf. <placeName>Bauma</placeName>. Vgl. unten XVII und XX. ² <placeName>Uster</placeName>, Hauptort des gleichnamigen Bezirks. ³ Bertschikon, in der politischen und Pf.-Gemeinde Gossau. Vgl. unten. ⁴ Solcher war <persName ref="per015374">Johannes Murér</persName>. ⁵ <placeName>Balm</placeName>. Näheres unt. XVIII. 35 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

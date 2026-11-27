@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le châtelain d'Ouchy</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-0.1.33-1</idno>
+        <idno type="uuid">20d282cf-dc68-4e24-b5ef-012ec9a64495</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Le châtelain d'Ouchy</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. Par. 3; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="455" facs="0487"/>
+      <div>
+        <p><lb/>et deputatus per reverendum in Christo patrem et dominum, dominum
+<lb/>Guillemum de <persName ref="per012843">Varax</persName>, divina misericione Lausanne episcopum et comitem,
+<lb/>psalterius in Lausanna et locis consuetis, iuravit et iuramentum prestitit
+<lb/>solemniter in magna curia seculari Lausanne super sanctas reliquias beate
+<lb/>Marie Virginis ibi solemniter allatas cum duabus facibus accensis, quod
+<lb/>ipse tamdiu quamdiu ipse erit psalterius et officiarus in psalteria Lausanne,
+<lb/>manutenebit bonam et veram iusticiam quibuscunque coram ipso litigare
+<lb/>contingentibus et quod ipse servabit et observabit franchesias, libertates
+<lb/>mores et consuetudines scriptas et non scriptas Lausanne observatas atque
+<lb/>nova statuta Lausanne edicta et tenorem Placiti generalis et quod neminem
+<lb/>opprimeret sive gravabit pretextu sui officii et omnia officio dicto psalterie
+<lb/>incombenientia fideliter exercebit, etc.
+<lb/>Iohannes <persName>Pullie</persName>.
+</p>
+        <p><lb/>§ 3 LE CHATELAIN D'OUCHY
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

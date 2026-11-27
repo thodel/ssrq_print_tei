@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schirmbrief Herzog Rudolfs von Österreich für das Stift</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-150.2-1</idno>
+        <idno type="uuid">28d55821-e53f-448e-9685-9138994aa4e8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schirmbrief Herzog Rudolfs von Österreich für das Stift</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1359-01-01" to-custom="1359-12-31" calendar="julian">7. Jänner 1359</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 245), Nr. 150; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="245" facs="0278"/>
+      <div>
+        <p><lb/>Wir Rüdolf von gottes gnaden, herzog ze Österrich, ze <placeName>Styr</placeName>, und ze Kernen,
+<lb/>herr ze Chrain, uf der <placeName>Windischen March</placeName> und ze <placeName>Portenow</placeName>, graf ze Habspurch
+<lb/>ze Phyr und ze <placeName>Kiburg</placeName>, marchgraf ze <placeName>Burgow</placeName> und landgraf in obern <placeName>Elsassz</placeName>,
+<lb/>embietend allen únsern lantherren, rittern und knechten, burchgrafen, dienern,
+<lb/>schultheizzenn, räten, vögten, amptluten und pflegern in únsern landen und
+<lb/>stetten ze Swaben, ze <placeName>Turgôw</placeName>, ze Ergôw und ze <placeName>Glarus</placeName>, und sonderlich únsern
+<lb/>vögten und amptluten ze <placeName>Wesen</placeName> und ze <placeName>Glarus</placeName>, welhe je zü den ziten da sind,
+<lb/>únsre gnad und alles güts. Wann wir die erbern geistlichen, únsre getrúwen
+<lb/>andächtigien, die ábtissin und die frowen des gotzhus ze <placeName>Schennis</placeName>, sant <persName>Augu</persName>-
+<lb/>stins ordens, <placeName>Churer bistumbs</placeName>, und daz selb ir gotzhus und des lüte und güter
+<lb/>in únsre gnade<hi rend="sup">1</hi> und schirm genommen habend und nemends ouch mit disem
+<lb/>brieve, darumb gebietend wir ernstlich úch allen gemeinlich und jeklichem
+<lb/>sunderlich bi únsren hulden und wellend ouch, das ir die vorgenanten frowen,
+<lb/>ire und irs gotzhus lüte und güter von únsren wegen schirmind und haltind
+<lb/>vestiglich, bi allen iren rechten, fryheiten und güten gewonheiten und si
+<lb/>belyben lassind bi den gnaden, die si von alter herbracht und gehebt hand,
+<lb/>und inen ouch vor sigind alles gewaltes und unrechtes gegen mencklichem, wie
+<lb/>dicke si oder ire gewüsse bottien oder amptlüt von iro wegen das an úch vord-
+<lb/>rent. Mit urkund ditz brießs, der geben ist ze <placeName>Rhinfelden</placeName> an dem nechsten
+<lb/>móntag nach dem zwölften tag ze wihennachten, nach gottes geburt tusent
+<lb/>drúhundert und fünffzig jaren und darnach in dem achten jare.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kopie: Chronik von Gilg Tschudi, Mskr. A 58 der Zentralbibliothek Zürich, S. 800. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ebenso</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-89-1</idno>
+        <idno type="uuid">e9003144-61a8-4fad-b44d-537c104ac00c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ebenso</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1678-08-13" calendar="unknown">1678 VIII. 13 /23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 117–118), Nr. 89; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="117" facs="0137"/>
+      <div>
+        <p><lb/>Wir schuldtheiß vnd raht der statt Bern thund khundt hiemit:
+<lb/>nachdeme zwüschen unseren lieben getreüwen vnterthanen denen so
+<lb/>genandten <orgName>Inneren</orgName> der gemeind Strängelbach in unserem ambt Arburg
+<lb/>gelegen eins-, denne denen Ußeren derselben gemeind anders theils
+<lb/>der beholtzung halb in dem Strängelbacher tannwald oder so ge-
+<lb/>nandten Pfaffenhölzli streitigkeit endtstanden vnd wir deßwegen den
+<lb/>angenechein desselben einnehmen, die partheyen gegen einanderen
+<lb/>verhören, ihre gewahrsamme vnd rechte erdauren vnd bewandtnuß
+<lb/>der sachen uns widerbringen lassen, daß dartüber wir befunden vnd
+<lb/>erkhendt, es löllend gedeyte die Ußere deß in diesem wald geslüchten
+<lb/>holz-rechtens halb hiemit vor eins vnd allemahl abgewiesen vnd
+<lb/>darbey vermanth sein, deßwegen nichts weiters ze rüehren noch die
+<lb/><orgName>Inneren</orgName>, das ist die dorffsgenossen zu Strängelbach, mit längeren
+<lb/>rechtstübungen inn fernere costen zu bringen, dann wir die alte
+<lb/>g'wahrsamme in diesem puncten dahin erleütheret haben wollen, daß
+<lb/>vnder den Strängelbacheren nur die dorffsgenossen verstanden vnd
+<lb/>denenselben allein zügelaffen sein solle, crafft in handen habenden
+<lb/>rechten in gedeytem Pfaffenhölzli zu holtzen. Alles vnter der in-
+<lb/>spection vnd aufficht eines jwefenden schaffners vnter stift Zoffingen
+<lb/>vnd nur so weit, daß der walld zu gütem selbiger stift vnd unser
+<lb/>kirchen vnd pfründtheüseren daselbst, alß denen die jederweilige noht-
+</p>
+        <p><pb n="118" facs="0138"/><lb/>durft darauff vorbehalten bleibt, conservirt vnd gütem wesen er-
+<lb/>halten werden möge. In crafft diß brieffs urkhundtlich mit vnser
+<lb/>statt secret insigel verwahrt vnd geben den 13<hi rend="sup">ten</hi> angusti a<hi rend="sup">o</hi> 1678.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Abschrift: Pap. im Arburgbuch A 559 f im StAArgau. Vgl. F. von Wyß Abhandl. z. Gesch. d. schweiz. öst. Rechts 116 N. 1. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Herzog Albrecht weist für den Bau der Stadt Lenzburg die Nutzungen vom Gemeinwerk und der Almende an</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1909-01-01" to-custom="1909-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_4-5.2-1</idno>
+        <idno type="uuid">6b9e9622-7722-44e6-bd56-efca84c9b9b4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Herzog Albrecht weist für den Bau der Stadt Lenzburg die Nutzungen vom Gemeinwerk und der Almende an</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1352-01-01" to-custom="1352-12-31" calendar="julian">1352</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg, S. 207–208), Nr. 5; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_4/AG_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="207" facs="0225"/>
+      <div>
+        <p><lb/>Wir Albr[echt] von gotes gnaden hertzog ze Öster[reich] ze Steyr
+<lb/>vnd ze Kernden veriehen vnd | tun chund, daz wir an den bow
+<lb/>vnserr stat ze Lentzburg ewichlich geben vnd ge- schiket haben vnd
+<lb/>geben vnd schiken ouch mit disem brief alle nütze, die ierlich | ge-
+<lb/>uallent vnd geuallen mugen von dem gemein werke vnd der almende
+<lb/>der stat | vnd dez getwinges ze Lentzburg. Darumb gebieten wir
+<lb/>ernstlich vnserm lantuogt | in Ergow vnd dem schulth[eiffen] vnd
+<lb/>den rêten ze Lentzburg, wer die sind, daz si | daz besorgen vnd ouch
+<lb/>schaffen, daz die egenanten nütze ierlich bechert vnd gelegt | wer-
+<lb/>den an den bow der egenanten vnsrer stat ze Lentzburg, mit vrkund
+<lb/>ditz briefs. | Der geben ist ze <placeName ref="loc007704">Schafhufen</placeName> an aller heiligen abend
+<lb/>nach Christes geburde drütze-|hen hundert jar darnach in dem zwey
+<lb/>vnd funfzkistem jar.
+<lb/>Blotzheim.
+<pb n="208" facs="0226"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original</hi>: Perg. 26,5|16 cm (inbegr. 2,4 cm Falz) im Stadtarchiv Lenzburg: Urk. 3. Das Siegel, rotes Wachs in gelber Wachsschale, ist an Pergamentstreifen eingehängt und zur Hälfte abgefallen. Umschrift: * ALBERT · DVX · AVST . . . . . Auf der innern Seite des Falzes steht von gleichzeitiger Hand, aber anderer Tinte: xv flor. uij^a fol. pro cera. <hi rend="italic">Abschrift</hi>: Handveste I Bl. 23r–24r; Handveste II fol. 3. <hi rend="italic">Transsumt</hi> im Spruche zwischen Lenzburg und Staufen betr. Weidgang vom 1./11. VII. 1622, daselbst: Urk. 124. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

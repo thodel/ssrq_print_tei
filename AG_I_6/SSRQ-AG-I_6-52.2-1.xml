@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rechte der Herrschaft gegenüber Mellingen</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_6-52.2-1</idno>
+        <idno type="uuid">42e86d7d-fd72-4aac-a422-fc6e04cf017d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Bl. 31ᵛ</idno>
+          </msIdentifier>
+          <head>Rechte der Herrschaft gegenüber Mellingen</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>zehen pfund haller zů buß; habent der Eidgnossen botten abgethan vnd follichs inen nit mer wellen gestatten, wönn daz rechtlich füg nit habe.¹ [Vf anfechtung dero von Mellingen diß artickels ist aber- mals durch der Eidgnossen botten der vorbestimpt artickel bestätnet vnd krefltiget zinfag vor Johannis Baptiste anno etc. lxxxxvjº.]a 2 Item der kilchensatz zů Mellingen ist einer herrschaft von Oster- rich gewesen und hat den zů verlichen gehebt; und als er darnach zů der Eidgnossen handen kommen ist, habent gemeiner Eidgnossen botten, so zů Lutzern verlampft gewesen, den von Mellingen nach- gelassen, wenn der kilchensatz und die kilchery daselbs ledig werde, daz dann die non Mellingen mögen einen kilcherrn erwesen und ufnemen, vnd wellichen fy nemen, daz fy denselben irem vogt und amptman, wellicher ye zů Baden ist, follend erzeigen, vnd derselb fol dann einem bischove von Costantz non ir aller wegen prefentieren, die inuestitur zů überkommen, als die von Mellingen deßhalb brue verfigelt darumb haben.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1488-01-01" to-custom="1488-12-31" calendar="julian">c. 1488</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 332–333), Nr. 52; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="332" facs="0358"/>
+      <div>
+        <p><lb/>Item zu Mellingen hand gemein Eidgnossen und ein vogt zů
+<lb/>Baden an irer statt alle gerechtigkeit inmassen und wie zů Baden,<note>Vgl. Stadtr. von Baden 76 n° 34.</note>
+<lb/>vsgenomen daz den Eidgnossen nit büssen vallend von freulen.
+<lb/>Item die von Mellingen sollen dhein übeltäter, so sich mit dem
+<lb/>lib und leben verwürkt, ledig lassen on wissen vnd<note>fehlt in der Vorlage.</note> willen eines
+<lb/>vogtz von Baden.
+<lb/>Item die von Mellingen wärent in fürnemen, wiewol sich ein
+<lb/>mensch verwürkt hätte, daz sin gült den Eidgnossen bekennnt als der
+<lb/>obren herrschaft, daz einem schultheissen uorab davon sollte werden
+<pb n="333" facs="0359"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Pergamenthandschrift im Staatsarchiv Argau Bl. 31ᵛ. Druck: Argovia III 193. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

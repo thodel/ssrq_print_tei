@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Herzog Leupold von Österreich bestätigt den Bürgern von Laufenburg ihre Freiheiten</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_6-50-1</idno>
+        <idno type="uuid">a13913fb-4d08-4651-8dbd-14d2a26db4cf</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Herzog Leupold von Österreich bestätigt den Bürgern von Laufenburg ihre Freiheiten</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1386-01-01" to-custom="1386-12-31" calendar="julian">1386-06-04</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 50), Nr. 50; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="50" facs="0076"/>
+      <div>
+        <p><lb/>Wir Leopold, von gots gnaden hertog ze <persName>Osterrich</persName>, ze <placeName>Steyr</placeName>,
+<lb/>ze <placeName ref="loc000454">Kärnten</placeName> vnd ze <placeName>Krain</placeName>, graf ze <placeName>Tyrol</placeName> etc. tun | kunt, als vns der
+<lb/>edel vnser lieber oheim, graf <persName>Hans von Habsburg</persName> der junger, die
+<lb/>burg vnd beide stet ze | Louffenberg vnd was dartzu gehört, ze
+<lb/>kouffen geben hat nach lutt vnd fag der kouffbrief, die darüber |
+<lb/>geben find, vnd vns die burger daselbs ze Louffenberg gehuldet vnd
+<lb/>gefworn habent, also haben wir denselben | burgern vnd irn nach-
+<lb/>kommen von besundern gnaden bestätiget vnd besteten auch wissent-
+<lb/>lich mit disem brief, all die | gnad, fryhait, recht vnd gut gewonhait,
+<lb/>die si von den edeln vnsern lieben oheimen . . . den grafen von Habs-
+<lb/>burg, oder | von andern fürsten von alter her pracht habent mit
+<lb/>briefen oder fust, vnd verheissen in auch bey vnsern fürstli-|chen
+<lb/>gnaden, daz wir sy daran nicht bekrenken noch hindern sullen noch
+<lb/>wellen in dhain wise; besunderlich wellen | wir sy vnd ir nachkommen
+<lb/>by den obgenanten irn fryhaiten schermen vnd vestlich halten,
+<lb/>an geuerde. Mit yrchund ditz | briefs, geben ze Prukk in Ergow
+<lb/>an montag vor dem heiligen phingstag nach Christs geburt drew-
+<lb/>tze-|henhundert iar, darnach in dem sechs vnd achtigsten jare.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 33:16,2 cm (inkl. 4,9 cm Falz), im StA.Laufenburg Urk. n° 38. Am Pergamentstreifen hängt das am Rande beschädigte rote Wachssiegel des Herzogs Leopold. Abschrift: Älteres Urkundenbuch fol. 56 f. und Stadtbuch D fol. 43 f. Regest: Argovia X 234 n° 610. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

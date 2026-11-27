@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bottenstein</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-9.5.2-1</idno>
+        <idno type="uuid">4ad5ef36-0e80-41b4-a116-d18328361e24</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bottenstein</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 529), Nr. 9eβ; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="529" facs="0549"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Über Burg (1255 Bottinfein) und Hof vgl. Merz Mittelalt. Burganl. I 131 ff., Urkk. Zofg. no 319, 362, 377, 378, 463, 464, 470, 490, 509, 518, 519, ferner Zofinger Aktenbuch C 499–532 (Missiven und Akten wegen des Lehens B. 1632–1711), 543–554 (Marchen des Hofes B. mit Plan), 567–573 (Anstände wegen der Jurisdiction im Hofe B. 1711). 1784 V. 13. Schultheiß und Rat zu Bern leihen dem neu erwählten Stadtschreiber <persName>Joh</persName>. <persName>Rudolf Ringier</persName> zu Handen des <placeName>Spitals</placeName> Zofingen Burg und Burgstall zu Bottenstein samt dem Baumgarten oder, wie die stadt <placeName>Zofingen</placeName> sich in ihrem ausgetellten re- vers brief austrükt, den ganzen steckhof Bottenstein, welcher theils in ihrem twing, theils in der grafschaft Lenzburg und theils hinder Lucernischer bottmäßigkeit, je- 10 doch durchaus aneinander ligt und den 26. 8<hi rend="sup">ten</hi> 1645 ordentlicher maßen ausge- marchet worden, zu rechtem Mannlehen. — Stadtarchiv Zofingen: Urk. 626. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

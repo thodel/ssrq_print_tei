@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jagdverordnung</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-364-1</idno>
+        <idno type="uuid">16ccec45-0756-49f6-874a-9c4df8904eab</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 127v: Eintrag Johannes Dietrichs zu vigilia Symonis et Jude 1457 = 1457 Ok- to</idno>
+          </msIdentifier>
+          <head>Jagdverordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1457-10-27" calendar="julian">1457 Oktober 27</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 326–327), Nr. 364; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="326" facs="0376"/>
+      <div>
+        <p><lb/>[1] Min herren habend sich bekent und all jr vögt geheissen, das si jn allen jren
+<lb/>emptren und gepietten heissen und verpietten süllend by v lib., das nieman kein
+<lb/>rotgewild für dishin untz^a ze sant Johans tag jm sumer vache noch velle jn dehein
+<lb/>wis, weder hirtzen noch^b hinden. Aber ander rodgewild und tier, es syen recher,
+<lb/>gemptzen, wildswin ald anders, sol man vachen als bishar.
+<lb/>[2] Es sol och nieman kein federspil schiessen noch töden, es were dann, das
+<lb/>es einer an und uff sinem schaden, als uff einer hennen, funde. Und sol och jn
+<lb/>allen jren emptren nieman kein vederspil vachen noch abtragen, och by v lib., es
+<lb/>werde dann einem erlöst oder er habe es von einem vogt enpfangen, dann es un-
+<lb/>ser vögt lichen und also verbannen söllend.
+<pb n="327" facs="0377"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 127v: Eintrag Johannes Dietrichs zu vigilia Symonis et Jude 1457 = 1457 Oktober 27. Zitiert: von Segesser, Rechtsgeschichte 2,309 Anm. 3. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Vgl. oben Nr. 52. 2. StALU RP 5B fol. 26r: Eintrag Egloff Etterlins mit der Überschrift Bed ret zu 6^a post octavas Corporis Christi = [1442] Juni 8: Wir haben unserm herren von Mure gönnen von fruntsch[aft] und nit von rechtz wegen, jn unserm gebieten ze jagen, untz uff unser widerrüffen, doch dz wir das wellent an die c bringen, ob si es da by wellent lassen bliben oder nit. – Registereintrag des Hans Kiel, ebenda fol. 1r: Dz unserm herrn von <placeName>Muri</placeName> gönnen ist, jn unsern gebieten ze jagen. </p>
+      </div>
+      <div>
+        <p>a Korr. aus und. b n korr. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

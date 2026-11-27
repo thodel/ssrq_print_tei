@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Franchises de Villette</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-371-1</idno>
+        <idno type="uuid">3f067f43-6856-40e2-a794-d42306f23238</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Franchises de Villette</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1283-01-01" to-custom="1283-12-31" calendar="julian">31 V 1283</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 371; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="611" facs="0643"/>
+      <div>
+        <p><lb/>Nos Guilliernus de Champvent Dei gratia Lausanne episcopus omni-
+<lb/>bus hanc paginam inspecturis ad rei geste memoriam cum salute notum
+<lb/>fieri volumus omnibus, quod cum chari fideles et benedilecti subdici nostri
+<lb/>totius parrochie Villete erga nos et nostram lausannensis <hi rend="sup">1</hi> ecclesiam se sem-
+<lb/>per probos, viriles et fideles presterunt, eapropter de consilio, voluntate et
+<lb/>consensu capituli et trium statuum, commendatarii prioris Lustriaci conven-
+<lb/>tusque eiusdem ibidem assistantium et consentientium <hi rend="sup">2</hi> in primam dicto-
+<lb/>rum subditorum compensam et remunerationem fidei et probitatis eorum-
+<lb/>dem, volumus, concedimus, damus, statuimus et ordonnamus quod ab hic
+<lb/>in perpetuum totius et qualiscumque justicie exercitium et administratio
+<lb/>cum omnibus suis partibus teneri et administrari debeat per officiaros nos-
+<lb/>tros aut nostrorum successorum feudatoriorum aut nos <hi rend="italic">fies</hi> quocunque
+<lb/>nomine vocentur infra dictam nostram parrochiam in villa nostra Culliaci.
+<lb/>Et quod utantur talibus franchesiis, libertatibus et preheminenciis quibus
+<lb/>cives, burgenses et subditi nostri de Lausanna utuntur...
+<lb/>Datum in castro nostro Ochiarum die lune ante Penthecostes anno
+<lb/>gratie millesimo ducentesimo octagesimo tertio.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AVL CV C 53, f. 12 (Copie tardive non signée sur cahier de papier) (Publié in MDR VII, pp. 72-3) </p>
+      </div>
+    </back>
+  </text>
+</TEI>

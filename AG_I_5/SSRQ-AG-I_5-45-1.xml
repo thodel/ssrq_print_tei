@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bestätigung der Freiheiten der Stiftskirche</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-45-1</idno>
+        <idno type="uuid">dbe967c1-dc03-433f-8bb1-a962bf6cb5c3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bestätigung der Freiheiten der Stiftskirche</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1396-01-01" to-custom="1396-12-31" calendar="julian">1396</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 77–78), Nr. 45; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="77" facs="0097"/>
+      <div>
+        <p><lb/>Wir Leupolt von gots gnaden herczog ze Österreich ze Steyr ze
+<lb/>Kernden vnd ze <placeName>Krain</placeName>, graf ze <placeName>Tyrol</placeName> etc. | tun kunt: als wir von
+<lb/>der ordening wegen vnserr lande, so wir vnd vnser lieber bruder
+<lb/>herczog <persName>Wilhelm</persName> | nach vnsers lieben herren vnd vetteren herczog
+<lb/><persName>Albrechts</persName> seligem tode überain worden sein, all brief gnad | recht
+<lb/>freihait vnd güte gewonheit, der man vns mit vnserr vordern brief
+<lb/>redlich beweiset, in vnser | yeglichs landen von neuen dingen ver-
+<lb/>newen vnd bestetten, also haben wir den erbern vnsern lieben an-
+<lb/>dächtigen .. dem probst vnd dem capitel ze Zouingen all ir brief gnad
+<lb/>recht freihait vnd güte | gewonheit, die sy von vnsern vordern sälligen
+<lb/>gehebt vnd herbracht haben, vernewt vnd bestätt, ver-|newen vnd
+<lb/>bestätten auch wissentlich mit dem brief, was wir in ze recht daran
+<lb/>bestetten sullen oder ! mügen, vnd in aller der mass, als ob sy von
+<lb/>wort. ze worte hiennen verschriben stunden vngewer|lich. Daun
+<lb/>emphellen wir allen vnsern lantvogten haubtlüenten vnd amptluten
+</p>
+        <p><pb n="78" facs="0098"/><lb/>gegenwärtigen vnd künftigen vnd wellen ernstlich, daz sy die ob-
+<lb/>genanten . . den probst vnd das capitel ze Zo-[ingen dabes halten
+<lb/>vnd schirmen von vnsern wegen, wo sy des bedürffen, vnd in da-
+<lb/>wider kain irrung | tūn noch yemanden andern gestatten ze tūn in
+<lb/>dhassen weg. Mit vrkund diesz briefs, geben ze <placeName>Prugg in | Ergow</placeName> an
+<lb/>montag vor Symonis et Jude nach Kristi gepurde drewczehenhundert
+<lb/>jar vnd in | dem sechs vnd newnczigsten jare.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 30,8/25,5 cm (inbegr. 5,8 cm Falz), ohne Unterfertigung, im Staatsarchiv <placeName>Argau</placeName>: Zofingen Stift 203. An Pergamentstreifen ist in gelber Wachsschale das 10 wohl erhaltene Siegel (rotes Wachs) eingehängt. Abschrift: Kopialbuch Z 98 f daselbst. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

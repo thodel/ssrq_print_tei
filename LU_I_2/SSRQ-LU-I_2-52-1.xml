@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jagd</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-52-1</idno>
+        <idno type="uuid">51712201-6386-4266-bdf8-d489e2545633</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 117r</idno>
+          </msIdentifier>
+          <head>Jagd</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1427-12-05" calendar="julian">1427 nach Dezember 5<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 42), Nr. 52; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="42" facs="0092"/>
+      <div>
+        <p><lb/>Wir versinnent uns, dz sich ret und hundert geeninbert habent: Wer die sint, die jn
+<lb/>unsern emptern deheinerley gewild vahent, es syen beren, swin oder rotgewild,
+<lb/>das die einem vogt, der da ze gegen vogt ist, das houbt davon geben sôllent. Wer
+<lb/>aber das überfure, der sol uns ân gnad v lib. verfallen sin  von ieklichem hôbt <note>Nachtrag Egloff Etterlins (mit Verweiszeichen, unter dem Abschnitt).</note>.
+<lb/>Es sol ouch niemant jagen ân eins vogtz gunst und urlôb, by derselben bûsß.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 117r (alt 88r): <hi rend="italic">Eintrag Johannes Frînds mit der Überschrift Bed ret nach feria</hi> <hi rend="italic">6^{a} ante Nicolai = [1427] Dezember 5.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Zitiert: von Segesser, Rechtsgeschichte 2, 309 Anm. 2.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Am linken Rande von der Hand Frînds stat[utum]. – Registereintrag des Hans Kiel, RP 4 fol. 20v: Von des gewilds wegen, so man jn unsern emptern vachet. 2. Vgl. unten Nr. 364. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

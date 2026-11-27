@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Königlicher Befehl an die Leute in den Acht Gerichten, dem neuen Vogt gehorsam zu sein</title>
+        <editor>
+          <persName>
+            <forename>Elisabeth Meyer-Marthaler unter Mitarbeit von Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Evelyn</forename>
+            <surname>Ingold</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2008-01-01" to-custom="2008-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GR-B_II_2-306-1</idno>
+        <idno type="uuid">013a11d6-4cd5-4c24-8818-0aad1b2e2874</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Königlicher Befehl an die Leute in den Acht Gerichten, dem neuen Vogt gehorsam zu sein</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1498-11-04" calendar="julian">1498 November 4</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GR B II/2 (Landesherrschaft und Bundesrecht, S. 416), Nr. 306; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GR_B_II_2/GR_B_II_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="416" facs="0544"/>
+      <div>
+        <p><lb/><persName>König Maximilian</persName> teilt den lewten, so in unser acht gericht, namlich Tafas,
+<lb/>zum Closterlin, zu Lennz, zu Churwalhen, dem vordern yn Schanfickh zu samdt
+<lb/><placeName>Petter</placeName>, dem ynnern an der Lanngen Wisen, Tschiers und Genaz in <placeName>Prettigew</placeName>, ge-
+<lb/>hörn, mit, daß […] Claus Belly seinem Rate und Kämmerer Erhard von Polheim,
+<lb/>der gemelten acht gericht, die wir im nu hinfür in vogteyweyse zu verwesen be-
+<lb/>volhen haben, yzo abtrettet wirdet, … und gebietet ihnen, dem neuen […] vogt
+<lb/>mit allen […] rennten, nuzen, güllten und in all ander weg gehorsam zu sein. Lef-
+<lb/>fen, an sonntag nach aller heiligen tag, vierzehenhundert und im achtundnewn-
+<lb/>zigisten … iarn.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Druck: Thommen, Urk. aus österr. Archiven V, Nr. 312 / XII nach Reinschrift (A) TLA Innsbruck, Pap. Maximiliana M, P 255. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Niklaus Beeli ist Verweser der Vogtei aller Acht Gerichte vor Erhard von Polheim, der sein Amt wohl nie angetreten hat; vgl. Thommen, a. a. O., Nr. 329 zum 13. Juni 1499. Als Vogt auf Castels erscheint ausserdem Heinrich Nutt, 6. April 1499 und zwar im Auftrag der Bünde nach Ineidnahme der Prätigauer; vgl. Raetia II, S. 150. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

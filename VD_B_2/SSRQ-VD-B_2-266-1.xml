@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le duc Charles de Savoie accorde aux habitants de la Tour-de-Peilz le droit de per-cevoir une redevance sur le vin vendu en taverne afin de restaurer la ville. Genève</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-266-1</idno>
+        <idno type="uuid">e5cdaa73-c1c5-4df2-bc80-882eab8bc0be</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Le duc Charles de Savoie accorde aux habitants de la Tour-de-Peilz le droit de per-cevoir une redevance sur le vin vendu en taverne afin de restaurer la ville. Genève</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1511-03-07" calendar="julian">1511 mars 7</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 285), Nr. 266; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="285" facs="0321"/>
+      <div>
+        <p><lb/>Karolus dux Sabaudie <placeName>Chablaisii</placeName>, [...] universis sit manifestum quod nos visis<note>sic.</note>
+<lb/>supplicacione his annexa [...], ex nostra certa scienicia [...] dilectis fidelibus
+<lb/>nostris supplicantibus ex nunc pro tribus annis proximis continuus et integris du-
+<lb/>rantibus et ulterius quamdiu nostri fuerit beneplaciti imponendi in ipso loco <placeName>Tur</placeName>-
+<lb/>ris de Pey unum obolum bone monete super quolibet poto sive pinta vini ad
+<lb/>minutum in eodem loco per tabernarios vendetu<note>lisez vendito.</note> [...] recuperandi licentiam
+<lb/>autem et facultatem plenarias damus [...] in reparacionem et fortificationem
+<lb/>ipsius loci [...].
+<lb/>Datas Gebennis die septima mensis marcii anno millesimo quingentesimo
+<lb/>undecimo.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC La Tour-de-Peilz, Série Parchemins, P124, <hi rend="italic">parchemin original</hi>, 37,5 x 33 cm, sceau pendant du duc Charles de Savoie. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

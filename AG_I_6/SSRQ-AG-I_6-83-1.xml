@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>König Sigmund entbindet die Stadt Laufenburg des Eides, den sie Herzog Friedrich von Österreich geschworen hat</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_6-83-1</idno>
+        <idno type="uuid">7037c07a-89f4-4f98-aaf0-fa8e06ac0e68</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>König Sigmund entbindet die Stadt Laufenburg des Eides, den sie Herzog Friedrich von Österreich geschworen hat</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>83. König Sigismund schreibt der Stadt Laufenburg, dass er sie des Eides entbinde, den sie dem jetzt in Acht und Aberacht erklärten Herzog Friedrich von Österreich geschworen habe und ermahnt sie, dem herzog Friedrich von Österreich in das Etsch- und Innthal feindlich einzusallen und allen Verkehr mit diesen beiden Ländern bis zu deren vollständigen Unterwerfung zu meiden.¹ 1417. Stadtbuch D fol. 78 f.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1417-01-01" to-custom="1417-12-31" calendar="julian">1417</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 74), Nr. 83; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="74" facs="0100"/>
+      <div>
+        <p><lb/>pffingstage, vnserr riche des vngrischen etc. in dem newnvndtzwent-
+<lb/>zigiften vnd des romischen | in dem funften jaren.
+<lb/>Auf dem umgesalzenen Pergamentrand:
+<lb/>Ad mandatum domini regis Michel |
+<lb/>de <persName>Prist</persName> canonicius Wratiflauiensis. |
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 38,3:26 cm (inkl. 8,5 cm Falz), im StALaufenburg Urk. n° 63. An blauer und roter Seidenschnur hängt das wohl erhaltene Siegel, abgebildet bei Posse, Die Siegel der Deutschen Kaiser und Könige, Bd. III Taf. 13 n° 3. Abschrift: Stadtbuch D fol. 73 ff. Regest: Reg. imp. XI n° 1704. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Reconnaissance de Guillaume de Montagny</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-41-1</idno>
+        <idno type="uuid">58cb1eb1-9454-40d5-9569-dd2e951d25fe</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Reconnaissance de Guillaume de Montagny</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1276-01-01" to-custom="1276-12-31" calendar="julian">12 V 1276</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 41; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="35" facs="0067"/>
+      <div>
+        <p><lb/>Ego Willermus<hi rend="sup">1</hi> dominus de Montagnye<hi rend="sup">2</hi> notum facio universis
+<lb/>quod ego teneo in feudum et recognosco me tenere ab episcopo ecclesie
+<lb/>lausannensis conductum strate publica a rivo qui vocatur Chanun<hi rend="sup">3</hi> usque
+<lb/>super Longum Montem, cursum <placeName ref="loc008528">Broye</placeName> a lacu de Murato<hi rend="sup">4</hi> usque ad Wau-
+<lb/>dum Thuotonìcorum, pedagium de Montagnie, advocatiam de Chertres<hi rend="sup">5</hi>.
+<lb/>et quicquid habeo, habere debeo vel teneo vel alius a me tenet apud Savuit
+<lb/>et in valle Lustriaci.
+<lb/>In cuius rei testimonium presentes litteras sigillo meo sigillavi. Actum
+<lb/>apud Lucens die martis proxima ante ascensionem Domini anno eiusdem
+<lb/>millesimo ducentesimo septuagesimo sexto.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AEF Montagny (Vidimus de l'official du 16 avril 1509) ACV Ac 3 f. 40 (Copie sur registre de papier du début du XV<hi rend="sup">e</hi> siècle) (Publié in ZEERLEDER, t. II, p. 185, n° 665 et <hi rend="italic">Fontes rerum bernensium</hi>, t. III, p. 173) </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>L'exécution des peines privatives de liberté à Berne, au schellenwerk et à la maison de travail</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-304-1</idno>
+        <idno type="uuid">90faecbb-6dc8-4aba-9ba2-dfaa8e6ad067</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 41</idno>
+          </msIdentifier>
+          <head>L'exécution des peines privatives de liberté à Berne, au schellenwerk et à la maison de travail</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Nouvelle organisation de l'exécution des peines privatives de liberté. Le schel- lenwerk est réservé aux personnes condamnées pour des délits graves1. Les déte- nus y porteront des vêtements bruns rayés de blanc. Les personnes condamnées pour des infractions de moindre importance passeront leur peine à la maison de travail (appelée auparavant maison de discipline) et porteront des vêtements de drap bleu2.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1783-09-29" calendar="unknown">1783 septembre 29</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 771–772), Nr. 304; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="771" facs="0818"/>
+      <div>
+        <p><pb n="772" facs="0819"/><lb/>demande par écrit au bailli du lieu d'origine du prisonnier. Ce dernier se renseigne sur le cas, et
+<lb/>s'il approuve la requête, il y appose son sceau. Dans le cas contraire, il motive sa désapprobation
+<lb/>sur la supplique. Dans tous les cas, il faut communiquer cette dernière au Conseil auquel appar-
+<lb/>tient la décision<note>Cf. ACV Ba 16, 10, fol. 193 et Ba 24, 8, p. 324–325.</note>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 41 (placard fr.). Autres références: AEB gedrM V 13 et XXVI 242; ACV Ba 39/206 (plac. fr.). </p>
+      </div>
+      <div>
+        <p>REMARQUE Le 19.8.1788, le Conseil informe les baillis sur les démarches à entreprendre pour demander la libération d'un prisonnier du schellenwerk. La personne souhaitant la libération doit soumettre la </p>
+      </div>
+      <div>
+        <p>1 Sur le Schellenwerk, cf. ci-dessus, No 84, p. 281. Des exemples de condamnations de déliquantes lausannoises au Schellenwerk au XVIIIe siècle se trouvent dans: Fabienne GAUDARD, 2 Les femmes face à la justice criminelle au XVIIIe siècle dans le Pays de Vaud, p. 67ss. La maison de travail qui a abrité également des orphelins, doit son nom aux essais de production textile entrepris sous son toit, cf. Walter BODMER, Die Wirtschaftspolitik Berns und Freiburgs, p. 16.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

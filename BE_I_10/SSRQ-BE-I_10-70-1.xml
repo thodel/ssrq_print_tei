@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Apotheker bestellt</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1968-01-01" to-custom="1968-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_10-70-1</idno>
+        <idno type="uuid">50976c45-1e9b-4aaa-a022-4fc20e85fc9f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Apotheker bestellt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1546-01-01" to-custom="1546-12-31" calendar="julian">1546 (?)</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/10 (Das Stadtrecht von Bern X: Polizei, behördliche Fürsorge, S. 209), Nr. 70; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_10/BE_I_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="208" facs="0228"/>
+      <div>
+        <p><lb/>SchuR urkunden: Demnach wyr den - - - doctor <persName>Johannsen Volat</persName> von
+<lb/>Chambery<note>Lücke für den Namen in der Vorlage; hier ergänzt nach S. 197 hievor.</note> zü unserm artzet - - - bestelt und darnäben betrachtet haben,
+<lb/>das unsere statt mit einem apoteccker nit wol und nach nodturft versächen,
+<lb/>haben wyr dem (!) erbaren <persName>Niclaus Verdonnet</persName> zü einem apoteccker ange-
+<lb/>nommen und bestelt. Und damit er rychen und armen mit den recepten
+<lb/>dester bas dienen, und jederzyt güten früschen züg haben mög, haben wyr
+</p>
+        <p><pb n="209" facs="0229"/><lb/>ime ein jârliche besoldung bestimpt und geordnet, namlichen erstlich ein
+<lb/>behusung, darzu 100 ℔ pfennigen, 12 mütt dinkels und 12 mütt habers,
+<lb/>zun fronvasten ze bezalen; und wöllind also in by diser besoldung, als lang
+<lb/>er sich wol und erlich haltet und uns gevelig ist, blyben laßen.
+<lb/>Ob. Spruchb. NN 425.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1 Datum nach der vorausgehenden Arztbestellung ergänzt (Nr 66b hievor).</p>
+      </div>
+      <div>
+        <p>Bemerkung Apotheker wurden schon früher bestellt, so 1471 mit gehell des großen rats durch SchuR ein <persName>Jacob Alaman</persName> um 10 Gulden jârlich und Befreiung aller tellen, stüren, reisen und belad- nußen (RM 9.9; vgl. II² 76 Zeile 36 Nr 112); ebenso 1487 März 12. für 10 Jahre, um jârlich 24½ und 8 Fuder Holz (RM 55.3 und 23. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

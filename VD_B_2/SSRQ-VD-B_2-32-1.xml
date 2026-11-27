@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le comte Amédée V de Savoie abonne la taille due par les habitants d'Aigle. Saint-Maurice</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-32-1</idno>
+        <idno type="uuid">906d08d8-ead9-47aa-96bc-b565c954ac3b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Le comte Amédée V de Savoie abonne la taille due par les habitants d'Aigle. Saint-Maurice</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1288-03-28" calendar="julian">1288 mars 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 23–24), Nr. 32; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="23" facs="0059"/>
+      <div>
+        <p><lb/>Nos Amedeus comes Sabaudie et in <placeName>Ytalia</placeName> marchio notum facimus universis pre-
+<lb/>sentes litteras inspecturis quod cum homines nostri de Alyo diu fuerint in posses-
+<lb/>sione solvendi nobis et predecessoribus nostris pro tallia adcensata seu nomine
+<lb/>tallie adcensate centum solidos maurisienses annuatim in festo beati Michaelis,
+</p>
+        <p><pb n="24" facs="0060"/><lb/>nobisque supplicaverint ut ipsis censam huiusmodi confirmemus nec ab ipsis oc-
+<lb/>casione tallie aliquid amplius exigamus ipsique dictam censam de octo solidis et
+<lb/>quatuor denariis maurisiensibus nobis augmentabunt.
+<lb/>Nos dictatorum hominum nostrorum precibus ac supplicationibus inclinati
+<lb/>volumus ac ipsis et eorum heredibus pro nobis et nostris successoribus concedi-
+<lb/>mus ut ipsi pro dicta tallia adcensata seu nomine tallie adcensate dent et dare
+<lb/>teneantur tantum modo decetero nobis et nostris successoribus in futurum in
+<lb/>festo predicto annuatim centum et octo solidos et quatuor denarios maurisienses,
+<lb/>nec occasione predicta possint aut debeant deinceps compelli ad amplius per-
+<lb/>solvendum. Dictique homines pro intragio nobis dederunt decem libras octo
+<lb/>solidos et quatuor denarios maurisienses, de quibus nos tenemus integre pro con-
+<lb/>tentis.
+<lb/>Promittentes [...].
+<lb/>In cuius rei testimonium sigillum nostrum presentibus duximus apponendum.
+<lb/>Datum apud sanctum Mauricium Agaunensem die dominica post annuncia-
+<lb/>tionem beate Marie anno domini millesimo ducentesimo octogesimo octavo.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC Aigle, G II 6 H 51, <hi rend="italic">parchemin original, 21 x 14 cm, sceau pendent du comte Amédée V de Sa-</hi> <hi rend="italic">voie (un peu abîmé).</hi> <hi rend="italic">Rég. H. C. ZEININGER, «Les archives communales d’Aigle», RHS, 1944, p. 586.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Den vachterlon</title>
+        <editor>
+          <persName>
+            <forename>Karl</forename>
+            <surname>Schib</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1967-01-01" to-custom="1967-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SH-I_2-206-1</idno>
+        <idno type="uuid">46043692-2219-4ef3-91a4-c7a80c19aae8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Den vachterlon</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown">[ohne Datum]</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SH I/2 (Das Stadtrecht von Schaffhausen II: Das Stadtbuch von 1385, S. 119), Nr. 206; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SH_I_2/SH_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="119" facs="0139"/>
+      <div>
+        <p><lb/>Currifex sol zu vachten nemen, als harnach geschrieben
+<lb/>statt: Item von aim halbsumigen åmen VIII h., item von vier
+<lb/>viertelligien åmen VI h., item von aim viertalkubel III h., item
+<lb/>von aim copff II h., item von der mąß II h., item von der halben-
+<lb/>mąß II h<hi rend="sup">2</hi>.
+</p>
+        <p><lb/>Des våchters lon, was er von yegklichem
+<lb/>geschirre nemen sol<hi rend="sup">3</hi>.
+</p>
+        <p><lb/>Item von ainem åmen ain schilling haller ane die nagel, und
+<lb/>gitt er die nagel dar, so sol man im von ainem nagel ain pfening
+<lb/>gen; item von ainem viertel kübel vier haller åne nagel, item
+<lb/>von ainem viertel acht haller, item von ainem halben viertel
+<lb/>und von ainem vierling yegklichem vier haller, item von ainem
+<lb/>kopff, von ainer mąß und von ainer halben mauss ouch yegk-
+<lb/>lichem vier haller.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

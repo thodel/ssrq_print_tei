@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>L'évêque autorise le duc de Savoie Charles III à faire certaines publications à Genève</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-559-1</idno>
+        <idno type="uuid">0fd64fd0-5b92-4202-8701-1cc6b3cbc9b6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>L'évêque autorise le duc de Savoie Charles III à faire certaines publications à Genève</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1517-12-12" calendar="julian">12. XII. 1517</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 208–209), Nr. 559; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="208" facs="0232"/>
+      <div>
+        <p><lb/>Johannes de Sabaudia, Dei et apostolicæ sedis gracia episcopus
+<lb/>et princeps Gebenn., inclictique <placeName>monasterii</placeName> beate Marie de <placeName>Pinerolio</placeName>
+<lb/>commendatarius perpetuus, universis et singulis facimus manifestum
+<lb/>quod, requisitioni pro parte illustrissimi principis domini nostri Sa-
+<lb/>bandie etc. ducis nobis facte benivole annuentes, proclamata in hac
+<lb/>nostra civitate Gebenn. pro conservatione et augmentatione auctori-
+<lb/>tatis sue per heyraldum suum faciendi, assistente sibi vicedompmo
+<lb/>nostro si opus sit, citra tamen prejudicium et enervationem juridicionis
+</p>
+        <p><pb n="209" facs="0233"/><lb/>ecclesie nostre, cui per hec derogare non intendimus, harum serie,
+<lb/>pro hac vice duntaxat, territorium, licentiam et auctoritatem imparti-
+<lb/>mur, has nostras in premissorum testimonium concedentes. Datas
+<lb/>Gebenis, die duodecima mensis decembris, anno Domini m° quin-
+<lb/>gentesimo decimo septimo<hi rend="sup">1</hi>.
+<lb/>Per dictum illu. et reverendissimum dominum episcopum et
+<lb/>principem:
+<lb/>Troctier.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: A, papier; Arch. de Genève, P. H., n° 906. Sceau: plaqué, de l'évêque, cire rouge. Vidimus: B, du 4 janvier 1583, par les notaires <persName>Dasser</persName> et <persName>Jovenon</persName>; ibidem. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

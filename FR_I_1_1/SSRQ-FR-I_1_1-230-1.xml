@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Waldfrevel</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-230-1</idno>
+        <idno type="uuid">d6775335-fa36-4d42-b428-ef611147c6be</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Waldfrevel</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1447-01-01" to-custom="1447-12-31" calendar="julian">1447 VIII 20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 222–223), Nr. 230; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="222" facs="0246"/>
+      <div>
+        <p><lb/>Anno domini millesimo III° XLVII° die XX° mensis augusti
+<lb/>fuit ordinatum per nobilem Othonium de Lauignyaco, aduocatum
+</p>
+        <p><pb n="223" facs="0247"/><lb/>Mureti, consules et communitatem dicti loci, quod quicunque in fu-
+<lb/>turum acceperit caudas fiue ramos arborum in nemore communitatis
+<lb/>de Mureto, quas arbores villa fciderere<hi rend="sup">1</hi> fecerit, talis pro banno feu
+<lb/>statuto XX<hi rend="sup">ti</hi> folidos<hi rend="sup">2</hi>, quociens acceperit fiue cum curru aut supra
+<lb/>collum.
+<lb/>Satzungen VII S. 36.
+</p>
+        <p><lb/>1449 XII 21.
+</p>
+        <p><lb/>Die vicefima prima mensis decembris anno domini millesimo
+<lb/>CCCC<hi rend="sup">mo</hi> XLIX<hi rend="sup">o</hi> fuit ordinatum per nobilem <persName>Othonium de Lauignyaco</persName>,
+<lb/>aduocatum, consules et communitatem Mureti, quod quicunque fciderit<hi rend="sup">10</hi>
+<lb/>de nocte, scilicet inter folis occafum et ortum folis, in nemoribus
+<lb/>ville Mureti, videlicet de la Communaillie, dou Vernay et in aliis ne-
+<lb/>moribus, pro qualibet planta viridi committit bannum sexaginta soli-
+<lb/>dorum bone monete et pro quolibet<hi rend="sup">3</hi>, quem duceret de nocte vt supra
+<lb/>de nemoribus ficcis committit bannum sexaginta solidorum vt fupra.
+<lb/>Satzungen IV S. 26.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

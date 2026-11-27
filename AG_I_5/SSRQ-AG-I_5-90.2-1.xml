@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gesuch König Friedrichs</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-90.2-1</idno>
+        <idno type="uuid">8df031f4-b607-4a15-ae59-ca9b064e1acd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Gesuch König Friedrichs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1450-12-23" calendar="julian">23. XII. 1450</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 141), Nr. 90b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="141" facs="0161"/>
+      <div>
+        <p><lb/>Wir Friderich von gottes gnaden römischer küning, zu allentzeiten
+<lb/>merer des reichs, hertzog zů Österrich zů | Steir zů <placeName>Kärnten</placeName> vnd
+<lb/>zů <placeName>Krain</placeName>, graue zů <placeName>Tirol</placeName> etc., embiotten vnsern lieben getreuen
+<lb/>schulthaissen vnd | rât zů Zofingen vnser gnade vnd alles gütt. Lieben
+<lb/>getreuen, als Hannsen <persName>Dietrich</persName>, Hannsen Weytenauwer vnd | Clausen
+<lb/><persName>Möwerlin</persName> von eins todsflags wegen, den sy begangen händ, die statt
+<lb/>Zofingen ist verboten ge-|wesen, dorein nit zů komen, vnd aber ir
+<lb/>durch bett vnd zů gefallen der hohegeboren fürstin <persName>Elienor</persName> geborn |
+<lb/>von <placeName>Schotten</placeName>, hertogin zů Österrich, vnser lieben mümen, inen die
+<lb/>statt Zofingen wider geoffent | vnd solich misstât vertzigen, als ir
+<lb/>dann vormaln auf vnser begerung gegen Walthern von Grü-|nem-
+<lb/>berg auch getõn hand, das kumpt vns von eüch zů sonderm ge-
+<lb/>fallen, vnd sol eüch solich | ablassen an ewern vnd der statt Zofingen
+<lb/>freyhait, so ir von dem reich vnd auch dem haus von | <placeName>Österrich</placeName>
+<lb/>hand, kainen schaden ietz vnd hinffür in kunftigen zeiten beren noch
+<lb/>brennen in einichen | weg. Geben zur <placeName>Neüwenstatt</placeName> am mittich nach
+<lb/>sant Thomas tag inn weyhenechten nach | Cristi gebürt virtzehen-
+<lb/>hundert vnd im funfzigsten vnd vnsers reichs im zehenden jaren. |
+<lb/>Ad mandatum domini
+<lb/>regis in consilio.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 28,8/20 cm im Stadtarchiv Zofingen: Urk. 277. Das kleinere Siegel ist auf der Rückseite aufgedrückt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

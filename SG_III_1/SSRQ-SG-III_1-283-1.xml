@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Begräbnisrecht für die Schwestern von Widen</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-283-1</idno>
+        <idno type="uuid">0da968eb-3d62-4f27-a54e-1c54e90554a3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Begräbnisrecht für die Schwestern von Widen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1272-09-27" calendar="julian">27. September 1272</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen), Nr. 283; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="398" facs="0431"/>
+      <div>
+        <p><lb/>Noverint universi presentem paginam inspecturi, quod nos Henricus, dei
+<lb/>gratia episcopus Curiensis, ad instantiam et petitionem religiosorum virorum
+<lb/>fratrum predicatorem in Turego, devotis sororibus congregationis in Wida apud
+<lb/>Wesen in parochia de <placeName>Outis</placeName>, Curiensis dyocesis, hanc gratiam facimus spe-
+<lb/>ciale, ut videlicet ius funerandi habeant in predicta ecclesia de Wida se
+<lb/>ipsas et ipsarum familiam et etiam omnes, qui in prelibata ecclesia devotionis
+<lb/>causa sibi egerint sepulturam. Datum Curie, anno domini millesimo CC^o
+<lb/>lxxii^o, quarto die exeunte septembris, indictione XV. In cuius rei testimonium
+<lb/>presens scriptum nostro sigillo fecimus roborari.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Archiv des Klosters Wesen. Pergament: 6,5 × 17 cm + 1 cm Falz. Siegel abgefallen; Pergamentstreifen noch vorhanden. Regest: UB. Zürich XII, Nr. 1501b, S. 103. Vidimus des Bischofs Johannes II. von Chur, vom 1. Februar 1380, ebendort. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

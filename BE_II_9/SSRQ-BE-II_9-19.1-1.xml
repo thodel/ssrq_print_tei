@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verpfändung um ein Fixum</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-19.1-1</idno>
+        <idno type="uuid">42a934b3-e0c7-49e7-a501-93cb458a371f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Verpfändung um ein Fixum</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Graf Eberhard von Kiburg, Landgraf in Burgund, verpfändet dem Edelknecht Heinz von Eitligen um 200 Pfund Pfennige unsern zoln ze Burgdorf, der uns ier- lichs von dien flössen werden sol. Der Pfandinhaber betreibt die Zollstelle, von deren Ertrag ihm 26 Pfund zustehen; was darüber geht, entrichtet er dem Eigen- tümer. Dieser kann das Pfand um die Pfandsumme in der Zeit zwischen Weih- nacht und Fasnacht wieder einlösen. Währschaftsversprechen. Siegelvermerk. Datum. Dorsal: Emmen und flössen zoln.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1346-08-23" calendar="julian">1346 August 23</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 119), Nr. 19a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="118" facs="0227"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="119" facs="0228"/>
+    </body>
+    <back>
+      <div>
+        <p>Original: StABE, F. Burgdorf, Perg. 24 x 20,5 cm, Falz 1,5 cm, Siegel Graf Eberhards (1), Gräfin Anastasias von Kiburg (2), Freiherr Ulrichs von Signau (3) angehängt; (1) und (3) stark beschädigt. Abschrift: BAB, F 15, 174 (17. Jh.). Druck: Fontes VII 206 Nr. 207. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

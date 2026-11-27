@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pfarrpfrund</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-271-1</idno>
+        <idno type="uuid">ea1f1b32-859b-457c-bf65-e236c0cdf64b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Pfarrpfrund</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Maria von Ramschwag, Äbtissin zu Schänis, bestätigt als rechte collatorin und ordenliche lehenfraw der Pfarrkirche zu Amden folgende Beschlüsse der Ge- meinde Amden: [1] Erstlich wolle man einem jeden pfarrherren, der je zu zitten sein würt bei ihnen, für bekrebt [!], kindertaufen, auch alle praesenzien, so der zeit das seelbuoch inhat und vermag, wochentlich vier guot gulden geben.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1642-03-27" calendar="unknown">27. März 1642</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 387), Nr. 271; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="387" facs="0420"/>
+      <div>
+        <p><pb facs="0421"/><lb/>Wan aber künftiger zeit durch christyffrige leut jahrzitten verornet und
+<lb/>gestüfft, und die pfarherren dardurch mehr obligationes haben würden, als-
+<lb/>dan ihnen auch von deren jeglichem die praesens [!] gebühren solle.
+<lb/>[2] Zum anderen wolle man das pfar- oder pfruondhus mit zimlichen not-
+<lb/>wendigkeiten, als mit einem ausgeristen beth, häfen, kessel und pfannen, auch
+<lb/>mit brenholz gnugsamb versehen, den garten und hanflant, wie bisharo be-
+<lb/>schehen, in zinung, auch tach und gmach also in wesentlichen guten ehren
+<lb/>unabgengig erhalten, auf daß ein priester sich desto ehrbarlicher aufhalten,
+<lb/>unclagbar und rühwig sein möge. (Schlußformel; die Äbtissin siegelt.)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Abschrift in Maschinenschrift, durch Lehrer Albert Gmür sel. in Heerbrugg, im Pfarrarchiv Amden. Original, vormals im Pfarrarchiv Amden, verloren. Nach Angaben Gmürs war das Siegel der Äbtissin noch gut erhalten. Schreiber: Andres Schmit von <persName>Sultz</persName> (?), Fr: Schö: [Fürstlich Schöniser] Schreiber. Anmerkung: Durch Abschriften von Lehrer Albert Gmür haben sich noch die Pfarrhof- inventare von 1669 und 1716 erhalten (Pfarrarchiv Amden). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Note</title>
+        <editor>
+          <persName>
+            <forename>Elsa</forename>
+            <surname>Mango-Tomei</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-TI-C_1-0.1.19-1</idno>
+        <idno type="uuid">2e4f1df4-46f1-4e32-a9f1-90a70dbd30b4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Note</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="it"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ TI C 1 (Formulari notarili), Nr. Note; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/TI_C_1/TI_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="405" facs="0405"/>
+      <div>
+        <p><lb/>penes se habebit preses, alteram abbates, qui cum officio suo / sese abdicabunt
+<lb/>eandem una cum sigillo novis abbatibus tuto tradent, / quod alii in futurum
+<lb/>identidem prestabunt. Cancellarius vero scripturas has in arca / pro tempore
+<lb/>asservatas in collegii libro adnotabit.
+<lb/><hi rend="italic">De munere ac mercede tibicinis. Cap. 21</hi>
+<lb/>Tibicen sive quivis alius a collegio ad id muneris electus, cum / opus erit
+<lb/>collegium cogere, quod quidem preses ipse abbatesque pro sua / auctoritate
+<lb/>iubebuntur, notarios omnes, ut statuto tempore conveniant, vel / speciatim ad-
+<lb/>monebit vel certe facto proclamate, prout ab ipso preside / atque abbatibus
+<lb/>iussus erit. Stipendii autem loco nummum aureum / annuatim a collegio mere-
+<lb/>bitur atque consequetur.
+<lb/>Constitutiones iste pro mei successorumque meorum instructione / de ver-
+<lb/>bo ad verbum extracti ex coppia quadam mihi / e benignitate spectabilis domi-
+<lb/>ni Michaelis Angeli Verdoni <hi rend="sup">5</hi> / de Sala Capriascha <hi rend="sup">6</hi> luganensis notarii ac
+<lb/>huius venerandi collegii / abbatis tradita, hac die 24 decembris anni 1692. /
+<lb/>Alphonsus Oldellus de Merede <hi rend="sup">7</hi> notarius
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1. Hans Jacob Hünernwadel fu capitano di Lugano, a. 1584-1586 (cfr. HBLS, cit., IV, p. 308). 2. Tutti gli anni nel giorno di S. Giovanni Battista, il 24 di giugno, si riuniva a Lugano il «Lodevole Sindicato», formato dei messi delegati dai XII Cantoni, per la revisione dell'operato dei 'lanfogli' (cfr. A. LATIES, Gli Statuti di Lugano e del suo lago, cit., p. 44; A. HEUSLER, Rechtsquellen des Kantons Tessin. Einleitung, in ZSR, 1892, p. 194). 3. Sebastian Beroldingen, di Josue, di Uri (a. 1558-1636) fu nominato cancelliere di Lugano nell'anno 1576 (cfr. HBLS, cit., II, pp. 195-196). Tra le funzioni esercitate dal cancelliere c'era anche quella di interprete. 4. Johann Konrad Beroldingen (a. 1558-1636) fu cancelliere del baliaggio di Lugano dal 1576 al 1606. L'ufficio di cancelliere a Lugano fu nelle mani della famiglia Beroldingen di Uri dal 1576 al 1798 (cfr. HBLS, cit., II, p. 196). 5. Michelangelo Verdoni si iscrisse nel libro della Matricola dei notai di Lugano dopo il 1662 (Cfr. Matricola notariorum, cit., c. 51r. e qui Indice alfabetico dei notai, sotto quel nome). 6. Sala Capriasca, com., distr. di Lugano. 7. Meride, com., distr. di Mendrisio. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gerichts- und Bussenbüchlein des Freigerichts</title>
+        <editor>
+          <persName>
+            <forename>Max</forename>
+            <surname>Gmür</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1903-01-01" to-custom="1903-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-I_2_4_1-16.5-1</idno>
+        <idno type="uuid">71189b68-5ca8-462b-a3e9-213fd17e0981</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Stiftsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StiASG Rubr. 75, Fasc. 1</idno>
+          </msIdentifier>
+          <head>Gerichts- und Bussenbüchlein des Freigerichts</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1643-01-01" to-custom="1643-12-31" calendar="unknown">1643—50</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/4.1 (Dorfrechte der Alten Landschaft. Alte Landschaft, S. 655–656), Nr. 16; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_4.1/SG_I_2_4.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="655" facs="0686"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="656" facs="0687"/>
+    </body>
+    <back>
+      <div>
+        <p>Auf der ersten Seite ist ein Jahrgerichtsbeschluss von 1635 eingetragen, dass zu Puppikon <hi rend="sup">1</hi> niemand Vieh in den Reben hüten lassen dürfe. Von der dritten Seite an findet sich eine Art von Protokoll der Jahrgerichte von 1643 bis 1650, jeweilen unter dem Titel: „Jargericht, gehalten zu <placeName>Rickenbach</placeName> aus dem freygericht, in weis und mass, als ob es under der Thurlinden beschehen wäre, und ist das gericht besetzt worden wie folgt:“ Regelmässig stehen an der Spitze 2 Freiwibel, woron der eine aus dem Thurgau, der andere aus dem Toggenburg; Richter werden 12 ge- nannt, dazu 2 Vierer. Darnach folgen „Bussen, welche an vorgemeltem tag vertädinget worden sind,“ und zwar sind nicht bloss Bussen wegen Verspätung oder Nichterscheinen aufgeführt, sondern auch wegen Sonntagsentweiung, Feld- frevel, Drohung, Scheltworten, Unzucht etc. Endlich sind auch Ausgaben für „Verzehrung am freigericht“ verzeichnet. </p>
+      </div>
+      <div>
+        <p>Original: Stiftsarchiv St. Gallen, Rubr. 75, Fasc. 1, Papier. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Sog. Berggericht (Wuppenau und Umgebung); vergl. Nr. 17, Ann. 1. <hi rend="sup">2</hi> Vergl. S. 557, Ann. 22. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

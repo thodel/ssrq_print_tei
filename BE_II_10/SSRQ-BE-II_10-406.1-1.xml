@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ersetzung des alten Erbrechts der Leibeigenen durch stadtbernisches</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_10-406.1-1</idno>
+        <idno type="uuid">efd07ea3-cf40-4030-954d-45e735e17a5c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A I 325, 422</idno>
+          </msIdentifier>
+          <head>Ersetzung des alten Erbrechts der Leibeigenen durch stadtbernisches</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>a. Ersetzung des alten Erbrechts der Leibeigenen durch stadtbernisches 1512 September 13 (mentag vor der heiligen crůtz erhõchung tag). Bern</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1512-09-13" calendar="julian">1512 September 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/10 (Das Recht im Oberaargau. Landvogteien Wangen, Aarwangen und Landshut, Landsvogtei
+    Bipp, S. 679), Nr. 406a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_10/BE_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="679" facs="0760"/>
+      <div>
+        <p><lb/>Vor <hi rend="italic">SchuR von Bern</hi> bitten Abgeordnete der ehemaligen Leibeigenen von Bipp,
+<lb/>dass sie in willen kommen syen und sich mitt der meren hand vereinbart habenn,
+<lb/>iren alten bruch, so si domals under inen gehept, indem das kindskind an vatter
+<lb/>und müͦtter statt nitt sôlten erben, abzûtünd und unnser statt recht und gewonheit
+<lb/>anzûnåmenn und denselben hienach zûgelebenn. Alldann inen darumb schrift-
+<lb/>lichen schin und gewarsame zûgebenn, dero si sich hienach mogen getrõsten, be-
+<lb/>helfenn und gebruchen. <hi rend="italic">SchuR entsprechen der Bitte und wollen, das hinfür in</hi>
+<lb/><hi rend="italic">der bemeldten unnser herrschafft Bipp kindskind nach unnser statt recht und ge- </hi>
+<lb/><hi rend="italic">wonheit an vatter und müͦtter statt erben sôllen und mogenn umb sovil, alls den</hi>
+<lb/><hi rend="italic">bemelten vatter und müͦtter zû erben gezingen und gehört hette. Urkunds- und Sie-</hi>
+<lb/><hi rend="italic">gelverbal. Datum.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StABE, A I 325, 422 (Vorlage); A II 69 (Nr. 155), 108.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

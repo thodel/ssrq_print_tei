@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zweite Schal</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-312-1</idno>
+        <idno type="uuid">c07a4e93-f27f-4492-b372-3f6d059fedaa</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zweite Schal</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1752-12-15" calendar="unknown">1752 Dezember 15</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 784), Nr. 312; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="784" facs="0825"/>
+      <div>
+        <p><lb/><hi rend="italic">Rät und Burger errichten in der sogenannten <placeName>Hölle</placeName> eine zweite Schal und verlei-</hi>
+<lb/><hi rend="italic">hen sie den <persName>Metzgern Melchior</persName> Dachsellofer, Johann Heinrich und Johannes</hi>
+<lb/><hi rend="italic"><persName>Blösch</persName> und <persName>Peter Wysard</persName> auf drei Jahre für jährlich 20 Kronen.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StdtA Biel, RP 39, 373f.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="font_change">BEMERKUNGEN</hi> 1. Schon 1745 August 30 und September 13 hatten Rät und Burger beschlossen, eine zweite Schal einzurichten (<hi rend="italic">StdtA Biel, RP 37, 400f.</hi>). 2. Aus Anlass der zweiten Schal beschlossen Rät und Burger 1752 Dezember 22, <hi rend="sup">10</hi>. Daß denen neben-mezgeren zum überfluß durch die weibel nochmahlen anbefohlen werden solle, sich deß ne- bendmezgens biß auf künfftiges Neijahr zu müßigen, bey confiscation deß fleisches und 20 lb. buß. <hi rend="sup">20</hi>. Solle die zahl der mezger in beyden schalen gesezt werden auf 10 oder 12 bänk, wie es die com- mission finden wird, da, biß die meister auf solche zahl abgestorben, keine lehrjung mehr angenom- men werden sollen. <hi rend="sup">30</hi>. Solle das übrige der ordnung halber und um selbige zu verabreden in commission gewissen seyn, der meynung, daß keiner mehr zum meister angenommen werden solle, er habe dann nach der ordnung gewanderet. <hi rend="sup">40</hi>. Zu dem end und damit alles wider in der alten ord- nung hergehe, sind zu fleisch-schäzer verordnet: Vom raht h. kirchenvogt <persName>Witz</persName>, h. spittahlvogt <persName>Louis</persName>, von den burgeren h. doctor <persName>Scholl</persName> (<hi rend="italic">StdtA Biel, RP 39, 377f.</hi>). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

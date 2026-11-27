@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ein-und Ausfuhr</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.4.66-1</idno>
+        <idno type="uuid">4b1f68ed-1bf3-4915-87a9-b8c024138147</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ein-und Ausfuhr</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Vorbemerkungen: Die Ein- und Ausfuhr war bald gestattet, bald verboten. 1608 erliess der Rat ein Ausfuhrverbot für weissen, uneingeschlagenen Ziger (GRP 19 September 1), während der 2fRat 1611 die Ausfuhr wieder gestattete, vorbehalten das Zugrecht (GRP 20 Mai 7). Die Einfuhr von rohem Ziger wurde 1656 verboten (GRP 37). 1675 gestattete der GgRat die Einfuhr unter Bedingungen.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1675-01-01" to-custom="1675-12-31" calendar="unknown">1675</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 132D; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="974" facs="0466"/>
+      <div>
+        <p><lb/>Mgh und obern haben erkent, sole heurigen jahrs der rauwe ziger usert dem
+<lb/>landt inen zu kaufen zugelassen sein. Jedoch, daß sei die ziger hendler den ziger,
+<lb/>so usert unserem landt gmacht wirt, nit under den ziger, der im landt gemacht
+<lb/>wirt, vermischen, auch alzeit den kauffleuten anzeigen, daß es nit landt ziger
+<lb/>seige sunder usert dem landt gemacht werden, jedem bi seinem eidt.
+</p>
+        <p><lb/>GRP 41
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bemerkungen: Am 3. August 1677 erfolgte wiederum ein Verbot (GRP 42). 1783 bestimmte die Landsgemeinde, dass die Einfuhr aus den <placeName>Murger</placeName>, <placeName>Quartner</placeName> und Terzner Alpen weiterhin verboten sei, weil durch begünstigung des auswärts zigers, welcher schlächter als der unsrige ist, unser eigene landziger verschreitet werden würde (LGP II S. 298). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Traduction française</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-0.1.2-1</idno>
+        <idno type="uuid">15b77cea-47fa-493b-b848-f2e358038670</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Traduction française</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1543-07-25" calendar="julian">1543 juillet 25</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 75), Nr. II; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="75" facs="0121"/>
+      <div>
+        <p><lb/>p. 193, al. 6
+<lb/>Du 25^e de juillet 1543
+<lb/>Les seigneurs banderetz et leurs officiers avant que prendre ung prisonnier et
+<lb/>principalement ung herige ou suspect d’heresie, ils doibvent premierement advi-
+<lb/>ser si telles personnes sont justement diffamées et si les choses desquelles ils sont
+<lb/>accusés ont esté perpetrées et certainement advenues. Et quand par bonnes et cer-
+<lb/>taines informations et procès ils seront occasionés proceder contre telles gens, ils
+<lb/>doibvent après telle certainneté et informations, ils doibvent proceder avecq in-
+<lb/>terrogatoynes et torture.
+<lb/>p. 194, al. 1
+<lb/>Toutefois / cela doibvent faire du conseil du ballif, lequel s’il ne sçaict sus
+<lb/>cela conseiller, en prendra le conseil de nos très redoubtés seigneurs. Et qu’ils
+<lb/>n’ayent personne à mettre devant le droict ny faire exequeter que premierement
+<lb/>n’ayent pris tel advis et conseil.
+<lb/>Item ils regarderont très à certes en la personne de qui, en quelle maniere et
+<lb/>duquel temps les choses pretendues sont estés faictes ou advenues et si les accul-
+<lb/>pés ont la marque du diable en leurs corps, et en après proceder selon qu’ils au-
+<lb/>ront heus de conseil du ballif ou de nos très redoubtés seigneurs.
+<lb/>ACV Ba 21, 1, p. 193 et 194.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>REMARQUE L’interdiction des modes inaccoutumés de torture sera réitérée le 29.1.1614 et le 20.5.1702<hi rend="sup">5</hi>. Vers la fin du XVI^e siècle, les autorités bernoises sont alarmées par l’augmentation du nombre des procès de sorcellerie au Pays de Vaud. Berne cherche à maîtriser les excès en peaufinant les règles de procédure par plusieurs ordonnances<hi rend="sup">6</hi>. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

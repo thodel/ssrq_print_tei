@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eins Stattschribers vnd Schuͦlmeysters eyd</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1899-01-01" to-custom="1899-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_2_2-55-1</idno>
+        <idno type="uuid">c3712798-0b46-4d15-a591-8329407435c5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Eins Stattschribers vnd Schuͦlmeysters eyd</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1495-01-01" to-custom="1495-12-31" calendar="julian">Um 1495</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/2.2 (Das Stadtrecht von Brugg, S. 97–98), Nr. 55; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_2.2/AG_I_2.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="97" facs="0111"/>
+      <div>
+        <p><pb n="98" facs="0112"/><lb/>ab schweren den burger eyd, vnd soll damit dar in irs ampts ordnung vnd meyning
+<lb/>begriffen werden, wie dann yetliches eyd dargibt.
+<lb/>Die Empsehlung des Stadtschreibers, d. h. dessen Einkommen als Stadtschreiber
+<lb/>vnd Schulmeister, ist verzeichnet im Roten Buch III 195; Bl. 196 enthält die Schul-
+<lb/>s ordnung.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABr.: RB I 111. Eine spätere Redaktion steht im RB III 9a<hi rend="sup">b</hi>, sie ist etwas knapper gesaßt, inhaltlich aber im wesentlichen übereinstimmend. Derselben vorgängig ist folgende interessante Bemerkung eingetragen: Zu wyssen, so man einen stattschreiber, schülmeister, wachter, trummer, hyrten, byssellen, antwerke gesellen vnd irs glichen frůmbder wandelbarer lůten, so ämpter an sich nämen oder by vns wonen, vnd wir sy vffnähmen wöllten, die selben all sond vor 30 Rechtsquellen des E. Aargau I. 2. 2. 7 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fiefs</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1492-1</idno>
+        <idno type="uuid">19e4cfe5-dce9-4239-b327-34cf1795baa9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Fiefs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1617-11-07" calendar="unknown">7. XI. 1617</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 588), Nr. 1492; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="588" facs="0612"/>
+      <div>
+        <p><lb/>L'advis de messeig^re du Petit Conseil est que pour l'advenir il
+<lb/>ne doibt estre loysible à aucun particulier d'eriger fief dans la ville
+<lb/>et franchises d'icelle, ny s'y retenir censé sur aucune maison ou
+<lb/>possession franche. Et, pour le passé, que ceux qui possèdent de
+<lb/>tels fiefs doibvent estre appellez en la <orgName>Chambre des Comptes</orgName>, pour
+<lb/>estre remboursez du prix qu'ils en auront financé.
+<lb/>15 [En CC] a esté arresté qu'on se tient aud. advis, avec declara-
+<lb/>tion qu'il se doit aussy estendre sur les fiefs qui se trouveront avoir
+<lb/>esté erigez par des particuliers riére toutes les terres de ceste sou-
+<lb/>veraineté, sauf neantmoins ceux qui prestent carnet à la Seig^rie hors
+<lb/>la ville et franchises d'icelle, lesquels ne sont compris au present
+<lb/>arrest.
+<lb/>R. C., vol. 116, fol. 249 v^o et 250.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

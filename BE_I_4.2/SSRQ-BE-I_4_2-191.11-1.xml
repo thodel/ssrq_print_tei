@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Cheseaux</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1956-01-01" to-custom="1956-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_4_2-191.11-1</idno>
+        <idno type="uuid">a97ee936-280f-4fff-8eca-cbdf51c6ee76</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Cheseaux</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Sch und R beschließen, daß sie die herrschaft Chesaulx vom hern von Labastie khoufft umb IIIIM khronen, wenn er wil. RM 300.132.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1541-01-01" to-custom="1541-12-31" calendar="julian">1541/1557</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/4.2 (Das Stadtrecht von Bern IV, S. 779), Nr. 191k; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_4.2/BE_I_4.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="778" facs="0074"/>
+      <div>
+        <p><lb/>Sch und R beschließen: Ferdinand Loys umb die herschafft Chesaulx ein
+<lb/>khouffbrieff ufriechten, wie dann m. h. d’venner und seckelmeister mit ime
+<lb/>derohalb übereinkhommend; doch sol er die zinßbrieff, so er über sich
+<lb/>gnommen, in jars frist haruß lösen und minen herrn überantworten, es sye,
+<lb/>dz er sy ablöse oder sich gegen den jhenigen, denen solliche zinß ghörig,
+<lb/>derohalb verschybe.
+<lb/>RM 339.204.
+</p>
+        <p><lb/>Sch und R weisen den vogt von Losenn an, Ferdinand Loys solle ihn der
+<lb/>--- herschafft Chesaulx insetzen; item ime die nutzung des nechstverschin-
+<lb/>nen 1556. jars gevallen zustellen; ferner solle Ferdinand Loys der zinsen
+<lb/>und beschwerden halb, so er an statt mr. h. an sich genonmen uff Chesaulx
+<lb/>zebezalen, sich gegen mn. g. h. verschyben, und die gwarnsane umb die
+<lb/>herschafft --- haruß geben, oder so es vermist, ime deß ein ußzug geben.
+<lb/>RM 339.209.
+<pb n="779" facs="0075"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bemerkung: Am 19. September 1558 wiesen Sch und R den vogt von Losenn an, sich wegen eines Irrtums in der Berechnung des Kaufpreises mit Ferdinand Loys zu verständigen (RM 346.8). Vgl. jedoch HBL II 559, Cheseaux. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Das Datum ist irrig; es sollte wohl 1557 heißen, vielleicht auch erst 1558; hierüber ein- gehend E. MEYER aaO. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

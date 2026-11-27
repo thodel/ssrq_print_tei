@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schutzbündnis Berns mit dem Hasletal</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1945-01-01" to-custom="1945-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_3-16-1</idno>
+        <idno type="uuid">8fe37c39-e34e-4735-a4df-623c69988b48</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schutzbündnis Berns mit dem Hasletal</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1275-06-16" calendar="julian">16. Juni 1275</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 40–41), Nr. 16; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="40" facs="0058"/>
+      <div>
+        <p><lb/>Noverint universi presentium inspectores vel auditores, quod nos . .
+<lb/>minister et communitas hominum vallis de Hascele ex una parte, et
+<lb/>nos, Petrus miles de Chramburc, scultetus, consules et universitas
+<lb/>burgensium de Berno ex altera, juravimus [1.] ad defendendum hinc
+</p>
+        <p><pb n="41" facs="0059"/><lb/>et inde jura nostra et possessiones nostras, et quod mutuam nobis
+<lb/>debemus inpendere consilium et auxilium contra <persName>perturbatores</persName> nostros
+<lb/>quoslibet, cum alterutra partium nostrarum ab altera requisierit sine
+<lb/>dolo, super hiis nichil excipientes, nisi inperium et dominum imperii.
+<lb/>[2.] Et in eodem juramento fideliter optinuimus et optineri volumus,
+<lb/>quod nullus de parte nostra vel eorum debet alterum vadiare, nisi
+<lb/>qui suus fuerit debitor et fidejussor. In huius rei testimonium et per-
+<lb/>petuum robur sigillo nostre communitatis dedimus presentes litteras
+<lb/>sigillatas. Datum in dominica post festum Barnabe apostoli, anno
+<lb/>domini M^oCC^oLXX^o quinto.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: St. Fach Oberhasle. Pergament 19×9,5 plus Falz 1,5 cm. Siegel des Ammanns von Hasle, mit Umschrift „S. Wern...ri de Resti“. Druck: Zeerleder II 153 Nr. 630. F. III. 118 Nr. 120. Regest: Eidg. Abach. I 374 Nr. 25. Vgl. Ad. Mühlemann, Studien zur Geschichte der Landschaft Hasli, im Archiv des 15 hist. Ver. des Kts. Bern XIV (1895) 303. Vgl. Nr. 31 hienach. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

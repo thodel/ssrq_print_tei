@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Taxerhebung beim Verkauf von Gütern von Waisen und Bevogteten</title>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_1-143-1</idno>
+        <idno type="uuid">e656d228-7370-4974-a52e-a5d1b6beb1d0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU Akten 11/– Landvogtei Weggis, Vormundschaft und Erbsachen, Sch. 594</idno>
+          </msIdentifier>
+          <head>Taxerhebung beim Verkauf von Gütern von Waisen und Bevogteten</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1787-04-30" calendar="unknown">1787 April 30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 337), Nr. 143; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="337" facs="0406"/>
+      <div>
+        <p><lb/>Da uggh. und obern allerdings nothwendig erfunnen, das bey vorkommenden verkäuf-
+<lb/>fen um ligende grund-stücke, so waisen kindern oder bevogteten zugehören, allforderst zu
+<lb/>allgemeiner sicherheit die landvögtliche ratification aberlangt werden müsse, als haben
+<lb/>uggh. und obern auf gemachte ehrerpietige vorstellungen der ausgeschossenen des amts
+<lb/>Weggis in gnaden zu verordnen geruhet, das von obbemerkten ratificationen, wenn der
+<lb/>kauff unter tausend gulden zu stehen kommt, dreyssig schilling, wenn aber solcher um
+<lb/>tausend gulden und darüber ergeht, ein gulden zwanzig schilling als tax an dasiges lob-
+<lb/>[liche] landvogtey amt geflissenst entrichtet werden sollen.
+<pb facs="0407"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kopie: StA LU Akten 11/– Landvogtei Weggis, Vormundschaft und Erbsachen, Sch. 594; Papier, geschrieben und unterzeichnet von Ratschreiber Amrhyn </p>
+      </div>
+      <div>
+        <p>Bemerkung: Die zur Entscheidung dieser Rechtsfrage eingesetzte Ehrenkommission hatte sich nach Ansuchen von Weggis 1787 April 21 einstimmig in gleichem Sinn wie darauf Schultheiss und Rat erklärt, obwohl das amt Weggis kein ausnehmendes recht hierinnfals aufweisen könne, dannoch auf hohe ratification hin in rüksicht, das Weggis nicht wie das Geüw, sonder als wie das <placeName>Entlebuch</placeName> (welches in diesem fahl auch sonderbar betrachtet wird) anzusehen sei (ebenda). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

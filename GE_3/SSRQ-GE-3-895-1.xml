@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Guets</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-895-1</idno>
+        <idno type="uuid">fa9df2d6-2a8b-4759-8e5b-24caa79535f5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Guets</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1551-08-13" calendar="julian">13. VIII. 1551</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 8–9), Nr. 895; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="8" facs="0032"/>
+      <div>
+        <p><lb/>Icy est esté parlé et arresté que, pour faire meilleur guedt contre
+<lb/>telles entreprises, que soyent esleuz trente et six hommes bien en
+<lb/>ordre, esquelz l'on dorra à chescung cinq solz pour jour etc., lesquelz
+<lb/>debvront faire le guedt le jour aux trois portes ouvertes: la moityé
+<lb/>dedans, la moityé dehors; et seront changés de jour en jour à la
+<lb/>discretion du capitaine general; et la nuyet douzes de ceulx la, outre
+<lb/>l'exchargued du Conseil et du Conseil de Deux Centz, iront esveiller
+<lb/>le gued, tant par les portes que par les tours, qui sera là mys par
+<lb/>la voye ordinaire.
+<lb/>Et pour ce que l'on ne commandera point d'aultre gued du jour
+<lb/>que les trente et six susdictz, ceulx esquelz le gued debvoit sans cela
+<lb/>estre commandé debvront poyer es mains du dizennier, pour assembler
+</p>
+        <p><pb n="9" facs="0033"/><lb/>l'argent des trente et six, à scavoir les riches trois solz et les pou-
+<lb/>vres deux solz.
+<lb/>R. C., vol. 46, fol. 95.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> reduise? </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Obligation de signaler à l’avoyer ou aux bannerets les messagers venus de Rheinfelden ou d’ailleurs</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-611-1</idno>
+        <idno type="uuid">46c34288-15de-4129-949b-930eac6ad5a8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Obligation de signaler à l’avoyer ou aux bannerets les messagers venus de Rheinfelden ou d’ailleurs</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Porveance contre messagerie suspecteuses a cause dez cors fol. 169 perillieux</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1452-02-23" calendar="julian">[1452 février 23]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 472–473), Nr. 611; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="472" facs="0485"/>
+      <div>
+        <p><lb/>Ou jour, en l'an et en lan [!] presence des quelx dessus, que le quel soit de la
+<lb/>ville ou de nostre seigniorie qui apercevroit aulcons message portant lettres ou
+<lb/>aultrement soit de <placeName>Rinfelden</placeName> ou d'aultre liu suspectieulx et <hi rend="italic">contrarieulx</hi> a la ville
+<lb/>scelun les cors qui sont de present, que tel soit entenu de le revelar a mon-
+<lb/>seignieur l'avoyé ou eis banderet et monstrar tels lettres qui porroent estre re-
+<lb/>cehues oy detenir telz messaiges ung chascon par son pouvoir et cellui amener
+<lb/>en la puissance de messeignieurs soubz la peyne de perdre corps et biens. Pareil-
+<lb/>liement se porvee enver les freres mineurs qu'il non aportant aultres lettres.<hi rend="sup">a 1</hi>
+<pb n="473" facs="0486"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Minute: AEF, Manual, 2, fol. 67.</hi> <hi rend="italic">B^{1}: AEF, Législation et variétés 5 a (dite 1^{ère} collection des lois), fol. 169, n° 611.</hi> <hi rend="sup">a</hi> <hi rend="italic">Dans la marge droite, main de 1466: Non ponatur.</hi> 1 <hi rend="italic">Cette mesure est prise dans le contexte de la conjuration de Vogelschans en faveur du parti</hi> <hi rend="italic">autrichien. Rheinfelden était le lieu de résidence de Thuring de Hallwyl et d'autres autrichiens.</hi> <hi rend="italic">Voir A. Büchi, Die Verschwörung gegen die Stadt Freiburg im Winter 1451/52, dans FG, 13,</hi> <hi rend="italic">1906, p. 130–150.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ort, Zeit und Teilnehmer der Landsgemeinde</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-1.2-1</idno>
+        <idno type="uuid">5bd0d6cf-c328-49af-acdb-ce94f0205139</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ort, Zeit und Teilnehmer der Landsgemeinde</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1448-01-01" to-custom="1448-12-31" calendar="julian">1448</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 1.2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="551" facs="0043"/>
+      <div>
+        <p><lb/>Item des ersten sol jârlich uff suntag vor ingandem meyen<note>A, Heer Nr. 1</note> oder daselbs<note>daselbs ist von späterer Hand gestrichen. b 16 zechê j ist nicht nachgeschrieben. Die 16 und das j stammen von späterer Hand.</note>, wenn
+<lb/>es von einem landt amman oder sinem gewaltz bottên verkünnit wirtt, ein
+<lb/>gantze gemeind ghehn Schwanden<note>In Schwanden dienten verschiedene Liegenschaften als Tagungsort. 3 In der zweiten Hälfte des 16. Jh. begann das Sümmrechtsalter während einiger Zeit mit 14 Jahren; vgl. Band II Nr. 2 B.</note> komen, oder wan einer gantzen gemeind
+<lb/>verkünnit wirtt, wer denn ob 16 zechê jaren<hi rend="sup">3, b</hi> alt ist, und eß von altter oder
+<lb/>mögent oder von grossen unmüssenn ungefärlich getün möcht; [von den
+<lb/>ungehorsammen] dero sy vil oder wenig, ist jecklicher zu rechter büß vervallen
+<lb/>ein pfund pfennig; das mag nemmen jecklicher lantman, welher wil, die dann
+<lb/>uff dem selben tag by der gemeind gesin sind, von den ungehorsammen. Unnd
+<lb/>soll man denn uff denselben tag unser land Glarus besetzen und besorgen
+<lb/>nach aller noturft.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Blatt</p>
+      </div>
+      <div>
+        <p>1 Zu Beginn der eidgenössischen Epoche scheint jeweilen der Johannestag der Zeitpunkt der ordentlichen Landsgemeinde gewesen zu sein (vgl. z. B. Band I Nr. 47). Die Verschiebung auf den ersten Sonntag im Mai, dem heutigen Zeitpunkt, war eine Folge der konfessionellen Landsgemeinden, die das bisherige Datum (letzter Sonntag im April) übernahmen.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

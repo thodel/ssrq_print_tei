@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mannlehenurbar</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_11-422.1-1</idno>
+        <idno type="uuid">99328f93-560f-471a-8770-5cbfdc8bf7f2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE Mannlehen, Mannlehenurbar von 1564, fol. 384</idno>
+          </msIdentifier>
+          <head>Mannlehenurbar</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1492-12-19" calendar="julian">1492 Dezember 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 755–756), Nr. 422a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="755" facs="0858"/>
+      <div>
+        <p><lb/>[...] Denne ein schûpoßenn zů Ansoltingen gelegen und Hannsenn Tûbis theil der
+<lb/>burg Stocken, mit den güteren darzů gehôrig. Denne ein gût, genampt der <placeName>Rin</placeName>-
+<lb/>derbach, auch den zâchenden zů Vispach [!]. Denne all mannschaftten und dero
+<lb/>richtung der gütern, so lâchen und in der herschafft Blûmenstein gelâgen sind,
+<lb/>wie in die von Rûfen von Ansoltingen<hi rend="sup">1</hi> ankommen sind. Datum mitwuchen vor
+</p>
+        <p><pb n="756" facs="0859"/><lb/>Thome anno lxxxij<hi rend="sup">0</hi>, die habend min herren obgemeltem meister Hansen Tuby<hi rend="sup">2</hi>
+<lb/>gelichen.
+<lb/>Hieobgemelt låchenn hat empfangen meister Veltyn Kleberger, appotheker,
+<lb/>alls ein vortrager <persName>Barbly</persName> Thübi, siner eewürtin, zů irem güten rechten. Und hat
+<lb/>darumb gwarnsame. <hi rend="italic">Datum: 1530 Januar 12.</hi> 18 kronen erschatz.
+<lb/><persName>Jacob</persName> vonn Wattenwyl hat obgeschriben låchenn empfangen <hi rend="italic">1556 Novem-</hi>
+<lb/><hi rend="italic">ber 14</hi><hi rend="sup">3</hi>. 18 kronen erschatz.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Abschrift: StABE, Mannlehen, Mannlehenurbar von 1564, fol. 384.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Consolaria</title>
+        <editor>
+          <persName>
+            <forename>Mario Fransioli con Luisa</forename>
+            <surname>Cassina</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Andrea a</forename>
+            <surname>Marca</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2006-01-01" to-custom="2006-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-TI-A_1-150-1</idno>
+        <idno type="uuid">87ff14dd-40d3-49b0-9903-2b9b897e3cd6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Consolaria</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="it"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1609-01-01" calendar="unknown">1609 gennaio 1</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ TI A 1 (I. Ordini di Dalpe e Prato (1286—1798), S. 49), Nr. 150; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/TI_A_1/TI_A_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="49" facs="0126"/>
+      <div>
+        <p><lb/><note>li. 2, f. 67r;</note>
+<lb/><note>li. 1, f. 10r</note>
+<lb/>Del 1609 alli primo genaro se è ordinato che tutti le vicini che non posino far la
+<lb/>consolaria li to[lgo]no lire 12 soldi – per cia[s]cheduno vicino ma quelli che è
+<lb/>omini sono debito a farla et lasiano libertà se trovassino per manco ànno libertà. <note>In li. 1 il medesimo ordine è stato trascritto l’ 1.1.1661 e successivamente cassato nella forma seguente: 1609 il primo genaro hanno statuvito et ordinato che quelli vicini che non potranno far la consolaria, che devino esser taxati in lire 12 soldi terzoli ma quelli che sono huomini sufficienti abili per far tale consolaria che siano obbligati a farla et non volendo farla se gli lassa libertà di farla far d’un altro vicino abile per minor pretio o mercede.</note>
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schaffnerwahl</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-285.2-1</idno>
+        <idno type="uuid">5311b240-f1d4-443b-a15d-1b0280a394dd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schaffnerwahl</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1640-01-01" to-custom="1640-12-31" calendar="unknown">1640, 1653, 1673</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 491–492), Nr. 285b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="491" facs="0551"/>
+      <div>
+        <p><lb/>1640 Juli 14. Mgh ermächtigen den Landvogt zu Trachselwald, die Schaffner
+<lb/>seines Amtes selber zu wählen und zu bestätigen, jedoch also, daß sie umb das
+<lb/>ynkommen ir gnaden mitt anderem allwegen bscheid und rechnung geben söl-
+<lb/>lind (RM 80 S. 320).
+<lb/>1653 Oktober 6. Die Emmental-Artikel vom 6. Oktober 1653 bestimmen: Der
+<lb/>besatzung halb der schaffnereyen zü Trüb, Langnouw, Loupersweil und Hutt-
+<lb/>weil laßend wir es bei dem innhalt des urbars verbleiben, also dz unser tegli-
+<lb/>che rhat von zweyen oder dryen durch unseren amtsman uß der gmeind, da
+<pb n="492" facs="0552"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>die verledigung sich zügetragen, in die wahl schlachenden ehrlichen menneren einen oder einen anderen nach gefallen uff stellung gnügsammer bürgschafft zeerwehlen haben soll (<hi rend="italic">Druck: RQ Bern IV 1149 Art. 20. Weitere Hin-</hi> <hi rend="italic">weise auf die Wahl des Schaffners durch den Rat in Bern: 1653 (RM 116 S. 335;</hi> <hi rend="italic"> 117 S. 360), 1655 März 21 (RM 122 S. 312).</hi> 1673 April 11. Sch und R verfügen, daß die schaffnerey zu Langnau wo nit für ein ammpt, doch für ein dienst unwidersprechlich zerechnen seye und hie- mit der eben gewählte Schaffner wegen begangenen Ehebruchs entsetzt und ein anderer gewählt wird (<hi rend="italic">RM 168 S. 139 und 262</hi>). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

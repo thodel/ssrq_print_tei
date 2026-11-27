@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Louis de Savoie, prince de Piémont, confirme les droits des habitants d'Aigle. Thonon</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-47-1</idno>
+        <idno type="uuid">8d122e40-7a56-45c2-8432-dc9165a9b1cd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Louis de Savoie, prince de Piémont, confirme les droits des habitants d'Aigle. Thonon</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1438-05-22" calendar="julian">1438 mai 22</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 40), Nr. 47; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="40" facs="0076"/>
+      <div>
+        <p><lb/>Ludovicus de Sabaudia princeps Pedemontium primogenitus locuntenensque
+<lb/>generalis illustrissimi domini genitoris mei domini <persName>Amedei</persName> ducis Sabaudie
+<lb/><placeName>Chablay</placeName> sii et Auguste principis, marchionis in <placeName>Ytalia</placeName> comitis Pedemoncium et
+<lb/>Gebennensis Valentinensisque et Dyensis universis serie presencium fiat mani-
+<lb/>festum quod nos, visis licteris pronunciacionis per spectabiles consiliarios nos-
+<lb/>tros dominos <persName>Petrum Marchiandi</persName> vicecancellarium et Bartholomeum <persName>Chabodi</persName>
+<lb/>presidentem camere computorum Sabaudie milites nuper de nostri mandato facte
+<lb/>una cum aliis pronunciacionibus et licteris presentibus annexis et consideratis in
+<lb/>eis contentis supplicacionique dilectorum fidelium nostrorum hominum commu-
+<lb/>nitatis Allii in ipsis licteris nominatorum super hiis nobis facte favore benivolo
+<lb/>inclinati ex nostra certa scienicia pro ipso domino meo nobisque ac nostrum here-
+<lb/>dibus et successoribus universis ipsam pronunciacionem per dictos consiliarios
+<lb/>nostros ut premictitur ultimo factam ac omnia et singula in predictis licteris eius-
+<lb/>dem pronunciacionis ultimo annexis contenta et descripta rata et grata habemus
+<lb/>et ipsa laudamus, ratificamus [...].
+<lb/>Datum Thononii die vicesima secunda maii anno domini millesimo quater-
+<lb/>centesimo trigesimo octavo sub sigillo locuntenencie cancellarie proprio ab-
+<lb/>sente.
+<lb/>Fabri.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC Aigle, G II 6 H 25, <hi rend="italic">parchemin original</hi>, 50 x 30 cm, sceau annoncé du lieutenant du chancelier ducal manquant. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Freiheitsbrief der Kessler zu Mellingen und anderwärts</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_6-44.2-1</idno>
+        <idno type="uuid">9a3ee082-0ae1-404b-8231-f1b5db5eda0d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Freiheitsbrief der Kessler zu Mellingen und anderwärts</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1471-01-01" to-custom="1471-12-31" calendar="julian">1471-06-19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 319–320), Nr. 44; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="319" facs="0345"/>
+      <div>
+        <p><lb/>Gemeiner Eidgenossen Boten zu Baden versammelt tun kund, dass
+<lb/>vor sie gekommen der König der Schultheiss die Meister und Gesellen
+<lb/>des Kesslerhandwerks der Städte Zürich <placeName>Luzern</placeName> Zug und des Amts
+</p>
+        <p><pb n="320" facs="0346"/><lb/>daselbst <placeName>Brugg</placeName> Mellingen <placeName>Bremgarten</placeName> Baden <placeName>Sursee</placeName> und <placeName>Willisau</placeName> und
+<lb/>in den Herrschaften und Gauen zwischen diesen Städten, die zu dem-
+<lb/>selben Tag gehören, den sie nach Sitte und Gewohnheit ihres Handwerks
+<lb/>zu Baden gehalten, mit der Klage, dass in gemeiner Eidgenossen Ämtern
+<lb/>Twingen und Gebieten etliche Gesellen ihres Handwerks mit falscher Vor-
+<lb/>gabe, dass sie ihre Freunde und Knechte seien und in ihre Gesellschaft
+<lb/>gehörten, umhergehen und biedere Leute mit Kesslerarbeit und Tausch
+<lb/>betrügen und dadurch der Gesellschaft Unglimpf zuziehen; daher bitten
+<lb/>sie, man möchte ihnen erlauben, solche im Betretungsfall gefangen zu
+<lb/>nehmen und den Amtleuten der Eidgenossen zur Bestrafung zu über-
+<lb/>liefern. Das wird ihnen urkundlich bewilligt; alle Amtleute werden auf-
+<lb/>gefordert, hiezu Vorschub zu leisten. — Baden Mittwoch nach Corporis
+<lb/>Christi 1471.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. im Stadtarchiv Luzern; das Siegel des Hans <persName>Heinzli</persName>, Ammann, von Obwalden ist eingehängt. Regest: Eidg. Abschiede II 422 (dazu 421 n). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sermons</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2799-1</idno>
+        <idno type="uuid">3920e692-0c46-4c75-a96f-ceedacd154ac</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Sermons</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1694-12-03" calendar="unknown">3. XII. 1694</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 595–596), Nr. 2799; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="595" facs="0635"/>
+      <div>
+        <p><lb/>Nouveau reiglement concernant les sermons.
+<lb/>1. On retranchera les prêche qu'on appelle de quatre heures, le
+<lb/>jeudy pendant l'hyver, c'est à dire depuis le premier octobre jusqu'à
+<lb/>la semaine de Paques.
+<lb/>2. Lesdits prêche de quatre heures, tant du dimanche que du
+<lb/>jeudy pendant tout le cours de l'année, seront reduits à l'espace de
+<lb/>demie heure, de sorte qu'en été la cloche sonnera à quatre heures
+<lb/>et demie, le ministre montera en chaire à cinq et finira son prêche
+</p>
+        <p><pb n="596" facs="0636"/><lb/>à cinq et demie; et en hyver la cloche devra sonner à cinq heures, le
+<lb/>ministre montera en chaire à cinq et demie et finira son action à six.
+<lb/>3. On retranchera dans le temple de la Magdelaine le sermon
+<lb/>du vendredi au soir, en la place duquel se fera la petite priere.
+<lb/>4. Ledit sermon soit grande priere dans St Pierre et dans St Gervais
+<lb/>sera transferé du vendredy au mardy au soir et les petites prieres
+<lb/>du mardy au vendredi.
+<lb/>5. Les semaines de cené le même sermon des grandes prieres,
+<lb/>qui se fera selon l'article precedent le mardy au soir à St Pierre et
+<lb/>à St Gervais, se transferera au samedy au soir, pour tenir de pré-
+<lb/>paration à la devotion du lendemain; et il s'en fera un semblable à
+<lb/>la même heure à la Magdeleine.
+<lb/>6. A St Gervais on changera les sermons du mecredi et du samedy
+<lb/>matin en une priere accompagnée du chant de quelque pseaume.
+<lb/>R. C., vol. 194, p. 361.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

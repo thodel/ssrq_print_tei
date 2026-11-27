@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ziegeldächer</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-60-1</idno>
+        <idno type="uuid">d042b1f1-c141-4e16-b16b-a3ac7ca388c2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU COD 3655</idno>
+          </msIdentifier>
+          <head>Ziegeldächer</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1398-08-05" calendar="julian">1398 August 5</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 146), Nr. 60; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="146" facs="0221"/>
+      <div>
+        <p><lb/>[1] Als die Kuphersmide ein steinin hus hant gebuwen von grunde uf am <placeName>Wegus</placeName>,
+<lb/>den het gemeine stat in der stat kosten dz ziegel tach geben, das sint so vil ziegel
+<lb/>als si zů dem tache bedõrffent, weders si wellent flache ziegel oder holer ziegel.
+<lb/>Und sùllent si dz holtzwerp zů dem tache machen und dz tach in gibel tecken,
+<lb/>alles in irem kosten.
+<lb/>[2] Und wer in der stat hie me also buwet, dem wil gemeine stat ziegel zů dem
+<lb/>tache geben.
+<lb/>[3] Het ouch ieman einen stok oder ein hus, dz er ufbuwet steinin und in gibel
+<lb/>tecken wil, dem sol man ouch ziegel zů dem tache geben hie in der stat.
+<lb/>Und des sint der rat<note>a (oder o?) nicht eindeutig.</note> und die hundert einhelleklich überein kommen feria
+<lb/>secunda ante Laurencij anno dominij m ccc lxxxvij<hi rend="sup">o</hi>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU COD 3655 („Ältestes Bürgerbuch“) fol. 31r: <hi rend="italic">Eintrag</hi> Nikolaus Schulmeisters (Druck). – StALU COD 1245 von 1573, fol. 49v–50r: <hi rend="italic">Abschrift</hi> Renward Cysats mit der Überschrift Von buwens wegen jn der statt, was man einem darzů geben sol, 1398. Druck: P. X. Weber, Bürgerbuch (Gfr. 75) 117 Nr. 48. – Zitiert: von Segesser, Rechtsgeschichte 2,346 f. Anm. 3. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. die Nr. 71 Art. 2 und die Nr. 94. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

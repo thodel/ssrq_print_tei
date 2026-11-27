@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weidgang</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-246-1</idno>
+        <idno type="uuid">6e5db8eb-69f6-42e3-b25b-97dc4725a265</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weidgang</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>a) Albrecht vom Stein, Vogt zu Arburg, nimmt Kundschaft auf wegen der Berechtigung der Gemeinde Staufen zum Weidgang in die Matten im Wil (Lenzburg); sie wird verneint. 1507 II. 16. b) Hans Hilsiker, Untervogt der Graschaft Lenzburg, und das Ge- richt zů Lenzburg vor der statt vndrem farböm nehmen im Streite der Stadt Lenzburg mit der Bauernsame des Dorfes Staufen Kundschaft auf wegen der Weidgangsgerechtigkeit im Wil und erkennen, daß die Kund- schaft aufgezeichnet und den Herren und Obern in Bern zum Entscheid übersandt werden soll. 1507 VI. 16.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1507-01-01" to-custom="1507-12-31" calendar="julian">1507</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 598–594), Nr. 246; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="598" facs="0613"/>
+      <div>
+        <p><pb n="594" facs="0614"/><lb/>c) Bern erkennt, das dero von der statt Lenzburg kundschaft die
+<lb/>besser vnd fürnämmer sin vnd also die von Stoufen die selben von
+<lb/><placeName>Lenzburg</placeName> in iren matten gerüwigeret vnd vngeirrt söllen lassen. 1507
+<lb/>VI. 21.
+<lb/>Daselbst.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Pap. im StdtALenzburg: Urk. 57, S. aufgedr., aber abgebröckelt. Abschrift: Handveste I 56, II 120 daselbst. </p>
+      </div>
+      <div>
+        <p>Rechtsquellen des Kts. Argau. II, 1. 38 </p>
+      </div>
+      <div>
+        <p>Original: Pap. das. Urk. 58, S. des Landvogts Jkr. Burkh. von Erlach aufgedrückt. Abschrift: Handveste I 54, II 116 daselbst. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

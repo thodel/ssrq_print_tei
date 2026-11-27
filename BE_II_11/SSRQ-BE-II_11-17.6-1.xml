@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Burgrecht Petermanns von Ringgenberg</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_11-17.6-1</idno>
+        <idno type="uuid">c0c43b10-3641-454d-a0bf-ecbdf3816af1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Burgrecht Petermanns von Ringgenberg</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1378-07-03" calendar="julian">1378 Juli 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 93–94), Nr. 17f; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="93" facs="0196"/>
+      <div>
+        <p><lb/>Ich, Peterman von Ringgenberg, edelkneht, <hi rend="italic">urkundet, dass ihn Sch, RuB von</hi>
+<lb/><hi rend="italic">Thun durch miner ernstiger bet willen ze burger genomen hant nach ir stat reht,</hi>
+<lb/><hi rend="italic">fryheit und alter gewonheit, da vergich ich, dz es beschehen ist in dien worten</hi>
+<lb/><hi rend="italic">[...] Des ersten wenne die obgenanten burger von Thun ein tell an leggend, so sol</hi>
+<lb/><hi rend="italic">ich inen zwôn guldin ze tell geben und sol ôch damit getellet han. Weri ôch, dz</hi>
+</p>
+        <p><pb n="94" facs="0197"/><lb/>die selben burger ir stat reisen varend wurdin, wenne und alz digk dz beschiht,
+<lb/>so sol ich [...] selber mit inen varen und ziehen in der mass, dz es mir erlich si
+<lb/>und inen nutzlich. Wer aber, dz ich selber nüt mit inen varen noch ziehen möhti,
+<lb/>ane geverde, so sol ich inen aber an minr stat fünf gewafent kneht senden, die in
+<lb/>minen kosten mit inen varen und ziechin in der mass, dz es mir erlich si und
+<lb/>inen nutzlich. Weri öch, dz dehein stos, vorder und ansprach zwüschen dlen ob-
+<lb/>genanten burgern und dien iren und mir und dien minen uf stündi, es weri über
+<lb/>ungegültig geltschuld oder in welen weg dz weri, da sön wir ze beden siten un-
+<lb/>verzogenlich gen ein ander ze tagen komen an gemein stet, alz zwüschen
+<lb/>inen und mir von alter har gewanlich ist gesin. Dar zů han ich, Peterman von
+<lb/>Ringgenberg, dien obenanten burgern üdel geben untz an zehen guldin also,
+<lb/>wenne ich min burgrecht uf geben sol oder müs, so sol ich es mit zehen guldinen
+<lb/>uf geben und nüt anders. Dar zů ist beret, die wil ich ir burger bin, dz si da zwü-
+<lb/>schend einheinen der minen ze burger nemen süllend, an alle geverde. Siegler:
+<lb/>Der Aussteller. Datum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: BAT, K 211, Perg. 24,5 x 11,5 cm, Falz 1,5 cm, Siegel angehängt. Abschrift: BAT, 1 (Abschriftenbuch 1, fol. 65–66). Druck: Fontes IX 611 Nr. 1254. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Paix accordée par Amédée, comte de Genève, au monastère de Saint-Victor</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-6-1</idno>
+        <idno type="uuid">88fa7332-78cb-4aa6-b27c-8792701c556b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Paix accordée par Amédée, comte de Genève, au monastère de Saint-Victor</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1137-07-02" calendar="julian">2. VII.1137</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460, S. 7), Nr. 6; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="7" facs="0029"/>
+      <div>
+        <p><lb/>Ego Amedeus comes Gebenn., ... anno verbi incarnati m° cxxxvij,
+<lb/>vj nonas julii, ... hanc pacem statui tenendam hominibus <persName>Sancti Vic</persName>-
+<lb/>toris in tota terra illius. Si quis ex hominibus meis hominibus <persName>Sancti</persName>
+<lb/>Victoris in tota terra sua commorantibus injuriam fecerit aut aliquid
+<lb/>abstulerit et non emendaverit per capitale intra vij dies quam a
+<lb/>priore <persName>Sancti Victoris</persName> requisitum fuerit, si deinceps clamor ad me
+<lb/>venerit, ablatum dupplo restituí faciam. Et si miles fuerit qui abstu-
+<lb/>lit, pro infractione statuti mei in quo me contempsisse videtur c michi
+<lb/>solidos restituet. Si alia persona, auricula ei anputabitur. Si
+<lb/>quis ex hominibus <persName>Sancti Victoris</persName> meis injuriam fecerit vel aliquid
+<lb/>abstulerit, faciat prior emendare per capitale tantummodo. Si quem
+<lb/>ex hominibus meis aliquis ex hominibus <persName>Sancti Victoris</persName> interfecerit,
+<lb/>facere compelletur quod apud misericordiam meam consequi potuerit,
+<lb/>pro homicidio perpetrato, quicunque reus inventus fuerit. His etiam
+<lb/>addidi ut nullus ex meis hominibus in predictis hominibus <persName>Sancti</persName>
+<lb/>Victoris aliquam exactionem facere audeat ...
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Voir ci-dessus, n° 3. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

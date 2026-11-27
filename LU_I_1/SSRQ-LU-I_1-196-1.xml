@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pfandschillinge</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-196-1</idno>
+        <idno type="uuid">b47d8bb5-0410-470a-a5c1-26195d9e224a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 1 fol. 393v</idno>
+          </msIdentifier>
+          <head>Pfandschillinge</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1420-01-29" calendar="julian">1420 Januar 29</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 289), Nr. 196; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="289" facs="0365"/>
+      <div>
+        <p><lb/><hi rend="sup">a–</hi> Umb pfandschilleg<hi rend="sup">–a</hi>.
+<lb/>Unser herren ret und hundert sint einhelklich überein kon, wem pfantschilleg
+<lb/>vor unserm gericht mit urteil gemacht werden, dz auch die sôlich pfantschilling
+<lb/>nit verkouffen und die han und niessen sôllent nach ir urkünden sag. Actum ante
+<lb/>Purificacionem feria 2<note>Von Golz mit dunklerer Tinte nachgetragen.</note> anno mccccxx<hi rend="sup">o</hi>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 1 fol. 393v (alt 1B fol. clxxxviii'): <hi rend="italic">Eintrag</hi> des Heinrich Golz (Druck). – StALU COD 1245 von 1573, fol. 90r: <hi rend="italic">Abschrift</hi> Renward Cysats mit der Überschrift Umb pfandschilling. </p>
+      </div>
+      <div>
+        <p>Zitiert: von Segesser, Rechtsgeschichte 2,493 Anm. 2. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Registereintag des späten 15. Jh., StALU RP 1 fol. 441r (alt 1B fol. liij): Umb pfandtschilling. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

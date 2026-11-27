@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Dekret der bischöflichen Regierung</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-201.2-1</idno>
+        <idno type="uuid">09a58c0e-9afd-40a1-920d-2ead253fb234</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH A 199.7, Fasz 2450</idno>
+          </msIdentifier>
+          <head>Dekret der bischöflichen Regierung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1794-06-11" calendar="unknown">1794 Juni 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 451–452), Nr. 201b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="451" facs="0479"/>
+      <div>
+        <p><lb/>Decret an den untervogt Mayenfisch zu Kayserstuhl
+<lb/>Von hochfürstl[icher] constanzischer regierungs wegen wird dem untervogt
+<lb/>Mayenfisch zu Kayserstuhl auf seine gehorsamste einfrage, wie es mit dem voto
+<lb/>informativo et decisivo bey dem gericht zu Wiach zu halten seye, die weisung
+<lb/>annit dahin ertheilet, daß er;
+<lb/>1<hi rend="sup">mo</hi> bey dem gericht zu Wiach als staab führer nach der in dortiger gegend
+<lb/>bestehenden observanz über die vorkommende st[r]eittsachen das votum infor-
+<lb/>mativum mit bescheidenheit abzulegen habe, ohne jedoch denen richteren an-
+<lb/>durch vorzugreifen oder jhre freye abstimmung im mindesten zu beschränken,
+<lb/>daß er auch;
+<lb/>2<hi rend="sup">do</hi> wann die richter in jhren stimmen gleich getheilt sind, das votum decisi-
+<lb/>vum zu geben habe und sofort die sache nach der durch seinen beytritt bewürkten
+<lb/>mehrheit der stimmen entscheiden werden solle; wornach sich also er, untervogt
+<lb/>Mayenfisch, behörig zu achten wissen wird.
+<lb/>Decretum Mörsburg, den 11<hi rend="sup">ten</hi> juny 1794. -Exped. Haeberle. <note>Am Rand.</note>
+</p>
+        <p><pb n="452" facs="0480"/><lb/>XIX. Windlach
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>VORBEMERKUNG Mit Reskript vom 20. April 1793 fordert der bischöfliche Hofrat zu <placeName>Meersburg</placeName> den Obervogt von Kaiserstuhl auf, Bericht zu erstatten, wie es bisher zu Weiach und in anderen gerichten Schweizer bodens mit dem Votum informativum des Gerichtsvorsitzenden gehalten worden sei, ebenfalls wer bei Stimmengleichheit das entscheidende Votum zu führen habe. Nach eingegangenen Berichten erlässt die bischöfliche Regierung nach Anhörung des Referats von <persName>Geheimrat von Bau</persName> (alle Akten in StAZH A199.7 Fasz. 2450) das unten abgedruckte Dekret. </p>
+      </div>
+      <div>
+        <p>Konzept: StAZH A 199.7, Fasz 2450. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

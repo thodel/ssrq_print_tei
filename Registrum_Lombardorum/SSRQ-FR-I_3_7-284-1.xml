@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jacques de Düdigen, châtelain de Grasbourg, bourgeois de Fribourg, doit aux lombards 117β, payables le 9 décembre. Garant: Henri d'Ansoldingen, donzel</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-284-1</idno>
+        <idno type="uuid">1ae7f0cc-b137-4d12-8c98-bcded0bd311d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Jacques de Düdigen, châtelain de Grasbourg, bourgeois de Fribourg, doit aux lombards 117β, payables le 9 décembre. Garant: Henri d'Ansoldingen, donzel</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359)), Nr. 284; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="210" facs="0267"/>
+      <div>
+        <p><lb/>[ƒ. 30v (1)] Jacobus de Duens<note>Il s'agit de Jacques (V) de Düdigen, v. no 111.</note>, castellanus de Grasburg<note>Grasbourg (all. Grasburg), château et seigneurie, comm. et distr. Schwarzenbourg, BE (v. no 111).</note>, burgensis de Friburgo,
+<lb/>debet Lombardis<note>Il s'agit de la banque des lombards fondée à Fribourg par Aymonet Asinerii, François de Medicis et Jaquemin de Saliceto, v. Introduction.</note> sub obligatione / bonorum centum et decem et septem so-
+<lb/>lidos lausannensium ex causa mutui, solvendos nona die men/sis decembris,
+<lb/>cum restitutione dampnorum etc. Henricus de Ansoltingen<note>V. no L85.</note>, domicellus, fideius-
+<lb/>sor etc. / Laudatum est nona die mensis junii anno L<hi rend="sup">o</hi> sexto.<note>Au-dessus du no 284 figure une croix, qui a peut-être un lien avec le fait que cet instrument devrait se trouver dans la partie lombarde à la fin du registre RN 9/1.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Imprimé: FRB 8, p. 134 n^{o} 365; Ammann, p. 6 n^{o} 52; Scarcia, p. 152, n^{o} II.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

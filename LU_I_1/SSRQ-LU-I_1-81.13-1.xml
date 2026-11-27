@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pfändung</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-81.13-1</idno>
+        <idno type="uuid">041639e3-fee5-48ba-bd28-26e9b7ba0e88</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU „Ratsprotokollfragment I“ in COD 1240 fol. 9r: Eintrag Johannes Rechers</idno>
+          </msIdentifier>
+          <head>Pfändung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1408-08-18" calendar="julian">1408 August 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 183), Nr. 81m; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="183" facs="0258"/>
+      <div>
+        <p><lb/>a–De arrestatione bonorum<note>Von Recher vielleicht gleichzeitig mit dem Text geschrieben.</note>.
+<lb/>Råte<note>Davor Kapitelzeichen.</note>, nüwe und alt, und die hundert sint einheltlich über ein komen:
+<lb/>[1] Wer von geltschult wegen der erst mit dem gebot uf ofne güter kunt, der
+<lb/>sol ouch des ersten zü den selben gütern vor allermenglichem recht han.
+<lb/>Und sol aber, der das gbot wil tün, des ersten die offenbar güter alle einem
+<lb/>richter erzellen.
+<lb/>[2] Wer aber dehein gütt erfraget oder heimlich erfündlet<note>erfart Cysat (COD 1245).</note>, welhe da des ersten
+<lb/>erfündlet, der sol ouch des ersten vor aller menglichem mit dem gebot recht han.
+<lb/>Actum sabbato ante<note>Über der Zeile für gestrichen post und j-Schaft</note> Bartholomey.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU „Ratsprotokollfragment I“ in COD 1240 fol. 9r: <hi rend="font_change">Eintrag</hi> Johannes Rechers (Druck). – StALU COD 1245 von 1573, fol. 61r: <hi rend="font_change">Abschrift</hi> Renward Cysats mit der Überschrift Von verbott uff gütter umb geltschuld: Wär dem andern vorgan sölle. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. Nr. 36 Art. 1. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

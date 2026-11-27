@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Installatio parochi</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-438-1</idno>
+        <idno type="uuid">de16f5e8-9101-4a28-a626-4458a87a1466</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Installatio parochi</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Die Urkunde stimmt mit jener vom 11. Dezember 1788 (Nr. 436 hievor) über- ein und fügt noch bei:</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1796-06-15" calendar="unknown">15. Juni 1796</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen), Nr. 438; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="582" facs="0615"/>
+      <div>
+        <p><lb/>Particularia autem jura, de quibus supra mentio facta est, sunt sequentia:
+<lb/>[1] Primo. Jura nostra in Kaltbrunnen summopere sibi habeat commen-
+<lb/>data, iis manutendendis ammanum nostrum adjuvet consilio, monitionibus ad
+<lb/>populum, certiores nos reddendo de periculis juribus nostris aut ex incuria
+<lb/>ammani aut aliuunde imminetibus.
+<lb/>[4] Quarto. In suam personam monasterio Einsidlensi jus spolii competere
+<lb/>sciat, vi cuius bona sua eidem monasterio sint cessura, si in huius beneficii
+<lb/>possessione vel quasi mori eum contigerit, quin debita et requisita redemptione
+<lb/>prius ab hoc onere sese liberarit<note>Verschrieb für liberaverit.</note>. Der Abt siegelt; Datum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kopie im Archiv der Ortsgemeinde Kaltbrunn, Fasz. XXIX, Nr. 376 a. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

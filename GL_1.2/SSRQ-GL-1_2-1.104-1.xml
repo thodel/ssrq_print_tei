@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Von alp nemen</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-1.104-1</idno>
+        <idno type="uuid">325ea9f2-988c-4374-ac0e-1a4240fd8f0e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Von alp nemen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1511-01-01" to-custom="1511-12-31" calendar="julian">1511</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 1.104; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="599" facs="0091"/>
+      <div>
+        <p><lb/>Item welher alp nemen wil oder einem abzien, der unser landtman nütt ist,
+<lb/>der sol es tuon vor der fart zu Neffels.<hi rend="sup">c, 1</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Blatt 24 A, BI Nr. 99 </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> Der Titel wurde um 1535 eingesetzt; vgl. Nr. 92 Anm. a. <hi rend="sup">b</hi> Vgl. Nr. 102 Anm. b. <hi rend="sup">c</hi> Der ganze Artikel ist gestrichen und ist in der Ausgabe 1610 nicht mehr enthalten. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Über den Abzug von Alpen vgl. Nr. 109, 128–131, 160, 193–198, 200. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment des brigues</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-1646-1</idno>
+        <idno type="uuid">d177463a-dacd-4718-97c9-1ab276612dd9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment des brigues</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1626-12-01" calendar="unknown">1. XII. 1626</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 52), Nr. 1646; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="52" facs="0092"/>
+      <div>
+        <p><lb/>A esté arresté que doresenavant ceux qui auront esté esleus en
+<lb/>quelque charge que ce soit prestent serment de n'avoir brigué ni
+<lb/>fait briguer directement ou indirectement par presents, banquets ou
+<lb/>autrement; et que cela se face en l'assemblée de messeigneurs des
+<lb/>Deux-Cents avant la retention. Et au regard des elections qui passent
+<lb/>en General, que lesd. esleus promettent aussi par le mesme serment
+<lb/>qu'ils ne briguèront ni feront briguer ou se recommander par autrui
+<lb/>en façon ni maniere que ce soit, à peine d'estre privé de la charge
+<lb/>et office auquel ils auront esté esleus. Et quant à ce qui regarde
+<lb/>les juges, qu'on se tient à l'advis de messeigneurs du Petit Conseil
+<lb/>[de ce jour, savoir: que tous juges qui auront esté festinez par aucune
+<lb/>des parties plaidantes durant la litispendance seront recusez sans
+<lb/>aucune difficulté].
+<lb/>R. C., vol. 126, fol. 173 v° et 174.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

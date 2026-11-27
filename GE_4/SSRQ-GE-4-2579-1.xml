@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Crie: Vin</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2579-1</idno>
+        <idno type="uuid">875d32d1-6394-4579-95bb-f79bf6665134</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Crie: Vin</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1683-11-10" calendar="unknown">10. XI. 1683</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 499–500), Nr. 2579; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="499" facs="0539"/>
+      <div>
+        <p><lb/>De la part ... Defenses sont faites à tous hôtes et cabaretiers
+<lb/>d'acheter aucun vin que celui des citoyens ou bourgeois, ni faire
+<lb/>descendre aucun tonneau de vin dans leurs celliers ou caves sans
+<lb/>l'avoir consigné au bureau de la consigne du port du Molar, entre
+<lb/>mains du sieur <persName>Pierre Joli</persName>, commis, auquel ils declareront la nature
+<lb/>du vin, le nombre des tonneaux et leur contenance ou l'environ
+<lb/>d'icelle, et principalement de qui ils ont acheté ledit vin et lui en
+<lb/>remettront le certificat si faire se peut, si moins le rapporteront en
+</p>
+        <p><pb n="500" facs="0540"/><lb/>suite à la <orgName>Chambre du Vin</orgName>, de quoi sera tenu registre par ledit sieur
+<lb/><persName>Joli</persName>, commis, lequel leur en donnera décharge; le tout à peine de
+<lb/>vingt et cinq écus, et de confiscation du vin, ce qui leur sera signifié
+<lb/>à ce qu'ils n'en pretendent cause d'ignorance. Mandants aux seigneurs
+<lb/>commis en la Chambre du Vin de faire observer le present arrest. —
+<lb/>Donné le 10 novembre 1683.
+<lb/>Du <persName>Puy</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Impr.: placard in-fol.; — Cf. R. C., vol. 183, p. 334.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

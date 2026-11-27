@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zweiter Versuch Österreichs, Zofingen an sich zu bringen</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-18-1</idno>
+        <idno type="uuid">421ff2e2-7b27-454a-85ae-6373b3d5bcd9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zweiter Versuch Österreichs, Zofingen an sich zu bringen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1289-01-01" to-custom="1289-12-31" calendar="julian">1289</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 41–42), Nr. 18; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="41" facs="0061"/>
+      <div>
+        <p><lb/>Comites etiam de Olten et de Froburg [dominus <persName>Rudolfus</persName>^1] fecit
+<lb/>sibi tributarios et eos civitate <placeName>Zovingen</placeName> privavit omnino.
+<lb/>Ellenhardi chron. MGH SS XVII 128 (ohne die Worte in []); Gottfried von Ens-
+<lb/>mingen bei Böhmer Font. II 128 (zu 1288).
+<lb/>Er [<persName>König Rudolf</persName>] twang auch die groven von Olten und von
+<lb/>Froburg, daz sü im mulent zu dienste sitzen, und beroubet sü der
+<lb/>stat zu Zovingen.
+<pb n="42" facs="0062"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Fritsche Closeners Straßburger Chronik (Chroniken der deutschen Städte VIII 1870) 49. Vorher werden Ereignisse von 1290 und 1288 erzählt, nachher eine Begebenheit von 1287. * sic! </p>
+      </div>
+      <div>
+        <p>^1 d. h. der Sohn des Königs, Böhmer-Redlich Reg. imp. VI 413 n° 1893^a. 36 </p>
+      </div>
+      <div>
+        <p>Vgl. oben n° 15 und 16. Daß es auch diesmal beim Versuche blieb, ergibt sich schon daraus, daß am 25. II. 1298 in Zofingen selbst Graf Ludwig von Froburg «vür <persName>Mederin</persName> min schulthezzen und vür <persName>Burchart im Chilkhoffe</persName> minen burger» siegelte (Font. rer. Bern. III 552). Dagegen wird zum 22. VII. 1295 berichtet: Dominus de 5 <persName>Hossenstein</persName> [Ochsenstein], cognatus et procurator ducis Austrie, obsedit et expugnavit . . . , et circa festum Marie Magdalenæ Zovingin cum magna hominum multitudine dicitur obsedisse (Annal. Colm. maior. MGH SS XVII 221, Boehmer Font. II 32). Offenbar kam bald darauf — vor 1299, vgl. n° 20 — ein Kaufvertrag über Zofingen zustande; denn am 5. VII. 1307 verfügt Graf Ludwig von Froburg über «daz silber, dz die herren die 10 herzogen von Oesterreich dem vorgeleiten graven Ludewige von Vroburg noch gelten sullen» (Font. rer. Bern. IV 301). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wochenmarkt</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1909-01-01" to-custom="1909-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_4-84.2-1</idno>
+        <idno type="uuid">982b6d50-8516-48ca-8f80-34b6c0f2bc32</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Wochenmarkt</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1578-01-01" to-custom="1578-12-31" calendar="julian">1578</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg, S. 282), Nr. 84; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_4/AG_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="282" facs="0300"/>
+      <div>
+        <p><lb/>Wir der schultheiss vnd rhat der statt <placeName>Bern</placeName> thünd khund mit
+<lb/>difem brief: | demnach vns die erfamen vnsere lieben gethrüwen
+<lb/>schultheiss vnd rhat der statt Lenzburg | durch ire erfamen gesandten
+<lb/>fürbringen vnd eroffnen lassen, wie fy vor vil jaren | vs erlangten
+<lb/>gnaden vnd fryheit ein wuchenmärtk ghept, der aber in der zyt
+<lb/>dahär | abgangen vnd nit in vbung gehalten worden, das aber inen
+<lb/>aller hand komlikheit | vnd nutzung ein merklicher abbruch fye,
+<lb/>vnd darauf vns gepätten, inen föllchen | wuchenmärtk durch nüwe
+<lb/>vskündung widerumb vszurichten, ouch in beharlich wässen | vnd ze-
+<lb/>halten verschaffen, das wir vns zü föllcher irer zimlichen pitt |
+<lb/>gnädigklich geneigt, vnd haben inen hiemit vorgemelten iren bruch
+<lb/>vnd fryheit | des gehapten wuchenmärtks widerumb ernüweret vnd
+<lb/>bestätiget, also das fy | hinfür den selben beharren vnd vf jedem
+<lb/>montag haben vnd halten föllint | vnd mögint; daby wöllen wir fy
+<lb/>ouch gethrüwlich hanthaben schützen vnd | schirmen, hieruf alle vnd
+<lb/>jede vnsere vnderhanen, so in vnser graffschaft | Lenzburg geseffen
+<lb/>vnd gehörig find, denen föllcher märtk zebeflüchen gelägen | sin mag,
+<lb/>ernstlich vermanende, denselben märtk mit allem dem, so fy zeuer-
+<lb/>khouen habent, zebeflüchen, in kraft diss briefs, der desk zü vestem |
+<lb/>vrkund mit vnser statt angehenkten secret insigel verwart vnd
+<lb/>geben ist | vff zinstag den acht vnd zwentzigsten tag Wynmonats
+<lb/>als man zalt | thusent fünfhundert fibentzig vnd acht jar.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original:</hi> Perg. 36,7/23,9 cm im Stadtarchiv Lenzburg: Urk. 100. Das Berner Sekret- siegel ist beschädigt eingehängt. <hi rend="italic">Abschriften:</hi> Handveste I Bl. 106<hi rend="sup">r</hi>, v, II fol. 230 f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

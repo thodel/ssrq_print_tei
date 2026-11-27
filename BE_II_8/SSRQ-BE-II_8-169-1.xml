@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Langnau. Siedlungsverbot für die Allmend</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-169-1</idno>
+        <idno type="uuid">9d8874a5-9ab7-426c-9339-c71342939e3e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Langnau. Siedlungsverbot für die Allmend</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1534-01-07" calendar="julian">1534 Januar 7</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 215), Nr. 169; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="215" facs="0275"/>
+      <div>
+        <p><lb/>Wir, Sch und R, urkunden, das wir den unnsern zů Langnouw im Ementall
+<lb/>uff ir pittlich ansůchen gnedigklich zůgelassenn und vergönn habenn, nie-
+<lb/>mand hinfür zůgestatten, uff gemeiner almennd doselbs zehusen one unser
+<lb/>gunst, wüssen, willen und erlouebenn, darby wir sy handthabenn, schützen und
+<lb/>schirmen wellen [...]
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>OSprB FF 166. <hi rend="italic">Originale: GdeA Langnau A 46/10, A. Perg. 38 × 17,5 cm, beschädigtes Stadtsiegel in Holzkapsel</hi> <hi rend="italic">angehängt (Vidimus vom 21. Mai 1624, ausgestellt von Sch und R); B. Papier fol. Papiersiegel des</hi> <hi rend="italic">Landvogts zu Trachselwald (Vidimus desjenigen von 1624, ausgestellt durch den Landvogt zu Trach-</hi> <hi rend="italic">selwald am 11. April 1772).</hi> <hi rend="italic">Abschrift: StABern, BezA Trachselwald, Ktrprot. Trachselwald 56 S. 34–36 (Vidimus vom 17. April</hi> <hi rend="italic">1772, ausgestellt durch den Landvogt).</hi> <hi rend="italic">Literatur: Häusler, Emmental II 217.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

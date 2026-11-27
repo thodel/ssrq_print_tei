@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Laupen und Neuenegg</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1960-01-01" to-custom="1960-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_6_1-6.3.1-1</idno>
+        <idno type="uuid">cb4ea7a1-30d0-4f92-ad72-47ca08b658d5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Laupen und Neuenegg</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1463-01-01" to-custom="1463-12-31" calendar="julian">1463</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/6.1 (Das Stadtrecht von Bern VI: Staat und Kirche, S. 44), Nr. 6cα; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_6.1/BE_I_6.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="44" facs="0092"/>
+      <div>
+        <p><lb/>wegen und nüt von rechtes wegen, daz si also nuzemäl einen meyer in unser
+<lb/>statt nemen und erwellen mögen, welen si wellent, und söllent und mögent
+<lb/>den enderrnen und absprechen, wenne si wellent und inen daz füget, und
+<lb/>wir es nüt widerrüffen; wond wir uns vollen gewalt vor behaben, diß alles
+<lb/>ze widerrüffen und abzsprechen, wenne uns das füget. Siegelvermerk.
+<lb/>Datum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: St. Fach Aarberg. Pergament 39 × 13 cm und Fals 2,8 cm. Kleines Stadtsiegel wenig beschädigt an Pergamentstreifen. </p>
+      </div>
+      <div>
+        <p>Bemerkung: Am 7. Februar 1423 suntag nechst nach únser fröwentag ze der liechtmeß wiederholten Sch und R die vorige Urkunde, mit dem Zusatz: Und also hat auch der selbe abbt uf dis mäl zu siem meyer erwellet den bescheidnen man Peter Hetzel, únsren vogt ze Arberg, doch inen an irem gotzhus unschädlich (Original: St. Fach Aarberg. Pergament 43 × 13,5 cm und Fals 4,5 cm). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

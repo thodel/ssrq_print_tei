@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zollrodel</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-124.3-1</idno>
+        <idno type="uuid">088af800-739e-4ad1-948b-471b36132b8d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zollrodel</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1662-01-01" to-custom="1662-12-31" calendar="unknown">1662</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 152–153), Nr. 124c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="152" facs="0212"/>
+      <div>
+        <p><lb/>Specification und eigentliche Verzechnuß deß jenigen einer statt Huttwyl
+<lb/>zustendigen zolls, wie derselbe durch die zollner daselbsten bezogen werden
+<lb/>sol […]
+<lb/>1. Erstlich von einem fäßli mit saltz ein imj.
+<lb/>2. Von einem wagen mit wein beladen, er seye groß oder klein, an pfennigen ein batzen.
+<lb/>3. Von einem geladnen karren an pfennigen ein halben batzen.
+<lb/>4. Von einem mülistein vom boden an pfennigen sechs batzen.
+<lb/>5. Von einem löuffer an pfennigen drey batzen.
+<lb/>6. Von einem geladnen maulthier an pfennigen drey batzen.
+<lb/>7. Von einem ieden hindurchführenden pfert an pfennigen ein creützer; desgleichen wan ein
+<lb/>pfert uff den märt zu Huttwyl gestelt wirt.
+<lb/>8. Und von einem ieden durchführenden haupt vyeh an pfenningen ein vierer; auch wann ein
+<lb/>haupt vyeh uff den märt gestelt wirt.
+<lb/>9. Von einem geladnen bastroß an pf. ein halben batzen.
+<lb/>10. Von einem centner eyßen an pf. ein ß.
+<lb/>11. Von iedem sack mit rys an pf. ein ß.
+<lb/>12. Von einem schaff, einer geyß und einem schweyn an pf. 1 angster.
+<lb/>13. Von einem gantzen bettgwand an pf. ein halben guldi.
+</p>
+        <p><pb n="153" facs="0213"/><lb/>14. Von einer burde flachs, wärch, rysten, garn, tuch an pf. ein vierer.
+<lb/>15. Von einem centner käsen an pf. ein schilling.
+<lb/>16. Von einem güter wagen an pf. drey batzen.
+<lb/>Und ist diese zolltafelen durch des hochgeachten herren Christian Willa-
+<lb/>ding, gewesnen herren landtvogt uff <placeName>Trachselwald</placeName>, ehren secret ynsigel ver-
+<lb/>wahrt worden anno 1662. Landtschryber <persName ref="per015649">Wys</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: fehlt; Wiedergabe nach Abschrift 1. Abschriften: GdeA Huttwil, 1. Stadturbar von 1686, C 2, S. 6; 2. D 5.1 Papier fol.; 3. StABern B VIII 162. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

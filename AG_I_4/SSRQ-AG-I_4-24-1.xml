@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gantrecht</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1909-01-01" to-custom="1909-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_4-24-1</idno>
+        <idno type="uuid">07bb841c-4e98-4cd1-b8c6-0878442198c4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Gantrecht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1417-01-01" to-custom="1417-12-31" calendar="julian">1417</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/4 (Die Stadtrechte von Bremgarten und Lenzburg, S. 60), Nr. 24; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_4/AG_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="60" facs="0078"/>
+      <div>
+        <p><lb/>Vor dem Gericht zu Bremgarten unter dem Vorsitz des Weibels
+<lb/><persName>Herman Morgen</persName> an Stelle des Schultheissen <persName>Rudolf Landamman</persName> bringt
+<lb/>ein Bürger von Bremgarten an, er habe s. Zt. ein Darlehen von
+<lb/>9 Goldgulden gegeben und dafür als Pfand erhalten eine Matte in
+<lb/><placeName>Egenwile</placeName> samt Zubehörden; nachdem nun der Schuldner vom lib
+<lb/>getän worden, do fiele er vf die selben matten mit ir zugehörden
+<lb/>mit gebott vor menlichem vmb dz obgenant gelt, dz er ouch kuntlich
+<lb/>machte in gericht mit erbern lebenden lüten nach recht, vnd also
+<lb/>hette er die selben pfand für gericht bracht vnd mit vrtail nach
+<lb/>recht verteilt achttag inne ze haben, vnd denne möchte er ly vf offen
+<lb/>gant legen vnd heiffen der statt weibsel vsruffen vnd verganten nach
+<lb/>recht; also hette er ouch getän, waz vrtail vnd recht dar vmb geben
+<lb/>hette, vnd vf die gant geleit vnd der obgenant weibsel öffentlich ge-
+<lb/>rufft vntz an dz drit mal, wer aller meift dar vmb geben wölte, da
+<lb/>nach allen rüffen nieman me dar vf gebotten hette denne er [der
+<lb/>Gläubiger], dz wz nün guldin an gôld, vnd were ouch im dar vmb
+<lb/>verstanden nach der gant recht, vnd bat dar vmb ze erfarn, wz recht
+<lb/>were, wand er dez gern vrkund vom gericht hette. Nachdem der
+<lb/>Weibel bestätigt, alz tür ich dz reden fol, dz dis alles also beschechen,
+<lb/>volgangen vnd volfürt ist, alz vor stât, erkennt das Gericht, daß
+<lb/>darum Brief und Siegel gegeben werden soll.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 27,7/15,2 cm im Stadtarchiv Bremgarten: Urk. 210. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

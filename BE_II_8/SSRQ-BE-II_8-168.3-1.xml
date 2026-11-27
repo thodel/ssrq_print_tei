@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Besetzung des Landschreiberamts</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-168.3-1</idno>
+        <idno type="uuid">f5fdbc81-f0ad-42b3-8d91-0251f9e52f1f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Besetzung des Landschreiberamts</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1582-05-14" calendar="unknown">1582 Mai 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 213), Nr. 168c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="213" facs="0273"/>
+      <div>
+        <p><lb/>Zwüschen dem landtvogt zù Trachselwald und den landtlüthen deß
+<lb/>Ämmenthals von wegen der besatzung der landtsschribery, cognitum: Diewyl
+<lb/>die landtlüth sich deßen, so min herren inen fürgeschrieben, nitt gehalten und
+<lb/>den gwalt, so inen geben worden, mißbrucht, so solle ir [i] wol deß Bendichts
+<lb/>Åschlimans halb uffgehebt sin und diß amt durch mgh alhie im rhatt besetzt
+<lb/>werden.
+<lb/>RM 403 S. 339.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bemerkung Usus war offenbar bis dahin die Mitsprache der Landschaft bei der Besetzung des Landschreiberamts: 1582 April 16. Sch und R an den Landvogt zu Trachselwald: Nach dem Tod des bisherigen Landschreibers haben wir unns erinneret, das andere landtsschryber hievor durch unnserë vögt und von den landtlüthen des Ämmenthals angnomen und gsetzt worden sind [...] (ÄB Trachselwald B 1–15). Nachdem der Landschaftsverband jedoch um jeden Preis den Langnauer <persName>Bendicht</persName> Åschlimann durchsetzen wollte, schaffte der Rat dessen Mitspracherecht ab. (Literatur: Häusler, Emmental I 181f.). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schützengaben an die Tagwen</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.7.21-1</idno>
+        <idno type="uuid">208a9886-c73f-4894-9c0c-c6ee850f6ae3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schützengaben an die Tagwen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1615-01-01" to-custom="1615-12-31" calendar="unknown">1615</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 75G; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="885" facs="0377"/>
+      <div>
+        <p><lb/>Uff sant Galentag 1615 istem jar denen schützen gen lauth dem verordnen der
+<lb/>landtsgmeindt jedem tagwen was im ghörtt hätt, einem kleinen tagwen 3
+<lb/>kronen, eim mithel tagwa 4 kronen, eim grosen tagwen 5 kronen, mer ein
+<lb/>sunen krone und 2½ elen duch am usschieset. Was nun das gelt an drift on das
+<lb/>hosdück dütt in summa 100 fl.
+<pb facs="0378"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AGA Landesrechnungen 1612–1617 S. 235. Der ganze Passus ist durchgestrichen. Darunter steht suma 117 fl. </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Nach einer Aufstellung Peter Tschudis, die aus dem Jahr 1680 stammen dürfte, wurden damals 66½ Kronen = 118 Gulden 12½ Batzen wie folgt verteilt: Je zwei Kronen erhielten <placeName>Bilten</placeName>, <placeName>Niederrurnen</placeName> und Oberrurnen, drei Kronen bekam <placeName>Ennenda</placeName>, vier Kronen <placeName>Netstal</placeName>, <placeName>Matt</placeName>, Elm und Kerenzen, viereinhalb <placeName>Mollis</placeName>, sechs <placeName>Glarus</placeName>, acht <placeName>Schwanden</placeName> mit <placeName>Nidfurn</placeName>, 14 das <placeName>Grossal</placeName>, und acht Gulden waren vorgesehen für das landtspär hosen, dz soll zu Glarus verschossen werden. Aus dieser Aufstellung ist zu schliessen, dass damals Nidfurn mit Schwanden schoss und das ganze übrige Grossal auch gemeinsam (Peter Tschudi Sammlung I Blatt 132). </p>
+      </div>
+      <div>
+        <p>76 Verschiedenes </p>
+      </div>
+    </back>
+  </text>
+</TEI>

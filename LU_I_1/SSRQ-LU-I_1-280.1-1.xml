@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Müller, Getreidehandel, Kornhäuser</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-280.1-1</idno>
+        <idno type="uuid">78a4d5bd-dd3d-4096-865a-617c071e8ce0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Müller, Getreidehandel, Kornhäuser</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>StALU RP 4 fol. 52v (alt 24v): Eintrag des Heinrich Golz mit dem Hinweis Consules, centenarii zu feria sexta post Antonii = [1424] Januar 21.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1424-01-21" calendar="julian">1424 Januar 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 366–367), Nr. 280a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="366" facs="0443"/>
+      <div>
+        <p><lb/>[1] Wir habenn erkent, dz unser müller keim gast nit sōllent hie kouffen weder
+<lb/>kernen, korn, habern noch nūt anders.
+<lb/>Und was sy malent den gesten-ushin, den pfistern<note>Von Golz über der Zeile nachgetragen.</note>, da von sōnd sy ūns dz
+<lb/>yme gen alz unser phister und unser burger. Dis alles hant unser v müller ge-
+<lb/>sworn zen helgenn.
+<lb/>[2] Wele in unsren kornhūsern sitzent, die sōnd nūt kouffen noch verkouffen.
+<lb/>Doch einr, der gen Ure oder gen <placeName>Underwalden</placeName> ze mergt farent, die mōgent wol
+<lb/>kouffen, doch dz si hie dz nit verkouffent. Sy sond ouch keim gast nūt me kouffen
+<lb/>keinr ley gūt z.
+<lb/>Es sol ouch keinr unser burger keim gast nūt hie kouffen. –-Dis hant also
+<lb/>gesworn zen helgen ze haltent alle die man, so in unsren kornhūsern sitzent<note>In leicht verändertem Duktus (von gleicher Hand), wohl nachgetragen.</note>.
+<pb n="367" facs="0444"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Zitiert: von Segesser, Rechtsgeschichte 2,364 Anm. 1 (unvollständig).</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereinträge des Heinrich Golz, StALU RP 4 fol. 17v: Von unser müllern wegen. – Von kornhüsern und korns wegen. Zu jedem der beiden Registereinträge notierte Golz am Rande statutum. 2. Zum Inhalt vgl. die Nr. 118c, Nr. 171 Art. 1 und die Nr. 296. – StALU RP 4 fol. 51r (alt 23r) zu jpsa die sancti Johannis evangeliste = [1423] Dezember 27: Für die hundert: Von der müllern wegen und Erni Huggs, wie die müller andren kouffent. Und von der wirtten eid wegen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

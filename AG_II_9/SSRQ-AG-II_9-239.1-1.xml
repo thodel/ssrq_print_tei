@@ -1,0 +1,108 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pertinenz der Taverne Sins (obere Taverne)</title>
+        <editor>
+          <persName>
+            <forename>Jean Jacques</forename>
+            <surname>Siegrist</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2006-01-01" to-custom="2006-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_9-239.1-1</idno>
+        <idno type="uuid">9f672080-5b07-4a98-b4e1-668b6439a4ae</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG AA/6146, Fasz. VIII, Fischenzen</idno>
+          </msIdentifier>
+          <head>Pertinenz der Taverne Sins (obere Taverne)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1583-12-25" calendar="unknown">1583 Dezember 25</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/9 (Die Freien Ämter II: Die Landvogteiverwaltung 1712 bis 1798. Die Reuß bis 1798, S. 493–494), Nr. 239a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_9/AG_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="493" facs="0585"/>
+      <div>
+        <p><lb/>Im Namen von SchuR der Stadt Luzern verkauft <persName>Rudolf</persName> Möhr (Mohr), des Rats
+<lb/>von Luzern und Vogt und Twingherr zu Sins und Reußegg, an <persName>Michael Rinderli</persName>,
+<lb/>wohnhaft auf der Taverne oder Wirtschafft von Sins, diese Taverne samt Zugehör
+<lb/>[…] Es habent auch wollgemelte min gnedig herren erst genampten Michael
+<lb/>Rinderli die vischentzen, wie die in iren zillen und marchen glågen und hievor
+<lb/>allwågen zů der württschafft und taffern zů Sinß gehört hatt, ouch allen an-
+<lb/>dern inhabern und besitzern diser taffern daselbs gelichenn, jårlichen umb fünff
+<lb/>guldin zinß, one alles steigern, jedoch mit dem vorbehaltt, wan min gnedige her-
+<lb/>ren die vischentzen verkauffenn wellten, das sy solches jederzytt woll thün sollen
+</p>
+        <p><pb n="494" facs="0586"/><lb/>und mögend, one mencklichs yntrag. Es soll auch daselbs zů Sinß niemands
+<lb/>württen, dan die besitzere diser taffernen. Letstlichen sollen auch ein jeder württ
+<lb/>und besitzer diser taffernen einem iedem vogt oder dhwingherren zů Rüssegg
+<lb/>jârlich ein lachsforne zu verehren schuldig synn, wie von allerhar. Alles
+<lb/>gethrüwlich in crafft diser beill gschriefft, deren zwo von wortt zů wortt glych
+<lb/>luttende von einer hand geschribenn, uß einandern geschnitten und iedem theille
+<lb/>eine gâben, so einer verloren, dem andern glauben gâbenn werden solle. <hi rend="italic">Datum.</hi>
+<lb/><hi rend="italic">Zeugen.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original: StAAG, AA/6146, Fasz. VIII, Fischenzen, Papier fol. (Beilschrift).</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

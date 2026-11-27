@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Imprimeurs. — Exemplaires pour la Bibliothèque</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1252-1</idno>
+        <idno type="uuid">9e7333c4-e508-498e-8998-1f79553e6f8b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Imprimeurs. — Exemplaires pour la Bibliothèque</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1588-03-01" calendar="unknown">1. III. 1588</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 419–420), Nr. 1252; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="419" facs="0443"/>
+      <div>
+        <p><lb/>Les ministres de <persName>Beze</persName> et <persName>Rotan</persName> ... prient d'adviser sur le dernier
+<lb/>arrest faict sur les imprimeurs, qui leur apporte grand mecontente-
+<lb/>ment [savoir qu'ils soient tenus de donner à chaque conseiller un
+<lb/>exemplaire des ouvrages qu'ils impriment], car ailleurs tant s'en fault
+<lb/>qu'on tire des imprimeurs, qu'on leur donne des privileges et sont
+</p>
+        <p><pb n="420" facs="0444"/><lb/>exemptz de beaucoup d'aultres charges. — Attendu quoy a esté arresté
+<lb/>qu'on les leur quitte et que doresnavant on n'en exige que pour la
+<lb/>Bibliothèque.
+<lb/>R.C., vol. 88, fol. 51 v^o.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

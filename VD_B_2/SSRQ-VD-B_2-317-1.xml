@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Réversale du vice-châtelain d'Yverdon qui a arrêté un homme sans clame préalable. Yverdon</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-317-1</idno>
+        <idno type="uuid">4cd7b3bd-53fa-4ff2-9862-6536c5aebce8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Réversale du vice-châtelain d'Yverdon qui a arrêté un homme sans clame préalable. Yverdon</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1527-10-30" calendar="julian">1527 octobre 30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 335), Nr. 317; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="335" facs="0371"/>
+      <div>
+        <p><lb/>Ego Andreas <persName>Chioti</persName>, vicecastellanus <placeName>Yverduni</placeName>, [...] confiteor quod premissa per
+<lb/>me acta et facta non debebant fieri et quod nemo debet capi sine clama vel adiu-
+<lb/>dicatione nisi de consensu et consilio burgensium et quod nullo modo intendo
+<lb/>dictas libertates infregisse et in futurum talia non facere nec fieri permictere [...].
+<lb/>Datum et actum in consilio ville <placeName>Yverduni</placeName> in stupha nova domus ville Yver-
+<lb/>duni die mercurii ante festum sanctorum Symonis et Iude apostolorum anno do-
+<lb/>mini millesimo quingentesimo vicesimo septimo.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">AC <placeName>Yverdon</placeName>, P 22 c, </hi><hi rend="italic">parchemin original</hi><hi rend="italic">, 37,5 cm x 18 cm, sceau pendant manquant de la châtel-</hi> <hi rend="italic">lenie d'Yverdon.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

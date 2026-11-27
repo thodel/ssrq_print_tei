@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bern verleiht die Herrschaft an Joh. von Büren</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1945-01-01" to-custom="1945-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_3-114.2-1</idno>
+        <idno type="uuid">05e10dfa-e705-4dd8-8a2f-98324c171d87</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bern verleiht die Herrschaft an Joh. von Büren</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1399-03-24" calendar="julian">24. März 1399</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 346), Nr. 114b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="346" facs="0364"/>
+      <div>
+        <p><lb/>„In gottes namen, amen. Wir der schultheis, die rete und die
+<lb/>burger gemeinlich der stat <placeName>Berne</placeName> --- tünt kunt ---, daz wir wissent
+<lb/>und wolbedäht, mit deheinen geverden hinderkomen, denne mit ein-
+<lb/>helligem räte und mit zitiger vorbetrachtung, ze wendende wachsenden
+<lb/>schaden, der swarlich uf üns gieng, den wir komlicher nit gewenden
+<lb/>noch verstellen mochten, denne mit disem --- verköffe“, um 1100
+<lb/>Rheinische Gulden „der gewichte von Florentze, die <persName>Johans von Büron</persName>,
+<lb/>unser lieber burger und bi üns gesessen, hat gentzlich bezalt und ge-
+<lb/>wert und nemlich die abgetragen an Jacob Zibollen ze Basel, dem wir
+<lb/>si mit swerem zinse schuldig waren<hi rend="sup">2</hi>)“, an Joh. von Büren und seine
+<lb/>Erben „in eines ewigen unwiderrüflichen köffes wise recht und redelich
+<lb/>verköffet haben und ze bewertem, fryem, lidigem eigen hingegeben ---
+<lb/>unser herschaft <placeName>Signowe</placeName> mit beiden vestinen, --- daz dorf ze Signow
+<lb/>mit allem dem, so zü der selbcn herschaft Signow gehöret, ussgenomen
+<lb/>und mit gedingoten worten üns vorbehept daz ampte ze Rütembach
+<lb/>mit aller siner zugehörde, daz wir üns selber in disem verkoff vor-
+<lb/>behaben und gentzlich usgeslossen sin sol mit gedinge“. Die verkaufte
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>1) Das Datum des Jahres vielleicht verschrieben; Bern hatte den Kirchensatz damals nicht etwa schon von <persName>Mathis Bokess</persName> ausgelöst, denn es übertrug in b hiennach das Wieder- losungsrecht ausdrücklich an Joh. von Büren. 2) Vgl. F. X. 379 Nr. 814 (Zinsquittung des Jac. <persName>Zibolle</persName> vom 18. Juni 1386 für Bern). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

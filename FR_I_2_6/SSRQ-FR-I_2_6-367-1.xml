@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance pour les tailleurs de pierre</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-367-1</idno>
+        <idno type="uuid">0ff11ebf-48f2-4e4b-a46f-e51c6439d9dd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordonnance pour les tailleurs de pierre</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1428-12-13" calendar="julian">[1428 décembre 13]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 282), Nr. 367; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="282" facs="0295"/>
+      <div>
+        <p><lb/>Pour les perreires
+<lb/>Ou jor, en l’an et en la presence deis quels dessus, est ordunaz concordablemant
+<lb/>que nul perreir, quel qu’i soit, non talliet et non devraz tallié pour toutta la ville
+<lb/>ne les habitant en celle ne pour murar didant nostra villa aucouns sablon en quelle
+<lb/>perriere que cen soit forque ou terraul dou pont Donnamary. Et que auxi ly villa
+<lb/>devraz ballié eis perreir l’aytare acostumé de ballié pour tallié ou dit terrauz.
+<lb/>Excepta en ceste ordunance cellour de l’Ogy qui devront tallié et faire tallié
+<lb/>sablon dessus les sirissié de Stades, dix la porta de Stades jusque ou chemin ten-
+<lb/>dant ver la Tiollery et non pas autre part. Et ly quel qui feroit lo contrayre doit
+<lb/>estre <hi rend="italic">condampney</hi>, tanttes foy <hi rend="italic">quanttes</hi> foy ly contraire avendroît, ou ban de LX
+<lb/>s. laus. a recovrer per lo burgermeister per clamme ou per notesce. <note>Cancellé. – Sous le titre, main de F. Gurnel: Steinbrecher.</note>
+<lb/><hi rend="italic">Reg.: R.D., 7, p. 258.</hi>
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

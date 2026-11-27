@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Arwangen und Bannwil</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1960-01-01" to-custom="1960-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_6_1-0.5.3-1</idno>
+        <idno type="uuid">3554ff6b-20fb-413c-95e4-58fa1bf30e14</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Arwangen und Bannwil</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1482-01-01" to-custom="1482-12-31" calendar="julian">1482</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/6.1 (Das Stadtrecht von Bern VI: Staat und Kirche, S. 111–112), Nr. 9Da; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_6.1/BE_I_6.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="111" facs="0159"/>
+      <div>
+        <p><lb/>Wir der vicary und convent zu Schöntal, Baßler bistumbs eins, und wir
+<lb/>der schultheis und rât zu Bern anders teils tün^1 kundt offenlichen mit
+<lb/>diserm brieff: als wir dann der kilchensätzen halb zu <placeName>Arwangen</placeName> der capp-
+<lb/>lany und zu <placeName>Banwyl</placeName> der pfar in etwas unglichler verstentnuß, durch welich
+<lb/>von uns, den obgemelten^2 parthyen, und wie sy versechen sölten werden,
+<lb/>sind gewesen, das wir uns selbs zu rüwen, und vor ab gott zu lob, uns gceint
+<lb/>haben, und sölche mittel, die dann früntlich sind, angenomen, abgeredt
+<lb/>und beslossen, mit namen, das die kilchensätz in unser beyder parthyen
+<lb/>handen syen; und welicher teil under uns einest gepresentiert hât, so sol
+<lb/>dem näch die andre^3 parthye, so es zu val und versorcknuß^4 kumpt^5, auch
+<lb/>presentieren, und das uffrecht und erberlich gehalten werden; und dann
+<lb/>der selb priester, so also investyort^6 wirdt, die kilchen und cappell näch
+<lb/>zimlicher notdurft versechen, und darin nützit^7 tragen, alle gevêrd ver-
+<lb/>miten. Siegelvermerk. Datum.
+<pb n="112" facs="0160"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>^1 Im Doppel tünd. ^2 Doppel obgen. ^3 Doppel ander. ^4 Doppel versorgknuß. ^5 Doppel kompt. ^6 Doppel investiert. ^7 Doppel nütz. </p>
+      </div>
+      <div>
+        <p>Original: St, Fach Arwangen. Zwei Doppel Pergament, beide mit beschädigten Siegeln des Klosters und der Stadt Bern an eingehängtem Pergamentstreifen, 1. 26 × 16,5 cm. 2. 25,7 × 15,5 cm. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

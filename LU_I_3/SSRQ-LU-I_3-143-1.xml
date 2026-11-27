@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bewertung von Münzen</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-143-1</idno>
+        <idno type="uuid">2ddfd544-ea4d-4c1c-9352-bd7786509a6c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 426v: Eintrag Melchior Russ d. Ä. nach sant Partlomes abent = [1476] August 23</idno>
+          </msIdentifier>
+          <head>Bewertung von Münzen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1476-08-23" calendar="julian">1476 August 23 — Oktober 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 168), Nr. 143; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="168" facs="0216"/>
+      <div>
+        <p><lb/>Die muntz ist gewerdet. Und hant an silber:
+<lb/>Jtem iij wispfenig mit dem rad hantt an silber iijj ß vj hlr.
+<lb/>Jtem iij nüw wispfenig, hant kein rad^a und an silber iij ß.
+<lb/>Jtem j brugnnscher^b pfenig mit den löwen und dem fürschlag, hatt an silber
+<lb/>iij ß.
+<lb/>Jtem viijj Basel fierer hant an silber iijj ß ij hlr.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 426v: <hi rend="italic">Eintrag Melchior Russ d. Ä. nach sant Partlomes abent = [1476] August</hi> <hi rend="italic">23, vor donstag vor <persName>Gallj</persName> anno etc. lxxvj = 1476 Oktober 10.</hi> <hi rend="italic">Druck: Haas, Münzgeschichte (1897) S. 119 Nr. 64. – Zitiert: von Segesser, Rechtsgeschichte</hi> <hi rend="italic">2,285 Anm. 4.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN <hi rend="italic">Vgl. oben Nrn. 28, 39, 63. – Vielleicht haben wir es hier mit einer Luzerner Ergänzung zu der</hi> <hi rend="italic">Münzbewertung der Badener Tagsatzung vom 24. Juli 1476 zu tun (EA 2 S. 601 Nr. 843q). Vgl.</hi> <hi rend="italic">auch EA 2 S. 618 Nr. 850h.</hi> </p>
+      </div>
+      <div>
+        <p>a Korr. aus rät. b So RP 5A statt burgunscher oder ähnlich. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

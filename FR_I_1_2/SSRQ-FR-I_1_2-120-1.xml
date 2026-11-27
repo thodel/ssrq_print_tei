@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnances et statuts</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1932-01-01" to-custom="1932-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_2-120-1</idno>
+        <idno type="uuid">9d870667-da54-435e-a91a-1cb00929b978</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordonnances et statuts</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1549-01-01" to-custom="1549-12-31" calendar="julian">1549 III 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 131–192), Nr. 120; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="131" facs="0213"/>
+      <div>
+        <p><lb/>Item ont estés reconfirmés les estatus et ordonnances par lesdits
+<lb/>seigneurs officiers, nobles et bourgeois a la forme de l'année passée.
+</p>
+        <p><pb n="192" facs="0214"/><lb/>Item en outre ont statuéz que nul ne doibge prendre aveyne
+<lb/>ny tenir es porz d'Estaayer pour vendre forsque pour son maisoner
+<lb/>et besoing soubz le ban de LX sols. Item que toutes gens ayans
+<lb/>bestial comme vaches, beuf doibgent les mectre devant le pastour
+<lb/>5 au son de cornet sans faire troppeaux a part, dessoubz le ban dimyer
+<lb/>chesce beste de x sols pour vne chescune foyz que l'on contravienndra.
+<lb/>Item que nul ne doibge tailler avant ny tondre sauges, ne publiez,
+<lb/>ne aussi qu'il n'y aye reliour qu'il doibge tondre ny relier avecque
+<lb/>cercle de saulges et de publoz, soubz le ban d'ung chescung contre-
+<lb/>10 venant de x sols. Donné et publiés le x^e de mars en l'an mil v^e
+<lb/>quarante neuf.
+<lb/>J^e Truffyn.
+<lb/>Arch. d'Estavayer, M. C. vol. 1, fol. xj^v-vij v^o.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Charte de franchises du 17 avril 1350 (ci-haut n° 12). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

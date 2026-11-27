@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Salzmandat</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-291.2-1</idno>
+        <idno type="uuid">9334e6a0-0d86-4c77-9c1f-41dc3261c09c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Salzmandat</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1733-02-27" calendar="unknown">1733 Februar 27</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 734–735), Nr. 291b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="734" facs="0775"/>
+      <div>
+        <p><lb/>Rät und Burger lassen bekanntmachen^a, daß in folg deßen, und die abzweckende
+<lb/>gute ordnung hierinnen desto beßer zuerzählen, aller verkauff frömnden salzes,
+<lb/>es seye einheimbschen oder frömnden, in alhiesiger statt und meyerthumb von
+<lb/>Mariae Verkündigung nechstkönfftig anzurechnen gänzlichen abgestelt und ver-
+<lb/>botten seyn, die jenigen aber, so salz zum außmeßen zu kauffen verlangten, sich
+<lb/>darumb bey herrn rahth. Scholl und compaignie anmelden sollen, welche ihnen
+<lb/>selbiges gegen bahre bezahlung in billichem preiß zukommen laßen werden, bey
+</p>
+        <p><pb n="735" facs="0776"/><lb/>straff der confiscation solch frömnden salzes, darvon ein dritteil mnggh., der an-
+<lb/>dere denen herren salzbesteheren und der dritte dem verleider heimbfallen solle;
+<lb/>wüße sich demnach mäniglich zu richten. Datum 27<hi rend="sup">ten</hi> februarii 1733.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StdtA Biel, CXXII 1 (Mandatenbuch), 78f. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> Einleitung inhaltlich wie der Anfang derjenigen von Nr. 291a (bis anschaffen könnten). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

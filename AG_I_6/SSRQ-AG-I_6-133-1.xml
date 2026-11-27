@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ewiger Bericht zwischen den Eidgenossen und Herzog Sigmund von Österreich</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_6-133-1</idno>
+        <idno type="uuid">4fd85f53-ff22-480b-afd3-d19ec6e2f0e0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ewiger Bericht zwischen den Eidgenossen und Herzog Sigmund von Österreich</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Die Richtung enthält mit Beziehung auf Laufenburg und die übrigen Waldstädte folgende Stelle:</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1474-01-01" to-custom="1474-12-31" calendar="julian">1474-06-11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 128), Nr. 133; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="128" facs="0154"/>
+      <div>
+        <p><lb/>Vnd sunder, daz auch mannspersonen in den stetten <placeName>Rinfelden</placeName>,
+<lb/>Seckingen, Loussenberg und <placeName>Waltzshut</placeName> mit denen vff dem <placeName>Swartzwald</placeName>
+<lb/>vnd denen, so zu der herrschaft <placeName>Rinfelden</placeName> gehörent, eid zu got vnd
+<lb/>den heiligen sweren follent, dz sy vnd ir nachkommen disse richtung
+<lb/>getrüglich halten wöllent vnd in vergangenen zechen jaren solich
+<lb/>eide von inen, so das erordert wirt, beschehen vnd getan werden.
+<lb/>Vnd follent auch die genannten eidtgenoffen nu vnd hiennach offnung
+<lb/>haben derselben vier stetten vnd flossen zu allen iren nöten.¹
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im k. k. Hausund Staatsarchiv zu Wien. Hier nach dem Druck in Eidg. Absch. II 913 ff. Regest: UB Basel VIII 368 n° 467. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

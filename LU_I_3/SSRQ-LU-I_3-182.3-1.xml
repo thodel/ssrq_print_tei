@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Unterstützung für die Fleischschätzer</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-182.3-1</idno>
+        <idno type="uuid">ff185ed6-92ad-4240-b30d-64a7e2c1f6a3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 496v: Eintrag Melchior Russ d. Ä</idno>
+          </msIdentifier>
+          <head>Unterstützung für die Fleischschätzer</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1479-08-16" calendar="julian">1479 August 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 204), Nr. 182c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="204" facs="0252"/>
+      <div>
+        <p><lb/>–Metzger und die fleisch schetzzer.
+<lb/>Uff sant <persName>Joders</persName> tag jm lxxviii jar hant rât und hundertt sich bekent von der
+<lb/>fleisch schetzerenn wegen, dz mann sy by jrem schetzen hanthaben und schir-
+<lb/>men –. –Und welcher metzger sy<note>Über der Zeile nachgetragen (von Russ d. Ä.) und durch kleines Loch im Papier beschädigt.</note> dar über beschalkte<note>l korr. aus k.</note>, der sol ân gnäd ein
+<lb/>manott ungemetzget sin<note>Wahrscheinlich nachgetragen (von Russ d. Ä.).</note>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 496v: <hi rend="italic">Eintrag Melchior Russ d. Ä.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. StALU RP 5A fol. 506r, <hi rend="italic">Eintrag Melchior Russ d. Ä. nach fritag vor Letare = [1480] März</hi> 10, <hi rend="italic">vor fritag nach mit fasten = [1480] März 17</hi>: Dis hant den fleisch schetzeren geflüchet: <persName>Butschly</persName>, <persName>Jansen</persName> dochtermann, <persName>Petter Meyer</persName>, <persName>Wernny Agtten knecht, Wernny</persName> Schniders knecht, <persName>Künrat Zellers knecht</persName>. – Item so hatt Hensly Megger dz fleisch türer geben, dann es jm geschetzt wz. 2. StALU RP 5A fol. 522r, <hi rend="italic">Eintrag Johannes Schillings zu mendag nach Palmarum anno etc.</hi> lxxxj<hi rend="sup">o</hi> = 1481 April 16: Uff den obenanten tag hant wir den metzgem erloupt, xiiij tag nach Ostern, dz die fleisch schetzzer by iren eiden die zit us dz fleisch schetzen mögend ein jeglichs, als es wert ist, und dz auch wir nach dem zit die sach mögend endern oder bliben lassen, doch dz die metziger meister und knecht alle an heiligen sweren sollend, kein kalp me zekouffen, dz under eim monad alt sye. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Injurien</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-225-1</idno>
+        <idno type="uuid">60c9962d-cdda-4ba7-9c12-cecd53fcba25</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Injurien</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1446-01-01" to-custom="1446-12-31" calendar="julian">1446 I 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 220), Nr. 225; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="220" facs="0244"/>
+      <div>
+        <p><lb/>Die decima mensis januarii anno prescripto<hi rend="sup">1</hi> statutum et ordi-
+<lb/>natum fuit per nobilem virum Othonem de la Vygnye, aduocatum,
+<lb/>consules et communitatem de Mureto: quicunque in futurum palam
+<lb/>uel occulte dixerit alicui uel de aliqua persona verba infamia, vbi-
+<lb/>cunque locorum et contra honorem tangencia, veluti latro uel prodi-
+<lb/>tor uel murtrey aut fauczayre uel voudez<hi rend="sup">2</hi>, et hoc probari uel testi-
+<lb/>ficari possit secundum consuetudinem Mureti, committit bannum feu
+<lb/>statutum triginta solidorum bone monete cursualis Vuandi, et si talis
+<lb/>defamans sit de villa, exeat villam Mureti per vnum mensem tunc
+<lb/>proximum, si de extra villam, intret villam Mureti per dictum men-
+<lb/>sem ad voluntatem patientis verba predicta. De aliis verbis iniuriolis,
+<lb/>ubicunque locorum dictis eciam et probatis feu recognitis, committit
+<lb/>bannum feu statutum quinque solidorum bone monete et exeat villam
+<lb/>per XV dies tunc continuos, uel intret villam, si de extra villam fuerit,
+<lb/>per dictum terminum XV dierum, totiens quotiens contigerit et pro-
+<lb/>batum feu testificatum fuerit, ad voluntatem patientis ut supra; et
+<lb/>quicunque pro tali defamatore<hi rend="sup">3</hi> rogauerit, soluat bannum XXX soli-
+<lb/>dorum uel quinque solidorum, prout declaratum est.
+<lb/>Satzungen VII S. 35.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

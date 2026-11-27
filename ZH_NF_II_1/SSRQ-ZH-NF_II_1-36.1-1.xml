@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bussenkompetenz</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-36.1-1</idno>
+        <idno type="uuid">b2634362-0e2e-44e4-9696-1e2d622346b3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH B II 41 S. 22, Ratsmanual</idno>
+          </msIdentifier>
+          <head>Bussenkompetenz</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1507-10-13" calendar="julian">1507 Oktober 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 114–115), Nr. 36a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="114" facs="0142"/>
+      <div>
+        <p><lb/>Jm handel zwuschen minen herren von Wettingen eins, und anders minen her-
+<lb/>renn, eim burgermeister und rat, als min herr von Wettingen meint, das er zû
+<lb/>Hochfelden und Adlikon zerichten hab umb all frâfel bis an den tod, jst erknent,
+</p>
+        <p><pb n="115" facs="0143"/><lb/>diewyl jn unser herrschafft dem Núwen Amt offnung stande, och sich das mit
+<lb/>unser gestelten kuntschafft erfinde, das ein herr von Wettingen uber xviij ß an
+<lb/>den enden nit zu richten haben söll, das es dann noch mals daby söll bliben, min
+<lb/>herr von Wettingen bringe dann fur jnn dry xiiij tagen den nechsten, des zu recht
+<lb/>gnüg sy, das er die nechsten zwenntzig jar sollicher büsen halb witer und hoher
+<lb/>dann uber die xviiij ß gericht, och die rechtlich jngezogen hab und die zit lang des
+<lb/>jn ruwiger besitzung und jnhabenden gwer gewesen syen [!].
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAZH B II 41 S. 22, Ratsmanual. Konzept: StAZH A 135.1 Nr. 14. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Im Zusammenhang mit obiger Ratserkennnis waren Zeugen einvernommen worden, deren Aussagen nur zusammengefasst aufgeführt sind (StAZH A 135.1 Nr. 91): Deß glich so sigen jr etlich zů Hochfelden und Adlikon angricht gegangen, und so herr apt zů Wettingen sin sachen ofnen ließ, wenn denn ein sach über acht zechen schilling keme, so wurde der sach zů handen üwer miner herren ouch versprochen. Das sy je und je also geprucht worden. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Anordnung eines Kreuzganges nach einem Sakramentsraub</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-282-1</idno>
+        <idno type="uuid">60d06fb9-3873-424a-b5fd-14560670edc8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 6 fol. 165r: Eintrag Johannes Schillings zu oder nach mendag nach Sebastiani anno lxxx</idno>
+          </msIdentifier>
+          <head>Anordnung eines Kreuzganges nach einem Sakramentsraub</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1487-01-18" calendar="julian">1487 Januar 18, 22—26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 287–288), Nr. 282; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="287" facs="0335"/>
+      <div>
+        <p><lb/>Sacrament.
+<lb/>Uff donstag vor Conversionis <persName>Pauli</persName> anno domini etc. lxxxvij<hi rend="sup">o</hi><note>1487 Januar 18.</note> sind herr
+<lb/><persName ref="per017457">Heinrich Vogt</persName>, probst, und etlich vom capittel uff unnser gestift vorm Hoffus
+<lb/>und herr <persName>Hanns Slosser</persName>, unnser lůtpriester, für unns komenn und unns zeerken-
+<lb/>nen geben, wie dz am mendag dar vor der helffern einer dz sacrament hus uff des
+<lb/>heiligen Crutz altar offen funden und doch dz us bevelch des lůtpriesters wider
+<lb/>beslossen habe, und als der lůtpriester am dornstag darnach darüber komenn,
+<lb/>sye dz heilig wirdig sacrament darus verlor und verstoln worden, dz unns billich
+<lb/>ein grosser kumber und leyd gewesen ist. Und wir habend daruff nach rate der
+<lb/>geistlichen ein andechtigen crůtzgang mit dem grossen crůtz und einer gantzen
+<lb/>gemeind gehept und ettwie vil priesterschaft darzů beschriben und drů loblich
+<lb/>gesungen ampt jm Hoff, zůr Kappel und <placeName>zůn Barfüssen</placeName> gehept, damit dz der al-
+<lb/>mechtig gott unns die gnad tůge, dz wir solichs hohen Verlustes ergetzt werden.
+<pb n="288" facs="0336"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 6 fol. 165r: <hi rend="italic">Eintrag Johannes Schillings zu oder nach mendag nach Sebastiani anno</hi> <hi rend="italic">lxxxvij^{o} = 1487 Januar 22, vor fritag nach <persName>Pauli</persName> conversionis anno lxxxvij = 1487 Januar 26.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

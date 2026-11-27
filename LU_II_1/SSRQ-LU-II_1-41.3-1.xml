@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Luzern — Zug. Vorbehalt von Sursee und Weggis</title>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_1-41.3-1</idno>
+        <idno type="uuid">2b2ecef1-6c31-412a-a0ab-956fea59a2db</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU Urk. 431/7760</idno>
+          </msIdentifier>
+          <head>Luzern — Zug. Vorbehalt von Sursee und Weggis</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1558-08-26" calendar="julian">1558 August 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 116), Nr. 41c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="116" facs="0185"/>
+      <div>
+        <p><lb/>Schultheiss, Rat und Grossrat genannt die Hundert von Luzern sowie Ammann, Rat, Bürger und
+<lb/>Landleute von Stadt und Amt Zug erklären, . . . dornit nun erbfllen unnd abzugs halb zwischen unns
+<lb/>und den unsernn bedersyts jn beden stetten unnd empfternn wir uns dess bedersyts wüssendt zü halit-
+<lb/>ten, so hand wir unns bedersyts einmündigs rats vereindt uss krafft der liebe, so wir zßamen habendt,
+<lb/>wie obgmelt, das ietzt unnd ewig harnach, wo sßmlich erbfll wie joch die jn beden ortten jn stetten
+<lb/>oder empfteren gefallen werden (dann allein ussgesunderet die von Sursee unnd Weggis, die sind nit
+<lb/>harin begriffen, soll sy auch nit berüren), das da wir bedersyts jn beden stetten und empftern wie ob
+<lb/>stadt ein ortt von dem anderen ortt unnd den synen wie vorgemellt gar kein abzug noch den zwentz-
+<lb/>gisten pfennig nit nemen . . . mogen . . .
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Ausfertigungen: 1. StA LU Urk. 431/7760, Perg. 41,5 x 19 cm + 7 cm Falz, die beiden Siegel an Perg.-Streifen eingehängt (Abschrift darnach). – 2. BürgerA ZG Urk. 493, Perg. 41 x 18,5 xm + 8 cm Falz, die beiden Siegel an Perg.-Streifen eingehängt, dasjenige von Zug leicht beschädigt. Mit Ausnahme von Ausstellern und Datierung sowie des zitierten Abschnitts entspricht der Text dieser Urk. jenem der Urk. von 1490 August 25. Kopie: StA LU cod. 4145, fol. 64r/v Regest: SSRQ ZG I, Nr. 1025, S. 551 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Satzung wegen des Abzugs</title>
+        <editor>
+          <persName>
+            <forename>Peter</forename>
+            <surname>Erni</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Magdalen</forename>
+            <surname>Bless-Grabher</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-I_2_3-107-1</idno>
+        <idno type="uuid">c59bd787-3557-4529-97a8-41e5bfb59f03</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Stiftsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StiASG HHH2 Nr. 90</idno>
+          </msIdentifier>
+          <head>Satzung wegen des Abzugs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1527-11-09" calendar="julian">1527 November 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/3 (Die Rechtsquellen der Stadt Wil, S. 268–269), Nr. 107; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_3/SG_I_2_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="268" facs="0317"/>
+      <div>
+        <p><lb/>Z̄u wissen sige mengklichem, das sich der hoch wirdig furst unnd her, her Fran-
+<lb/>ciscus, apt des gotzhuss Sant Gallen, unser gnediger her, ouch mine heren schult-
+<lb/>hais, clain und gros r̄āt ainer satzung des abzugs halb mit enandern veraint und
+<lb/>die hinfur alweg zehalten, wie hernach staut. Dem ist also, das man die mit dem
+<lb/>abzug sölle halten, wie sy den abzug by jnen haben und nemend, unnd wa man
+<lb/>kain abzug nimpt, da sol man ouch kain abzug nemen, und sol söllicher abzug,
+<lb/>wenn der gefalt und gefiele, z̄u des spittals und der armen handen genomen  – und
+<lb/>uff geschrieben <note>Am Blattrand nachgetragen.</note> werden. Und ob uß der fruntschafft, von denen der abzug gefal-
+<lb/>len unnd komen weri, etlich so arm wurdint, das sy söllichs abzugs notturfftig
+<lb/>werint, so sol dann ain schulthais unnd raut z̄u Wyl den ußtailen nach jrm besten
+<lb/>beduncken.
+<lb/>Datum uff samstag von sant Martins tag anno d[omini] xxvij<hi rend="sup">o</hi>.
+<pb n="269" facs="0318"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Bucheintrag: StadtAWil, Bd. 351 (2. Stadtbuch), S. 62. – Abschrift: StiASG, HHH2 Nr. 90.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">BEMERKUNG</hi> <hi rend="italic">S. die Ergänzung von 1574 zur Abschrift im StiASG, HHH2 Nr. 90 unter der Bemerkung von Nr.</hi> <hi rend="italic">123b.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

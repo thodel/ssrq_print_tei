@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Courtage</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-1868-1</idno>
+        <idno type="uuid">a98c64c5-9483-4972-bf19-db313ee902fe</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Courtage</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1646-01-24" calendar="unknown">24. I. 1646</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 180–181), Nr. 1868; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="180" facs="0220"/>
+      <div>
+        <p><lb/>A esté sentencé, en explication du premier article de l'engage-
+<lb/>ment [du droit de corretage et le reglement faict sur iceluy en l'an
+<lb/>1636 par arrest du 5° juillet], que le marchand de la ville ne debvra
+<lb/>aucun corretage, sinon en tant qu'il aura donné charge au courretier
+<lb/>de s'employer pour luy en son marché. Sur le quatrieme article
+</p>
+        <p><pb n="181" facs="0221"/><lb/>concernant les soyes estrangeres qui se vendent par commission
+<lb/>deboir estre demeuré purement et simplement aud. article. Au regard
+<lb/>de l'article septieme concernant l'arrest de l'an mille six cens vingt
+<lb/>huit, deboir estre demeuré à forme dud. article, sauf à l'esgard de
+<lb/>ceux qui se trouveront inscripts au livre des marchands ayans pouvoir
+<lb/>de traffiquer de soye, conformément aux reiglemens faits sur ce fait.
+<lb/>R. C., vol. 145, p. 36.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

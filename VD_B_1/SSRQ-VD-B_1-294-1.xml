@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>L'évêque concède les péages d'Ouchy et Crissier</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-294-1</idno>
+        <idno type="uuid">d0b97ad6-2717-4cae-a150-ee6b09dfe862</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV C IV 427</idno>
+          </msIdentifier>
+          <head>L'évêque concède les péages d'Ouchy et Crissier</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1395-01-01" to-custom="1395-12-31" calendar="julian">18 III et 9 XII 1395</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 294; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="505" facs="0537"/>
+      <div>
+        <p><lb/>Nos Guiller mus... episcopus lausaniensis notum facimus universis quod
+<lb/>nos... concedimus... <persName>Perrussone</persName> relice Iohannis Mistralis de rippa Ochiaci
+<lb/>et Guillermo Mistralis filio suo... omnia et singula iura, emolumenta, omnes
+<lb/>et singulos exitus, proventus et actiones (?) percipi... consuetos... in, de et
+<lb/>pro pedagio nostro de Crissiaco et Ochiaci ubicunque per loca et territoria
+<lb/>quecunque debentur.
+<lb/>Se extendit et solitum levari extitit pedagium... a quibuscunque per-
+<lb/>sonis illud debentibus et debituris ac pro mercandiis et rebus pro quibus
+</p>
+        <p><pb facs="0538"/><lb/>illud percipi debet... Id pro quadraginta floreni auri..., constituente eos-
+<lb/>dem... procuratores, receptores et nuncios speciales in et super... pedagii
+<lb/>iuribus, emolumentis et actionibus... exigendis...
+<lb/>In cuius rei testimonium, nos officialis curie lausaniensis... sigillum dicte
+<lb/>curie presentibus litteris duximus apponendum. Datum et actum quoad
+<lb/>dominum episcopum et Guillelmum Mistralis prefatos die decima octava
+<lb/>mensis marcii anno Annunciationis domine millesimo tercentesimo nona-
+<lb/>gesimo quarto et quoad dictos <persName>Perrussonam</persName> et Iohannodum fideiussorem
+<lb/>nona die mensis decembris anno Domini millesimo tercentesimo nonage-
+<lb/>simo quinto.
+<lb/>Duplicatum est [presens] instrumentum istud pro domino episco-
+<lb/>po tantum.
+<lb/>Idem Vionetus Roncigniot.
+<lb/>Sceau manquant de l'official.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV C IV 427 (Parchemin original) </p>
+      </div>
+      <div>
+        <p>505 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Erläuterung dazu</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-18-1</idno>
+        <idno type="uuid">0ba699b2-2bea-421b-bd40-0f8417f7b825</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH B. V. 113, S. 113–115. 5</idno>
+          </msIdentifier>
+          <head>Erläuterung dazu</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1727-02-10" calendar="unknown">1727 Februar 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 170), Nr. 18; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="170" facs="0190"/>
+      <div>
+        <p><lb/>Die vier vom Rate früher in Sachen verordneten Ratsmitglieder^1 geben
+<lb/>zu der Ratserkenntnis betreffend die befridung der jungen häuen auf der
+<lb/>Töltschi, dat. 1726 Dezember 18, die nachstehende Erläuterung:
+<lb/>Daß die gemeind <placeName>Albisrieden</placeName> ihre hæg, gätter und rigel bis
+<lb/>an den fridhag und oben auf der Töltschi gegen <placeName>Ringlikon</placeName>, wie
+<lb/>bis dahin, allein machen und versorgen, oben auf der Töltschi aber
+<lb/>und bey der weyd beyde ehrfame gmeinden die hau mit einanderen
+<lb/>dergestalten bewahren und befriden, daß ihnen unbenommen seye,
+<lb/>diefere bezirk in zwey gleiche theil abzutheilen und jedern theil
+<lb/>seinen bezirk allein zu machen zu überlassen, mithin die gemeind
+<lb/><placeName>Wiedikon</placeName> zwären den fridhag allein machen, wann und wo dann
+<lb/>aber untenhalb der weid junge hau wären und entstuhnden, die-
+<lb/>jenige gemeind, welcher der junge hau zugehörer, denselben ver-
+<lb/>wahren, allenfalls aber das holz im stand und dem viech entwachsen
+<lb/>wäre und der fridhag von der gemeind Wiedikon nicht verforget
+<lb/>wurde, also daß das viech von Albisrieden in der Wiedikomer
+<lb/>erwachsene holz kommen könnte und darein käme, die gemeind
+<lb/>Wiedikon harum die gemeind Albisrieden nicht suchen mögen
+<lb/>folle.
+<lb/>montags den zehenden tag hornung 1727.
+<lb/>Es siegelt <persName>Statthalter Johannes Hofmeister</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Ratsurkunden, St. A. Z., B. V. 113, S. 113–115. 5 Kopie: Hess, Documenta n° 45. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

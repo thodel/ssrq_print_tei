@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eintreibung von Zinsen u. dgl. durch das Stift</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-104-1</idno>
+        <idno type="uuid">9d335428-0453-4049-ad40-c9079a8f8c77</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Zofingen Stift 484</idno>
+          </msIdentifier>
+          <head>Eintreibung von Zinsen u. dgl. durch das Stift</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1480-01-01" to-custom="1480-12-31" calendar="julian">1480</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 167), Nr. 104; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="167" facs="0187"/>
+      <div>
+        <p><lb/>Schultheiß und Rat zu <placeName>Bern</placeName> gestatten dem Propst und Kapitel zu
+<lb/>Zofingen, das si all vnd iegklich schuldner, so in vnsern gebieten
+<lb/>gesellen vnd den vorberürten herrn zinf oder zechenden schuldig
+<lb/>vnd der gichtig find oder mitt briefen gewerd oder annder gewar-
+<lb/>same bewisen werden vnd die selben vff ir erfordernn nitt bezalen,
+<lb/>mogen pfändend lassen vnd, wo solche pfänder in acht tagen mitt
+<lb/>abtrag der schuld vnd costens nâch irn benügen nitt gelediget wer-
+<lb/>den, die vsbieten verkouffen vertrieben oder selbs behaltenen, ân das
+<lb/>sy deßhalb jemand vtz fürer ze antwurtten haben; wo inen aber ir
+<lb/>schuldner ir schuld nitt bekantlich wern, so mogen sy die verstigten
+<lb/>nâch der gerichten recht vnd sollen auch den bann dâmitt gantz
+<lb/>vff die vnsern vngbracht lassen. 1480 mittwuchen sanct Peter
+<lb/>vnd Paulus åbend.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 38,4/19,7 cm im Staatsarchiv Argau: Zofingen Stift 484. Das Berner Sekretsiegel (mit verkehrtem S) ist an Pergamentstreifen eingehängt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

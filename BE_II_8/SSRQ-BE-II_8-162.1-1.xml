@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bannung des Doppelwaldes</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1991-01-01" to-custom="1991-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_8-162.1-1</idno>
+        <idno type="uuid">7d553c1b-2670-40f5-a1ee-cef11bda34a4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Bannung des Doppelwaldes</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1530-03-04" calendar="julian">[1530]/1531 März 4<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/8 (Das Recht der Landschaft Emmental (Seit 1803 Amtsbezirke Signau und Trachselwald), S. 192–193), Nr. 162a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_8/BE_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="192" facs="0252"/>
+      <div>
+        <p><lb/>Der Doppellwaldtt. [1.] Disser walddt, ob dem schlosß gelegenn, haben
+<lb/><hi rend="italic">mgh</hi> mitt wüssen und verwiligung der umsässen daselbs inn bann geleitt,
+<lb/>doch jedem, der zů sinem gütt rechtssame darin hatt und wie das selbig by den
+<lb/>güttern verzeichnnett und verschriben stat, sin recht in weidt, våldtt farrt und
+<lb/>holtzen vorbehaltenn. Wellicher aber über sölliches wurde handlen, der soll
+<lb/>von jedem stock, den er da machtt, drú pfundt pfennigen ze bůß vervallen
+<lb/>sin. <hi rend="sup">b</hi>
+<lb/>[2.] Sy mögen aber ouch rechtssame haben, zů dem unschädlichsten krissen,
+<lb/>das toddt holtz oder windt fál nutzen und zu irer nodturfitt brüchenn. <hi rend="sup">b</hi>
+<lb/>[3.] Wyter so haben auch <hi rend="italic">mgh</hi> uff anrüffen nachgenanter höfenn besitzer
+<lb/>gütter meynung zů schirm des waldes geordnett und angesächenn, das fürhin
+<lb/>die besitzer disser dryer höfenn <placeName>Schönenthuell</placeName>, <placeName>Senggen</placeName> und <placeName>Büchholtz</placeName> von
+<lb/>einem vogtt oder schaffner zů Sūmißwaldtt um das buwholtz, so sy zů iren
+<lb/>güttern und hüsern nodttürffig wurden, urloub nemmen und ane sinen wus-
+</p>
+        <p><pb n="193" facs="0253"/><lb/>sen und willen nütztitt houwen söllend. Doch mitt disser lüterung, das der
+<lb/>vogtt innen alweg zü irer nodturfft söllliches erlaubenn und innen ir begären
+<lb/>nitt versagen soll, doch alweg zimlicher wyß und maß dem wald unnachteilig.
+<lb/>Darzü disse meynung und vorbehaltt, damit dem styff geleptt und nachgangen
+<lb/>werd, in diß urbar büch zeschriben bevolen durch die darzü verordneten bot-
+<lb/>ten Peter Im <persName>Hag</persName>, vånners, Fridli Schwytzers, vogts zü Sümßwaldt, und Vin-
+<lb/>centz <persName>Brentzikoffers</persName>, vogtt zü Drachselwalddt. Datum: 4. März 1531.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABern Trachselwald-Urbar Nr. 25 (1530) fol. 112; Nr. 26 (1539) fol. 3f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

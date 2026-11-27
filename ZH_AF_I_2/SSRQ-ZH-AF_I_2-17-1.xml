@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kundschaft betreffend Friedbruch</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-17-1</idno>
+        <idno type="uuid">3c4c768f-6bb0-464f-84cd-ca3cdc8f47ba</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH A. 109</idno>
+          </msIdentifier>
+          <head>Kundschaft betreffend Friedbruch</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1450-01-01" to-custom="1549-12-31" calendar="julian">s. d. [Ende XV. Jahrh.]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten), Nr. 17; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="51" facs="0069"/>
+      <div>
+        <p><lb/>Der von Birmenstorff kunschafft von des fridbruchs wegen.
+<lb/><persName>Rudolf</persName> Öry d[icit]: als sin vatter die vogtye zu Birmenstorff zem
+<lb/>halbteil hette, begebe sich, das ein frow, genannt die <persName>Lächlin</persName>, <placeName>einen</placeName> fridbruch
+<lb/>mit worten an Clausen Meyer begienge, die er darumb fürneme und wurde
+<lb/>ouch im zu handlen sins vatters der fridbruch erknnt, namlich 10 lb. Er
+<lb/>horte ouch domals von sinem vatter und von den alten in- und usserthalb
+<lb/>den gerichten, das die buß umb fridbrüch mit worten were 10 lb., nit höcher
+<lb/>hetten ouch die vögt zu richten; aber ein fridbruch mit worten gehorte der
+<lb/>obern hand zu.
+<lb/>Steffen Lächli, yetz wonhast zu Jönen,<hi rend="sup">1</hi> d[icit]: die obgemelt frow
+<lb/>sye sin müter, und als sy und <persName>Claus</persName> Meyer mit worten frid gegen ein andern
+<lb/>gebrochen hetten, do berechtigte sin vatter denselben Claus Meyer so vil und
+<lb/>lang, byß das er im anbefielle, das er den fridbruch <persName>Hansen</persName> Örin, irem
+<lb/>vogt, abtragen müsse, namlich 10 lb., und wiß nit anders, dann das es also
+<lb/>erkennt wurde.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Papierschrist, St. A. Z. A. 109. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

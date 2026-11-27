@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verfallene Pfänder</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-319-1</idno>
+        <idno type="uuid">f3c743b9-149b-41fa-b3dd-cfbf549d932e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 7 pag. 5: Eintrag Petermann Etterlins mit dem Hinweis r. und c zu fritag näch Johannjs</idno>
+          </msIdentifier>
+          <head>Verfallene Pfänder</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Von pfanden wegen.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1489-06-26" calendar="julian">1489 Juni 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 356–357), Nr. 319; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="356" facs="0404"/>
+      <div>
+        <p><lb/>Jtem rât und hundert hand gemert und beschlossen, wellen ouch, dz ein
+<lb/>richtter, wann er des ermant, dem näch gang also: wellicher eym mit dem richtter
+<lb/>pfand gibt und die selben pfand geverttigot werdent und jren tag tan haben, dz
+<lb/>dann den selben, so pfand geben hätt, kein uff schlag der gerichtten noch kein
+<lb/>meß noch frygheit schirmen sol, sunder wann der, dem sômliche pfand verstan-
+<lb/>den weren und jren tag tan hetten, die hin uß haben wil, dem näch, so sols einer
+<lb/>eym hinusgeben âne wittren jntrag, etc.  – Und sol man dz jn dz stattrecht bûch
+<lb/>setzen<note>Mit hellerer Tinte nachgetragen (von Petermann Etterlin).</note> <note>Vgl. Nr. 339 Art. 57.2.</note>.
+<pb n="357" facs="0405"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StALU RP 7 pag. 5: Eintrag Petermann Etterlins mit dem Hinweis r. und c zu fritag näch Johannjs</hi> <hi rend="italic">baptiste = [1489] Juni 26.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

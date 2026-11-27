@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bestätigung der Freiheiten der Stiftskirche</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-35-1</idno>
+        <idno type="uuid">f1918a9b-e9d9-479b-aa5b-6cfa5130dbe9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Zofingen Stift 123. An Pergamentstreifen ist das Reitersiegel des Herzogs eingehängt</idno>
+          </msIdentifier>
+          <head>Bestätigung der Freiheiten der Stiftskirche</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1369-01-01" to-custom="1369-12-31" calendar="julian">1369</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 68–69), Nr. 35; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="68" facs="0088"/>
+      <div>
+        <p><lb/>Luppolt von gotes gnaden herczog ze Österrich ze Steyr ze
+<lb/>Kernden vnd ze <placeName>Krain</placeName>, herre vf der Windischen Marich vnd ze
+<lb/>Porttenôw, graf ze Habspurg ze <placeName>Tyrol</placeName> ze Phirt ze Kyburg, marg-
+<lb/>graf ze Burgôw vnd lantgraf in Elsazzen nimmt, nachdem Propst
+<lb/>vnd Kapitel zu Zouingen ihm dargetan, mit welhen gnaden rechten
+<lb/>vnd freyungen si bey den grafen von Froburg sind herkommen und
+<lb/>ihm und seinem Rate hierüber Briefe mit der Stadt Zofingen Siegel vor-
+<lb/>gelegt, sie in seine und seines Bruders <persName>Albrecht</persName> ewige Gnade und Schirm,
+</p>
+        <p><pb n="69" facs="0089"/><lb/>also dass sie auf dem Lande und in der Stadt bei allen Rechten, Gnaden,
+<lb/>Freiheiten und guten Gewohnheiten bleiben sollen, wie sie sie bisher ge-
+<lb/>habt haben. Ze <placeName>Baden in Ergow</placeName> 1369 XII. 20. (an fand Thomas abend).
+<lb/>Unterfertigung unter dem Falz: dominus dux prefente domino
+<lb/><placeName>Brixin</placeName>[ensi] et magistro curie
+<lb/><persName>Wehinger</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 35/23,5 cm (inbegr. 5,5 cm Falz) im Staatsarchiv <placeName>Argau</placeName>: Zofingen Stift 123. An Pergamentstreifen ist das Reitersiegel des Herzogs eingehängt. Abschriften: Zofinger Aktenbuch F 13, 15 und 17 und Kopialbuch Z 85 f im Staats- archiv Argau. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

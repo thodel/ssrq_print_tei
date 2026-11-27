@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sigristenordnung</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-400-1</idno>
+        <idno type="uuid">db1113af-3779-4170-b836-e4fad5ce40e7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Sigristenordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1687-03-31" calendar="unknown">31. März 1687</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 545), Nr. 400; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="544" facs="0577"/>
+      <div>
+        <p><lb/>Aus Beschlüssen der Kirchgemeinde in Oberkirch:
+<lb/>1. Des ersten solle er (der Sigrist), was er von des sigersten dienstes wägen
+<lb/>hat oder besitzt, als hus, gädmer, guot und weid in dächern, zünig und
+<lb/>stogen [!] ald<note>Sic; Protokollauszug von 1772: zeünung, steg und weg, alle seübren ...</note> süberen ohne abgang, so fill mügellich, als obs sein eigen guot
+<lb/>wäre, halten und erhalten, und alles, so nit von nüwen zuo machen von nöten
+<lb/>und er sälbsten machen kan, zuo machen schuldig sein.
+<lb/>2. Er solle auch alle und jedes jars 2 obsbäum darauf pflanzen und in zwei
+<lb/>jaren 3 bigen neuwe schindlen zuo den zimern zuo duon schuldig sein.
+<lb/>3. Auch dis zit oder uren, so ime von einer gmeind zuogestelt, solle er in
+<lb/>seinem costen in ehren erhalten, damit er nach alten brüchen methy [!] und
+<lb/>andere gewunte [!] und notwändige zeichen zuo rächter zit lüthen köne.
+<lb/>4. Auch noch darbei und aller erstens solle er zuo nacht bei hus zuo ver-
+<lb/>blichen und guote obacht, so vill mügellich, zuo der kirchen zuo haben, damit,
+<lb/>wan der kirchen schaden oder unfall, wie vor disem, beschächen, schuldig sein.
+<lb/>...
+<lb/><persName>Sebastian</persName> Steiner im oberdorf, hofschreiber.
+<pb n="545" facs="0578"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Stiftsarchiv Einsiedeln, H·V 1. Anmerkung: Diese Ordnung wurde alle zwei Jahre durch die Kirchgemeinde erneuert; 1772, September 12., wurde Punkt 1 erneut aus dem Kirchgemeindeprotokoll ausgezogen durch Hofschreiber <persName>Johan Georg</persName> Steiner. (Stiftsarchiv Einsiedeln, H·V 6.) </p>
+      </div>
+    </back>
+  </text>
+</TEI>

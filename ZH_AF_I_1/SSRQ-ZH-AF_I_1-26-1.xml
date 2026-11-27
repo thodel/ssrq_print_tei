@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einzugbrief</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-26-1</idno>
+        <idno type="uuid">b7a1f1b1-6305-4b2f-a59f-16ed02c1b59f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Einzugbrief</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Konzept, St. A. Z., A. 99. 1. Das Einzuggeld wird für einen Angehörigen der Stadt Zürich und einen früheren Gemeindeinsassen, der von neuem in Altikon Grundbesitz erwirbt, auf 30 ℔ erhöht, für einen Eidgenossen auf das Doppelte und ebensoviel dem Vogt auf Kyburg zů schirmgelt.1 Art. 2 hat die folgende Fassung: So aber einer oder mehr usserhalb der Eydtgenoschafft, über Rhys ald anderen orten, harkompt und sich by inen zů setzen under- stünde, derselben föllend fy dheinen ohne wissen und erlouben unser ald unsers vogts zů Kyburg anzünemmen gwalt haben. Wover inen dann ein solliches bewilliget, foll derselbig sich mit inen, der gmeind, nach irem güten benügen und gfallen umb den inzug zů verglichen und zů betragen schuldig fyn, und was er inen zů inzuggelt gibt, also vil foll er zů schirmgelt obgehörter massen zů unseren handen ouch erlegen. Altikon erhielt 1638 Februar 14. einen neuen Einzugbrief, der das Einzugsgeld auf 60, bezw. 120 G erhöhte, im übrigen es aber bei den Bestimmungen des Briefes von 1589 bewenden ließ. Vgl. Akten A. 99. 1.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1589-11-08" calendar="unknown">1589 November 8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 244), Nr. 26; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="244" facs="0264"/>
+      <div>
+        <p><pb facs="0265"/><lb/><hi rend="italic">Abgeändert ist auch Art. 10.</hi>
+<lb/>Was gelts jederztyten einer gemeind zů irem theil des inzugs —
+<lb/>wie vorgehört — gfallt, daffelbig zů der gmeind nütz angelegt und
+<lb/>behalten und sonst anderer gstalt nit verwndt, auch damit der-
+<lb/>massen gehüfet werden fülle, das, fo vnsere vögt zů Kyburg deßhalb
+<lb/>rechnung begärten, sy die jedes jars ze geben wüffind und auch das
+<lb/>ze thünd schuldig syn follend.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Vgl. das vom 9. Oktober 1589 datierte, von Landvogt <persName>Hans Ziegler</persName> von Kyburg namens der Gemeinde eingereichte Begehren um Erhöhung des Einzuggeldes bei den Akten A. 99. 1. Ebendas, der Ratschlag des Rechenrates vom 23. Oktober. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

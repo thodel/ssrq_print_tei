@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>LL. EE. de Berne et Fribourg ordonnent le respect de la hiérarchie judiciaire ordinaire</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-103-1</idno>
+        <idno type="uuid">e59eec5e-e955-43b6-a26a-0ebdb417c35c</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>LL. EE. de Berne et Fribourg ordonnent le respect de la hiérarchie judiciaire ordinaire</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1497-09-05" calendar="julian">1497 septembre 5</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 115), Nr. 103; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="115" facs="0151"/>
+      <div>
+        <p><lb/>Sculleti et consules urbium <placeName>Bernensis</placeName> et Friburgensis honorabili, fideli, dilecto
+<lb/>nostro castelano Grandissoni presenti et futuro salutem dicunt plurimam. Intelli-
+<lb/>gentibus nobis varias et multiplices expensas et gravitates ex eo evenire quod no-
+<lb/>strates causas, impeticiones et querelas inter se oriundas ad audientiam nostram
+<lb/>devolvi exoptant, sine eo quod in primis in loco residentie et coram te, bailivo
+<lb/>nostro, iuris administracio attemptetur, quod nobis indignum videtur.
+<lb/>Nosque volentes huiusmodis g[raciis par]tibus, ut etiam ex debito obliga-
+<lb/>mur, viam precludere, quare tibi moderno et futuro castelano nostro, vigore
+<lb/>presentium districte precipienti, mandamus quatenus nostratibus significare et
+<lb/>si necessarium fuerit eos inducere et compellere velis ut si quis actionem seu
+<lb/>querelam in quempiam habere pretendat, quatenus eandem in loco et iudicio
+<lb/>ubi reus residenciam habet per viam iuris, ut communis vivendi modus requirit,
+<lb/>prosequatur et nullus alium sine prima iudi[cali]<note>sous une tache.</note> cognitione ad nos nisi per
+<lb/>viam appellationis vel si res de qua questio movetur nos concernere dinascitur<note>lisez dinascitur.</note>
+<lb/>co[n]tre<note>effacé par l'humidité.</note>care presumat [...].
+<lb/>In vim presentium litterarum sigillo nostro Bernensi munitarum, datarum
+<lb/>quinta [die] septembris anno [millesimo quatercentesimo] nonagesimo septimo.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC Grandson, Série parchemins, P 180, <hi rend="italic">parchemin original altéré par l'humidité, 28 x 22 cm,</hi> <hi rend="italic">fragment du sceau pendant de la ville de Berne.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

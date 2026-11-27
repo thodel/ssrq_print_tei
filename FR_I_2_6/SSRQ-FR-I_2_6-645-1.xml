@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Obligation de préciser quel sel on vend</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-645-1</idno>
+        <idno type="uuid">5f533b3c-758c-4552-8abc-742ccbc8c465</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc001060" xml:lang="de">Fribourg</settlement>
+            <repository xml:lang="de">Staatsarchiv Freiburg</repository>
+            <idno xml:lang="de">StAFR Manual, 4, fol. 9</idno>
+          </msIdentifier>
+          <head>Obligation de préciser quel sel on vend</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1466-02-12" calendar="julian">[1466 février 12]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 497–498), Nr. 645; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="497" facs="0510"/>
+      <div>
+        <p><lb/>Contre ceulx qui vendent une magniere de saul pour une aultre
+<lb/>Ou jour, en l'an et per les quelz dessus est consideré que ensi coment il est de
+<lb/>quatre magniere de seltrie, c'est assavoir schibsaltz, rørlisaltz, gelsaltz et salins-
+<lb/>saltz, que est tousjours l'une meilleur que l'aultre et que ceulz que vendent la saul
+<lb/>vendent scelon que l'on dit l'une des saul pour l'aultre, qui est chose mal faicte
+<lb/>et damageable pour lez bonnes gens que l'achetent, pour obvier a telz choses est
+<lb/>ordonné que ceulz qui vendent la saul soent entenus de dire ez bonnes gens quelle
+<lb/>saul eulz vendent, la quelle saul eulz ne doivent aulconemant mescler 'ne vendre
+<lb/>saul pour aultre'. Et que feroit le contraire, c'est assavoir qui la mescleroit ou que
+<lb/>vendroit saul pour aultre soit enchisu ou ban de LX s. tante fois quante fois a re-
+<lb/>covrer per le burgermeister per clamme ou per notesce. Et est crie.<hi rend="sup">a 1</hi>
+<pb n="498" facs="0511"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Minute: AEF, Manual, 4, fol. 9 (minute brève). B¹: AEF, Législation et variétés 5 a (dite 1ère collection des lois), fol. 177, n° 645. – B²: AEF, Législation et variétés 6 (dite 2ème collection des lois), fol. 152. – B³: AEF, Législation et variétés 21, fol. 27v (résumé). </p>
+      </div>
+      <div>
+        <p>a Dans la marge gauche: f. f. </p>
+      </div>
+      <div>
+        <p>1 AEF, CT 127 (1466, 16 janvier – 20 juin), p. 22: Item, a Wamenmacher, soutier, pour dues cries, l'une pour contredire les tateroches et pour ce que nul ne vendist sel pour aultre: III s. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

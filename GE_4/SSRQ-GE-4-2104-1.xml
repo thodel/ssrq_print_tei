@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Confirmation du traité de Soleure</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2104-1</idno>
+        <idno type="uuid">00bf826f-7961-448b-bd11-08a955da65dc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Confirmation du traité de Soleure</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1658-06-01" calendar="unknown">1. VI. 1658</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 281–282), Nr. 2104; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="281" facs="0321"/>
+      <div>
+        <p><lb/>Nous <persName>Louis</persName> Roy et nous des Villes et Cantons de Zuric, <placeName>Berne</placeName>,
+<lb/><placeName>Glaris</placeName>, <placeName>Basle</placeName>, <placeName>Schaffouze</placeName> et <placeName>Appenzel</placeName> des parroisses exterieures, et
+<lb/>des Villes de St Gal, <placeName>Mulhouze</placeName> et <placeName>Bienne</placeName>, avons, outre le traicté
+<lb/>d'alliance faict et passé aujourd'huy, aussy accepté et accordé les
+<lb/>articles suivans par cette lettre annexee, qui doit avoir la mesme
+<lb/>force et vigueur que l'alliance mesme.
+</p>
+        <p><pb n="282" facs="0322"/><lb/>Le traicté de Solsurre de l'an 1579 faict entre le Roy Henry III,
+<lb/>les Cantons de <placeName>Berne</placeName> et de Solsurre et la Ville de Genève, confirmé
+<lb/>par le Roy Henry le grand, sera observé selon sa forme et teneur.
+<lb/>Faict à Aran le premier jour de juin mil six cens cinquante
+<lb/>huict.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Voir ci-après, p. 284, n° 2115. </p>
+      </div>
+      <div>
+        <p>P. H., n° 3340: copie vidimée et scellée par le secrétaire d'État de <placeName>Zurich</placeName>, le 24 février 1659; — Impr.: Spou, preuves 74 et 75. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

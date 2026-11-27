@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Brotschau</title>
+        <editor>
+          <persName>
+            <forename>Pascale</forename>
+            <surname>Sutter</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2007-01-01" to-custom="2007-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-II_2_1-134.1-1</idno>
+        <idno type="uuid">5b55864d-c4b5-4075-88f3-24a33f7ca142</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Brotschau</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1543-02-27" calendar="julian">1543 Februar 27</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG II/2/1 (Rechtsquellen der Stadt und Herrschaft Rapperswil (mit den Höfen Busskirch/Jona, Kempraten
+    und Wagen), S. 390–391), Nr. 134a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_II_2_1/SG_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="390" facs="0464"/>
+      <div>
+        <p><lb/>Uff den tag hat man die pfister beschickt und jnen aber fürghalten und jnen gsagt,
+<lb/>das die brotschower sampt dem statknecht all wochen ij ald iij by jnen tigen
+<lb/>umbgan, und wo sy hinfür das brot dem kouff nach nit gmës machttind, söllen die
+<lb/>brot schöwer gwalt han, jnen dz brot zenemen und armen lüten jm spital ald
+<lb/>andern armen dürfftigen geben, dann sy nyemands sond verschönen etc.
+</p>
+        <p><pb n="391" facs="0465"/><lb/>3. 1576 Juli 31 (den letstenn tag howmonatzs). Rapperswil: Ein Bäcker, welicher straff würdig
+<lb/>befunden und angeben v liber buß gen an gnad. Darzu ein monatt lang still stellendt biß uff uff
+<lb/>witter bescheidtt, hiemitt gewarntt haben, gseit gutte werschafft bachen etc. (Rats-, Gerichts-
+<lb/>protokolle: StadtARap, Bd. B 2, S. 364).
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="font_change">Rats-, Gerichtsprotokolle:</hi> <hi rend="italic">StadtARap, Bd. B 1, fol. 31r, Pap. 21,5/22 x 32 cm.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. 1546 Dezember 7 (zinstags nach Nicolaj). Rapperswil: Die zwei Bäcker <persName>Hans Ulrich</persName> und <persName>Melcher</persName> versagten den Brotschauern die Kontrolle, weshalb sie einen Monat lang Arbeitsverbot erhielten. Am 23. Dezember, 16 Tage später, wurde ihnen das Backen wieder erlaubt (<hi rend="italic">Rats-, Ge-</hi> <hi rend="italic">richtsprotokolle: StadtARap, Bd. B 1, fol. 106r, 107r</hi>). 2. 1573 August 12 (uff zinstag vor unser fromen tag jm ougsten). Rapperswil: Die brotschower sond all wochen umgan und wann der mertt überhin ist, wie der k[ernen] jm koff gatt, dz brott also gen, und all samptag dz brott wegen, werlicher fellt, jnn straffen. Jtem so der k[ernen] abschlat, sy ouch jm brott absch[agen] (<hi rend="italic">Rats-, Gerichtsprotokolle: StadtARap, Bd. B 2, S. 300</hi>). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Monition de l'official concernant les mariages</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-110-1</idno>
+        <idno type="uuid">b583b26f-79bd-4ce5-8751-379dec478279</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Monition de l'official concernant les mariages</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1400-01-01" to-custom="1400-12-31" calendar="julian">s. d. [circa 1400]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460, S. 251), Nr. 110; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="251" facs="0273"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>(Résumé.<hi rend="sup">1</hi>) L'official de Genève, s'adressant aux recteurs des églises du diocèse et se référant à un acte de l'évêque Guillaume [de Lornay, 1388–1408], rappelle les abus constatés dans la célébration des ma- riages au mépris des prohibitions canoniques: mariages entre parents ou alliés, tant naturels que spirituels, au degré prohibé, mariages clandestins qui n'ont pas été précédés des trois publications, célébrés en temps prohibé ou entre personnes n'ayant pas l'âge requis ou en- core devant un prêtre autre que leur propre curé, infractions qui risquent de faire considérer comme illégitime la progéniture issue de telles unions. En conséquence défense est faite à tous prêtres et ecclésiastiques, sous les peines de droit et même sous peine d'excom- munication, de procéder à la célébration des mariages en dehors des conditions requises, notamment en temps prohibé (du premier dimanche de l'Avent à l'octave de l'Épiphanie; du dimanche de la Septuagésime à l'octave de Pâques et des Rogations à la Trinité) ou avant les trois publications, ou encore si l'époux a moins de quatorze ans ou l'épouse moins de douze. </p>
+      </div>
+      <div>
+        <p>Original: perdu. Copie: B, du XIX<hi rend="sup">e</hi> s.; Société d'histoire de Genève, <orgName>Papiers</orgName> Ch. Le <persName>Fort</persName>, portef. 141. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

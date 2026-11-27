@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Beitrag des Stifts an die Brunnen</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_5-18-1</idno>
+        <idno type="uuid">2ae6b2ca-c0e4-40cf-80a3-48e1281cb9f4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Beitrag des Stifts an die Brunnen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1450-05-04" calendar="julian">1450 V. 4</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/5 (Grafschaft Baden. Äussere Ämter, S. 48), Nr. 18; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_5/AG_II_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="48" facs="0062"/>
+      <div>
+        <p><lb/>Wir Haiurich von gottes gnaden bischoff zů Costentz vnd ver-
+<lb/>weser des stiffsz zů <placeName>Chure</placeName>, kanntzler etc. bekennen vnd | tünd kund
+<lb/>menglichem mit difem brieve: als von der brunnen wegen zů Zurt-
+<lb/>zach, die dann gantze gemaind dafelbs | vor ettwas zits hat lassen
+<lb/>machen, das wir da mit den ersamenn vnsern lieben andächtigen dem
+<lb/>probtst, techan vnd | gemainem cappittel dafelbs souil geredt, das si
+<lb/>in fünffzig pfund haller daran zů stür gegeben haben, doch von |
+<lb/>dehainer gerechtikait, sunder von liebe vnd früntschafft wegen, dar-
+<lb/>umb so sol es in, iren nachkomenn noch irem | gotzhus harnachmals
+<lb/>dehainen schaden boren noch bringen in kain weg, vnd des zů vr-
+<lb/>künd so habend wir | vnser insigel tün hengen an difen brieve, der
+<lb/>geben ist an montag nach des hailigen crütz tag im mayen nach |
+<lb/>Cristus gepürt vierzehenhundert vnd im fünffzigsten jaren.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 34,7/17,4 cm (inhegr. 4,7 cm Falz) im StAArgau: Stift Zuzach; das Siegel ist stark beschädigt an Pergamentstreifen eingehängt. Abschrift: Urbarium Zuzach 92 daselbst. Regest: Reg. epp. Const. IV n° 11427. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

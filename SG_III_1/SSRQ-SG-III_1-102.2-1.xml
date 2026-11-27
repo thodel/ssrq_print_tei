@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Beistand für den abwesenden Erben</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-102.2-1</idno>
+        <idno type="uuid">16e0d428-f901-4773-8225-3f16290d241b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 6, Nr. 4</idno>
+          </msIdentifier>
+          <head>Beistand für den abwesenden Erben</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1736-03-10" calendar="unknown">10. März 1736</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 200–201), Nr. 102; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="200" facs="0233"/>
+      <div>
+        <p><lb/>Auf das Vorbringen der Abordnung des zweifachen Gerichts und Rates der
+<lb/>Gasterländer, daß auf absterben des waldbrueder <persName>Caspar Büßers</persName> sel., gebürtig
+<lb/>von Murg, der <persName>Joseph Meyer</persName> von Quartien als vogt dieses verstorbenen wald-
+<lb/>brueders sel. abwesenden schwöster als erbin, wegen seinen zerschiedenen vor-
+<lb/>fallenhheiten, damit in sachen nichts verabsaümet werde, ein beeidigten bei-
+<lb/>stand old assistenten verlangt, weilen aber nach Gastlerischen rechten, alt
+<lb/>breuch und übungen von seiten herrn landvogt und herrn undervogts nicht
+<lb/>bewilliget, sonder abgeschlagen worden, ein zweifach gericht und rat sich ver-
+<lb/>anlasset befunden, zu beibehaltung der landrechten abzuordnen und jemand
+<lb/>abzuschicken, mit der Bitte, sie bei den alten Rechtsamen zu schützen, auf künftig-
+<lb/>hin in gleich und anderen fählen die vögt und beiständ laut landbuochs articul
+<lb/>gestattet und ohnverwaigeret bewilliget werden sollen, man zu erkennen ge-
+<lb/>ruhen wolte. Untervogt <persName>Bernard Wilhelm</persName> wendet ein: das auf den todfahl discs
+<lb/>waldbrueders nach breüchen getreüwlich obsigniert worden, und weilen die
+<lb/>sachen in der obsignation liegen, und der erb dermalen nit im land sich befinde,
+<lb/>so bald der erb in das land kommen, man den vogt nit abschin werde. Land-
+<lb/>ammann und Rat zu Schwyz erkennen: . . . als haben wir das begehren eines
+<lb/>zweifachen gericht und rats zu <placeName>Schönis</placeName> wohl gegründet befunden, mithin für
+</p>
+        <p><pb n="201" facs="0234"/><lb/>unser ort bewilliget und erkennt, daß zu volg der landrechten auf begeren des
+<lb/>Joseph Meyers ihme ein beeidigeter vogt old beistand ohne fernerern verzug
+<lb/>gestattet und zugestellet werden solle . . .
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 6, Nr. 4. Siegel des Landes Schwyz aufgedrückt, unter Papierdecke. Kopie ebendort. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

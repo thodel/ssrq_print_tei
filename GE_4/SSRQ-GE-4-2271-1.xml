@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pâtissiers</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2271-1</idno>
+        <idno type="uuid">0c86fdf7-db32-48e2-ba35-93c237924108</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Pâtissiers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1670-04-30" calendar="unknown">30. IV. 1670</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 868–369), Nr. 2271; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="868" facs="0408"/>
+      <div>
+        <p><lb/>Ayant esté representé que, pour procurer le bien public, il est
+<lb/>à propos d'obliger les patissiers et tous autres se melant de fere des
+<lb/>gasteaux, chaudelets, torches et autres pieces de four, de prendre
+<lb/>du bled de la <orgName>Chambre</orgName>, comme les boulangers et au mesme prix,
+<lb/>veu mesme qu'il y a arrest pour ce sujet du M. C. des 200; — arrêté
+<lb/>que l'on baillera un extrait dud. arrest aux srs directeurs de la Chambre
+<lb/>des Bleds, avec ordre et pouvoir de le faire executer, et que l'on
+</p>
+        <p><pb n="369" facs="0409"/><lb/>adstraindra les cy devant specifiez de prendre du bled en lad. Chambre
+<lb/>au prix des boulangers.
+<lb/>R. C., vol. 170, p. 180.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

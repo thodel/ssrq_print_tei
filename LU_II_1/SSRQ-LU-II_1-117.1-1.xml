@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weggis</title>
+        <editor>
+          <persName>
+            <forename>Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_1-117.1-1</idno>
+        <idno type="uuid">680c0a83-4c0c-4e93-9970-4db5075626f3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 90, fol. 276v</idno>
+          </msIdentifier>
+          <head>Weggis</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1714-07-18" calendar="unknown">1714 Juli 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 298–299), Nr. 117a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="298" facs="0367"/>
+      <div>
+        <p><lb/>Alß bei diser gelägenheit<note>Wahl eines Kaplans zu Vitznau</note> vor- und angebracht worden, das zue Wäggiß, alwo 3 geist-
+<lb/>liche herren an feir- undt sonntag alle 3 in einer zeit mäß läsen thüegen undt gleich nach dem
+<lb/>ersten zeichen mann allda zusammen leüthe, auch die priester immediate untime über altar
+<lb/>gehen, under der heiligen mäß aber 3 mahl zu dem opfer mänigklich lauffe, also der auf
+</p>
+        <p><pb n="299" facs="0368"/><lb/>das wenigste ein dritell von dasigen kirchsgnossen an pann-, sohn- und feirtägen die maß
+<lb/>anhoren könne etc., so haben uggh. geordnet, das durch den herrn landvogt zu besag-
+<lb/>tem Wäggis 2 ehrliche geschwohrne zu regierendem herrn statthalter beschiickt werindt,
+<lb/>der jhnen zue handen überigen mitkilchsgnoßen verdeüiten wirdt, das sye bei conferierung
+<lb/>ihrer caplaney dem nüwen caplanen jniungieren sollen, das er eine friouw maß an feir- und
+<lb/>sontag halte, dem auch erinneret werden solle, das er nach möglichkeit die officia par-
+<lb/>ochialia verrichte, denen kirchsgnoßen krafft schon vorhin emanirten mandats under
+<lb/>oberkeitlicher ungnad verpoten sein solle, mehr als ein mahl zu opfer zu gehen, dem
+<lb/>sigersten aber bey 50 gl. pueß, das er ein halbe stundt zu vor, als er zusammen leüthe, das
+<lb/>erste gloggen zeichen zum gotesdienst geben solle.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StA LU RP 90, fol. 276v </p>
+      </div>
+      <div>
+        <p>Anmerkung:</p>
+      </div>
+      <div>
+        <p>Bemerkung: Die Verordnung wird der Gemeinde Weggis übersendet mit der Aufforderung, diese vor versammelter Gemeinde vorzulesen (1714 Juli 28; Konzept: StA LU Akten 19/– Pfarrei Weggis, Kaplaneipfründe.– Kopie: KoA Weggis, "Weisses Buch", S. 456 f.– Ratsprotokolleintrag: StA LU RP 90, fol. 281r). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schätzen</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-67.2-1</idno>
+        <idno type="uuid">e40982b0-4791-4afa-9216-adac964b3abd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schätzen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1693-01-01" to-custom="1693-12-31" calendar="unknown">1693 und 1722</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 153), Nr. 67; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="153" facs="0186"/>
+      <div>
+        <p><lb/>Item ist anno 1693, under herrn landvogt <persName>Ehrler</persName>, hernach auch den anno
+<lb/>1722, under regierung herrn landvogt <persName>Platzy Hauser</persName>, neüwerdigen von gericht
+<lb/>und rat beschloßen und erkent worden: sitenwilen wegen anstehung oder zeit,
+<lb/>nach dem ein schätzgält erleit worden, vill ohngemach sich ereignet, alß solle
+<lb/>fürhin ein schätzgält von dem tag an, da es ußgeben ist, dan nit lenger crafft
+<lb/>und macht haben, als 8 tag lang. Und welcher es lenger anstehn ließ, soll ein
+<lb/>solches schätzgält ohngültig und crafftlos sein. Und mag dan ein anderen, so er
+<lb/>will, ein schätzgält uf den schuldner ußgeben und inert dem zeit sein rächt uß-
+<lb/>üben.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kopie im Schätznerodel des Ortsarchivs Kaltbrunn, Fasz. XXIX, Nr. 294b. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

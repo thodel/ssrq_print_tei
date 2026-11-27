@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wöchentliche Abrechnung über den Schenkwein</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-370.2-1</idno>
+        <idno type="uuid">2b0245b9-128c-47e4-8345-5ae999ea6f39</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 138r: Eintrag Johannes Dietrichs mit der Überschrift Beid rât zu 6^{ta} post N</idno>
+          </msIdentifier>
+          <head>Wöchentliche Abrechnung über den Schenkwein</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1458-12-29" calendar="julian">1458 Dezember 29</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 330), Nr. 370b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="330" facs="0380"/>
+      <div>
+        <p><lb/>Es sôllend die weibel by jr eiden all wuchen dem synner sagen und jn geschrift
+<lb/>geben, wo si schenkwin genomen ald wem si geschenkt habind. Und sôllend
+<lb/>ouch die wirt all wuchen den schenkwin rechnen am ungelt oder man sol jnen
+<lb/>nütz dar umb gen.
+<lb/>–Hand min heren dz bestett, ze halten und nitt me ab ze laussen, etc., anno<note>Mit überflüssigem Abkürzungsstrich. 1 Weihnachtsjahreswechsel.</note>
+<lb/>lx<hi rend="sup">o</hi> primo–<note>Nachtrag Melchior Russ d. Ä.</note>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 138r: <hi rend="italic">Eintrag Johannes Dietrichs mit der Überschrift Beid rât zu 6^{ta} post Nati-</hi> <hi rend="italic">vitatem 1459 jnchoante^{1} = 1458 Dezember 29.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN <hi rend="italic">Offenbar geht es um die Beträge, welche in den Ungeldrechnungen mit der Bemerkung win und</hi> <hi rend="italic">brot oder umb schenkwin erscheinen. – Der Wein wurde jeweils ins Rathaus gebracht und/oder</hi> <hi rend="italic">Tagssatzungsboten und anderen wichtigen Fremden angeboten.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnance sur la vente du poisson</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-415-1</idno>
+        <idno type="uuid">90780ef4-ee2d-4eff-ad77-094101bd616d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordonnance sur la vente du poisson</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1434-02-13" calendar="julian">1434 (n. st.) février 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 311–312), Nr. 415; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="311" facs="0324"/>
+      <div>
+        <p><lb/>Por les hostoz
+<lb/>Est ordonna <hi rend="italic">per</hi> conseil et LX <hi rend="sup">a</hi> lo XIII <hi rend="sup">c</hi> jour de febreir, l'an mil III <hi rend="sup">c</hi> et XXXIII,
+<lb/>est ordonna <hi rend="sup">b</hi> [!] <hi rend="italic">que</hi> ly pescheour vendont après la messa deis Atoz et <hi rend="italic">que</hi> ly
+<lb/>hostoz non achitant jusque après la messe de <hi rend="italic">Saint Jaquemoz</hi> excepta por luy
+<lb/>et sa menia. Et <hi rend="italic">que</hi> ly hoste ne mettont main en buttiquin. Et ly quel <hi rend="italic">qui</hi> feroit lo
+</p>
+        <p><pb n="312" facs="0325"/><lb/>contraire soit <hi rend="italic">condampney</hi> ou ban de X s. a <hi rend="italic">recover</hi> per lo <hi rend="italic">burgermeister</hi> per
+<lb/><hi rend="italic">clamme</hi> ou <hi rend="italic">notesce</hi>.^c
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Reg.: R.D., 8, p. 221–222.</hi> </p>
+      </div>
+      <div>
+        <p>^a <hi rend="italic">Suivi de que biffé.</hi> ^b <hi rend="italic">Suivi de per cons biffé.</hi> ^c <hi rend="italic">Cancellé. – Dans la marge gauche: Est revocae ceste ordonnance.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

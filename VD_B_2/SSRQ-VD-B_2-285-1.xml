@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le comte Amédée V de Savoie exonère les habitants de Villeneuve des droits de pontenage à Aigle. Chillon</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-285-1</idno>
+        <idno type="uuid">9cdfef86-ee7a-42dd-a170-876300b8f810</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV P Villeneuve A 2</idno>
+          </msIdentifier>
+          <head>Le comte Amédée V de Savoie exonère les habitants de Villeneuve des droits de pontenage à Aigle. Chillon</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1315-06-03" calendar="julian">1315 juin 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 312–313), Nr. 285; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="312" facs="0348"/>
+      <div>
+        <p><lb/>Nos Amedeus comes Sabaudie notum facimus universis presentibus et futuris
+<lb/>quod cum ad supplicationem nostram, burgenses et habitatores nostre Ville Nove
+<lb/>remiserint burgensibus, habitantibus in <placeName>villa</placeName> nostra et franchisia ville nostre de
+<lb/>Allyo denarius^a qui vocatur denarius de porta, qui eisdem burgensibus Ville
+<lb/>Nove debetur ratione cuiuslibet currus prout in ipsorum privilegio continetur,
+<lb/>nos, in recompensationem remissionis predictae, damus et concedimus pro nobis
+<lb/>et heredibus nostris franchisiam dictis burgensibus nostris Ville Nove quod ipsi
+<lb/>non teneantur ad aliquam contributionem de hiis que in futurum constituentur vel
+<lb/>ordinabuntur per nos seu per illos de Allyo ratione pontenagii camini vel cause
+<lb/>alterius cuiuscumque. Volumus etiam et concedimus dictis burgensibus nostris
+<lb/>Ville Nove quod omnes littere privilegiorum suorum et franchisiarum suarum
+<lb/>manent in suo [robore] excepto capitulo remissionis denarii supradicti.
+<lb/>In cuius rei testimonium sigillum nostrum presentibus duximus apponen-
+<lb/>dum.
+</p>
+        <p><pb n="313" facs="0349"/><lb/>Datum apud Chillions die tertia mensis iunii anno domini millesimo tercentesi-
+<lb/>mo decimo quinto.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC Villeneuve, actuellement (1996) aux ACV, P Villeneuve A 2, <hi rend="italic">parchemin original</hi>, 25 x 11,5 cm, sceau pendant du comte Amédée V. </p>
+      </div>
+      <div>
+        <p>a lisez denarium. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

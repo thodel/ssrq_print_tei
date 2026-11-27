@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einschmelzen guter Pfennige</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-26-1</idno>
+        <idno type="uuid">818ee035-c9d4-48b3-aa54-257268d51f3d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU COD 3655</idno>
+          </msIdentifier>
+          <head>Einschmelzen guter Pfennige</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1357-08-16" to-custom="1359-11-12" calendar="julian">[1357 August 16 – 1359 November 12]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 109–110), Nr. 26; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="109" facs="0184"/>
+      <div>
+        <p><lb/>Die rete ze Lucern beidū, nüwer und alter, und die hundert sint einhelleklich
+<lb/>uber ein komen uf den eid und hant gesetzet: Von welem burger ze Lucern sich
+<lb/>bevint, das er phenning erlese und die güten us schiesse old uf setze ze brōnnen
+<lb/>in der meining, das er das silber oder die phenning verkoffen welle old enweg
+<lb/>senden, der sol ane gnad von ieklicher march ij march geben ze būsse dien bur-
+</p>
+        <p><pb n="110" facs="0185"/><lb/>gern und sol dar zů ein iar von der stat sin. Brande aber einer gůt phenning und
+<lb/>us erlesen, die er in sin hus ane geverde verwerchen wōlte, den wellend die bur-
+<lb/>ger nūt besren.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU COD 3655 („Ältestes Bürgerbuch“) fol. 17r: <hi rend="italic">Eintrag</hi> Werner Hofmeiers (Druck). – StALU COD 1245 von 1573, fol. 38v: <hi rend="italic">Abschrift</hi> Renward Cysats mit der Überschrift Ansähen von wegen deß müntz ußläsens, uffzesetzen oder zu schmelzen, 1357. Drucke: Haas, Münzgeschichte (1897) 100 Nr. 4. – P. X. Weber, Bürgerbuch (Gfr. 75) 94 f. Nr. 3. – Zitiert: von Segesser, Rechtsgeschichte 2,267 Anm. 1. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Der Eintrag entstand nach der Nr. 25, deren Schluss auf fol. 17r vorangeht, und wahrscheinlich vor der Nr. 28, welche weiter unten auf der gleichen Seite folgt, sicher jedoch vor Hofmeiers Tod am 29. August 1360 (vgl. Einleitung S. XLIV). 2. Vgl. Nr. 9 Art. 139, Nr. 19 Art. 2 sowie Wielandt, Münz und Geldgeschichte Luzern 17. </p>
+      </div>
+      <div>
+        <p>a t über der Zeile nachgetragen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

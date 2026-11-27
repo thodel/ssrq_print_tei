@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Die Tagwen dürfen aufnehmen, wenn …</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.3.40-1</idno>
+        <idno type="uuid">a8a571cc-0f60-4cba-a841-2b247ff18316</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Die Tagwen dürfen aufnehmen, wenn …</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1554-01-01" to-custom="1554-12-31" calendar="julian">1554</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 88A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="902" facs="0394"/>
+      <div>
+        <p><lb/>Der hindersässen unnd frömbden halb, so sich inn unser land setzent, ist
+<lb/>erkennt, das jeder tagwan wol möge die selben annehmen oder nit, was inen
+<lb/>gfalt. Doch ob ettwar nit sin manrecht und bürgschafft erzeigt hette, das sy
+<lb/>dieselben minen herren anzeigint.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>GRP 6 S. 590 Bemerkungen: Am 4. Juni hatte sich der Rat mit einzelnen Fällen von Hintersässen zu befassen. In verschiedenen Fällen blieb der Rat hart, d. h. die betreffenden Hintersässen hatten Bürgschaft zu leisten oder das Land zu verlassen. Einzig dem Schmid von <placeName>Näfels</placeName> wurde die Bürgschaft erlassen, die wyl er vorhin im land gessen, ec die satzung gmacht (ebenda S. 594). Das Recht der Tagwen auf Aufnahme von Hintersässen bestand auch in späterer Zeit, wie aus einem Brief von Landammann Wyss an Ratssubstitut <persName>Gossweiler</persName> in Zürich vom 30. Januar 1684 hervorgeht (StAZ A 2476). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

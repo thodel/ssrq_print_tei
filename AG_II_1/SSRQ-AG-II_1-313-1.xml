@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weidgang</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-313-1</idno>
+        <idno type="uuid">73d01e2f-c551-47e7-9e01-d162c5c4e9a3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Weidgang</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1662-01-09" calendar="unknown">1662 I. 9./19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 713–714), Nr. 313; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="713" facs="0733"/>
+      <div>
+        <p><lb/>Spruch <placeName>zwischen der gmeind</placeName> im <placeName>Schiltwald</placeName>, Berner jurisdiction
+<lb/>in der herrschaft Rued einerseits vnd den gemeinden <placeName>Triengen</placeName>, <placeName>Etzel</placeName>-
+<lb/>wyl vnd Welnaww, <placeName>Luzerner</placeName> jurisdiction, in der landvogtey Büren
+<lb/>vnd Triengen gelegen, andererseits wegen des Weidgangs dahin: 1. die
+<lb/>genannten Gemeinden sollen gegenseitig wie seit unvordenklichen Jahren
+<lb/>gemeinweidig sein, dagegen 2. die von <placeName>Walde</placeName> kein Weidrecht haben.
+<lb/>Weiter soll 3. kein Teil fremdes oder Lohnvieh, sondern nur eigen Roß
+<lb/>vnd Vieh vnd was er wintern kann, auftreiben dürfen; zu diesem Zwecke
+<lb/>soll im Mai das Vieh mit Brenneisen gezeichnet werden vnd zwar im
+<lb/>Schiltwald mit R, auf der Luzernerseite mit T, nachher aber die Eisen
+<lb/>je hinter die andere Partei gelegt werden. Was 4. die Einschläge betrifft,
+<lb/>soll eingeschlagen bleiben, was jetzt eingeschlagen ist, dagegen ohne Be-
+<lb/>willigung beider Herrschaften keine neuen Einschläge gemacht werden.
+<pb n="714" facs="0734"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Pap., unterfertigt von W[<persName>olfgang</persName>] von Müllinen, Herrn zu Schöffland, J[oh.] J[acob] Ofterdag, <persName>Landvogt</persName> zu Büren und Triengen, und H. Ambsler, Not. pub., im StAArgau: Lenzb. Aktenbuch G 447–450. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

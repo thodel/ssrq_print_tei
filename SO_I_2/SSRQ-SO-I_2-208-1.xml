@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schulordnung</title>
+        <editor>
+          <persName>
+            <forename>Charles</forename>
+            <surname>Studer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1987-01-01" to-custom="1987-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SO-I_2-208-1</idno>
+        <idno type="uuid">cd969ff8-7523-4eac-aa16-2de71bb1fd62</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schulordnung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1541-01-01" to-custom="1541-12-31" calendar="julian">1541-03-21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SO I/2 (Mandate, Verordnungen, Satzungen des Standes Solothurn von 1435 bis 1604, S. 294–295), Nr. 208; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SO_I_2/SO_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="294" facs="0302"/>
+      <div>
+        <p><lb/><hi rend="italic">M. h.</hi> haben geratten, abermalen mit den corherrren zereden, das in
+<lb/>der schûle andere nützit gelert werde, dann latin, unnd die kinder bas
+</p>
+        <p><pb n="295" facs="0303"/><lb/>darzu zehalten dann bisshar. Und sol <persName>Lorentz</persName> allein die meitlin, demnach
+<lb/><persName>Urs Stäger</persName> und <persName>Caspar Schlyffer</persName> allein knaben haben.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>RM A1.33, 1541 S. 27. HAFFNER, Schawplatz II, S. 226. Er schreibt: ward zu Solothurn für gut angesehen, ein separation der schulen ze machen. Und sollen hinfür in zweyen die knaben nur in der lateinischen sprache gelehrt, in der dritten, die tütsch allein gebraucht, desgleichen ein sonder schul für die töchtern angericht werden. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

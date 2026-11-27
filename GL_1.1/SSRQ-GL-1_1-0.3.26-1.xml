@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Allmendstreit im Eschentagwen</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1983-01-01" to-custom="1983-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_1-0.3.26-1</idno>
+        <idno type="uuid">55177421-a845-476f-b028-c9c4e32cb977</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Allmendstreit im Eschentagwen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1528-05-25" calendar="julian">1528 Mai 25</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.1 (Urkunden, Vereinbarungen und Gerichtsordnungen), Nr. 145B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.1/GL_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="379" facs="0431"/>
+      <div>
+        <p><lb/>--- und klagten die obgedachten von Adlenbach, wie si mit iren nachpuren
+<lb/>denen von Steinigen, Leukelbach und Luchsingen ein ungetheilter tagwa und
+<lb/>gnossam wären; die da im selbigen tagwa und gnossame mueste einanderen
+<lb/>verhelffen steg und weg uffhan und all beschwärdd und burdin mit den
+<lb/>gedachten helffen tragen. In dem fug aber, da sy mitt anderen ouch sölten
+<lb/>glychen und gemeinen genuss haben als der wun und weid halb uff den
+<lb/>allmeinden ---. Ihre Forderung wurde aber abgelehnt auf Grund folgender
+<lb/>Erklärung der Leute von Luchsingen: --- Dan wie wol sy mitt einanderen ein
+<lb/>unzerteilten tagwa syen, so haben doch gedachte von Adlenbach an dieser
+<lb/>allmeinden nützt gehebt und anzsprechen --- dan auch die von <placeName>Nittfurn</placeName> ir
+<lb/>mittagwenlüt ouch besunder allmeind habind, da sy die dry flecken ouch nützt
+<lb/>daran habind und also der allmeinen halb gesundert syen.
+<pb facs="0432"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Gem. A. Luchsingen Nr. 3. Orig. Perg. mit Siegel von Landammann <persName ref="per001885">Bussi</persName>. Dass sich Wachtgwen und Genossamen nicht deckten, war schon aus der Urkunde von 1425 im Allmendstreit zwischen <placeName>Leuzingen</placeName> gegen <placeName>Netstal</placeName> und <placeName>Löntschen</placeName> ersichtlich (Nr. 102 B). Hier wird aber ausdrücklich auf diesen Unterschied hingewiesen, indem die fünf Dörfer Adlenbach, Luchsingen, Steinigen, Leuggelbach und Nidfurn den sog. <placeName>Eschentagwen</placeName> bildeten bzw. heute </p>
+      </div>
+      <div>
+        <p>380 REFORMATION UND GEGENREFORMATION 145 B-146 A noch bilden, <placeName>Nidfurn</placeName> aber schon damals seine besondere Allmende besass und eine eigene Genossame war (Genossame hier gleich Wirtschaftsgewen). In gleicher Weise war dies z. B. auch für die Dörfer <placeName>Betschwanden</placeName>, Diesbach, <placeName>Härzingen</placeName> und <placeName>Haslen</placeName> der Fall, die zusammen auch einen Wahltagwen bildeten, aber eigene Wirtschaftsgewen waren. Vgl. darüber auch Stucki Beiträge S. 122ff. sowie Band IV. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

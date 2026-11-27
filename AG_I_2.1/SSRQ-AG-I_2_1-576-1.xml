@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Beisässen</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1899-01-01" to-custom="1899-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_2_1-576-1</idno>
+        <idno type="uuid">76cc21c7-4dca-42cf-b652-567ebb603c1b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Beisässen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1761-01-01" to-custom="1761-12-31" calendar="unknown">1761-12-18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/2.1 (Das Stadtrecht von Baden, S. 389–390), Nr. 576; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_2.1/AG_I_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="389" facs="0413"/>
+      <div>
+        <p><lb/>Vor dem Rat werden vier Personen als Beisässen auf die Dauer
+<lb/>eines Jahres angenommen:
+<lb/>„Mit dem anhang, daß sie, wie gebräuchig, laut protocolls d.
+<lb/>d<hi rend="sup">to</hi> 20<hi rend="sup">te</hi> augusti 1732 die beschwerden tragen sollen, als
+<lb/>1<hi rend="sup">mo</hi> sollen sie nebet erlegung obigen beyfessen gelts<note>ein Mann zahlt 4 G, eine Frau 2 G, und ein Müller 8 G.</note> der kehr
+<lb/>nach an sonn- vnd feyrtägen vnder dem amt die wacht bey denen
+<lb/><placeName>thoren</placeName> versehen;
+<lb/>2<hi rend="sup">do</hi> helfen die gemein häg machen;
+<lb/>3<hi rend="sup">do</hi> wird denen mülleren auferlegt, daß sie auf erfordernbe noth
+<lb/>den <placeName>bach</placeName> in der vorstatt sollen helfen butzen;
+<lb/>4<hi rend="sup">to</hi> sollen die beyfessen zwar ihres handwerck zu treiben das
+<lb/>recht haben, nebet deme aber einigen gwirb oder gwerb zu treiben
+<lb/>keines wegs befugt seyn;
+<lb/>5<hi rend="sup">to</hi> auch sollen sie am tag des anhaltens künftighin ihres beyfessen-
+<lb/>gelt erlegen.
+<pb n="390" facs="0414"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABaden: Beisässenbuch. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

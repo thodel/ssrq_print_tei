@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Brotverkauf</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-50-1</idno>
+        <idno type="uuid">f07b7ca8-8f4b-4276-b6e9-bf4ebcd3dba4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Brotverkauf</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1427-11-10" calendar="julian">1427 November 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 39–40), Nr. 50; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="39" facs="0089"/>
+      <div>
+        <p><lb/>Phister. – Consules et c.
+<lb/>Jtem wir sint einhelliglich überein komen: Wenn man ze den Barfüssen dz
+<lb/>erst zeihen lüt, das denn jr deheiner enkein brot me by sinem huß verkouffen sol,
+</p>
+        <p><pb n="40" facs="0090"/><lb/>sunder dz si^a das alle jn die schäl tragen und das da feil haben sölent, untz das
+<lb/>die klogg viere schlecht nach mittem tag, usgenomen an gebannen firtagen. Welhe
+<lb/>aber das übersehint, als dik das beschiht, den oder die sölent die weibel ze stund
+<lb/>pfenden, iecklichen umb ein pfund.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StALU RP 4 fol. 115v (alt 86v):</hi> <hi rend="font_change">Eintrag</hi> Johannes Friunds zu secunda feria ante <persName>Martini</persName> = [1427] November 10. BEMERKUNGEN 1. Am linken Rande (vielleicht von Fründ) stat[utum]. – Registereintrag des Hans Kiel, RP 4 fol. 20v: Von des bröts wegen die ordnung, das zů verkouffen. 2. <hi rend="italic">StALU RP 4 fol. 108v (alt 79v),</hi> Eintrag Egloff Etterlins zu 6^a post Michahelis = [1427] Oktober 3: Jtem für die hundert von des brotz wegen: das iderman^b das in die schäl trag. <hi rend="italic">Ebenda fol. 109r (alt 80r),</hi> Eintrag Johannes Friunds zu ferya 4^a post <persName>Leodegary</persName> = [1427] Ok- tober 8: Jtem redte und hundert sint überein komen von der pfistern wegen, das man sy alle sol besenden. Und sol man sy ouch verhören und darnach ze rât werden, was man darzů tün sölle. – Registereintrag des Hans Kiel, RP 4 fol. 20r: Von der piffiern^c wegen. </p>
+      </div>
+      <div>
+        <p>^a <hi rend="italic">Korr.</hi> ^b <hi rend="italic">So RP 4 statt iderman.</hi> ^c <hi rend="italic">Verschrieben für pfistern.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

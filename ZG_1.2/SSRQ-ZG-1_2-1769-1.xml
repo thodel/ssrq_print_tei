@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schmalholz</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1972-01-01" to-custom="1972-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_2-1769-1</idno>
+        <idno type="uuid">b7581dfb-ebeb-444f-9bd7-7cf9d56446b8</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schmalholz</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Der Abt von Kappel, der Ammann und die acht geschworenen Räte der Stadt Zug bereinigen den Streit der Leute von Steinhausen, Üerzlikon und Blickensdorf wegen der Bänne und des Holzhaus im Schmalholz. Urteil: (1) Twinge und Bänne des Klosters Kappel und anderer Herren bleiben vorbehalten. (2) Die Gemeinde der drei genannten Dörfer soll in althergebrachter Weise die Gehölze und Weiden mitein- ander besitzen und nießen. Von altersher sind die Eichen, die Birn- und Apfelbäume gebannt; der Bann wird auch auf die Kirschbäume ge- legt. Die Bannbuße beträgt für jeden Stock 10 Schilling Pfennige und fällt den Dörfern zu. Nicht betroffen sind die Weiden. Bei Feuersbrunst kann der Bann gehoben werden. (3) Der Bann wird auf das Einsam- meln der Eicheln ausgedehnt und dauert bis St. Michelstag (29. Sep- tember). (4) Auch für künftige Zwistigkeiten sind Abt und Zuger Magistraten zuständig. Wer den Spruch bricht, verfällt einer Buße</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1387-06-19" calendar="julian">1387 Juni 19.</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt, S. 1013), Nr. 1769; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1012" facs="0462"/>
+      <div>
+        <p><pb n="1013" facs="0463"/><lb/>von 20 Pfund Pfennig zugunsten der Frühmesse in der Stadt Zug und
+<lb/>muß den verursachten Schaden vergüten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Or. Korp. A Blickensdorf Nr. 7; PfA. Steinhausen. – Kopie: BAZug Nr. 288 (ungenau). – Druck: ZK. 1893, 29 (fehlerhaft). – Reg.: UBZG Nr. 246. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

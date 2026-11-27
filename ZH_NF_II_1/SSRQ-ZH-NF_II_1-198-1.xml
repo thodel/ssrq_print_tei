@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wahl eines Richters</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-198-1</idno>
+        <idno type="uuid">0a651c5e-3139-430b-8ad5-cdfe7ec0614e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH B VII 42.11 S. 1, Gerichtsprotokoll</idno>
+          </msIdentifier>
+          <head>Wahl eines Richters</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1769-06-15" calendar="unknown">1769 Juni 15</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 446), Nr. 198; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="446" facs="0474"/>
+      <div>
+        <p><lb/>Jst jahr gericht gehalten worden jn bey weissen jhro gnaden, herr obervogt Johann
+<lb/>Freyherr von Landsee, darbey daß gericht erneüeret worden.
+<lb/>Auf abbitt <persName>Jacob Bombele</persName> ist zum richter dem gericht in vorschlag gebracht
+<lb/>worden: <persName>Heinrich Herzog</persName>, hat 13 stimmen; <persName>Hans Ulrich Waßer</persName>, hat 12 stimmen,
+<lb/>Salomon <persName>Lauffer</persName>, hat 36 stimmen.
+<lb/>Und also durch mehrheit der stimmen Salomon Lauffer zum richter benennt,
+<lb/>daß gericht der gestalten besetzt worden:
+<lb/>Es folgen die Namen des Dorfmeiers, der beiden Geschworenen sowie der
+<lb/>sechs Richter und des Weibels.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAZH B VII 42.11 S. 1, Gerichtsprotokoll. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Das Vorschlagrecht stand dem Gericht zu: Da das gericht, wie gewöhnlich, drey zum vorschlag benambset, aus welchem einer von der gantzen gemeindt zu einem richter gemehret wird (StAZH B VII 42.10 fol. 172v; Jahrgericht vom 17. Mai 1763). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Leibgeding</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1963-01-01" to-custom="1963-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_7_1-10.1-1</idno>
+        <idno type="uuid">04be2928-728d-48fb-a6d2-c06585582afa</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Leibgeding</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1314-01-01" to-custom="1314-12-31" calendar="julian">1314</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/7.1 (Das Stadtrecht von Bern VII: Zivil-, Straf- und Prozessrecht), Nr. 10a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_7.1/BE_I_7.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="188" facs="0212"/>
+      <div>
+        <p><lb/>Ego, Nicolaus Vrieso, civis in Berno, notum facio ---, quod ego teneo ---
+<lb/>a commendatore et fratribus de Buchse, ordinis hospitalis sancti Johannis
+<lb/>Jherosolimitani, unam scoposam sitam apud <placeName>Optingen</placeName>, quam Türingus de
+<lb/>Wiler senior colit, pro usufructu mee vite dicto vulgariter «lipding»; et
+<lb/>recognosco, dictam scoposam --- ad fratres et domum de Buchse predictos
+<lb/>redire et eis remanere, sine impedimento quolibet et absque meorum herc-
+<lb/>dum qualibet reclamacione, post mortem meam ---. Zeugen 3 genante
+<lb/>cives in Berno, et alii. Auf Bitte des Nicolaus Vrieso siegeln der Leutpriester
+<lb/>von Bern und der Notar <persName>Ulrich von Gisenstein</persName>, Stadtschreiber.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>St. Fach Fraubrunnen. Hier nach Druck: F IV 608 N 587. </p>
+      </div>
+      <div>
+        <p>Bemerkung: Im gleichen Jahr schenkt ein Berner Bürger seinen Töchtern cum consensu et voluntate --- filiorum meorum --- omnes census et usufructus provenientes de quatuor scoposis ---, pro tempore vite sue colligendos, percipiendos, pariter et habendos; die eine Tochter soll während ihres Lebens die Erträgnisse beziehen et in usus suos convertat, prout sibi placuerit pro commodo suo; nach ihrem Tod soll die andere Tochter die Erträgnisse in gleicher Weise beziehen. Dictas ---scoposas dicte filie mee --- locare et concedere possunt cuicumque voluerint, --- et ponere collectorem dictorum censuum ad utilitatem ipsarum, quemcumque voluerint ---, quamdiu vivunt. Noch ihrem Tod dicti census --- unā cum eisdem scoposis ad me et ad heredes meos seculares libere revertantur ---. Genannte 3 Zeugen et alii plures. Erbetene Siegel des Leutpriesters, des Ritters Johann von Bubenberq und des Schultheißen von Bern (l.c. 609 N 589). </p>
+      </div>
+      <div>
+        <p>Weitere Beispiele l.c. 660 N 646 (1316); V 251 N 200 (1321) usw. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

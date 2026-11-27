@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Baupolizei</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-134-1</idno>
+        <idno type="uuid">1175cdc2-6847-4051-a0ca-e30c73b52597</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Baupolizei</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1413-01-01" to-custom="1413-12-31" calendar="julian">1413 VII 2</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 167–168), Nr. 134; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="167" facs="0191"/>
+      <div>
+        <p><lb/>Secunda die mensis iulii anno domini millesimo CCC<hi rend="sup">mo</hi> tertio-
+<lb/>decimo statutum est et ordinatum per aduocatum, consules et com-
+<lb/>munitatem de Mureto, quod de cetero imposterum quicunque habens
+<lb/>domum uel platheam in villa Mureti, vnam uel plures, illam uel illas
+<lb/>tenentur et debent meliorare et edificare ad respectum insrascriptorum
+</p>
+        <p><pb n="168" facs="0192"/><lb/>vna cum aduocato Mureti uel eius locumtenentis<note>sic.</note>, et hoc infra ter-
+<lb/>minum feu terminos eis per aduocatum predictum feu eius locum-
+<lb/>tenentem et consules infrascriptos sub penis et bannis per predictos
+<lb/>aduocatum et consules uel eorum substitutos imponendis, ita tamen
+<lb/>quod prefens statutum non inferat grauamen feu lesum statuto super
+<lb/>edificiis in hoc libro prescripto. Electi ad hoc: aduocatus de Mureto
+<lb/>uel eius locumtenens, <persName>Petrus Fola</persName>, <persName>Nicholaus</persName> Rüdella, Johannes
+<lb/><persName>Comel</persName>, Vllinus Changierre, <persName>Ludouicus</persName> sartor.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Satungen IV S. 81. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

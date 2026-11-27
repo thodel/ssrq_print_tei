@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Traite foraine</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1932-01-01" to-custom="1932-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_2-194-1</idno>
+        <idno type="uuid">74f7eeba-4178-45b8-b19a-4c28a443146e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Traite foraine</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1680-01-01" to-custom="1680-12-31" calendar="unknown">1680 I 8, 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 388), Nr. 194; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="388" facs="0410"/>
+      <div>
+        <p><lb/>Ce qu'estant mis par devant les nobles conseillers, banderetz et
+<lb/>adjoinctz de la ville de Stavay sont fori et tous souvenants, que ja-
+<lb/>mais traite fourraine n'a esté demandée ny répétie en ces quartiers
+<lb/>immédiatement pour aucune vendition, aliénation, eschange, ny pour
+<lb/>aucun héritage que ce soit, nonobstant diverses venditions passées,
+<lb/>soit indifféremment de mutuations quelconques rièr lesdits comtes
+<lb/>de <placeName ref="loc007785">Neufchastel</placeName> par lesdits nobles et bourgeois de ce lien et autres,
+<lb/>moins que de memoire ny souvenir d'homme, ny ouy dire par leurs
+<lb/>ancestres et prédécesseurs de telle innovation, ce qu'unanimement
+<lb/>attestent estre véritable et n'avoir esté aucunement pratiqué ny usité
+<lb/>de tous temps passéz immémorables ce qui ne s'est jamais veu, ny
+<lb/>ouy dire, comme derechef concordablement reconffirment et confessent,
+<lb/>et pour ce ont donné la présente attestation et commandé au soub-
+<lb/>signé secrétaire de ville de l'expédier le huictiesme janvier mille six
+<lb/>cents huictante.
+<lb/><persName>Frantz Petter Bullet</persName>, secrétaire de ville.
+<lb/>Arch. d'Estavayer, M. C. vol. 21, fol. 234 v^o et 235 v^o.
+<lb/>Copie: 1^o Arch. d'Estavayer, R n^o 5, fol. 31 v^o. — 2^o papier 21/33,5 cm.; Arch.
+<lb/>d'Estavayer XVII n^o 221 (texte un peu différent).
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

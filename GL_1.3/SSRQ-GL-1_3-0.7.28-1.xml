@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Winksen und Beissen</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_3-0.7.28-1</idno>
+        <idno type="uuid">1c52e3a3-0f15-4fa2-9daa-dda059dd0a75</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Winksen und Beissen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1784-01-01" to-custom="1784-12-31" calendar="unknown">1784</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate), Nr. 100H; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1306" facs="0332"/>
+      <div>
+        <p><lb/>Haben die herren landtleuth gleich mgh und oberen höchst nöthig befunden
+<lb/>und erkent, dass das gefährliche wingesen und beissen jedem auf jedestmahl bei
+<lb/>10 cronen unnachlässiger bus und abtrag alles daraues entstehenden schadens
+<lb/>verboten sein solle; und wan jemand durch das wingesen oder beissen solcher
+<lb/>gestalten beschädiget wurde, dass ein solcher eine zeitlang oder sogar leben-
+</p>
+        <p><pb facs="0333"/><lb/>länglich sich entgelten müesste, so solle der schädiger je nach beschaffenheit
+<lb/>der missethat mit einer höheren exemplarischen bestrafung am leib oder guett
+<lb/>belegt werden, wie es mgh nach ihren aufhabenden eiten recht befinden
+<lb/>werden; welcher articul auch im das grosse landsmandat geschrieben werden
+<lb/>solle.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>LGP II S. 310 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

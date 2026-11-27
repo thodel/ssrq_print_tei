@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hasle. Erneute Verpfändung an die von Weißenburg</title>
+        <editor>
+          <persName>
+            <forename>Josef</forename>
+            <surname>Brülisauer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_7-10.2-1</idno>
+        <idno type="uuid">c5737da0-f590-4457-bed8-8f53c2678e24</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Hasle. Erneute Verpfändung an die von Weißenburg</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1311-11-03" calendar="julian">1311 November 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/7 (Das Recht des Amtes Oberhasli, S. 10), Nr. 10b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_7/BE_II_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="10" facs="0054"/>
+      <div>
+        <p><lb/>Heinricus dei gracia Romanorum rex semper augustus, universis sacri Romani
+<lb/>imperij fidelibus, presentes litteras inspecturis, graciam suam et omne bonum.
+<lb/>Meminimus nos obligasse dudum nobilibus viris, Johanni et Petro de Wizzemburg,
+<lb/>fidelibus nostris dilectis, vallem nostram et imperii Hasle, pro ducentis minus
+<lb/>sedecim marcis argenti, pro certis servicijs nobis faciendis in Italia, prout in alijs
+<lb/>nostris litteris plenius continetur. Verum, quia iidem nobiles in exhibitione huius-
+<lb/>modi serviorum plura sustinuerunt dampna, nos in illorum emendacionem et
+<lb/>propter grata nobis exhibita servicia, ipsis fratribus alias centum et sexaginta mar-
+<lb/>cas argenti duximus largiendas. Pro quibus eosdem dictam vallem similiter titulo
+<lb/>obligacionis tenere volumus, donec ipsis vel heredibus eorum, per nos vel succes-
+<lb/>sores nostros in imperio, de utraque summa dicte pecunie, iuxta priorum litterarum
+<lb/>nostrarum tenorem, plenarie fuerit satisfactum. In cuius rei testimonium sigillum
+<lb/>nostrum presentibus est appensum. Datum Janue, III nonas Novembris, anno
+<lb/>domini millesimo trecentesimo undecimo, regni vero nostri anno tercio.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABern, Fach Oberhasle. Original. Pergament. 25×13, Bug 2. Siegel: König Heinrichs hängt. Dorsal: «Hasle. L.4.» [15. Jh.]. Abschriften: USprB. A fol 8b; Ämterbuch Oberhasle A 13. Druck: F IV. 474 N 447. </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Zusammen mit der Schenkung der Kirche von Meiringen 1234 bilden diese beiden Verpfändungen den einzigen Beweis für die ursprüngliche Reichsunmittelbarkeit des Landes Hasle. Verpfändet wurden die Einkünfte des Reiches, nämlich die 60 Mark Steuer, welche das Land jährlich zu entrichten hatte. </p>
+      </div>
+      <div>
+        <p>Schrifttum: Fr. von Mülinen, Versuch einer diplomatischen Geschichte der Reichsfreyherren von Weißenburg im Bernischen Oberlande. In: Geschichtsforscher I (1812) vor allem 27–32. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ausstand</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_4-0.10-1</idno>
+        <idno type="uuid">d443e602-93ed-43d0-bd41-531238ea5e90</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ausstand</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1736-01-01" to-custom="1736-12-31" calendar="unknown">1736</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften), Nr. 12A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1550" facs="0070"/>
+      <div>
+        <p><lb/>Wegen des ausstands der verwandtschaften ist solches erlätteret, das ein jeder,
+<lb/>der etwas von dem ehrsamen tagwen begehrte, so nicht ein gant wäre, solle er,
+</p>
+        <p><pb facs="0071"/><lb/>nach dem er seinen antrag gethan, samt seiner verwandtschaft bis in den drit-
+<lb/>ten grad abtreten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Gem. A Glarus Erkantnusbuch 1736 S. 7v. Bemerkungen: Am 23. Mai/3. Juni 1736 wurde ergänzend beschlossen, dass auch ein Fehlbarer bei Abstrafung seines Fehlers samt seiner Verwandtschaft bis in den dritten Grad in Abstand treten müsse. Am 26. Juni 1743 wurde ausserdem bestimmt, dass derjenige, der für einen andern um etwas angehalten habe, ebenfalls abtreten solle, und dies solle als eine mayentagwensordnung angesehen werden (ebenda S. 69v.). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

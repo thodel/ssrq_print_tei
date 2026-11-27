@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bettelfuhr</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1898-01-01" to-custom="1898-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_1-393-1</idno>
+        <idno type="uuid">4517c727-c6f0-45eb-b17a-eeec20b2feac</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Aarauwbuch D fol. 757 f</idno>
+          </msIdentifier>
+          <head>Bettelfuhr</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1757-01-01" to-custom="1757-12-31" calendar="unknown">1757-07-11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/1 (Das Stadtrecht von Aarau, S. 443–444), Nr. 393; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_1/AG_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="443" facs="0471"/>
+      <div>
+        <p><lb/>Lenzburg Praef. Wann nicht billich feyn will, daß die statt
+<lb/>Aarau die mit attestationen begleitete personen, so von <placeName ref="loc013457">Baaden</placeName> und
+<lb/>Schinznacht aus den bädern auf der bettelsuhr zurückreisen, von
+<lb/>Aarau bis nach <placeName ref="loc013410">Aarburg</placeName> führen lassen, so ist ihr gnd. will, daß in ab-
+<lb/>weichung der Solothurnischen bottmäßigkeit die statt Aarau der-
+<lb/>gleichen leute bis in die nächst gelegene dorffschaft, so sich auf dem
+<lb/>so genannten neuen weg befinden wird, führen lasse, da dann selbige
+<lb/>von <placeName ref="loc013702">dorf</placeName> zu dorf auf besagter bettelsuhr weiters und bis in ihr hey-
+<lb/>math gebracht werden sollen. Dessen magh. ihne herren amtsmann zu
+<lb/>etüerer nachricht verständigen wollen, mit beselch, solches in abende-
+<lb/>rung seiner gethanen anstalten den interessierten gemeinden seines
+<lb/>amts nachrichtlichen zu eröffnen.
+<lb/>Aarau Civ.: sie dessen über ihr schreiben vom 9. diß nachricht-
+<lb/>lichen verständigen.
+<lb/>Act. den 11. Julii 1757.
+<pb n="444" facs="0472"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Auszug aus dem Ratsmanual der Stadt Bern: </p>
+      </div>
+      <div>
+        <p>Staatsarchiv Argau: Aarauwbuch D fol. 757 f. Das Schreiben der Stadt v. 9. Heumonat 1757, worauf gestützt diese Weisung erging, findet sich daselbst fol. 751 ff. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

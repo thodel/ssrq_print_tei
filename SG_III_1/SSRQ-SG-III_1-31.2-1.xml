@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Abzug gegen die Stadt St. Gallen</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-31.2-1</idno>
+        <idno type="uuid">6fa90d23-ab8b-42e7-be51-440743038e10</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 6, Nr. 8</idno>
+          </msIdentifier>
+          <head>Abzug gegen die Stadt St. Gallen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1608-07-01" calendar="unknown">1. Juli 1608</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 130), Nr. 31; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="130" facs="0163"/>
+      <div>
+        <p><lb/>Wir landamman und rate des lands zu Schweitz und wir landamman und
+<lb/>rate des lands zu <placeName>Glarus</placeName>, in namen und von wegen unsers gemainen lands
+<lb/>Gaster, an dem ainem, und wir burgermaister und rate der statt Sant Gallen,
+<lb/>von wegen und in namen gainer unser statt, an dem anderen tail, bekenn-
+<lb/>nend und tund kund aller menigklich offenbar mit disem brief: Daß wir von
+<lb/>wegen der abzügen und nachsteüren, wie es dero halber zwüschen den burgern
+<lb/>der statt Sant Gallen und den landleüten des gemelten lands Gaster hinfüro
+<lb/>gehalten werden solle, uns mit einander fründtlich verainbaret und ver-
+<lb/>glichen habend, wie hernach beschaide ist: Namlich, so wann hinfüro den
+<lb/>landleüten im land Gaster, deren seien wenig oder vil, ein erb in der statt Sant
+<lb/>Gallen zufiele, so söllend alsdann dieselben landleüet söllich erb frei und ohne
+<lb/>allen nachteil und entgeltnuß hinweg ziehen und nemen, und weder nach-
+<lb/>steür noch abzug ze erlegen nit schuldig sein. Entgegen und hinwiderumb, so
+<lb/>wann hinfüro den burgern oder burgerin der statt Sant Gallen, deren seien
+<lb/>wenig oder vil, ein erb im land Gaster zufiele, so söllend alsdann dieselben
+<lb/>burger oder burgerin söllich erb frei und ohne allen nachteil und entgeltnuß
+<lb/>hinweg ziehen und nemen, und weder nachsteür noch abzug ze erlegen nit
+<lb/><placeName>schuldig</placeName> sein. Geford und arglist ausgeschloßen und hindan gesetzt. (Schluß-
+<lb/>formel; <placeName>Schwyz</placeName>, Glarus und Stadt St.<placeName>Gallen</placeName> siegeln.)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original im Staatsarchiv St.Gallen, Gaster, Fasz. 6, Nr. 8. Pergament durch Wasser beschädigt, 17 × 53 + 5,5 cm Falz. Siegel abgefallen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

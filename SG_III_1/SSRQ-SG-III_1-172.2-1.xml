@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Geistliche Gerichtsbarkeit</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-172.2-1</idno>
+        <idno type="uuid">fa641893-bbbf-4199-8a8d-94e9da2219e6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Geistliche Gerichtsbarkeit</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1646-01-01" to-custom="1646-12-31" calendar="unknown">um 1646<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 270), Nr. 172; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="269" facs="0302"/>
+      <div>
+        <p><lb/>Formalia verba antreffende des gotzhus ambt- oder lehenleüt,
+<lb/>priester oder predicanten, so under ihrem gerichtszwang, lähen
+<lb/>und kürchensatz begrüßen etc.
+<lb/>So danne wan die ambtleüt, priester, predicanten oder lehenlüt und andere,
+<lb/>wär die je zu zeiten wärend, etwas clag hettend, wie oder wamit sich das zu-
+<lb/>tragen oder begeben möcht, dannethin dieselbigen personen sunst niemanten
+<lb/>anders rechenschaft [!], red und antwort darumb zu geben schuldig sein, dan
+<lb/>einer gnedigen frauen, frauen abtissin, oder ihren nachkommenden des gotz-
+<lb/>hus zu Schönis, oder in dero namen ihren getreuen herren von beeden orten
+<lb/><placeName>Schweytz</placeName> und Glarus, als ihre rechte schürmherren und castenvogt, welche
+<lb/>personen sie dan verhören sollen, schützen, schürmen und gnedig vergaumen,
+<lb/>und jedem, sover ihnen imer [!] möglich, zuem rechten beholfen und beraten
+<lb/>sein sollend.
+<lb/>Hienebend sy auch die ubertrettenden [!] strafen, ein jeden nach sim ver-
+<lb/>dienen, damit diß gottshus Schönis, ihre seelhürten, ambt-, lehenleuten und
+<lb/>andere ihre diener fürterhin witer in aufgang, guetem friden und ruhe beliben
+<lb/>und beston möge, und jedem teil das gevolgen, so ihme von rechts wegen ge-
+<lb/>hört, etc.
+<lb/>Ein anders.
+<lb/>Wan ein pfarrherr mit den pfarrkindern, einem oder mehr, in streüt und
+<lb/>uneinigkeit (darvor er sich doch hüten soll) gerüete, soll er solche vor niemant
+<lb/>anders, als vor ein frau, frau abtissin, bringen und berichten; fahls sie vor
+<lb/>ihren nit verglichen und vereinbaret, sollen sie an die ort und end, wo sie von
+<lb/>recht gehörend, gewisen werden.
+<pb n="270" facs="0303"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bischöfliches Archiv St. Gallen, Sammlung Fräfel, Urkunden zur Stiftsgeschichte, Fasz. 3; Papier. Auf dem gleichen Bogen: Auszug aus dem Pfandbrief von 1438, März 2. Datierung durch Fräfel auf 1646. Rückseite: Extract aus einem pergamenten, mit anhangendem insigel, unversehrten brief und einem sehr alten urbario (Schrift 17. Jahrhundert). </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Sic. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

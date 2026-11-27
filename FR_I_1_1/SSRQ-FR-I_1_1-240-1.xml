@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Metzger</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1925-01-01" to-custom="1925-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_1-240-1</idno>
+        <idno type="uuid">0eb2870e-fc1e-4e21-99d1-d7845e9d3d02</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Metzger</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1454-01-01" to-custom="1454-12-31" calendar="julian">1454 VI 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 226–227), Nr. 240; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="226" facs="0250"/>
+      <div>
+        <p><lb/>Statutum est et ordinatum per aduocatum, consules et communi-
+<lb/>tatem Mureti die vicelima quarta iunii anno LIII<hi rend="sup">o</hi>, quod nullus
+<lb/>carnifex de Mureto non teneatur neque audeat excoriizare aliquod
+<lb/>animal tamdiu quamdiu ipsi carnifici restauerunt excorisare, videlicet
+<lb/>quando vnus ipsorum carnificum habebit aliquam speciem seu genus
+<lb/>aliquarum carniun tunc in ipso macello excorisatarum, ipsi carnifices
+</p>
+        <p><pb n="227" facs="0251"/><lb/>habebunt aut vnus ipsorum habet<note>sic.</note>; tenentur eciam ipsi carnifices
+<lb/>dimittere in quolibet<hi rend="sup">2</hi> quartye castronum de la pibla et non debent
+<lb/>dicti carnifices scindere deis quartye aliquarum carnium propter ipsas
+<lb/>carnes supra bancum ponendas, nisi de illis, quas vnusquisque emere
+<lb/>voluerit, saluis tamen carnibus vacharum et boum, quas carnes bonas
+<lb/>et vacharum scindere et ponere poterunt supra bancum; faciens con-
+<lb/>trarium committit bannum nouem solidorum lauf., et est credendum
+<lb/>istis subnominais, qui iuraerunt eorum diligentiam facere ad in-
+<lb/>quirendum. De quibus nouem grossis percipiunt aduocatus terciam
+<lb/>partem, villa eciam terciam partem et isti subnominati simul aut
+<lb/>diuisim eciam terciam partem; quibus subnominais eciam simul aut
+<lb/>diuisim est credendum. Henslinus Beninger, <persName>Henchinus Stürny</persName>, Jacobus
+<lb/><persName>Grifet</persName> et <persName>Yanninus Gracy</persName>.
+<lb/>Satungen VII S. 6.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>35</p>
+      </div>
+    </back>
+  </text>
+</TEI>

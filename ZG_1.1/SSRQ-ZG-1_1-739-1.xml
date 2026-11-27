@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Aufnahme der Bettler</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_1-739-1</idno>
+        <idno type="uuid">1313ab13-b826-417b-9932-2631a3f3a395</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Aufnahme der Bettler</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1687-07-19" calendar="unknown">1687 Juli 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt), Nr. 739; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="465" facs="0507"/>
+      <div>
+        <p><lb/>Wegen des starken Bettelgesindes ist erkannt worden, daß die starken
+<lb/>Bettler, Männer und Frauen, bis künftigen Mittwoch in ihr Vaterland
+<lb/>geschafft werden sollen, widrigenfalls sie gefänglich angenommen und
+<lb/>an gewisse Orte geführt werden sollen. Wer solches Gesinde inskünftig
+<lb/>beherbergen würde, verfällt einer Strafe von 20 lb.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StAR 10, 77. – Wiederholung in den Jahren 1688–1699, vgl. StAR 10, 147; 11, 28, 138; 12, 152, 235; 13, 22, 31, 237, 354. Dabei gesagt: Die Heiden sollen mit Zuzunder Obrigkeit verjagt und vertrieben werden. – Vgl. auch 1695 Juni 9. Mandat gegen das Bettelwesen, Zurlauben AH 19, 278. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

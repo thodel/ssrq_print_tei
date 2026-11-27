@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Die Allmende am Bürgenstock</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-278-1</idno>
+        <idno type="uuid">edb3b15a-c17a-464e-bf0d-d15df0c47784</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 50v</idno>
+          </msIdentifier>
+          <head>Die Allmende am Bürgenstock</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1424-01-01" to-custom="1424-12-31" calendar="julian">1424 [Jahresanfang?]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 366), Nr. 278; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="365" facs="0442"/>
+      <div>
+        <p><lb/><persName>Werner Fuchs</persName> ist des custers im Hoff trager über den <placeName>Bürgenberg</placeName> worden vor
+<lb/>xv iaren, das er des gömen sol, nemlich ist der Bürgenberg verbannen, das nie-
+<lb/>mannt denn unser burger in dem berg holtzen sol und das holtz selb brönnen und
+<lb/>das nit verkouffenn. Welher aber unser burgern das holtz verkoufte oder ob de-
+<lb/>heir, der nit burger wer, da holtz hiewe oder dz verkoufte, so sol das holtz halb
+<lb/>unser <persName>herren</persName>, der statt, sin und halber dem Fuchssenn werdenn.
+<lb/>Dis ist in der kilchen usgerüfft – und ernüwert anno mccccxxiiij^o.
+<pb n="366" facs="0443"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 50v (alt xxij'): <hi rend="italic">Eintrag</hi> des Heinrich Golz. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Golz brachte den Eintrag (wohl nachträglich) auf der (zunächst leer gelassenen) unteren Seitenhälfte vor der Überschrift Anno mccccxxiiij^o (oben auf fol. 51r) an. Nach der Überschrift folgt (auf fol. 51r) der Text der Nr. 273 (zum 27. Dezember 1423, Weihnachtjahreswechsel!). – Registereintag des Heinrich Golz, ebenda fol. 17r: Von des <placeName>Bürgenbergs wegen</placeName>. 2. Zur Allmende am Bürgenberg: von Segesser, Rechtsgeschichte I, 342 f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

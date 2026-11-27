@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schalrecht für die Taverne</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_11-628.2-1</idno>
+        <idno type="uuid">e1fa7886-a633-47c8-a1fc-85d8339cf46b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A I 437, 147 f</idno>
+          </msIdentifier>
+          <head>Schalrecht für die Taverne</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>SchuR der Stadt Bern an den Vogt von Oberhofen: Dem Begehren der Gemeinde Oberhofen, ihra zu ihrer wirklich besitzenden taverne ein offenes schaalrecht zu verwilligen, entsprechen SchuR und haben dieses schaalrecht anmit concedirt mit dem austruklichen vorbehalt jedoch, daß</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1775-09-02" calendar="unknown">1775 September 2</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 1075), Nr. 628b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1075" facs="1178"/>
+      <div>
+        <p><lb/>1° Alles umher tragen des fleisches an benachbahrte ort, dem oder denen-
+<lb/>jenigen, so diese schaal versehen und nuzen werden, verboten seyn und kein
+<lb/>fleisch, als denne welche solches in der schaal selbstten abholen werden, gegeben
+<lb/>werden solle, bey straff der confiscation und einer angemessenen buß.
+<lb/>2° Von diesem concedierten schaalrecht alle zungen von dem schlachtenden
+<lb/>rindvieh einem jeweiligen amtsmann zu Oberhofen zukommen sollen. Anbey in
+<lb/>ansehen der schazung und besichtigung des fleisches der gewohnlichen policey
+<lb/>unterworffen seyn soll.
+<lb/>Deßen ihr hiemit berichteter werdet mit befehl, solches der gemeind Ober-
+<lb/>hofen zu ihrem verhalt zu eröffnen und diese gegenwärtige concession in denen
+<lb/>schloßbücheren zu künftiger nachricht einzuschreiben. Behalten uns aber vor,
+<lb/>daß diese concession nur so lange gelten solle, als sie von uns nicht abgeändert
+<lb/>oder widerrufen seyn wird. <hi rend="italic">Datum.</hi>
+<lb/><hi rend="italic">Als Randbemerkung: Diese Concession wird aus Auftrag der Direktion des</hi>
+<lb/><hi rend="italic">Innern vom 20. Mai 1880 hiemit gelöscht den 21. Mai. Der Staatsarchivar M. v.</hi>
+<lb/><hi rend="italic"><persName>Stürler</persName>.</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StABE, A I 437, 147 f.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

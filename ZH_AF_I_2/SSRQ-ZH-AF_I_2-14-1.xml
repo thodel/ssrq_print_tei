@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kaufbrief um die Hälfte der Vogtei</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_2-14-1</idno>
+        <idno type="uuid">1eff54af-44f8-4292-b503-df58060c0031</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH Urk. St. und L. n° 3124</idno>
+          </msIdentifier>
+          <head>Kaufbrief um die Hälfte der Vogtei</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1487-05-30" calendar="julian">1487 Mai 30</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten), Nr. 14; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="49" facs="0067"/>
+      <div>
+        <p><lb/><persName>Margareta</persName> <persName>Brunin</persName>, Ehewirtin <persName>Heinrichs</persName> von Rümlang, verkauft
+<lb/>durch die Hand ihres Vogtes Ludwig Hösch an BM. und R. von Zürich
+<lb/>zu handen ir gemeinen statt vor dem dortigen Schultheissengericht ir eigen-
+<lb/>schaft, rechtung und gerechtikeit, so sy gehept hette an dem halben teile der
+<lb/>vogtsye zu Birmenstorff und Urdorff mitsampt der vogtstür, fräseln, büssen
+<lb/>und allen nutzungen, rechtungen und zägehörungen und wie sy und ir müter
+<lb/>frow <persName>Gertruten von Hünwil</persName> feligen die von dem frommen, vesten Hein-
+<lb/>richen von Hünwil, wilent schultheiss zu <placeName>Lutzern</placeName>, irem vetter feligen <hi rend="sup">1</hi>
+<lb/>ankommen wère, um vierzig güter Rinfcher guldin rechtz jerlichs lipding-
+<lb/>zinses, die iro die genannten min herren von Zürich hinfür jerlich, die wile
+<lb/>sy lepte und nit fürer, zu vier ziten im jare, namlich uff jettliche fronvasten
+<lb/>zechen guldin ufriechten solltend. <hi rend="sup">2</hi>
+<lb/>Es siegelt der Schultheiss <persName>Marx Röst</persName>.
+<lb/>Uff mittwochen vor dem heiligen pfinsttag 1487.
+<lb/>Siegel wohl erhalten.
+<lb/>Dorsualnotiz des 16. Jahrhunderts: „Koufbrieff umb die halb vogty zu Birmen-
+<lb/>storf und Urdorf, wie die an uns kam 1487.“
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 23|55 cm. St. A. Z., Urk. St. und L. n° 3124. Kopie: Corp. dipl. nov. XV, 593. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

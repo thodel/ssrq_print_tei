@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jagdvögel</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-225-1</idno>
+        <idno type="uuid">988efad9-b48e-46e3-8b66-b50dd8529a77</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 390v: Eintrag Melchior Russ d. Ä. nach sexta post Bonifacij anno etc. lxxxij^{</idno>
+          </msIdentifier>
+          <head>Jagdvögel</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Vederspil.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1483-06-06" calendar="julian">1483 nach Juni 6<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 242–243), Nr. 225; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="242" facs="0290"/>
+      <div>
+        <p><lb/>Bed rât hant verbotten, dz niemann frömnd noch heimsch by v lib. vederspil
+<lb/>abtragenn noch us nemen sol. Des glich sollen die frömnden jn unseren gerichtten
+<lb/>ouch nit vederspil fachen by der bûs. Und<note>Davor gestrichen d.</note> die unseren sollen ouch deheim
+<lb/>frömnden zů dem viderspil füren noch zöigen by v lib. bûs. Und sol je ein den
+<lb/>andren by sim eid leiden. Und ob die frömnden nit die bûs geben<note>Davor gestrichen nit geb...</note> und dissem
+<lb/>gebott nit gehorsam<note>Davor gestrichen g..</note> sin welten, so sol man zů den selben griffen, die fâchen und
+<lb/>uns die alssso gefangen har jn bringen. Und wz veder spils die frömnden alssso
+<lb/>vachen, das sollen sy uns alles har jn bringen, sy haben die bûs geben oder nitt.
+<pb n="243" facs="0291"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">StALU RP 5B fol. 390v: Eintrag Melchior Russ d. Ä. nach sexta post Bonifacij anno etc. lxxxij^{o} = 1483 Juni 6.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. RQ LU 1/2 Nr. 364 Art. 2. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

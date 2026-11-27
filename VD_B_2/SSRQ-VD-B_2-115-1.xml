@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Reconnaissance des fontainiers de Morges. [Morges]</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-115-1</idno>
+        <idno type="uuid">2bb3fdd6-ffb3-42e8-bba6-727532fcd0a1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Reconnaissance des fontainiers de Morges. [Morges]</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1506-02-15" calendar="julian">1506 février 15</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 130), Nr. 115; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="130" facs="0166"/>
+      <div>
+        <p><lb/>Die quindecima mensis februarii anno domini millesimo quingentesimo sexto
+<lb/>C. <persName>Bayet</persName> et <persName>Petrus Magnin</persName> carpentator Mergie scientes [...] confitenter quilibet
+<lb/>ipsorum in solidum tenere per spacium sex annorum die date presencium inco-
+<lb/>handorum et in fine dictorum sex annorum die festii annunciationis beate Marie
+<lb/>virginis finiendorum a honesto viro Henrico <persName>Borgesaz sindico et governatore</persName> vil-
+<lb/>le Mergie [...], videlicet pontes et bornellos ville Mergie, ad manutenendum
+<lb/>dictos pontes et bornellos et hoc sub salario borgesie et quatuor florenorum parvi
+<lb/>ponderis solvendorum [...].
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC <placeName>Morges</placeName> AAA, 1, fol. 80v, <hi rend="italic">manual du Conseil de ville de Morges</hi>, papier, 20 x 29 cm. </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Chapitre 9: Moudon</hi> <hi rend="italic">Tête de pont de la pénétration savoyarde en terre vaudoise, Moudon fait en 1219</hi> <hi rend="italic">l'objet d'un accord entre l'évêque de Lausanne Berthold et Thomas de Savoie,</hi> <hi rend="italic">qui se déclare homme-lige du prélat pour Moudon. La ville fut alors fortifiée,</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

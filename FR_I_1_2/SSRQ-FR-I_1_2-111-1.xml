@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Ordonnances et statuts</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1932-01-01" to-custom="1932-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_2-111-1</idno>
+        <idno type="uuid">697f7ced-6ac3-46d1-82a8-fd8c4e452408</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Ordonnances et statuts</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1537-01-01" to-custom="1537-12-31" calendar="julian">1537 I 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 181–182), Nr. 111; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="181" facs="0203"/>
+      <div>
+        <p><lb/>[1] Item que nul prestre se doibge tenir ni trouer au <placeName>banc</placeName> deis
+<lb/><orgName>Jangles</orgName>, a l'ala, ni a aultre lieu non licite, tandis que l'om dirat la 15
+<lb/>messe ou vespres, tant les festes que aultre jours, soub le banc de
+<lb/>LX sols lausannois, a poier la moitié a la ville et l'autre moitié au
+<lb/>seigneur.
+<lb/>[2] Item ne aussi en la cort commune d'Estauayé sy non que il
+<lb/>heubssent affaires, soub le banc dessusdict, a payer comment dessus.
+<lb/>[3] Item que il n'y ayt hoste qui soiet qu'il doibge abreger ri-
+<lb/>baudes et palliades publics et communes plus vltre de troys jours et
+<lb/>troys nuyt, et ce soub le banc de LX sols lausannois, a payer com-
+<lb/>ment dessus pour vne chescune foy qu'il se trouverat estre faict du
+<lb/>contraire.
+<lb/>[4] Item que nul de la ville, ny aultre de laz seigniorie dudict
+<lb/>Estauayé, doibgent clore ny tenir clos prés, pasquiers, ny devens,
+<lb/>reserués les clos desquelux l'on monstrerat bones informations de-
+<lb/>vant la feste de laz Vau pol¹, et depuis ladite feste ceulx qu'il sont
+<lb/>accostumer estre en devens si le veullent pasqueré jusque à la en-
+<lb/>suyvant feste sanct Joham Baptiste, et se il ne les veullent pas-
+<lb/>querez, mes qu'il les vuillient trez jusque a l'ensuyvant feste sanct
+<lb/>Jaquimoz et non plus outre, tousiours reserués les clos dessusdict,
+<lb/>et ce soub le bam de LX sols lausannois pour vne chescune foy et
+<lb/>a payer comment dessus.
+<lb/>[5] Item que il n'y ayt personne qui doibge mestre boufz chastré
+</p>
+        <p><pb n="182" facs="0204"/><lb/>au comon des vaches de laz ville d'Estauayé, soub le banc de xx sols
+<lb/>lausannois pour vng chescung boufz, a payer comment dessus.
+<lb/>Arch. d'Estavayer, M. G. vol 1, fol. viij^r.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>¹ Ste. Valpurge? (voir ordonnances de 1548 art. 28, ci-dessous n° 117). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Vente du vin</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1932-01-01" to-custom="1932-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_2-76-1</idno>
+        <idno type="uuid">87c2b431-388f-4235-8339-d0b238f7f7cd</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Vente du vin</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1493-01-01" to-custom="1493-12-31" calendar="julian">1493 VIII 17, 18</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 119), Nr. 76; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="119" facs="0141"/>
+      <div>
+        <p><lb/>Item magis est ordinatum per dominos de consilio quod taber-
+<lb/>narius qui vendiderit vinum anno isto et qui vsus est, et consueuit
+<lb/>vendere, teneatur vendere vinum de hinc ad vindemias aut non ven-
+<lb/>dere de tribus annis. Et casu quo venderet vinum sit per bannum
+<lb/>decem librarum<hi rend="sup">1</hi> pro qualibet vice qua venderet.
+<lb/>Item magis quod omnis tabernarius teneatur trahere vinum ad
+<lb/>potum omnibus euntibus quesitum vinum ad domum eorum ad potum
+<lb/>per bannum triginta solidorum, solvendorum medietatem domino suo
+<lb/>et aliam ville. Et ille qui ibit quesitum dictum vinum sit credendus
+<lb/>mediante juramento suo.
+<lb/>Et predicta ordinationes fuerunt proclamate die sabati et do-
+<lb/>minico post festum Assumptionis beate Marie virginis, presentibus
+<lb/>Antonio et Othonino Seruent, Nicodo <persName>Ramaleti</persName> et Ludouico <persName>Flocardi</persName>.
+<lb/>P. <persName>Dearsina</persName>.
+<lb/>Arch. d'Estavayer, M. C. vol. 2, fol. 4.
+</p>
+        <p><lb/>*<hi rend="italic">77. </hi><persName>Philibert</persName> II, duc de Savoie et baron de Vaud, confirme les***
+<lb/>*<hi rend="font_change">libertés, franchises, privilèges, immunités et coutumes concédés par ses</hi>*
+<lb/>**<hi rend="italic">ancêtres à la ville d'Estavayer.</hi> — 1497 XII 9. Turin.**
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original</hi>: parch. 51/34 cm., y compris l'onglet de 5 cm.; Arch. d'Estavayer XV n° 595. 25 <hi rend="italic">Sceau</hi>: détruit; seuls subsistent les cordons de soie verte. <hi rend="italic">Copie</hi>: Arch. d'Estavayer T n° 2, fol. 198 v° ss. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tausch</title>
+        <editor>
+          <persName>
+            <forename>Charles</forename>
+            <surname>Studer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1987-01-01" to-custom="1987-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SO-I_2-326-1</idno>
+        <idno type="uuid">d0212968-e34b-4697-b8bc-34e44eeb3ed5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Tausch</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1575-01-01" to-custom="1575-12-31" calendar="julian">1575-08-03</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SO I/2 (Mandate, Verordnungen, Satzungen des Standes Solothurn von 1435 bis 1604, S. 416–417), Nr. 326; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SO_I_2/SO_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="416" facs="0424"/>
+      <div>
+        <p><pb n="417" facs="0425"/><lb/>tuschk soll gevertigot werden in monats fryst
+<lb/>Wyter habendt R. &amp; B. abgerhaten der khoüffen unnd tüschen halb,
+<lb/>das fürhin einer, so etwas verkhoufft, unnd derselbig verkouffer etwas an
+<lb/>den khouff zu einem gegentusch vonn dem khoüffer abnimpt, so soll der
+<lb/>khouff unnd tusch in monatsfrist des nechsten nach statt recht geverttigot
+<lb/>werden. Und im fhal desselben tuschs söllen min herren erkönne, ob
+<lb/>der gegentusch mit geverde geschehen were oder nit; und so sich die ge-
+<lb/>verd erfunden, soll dasselb nützig gelten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>MB I S. 432. Druck: WFVG 1846 S. 104 Nr. 84. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

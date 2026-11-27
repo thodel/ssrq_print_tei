@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Getreidekäufe mit der Absicht der Hortung</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-259.2-1</idno>
+        <idno type="uuid">efbdc2d8-0c87-4f2c-98c2-0f2a74eb7ad5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 6 fol. 80v: Eintrag Johannes Schillings zu mendag vor Bartolomej = [1485] August 22</idno>
+          </msIdentifier>
+          <head>Getreidekäufe mit der Absicht der Hortung</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1485-08-22" calendar="julian">1485 August 22</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 268), Nr. 259b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="268" facs="0316"/>
+      <div>
+        <p><lb/>Rå̄t und hundert hand uff gesezt, dz kein hodel noch fürkȭuffer oder ander jn un-
+<lb/>sern emptern dhein korn noch haber me jn unnsern gepieten kouffen sȭllend, dz<note>Davor gestrichen denn.</note>
+<lb/>sy jn ir spicher oder sust hinder sich schütten wȭllend, denn allein dz, so sy alle-
+<lb/>mal zů merckt fůrend, under allen malen, wol so mȭgend sy us wendig unssern
+<lb/>gepieten nach irem willen kouffen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 6 fol. 80v: <hi rend="italic">Eintrag Johannes Schillings zu mendag vor Bartolomej = [1485] August 22.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG 15 Vgl. oben Nr. 149c, Nr. 150 Art. 2, Nr. 205, unten Nr. 337. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

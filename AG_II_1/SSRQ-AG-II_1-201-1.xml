@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Achram</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-201-1</idno>
+        <idno type="uuid">7c748ae8-09f7-4219-972f-5b965c9740fb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Achram</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1564-03-28" calendar="julian">1564 III. 28</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 492), Nr. 201; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="492" facs="0512"/>
+      <div>
+        <p><lb/>Sprich zwischen der gmeind vnd' pursamme Oberentuelden, an-
+<lb/>spréchere, vnd den Junkern <persName>Hartman</persName>, <persName>Hug</persName> vnd <persName>Burkhart</persName> von Halwil,
+<lb/>verspréchere, als Twingherren der hochwelden halb: das sy die jungk-
+<lb/>heren nach lut vnd sag ir briesen<hi rend="sup">1</hi> gwarsamme vertragen recht-
+<lb/>messigen tittlen vssgerichter briesen vnd siglen in solichen iren
+<lb/>welden achrams halb mögind thun vnd lassen nach irem fryen willen
+<lb/>vnd geualen ane dero von Oberentuelden einiches versperren vnd
+<lb/>widerspréchen, wan vmb souyl hinzugesthan, das sy die wald nit
+<lb/>wöllind mit schwynen vberlezen, das ire vnderhanen von Ober-
+<lb/>entuelden ir schwyn, wan achron je zu zyten ist, ouch mögind in-
+<lb/>oder fürschlachen etzen vnd zur mast weiden, vnd wan also vber-
+<lb/>schwengklich vyl achron, das man an anderen orten eichlen vsslyst,
+<lb/>inen ouch v̄ gnaden zween tag vnd nach gestalt der sachen lassen
+<lb/>vsslassen, jedoch von dheiner schuldigen pslicht wan von pitt vnd v̄
+<lb/>gnaden; sonst aber aller anderer gestalt sollind sy by iren briesen
+<lb/>siglen vnd fryheit mit vnserem v̄spruch bekresstet blyben.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 78/63,5 em im StAArgau: Lenzburg BB (82) 101; das Siegel des Landvogts <persName>Hans</persName> Rudolf <placeName>Hagenberg</placeName> ist an Pergamentstreifen eingehängt. Abschrift: Lenzb. Dokumentenbuch I 418. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

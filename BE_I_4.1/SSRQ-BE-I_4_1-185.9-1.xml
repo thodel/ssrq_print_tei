@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der Mitherr von Estavayer, Philipp von Stäffis, wird in das Burgrecht Berns aufgenommen</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1955-01-01" to-custom="1955-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_4_1-185.9-1</idno>
+        <idno type="uuid">ecbe43ec-0fed-47b8-b8d4-68caffe57706</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Der Mitherr von Estavayer, Philipp von Stäffis, wird in das Burgrecht Berns aufgenommen</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>RM. 125 S. 94 (15. Mai 1596): min herren haben den herren von Stäfys zü irm burger uff- genomen, und sol jârlichen geben III (1) gulden (nobilis et potens Philippus de Staviaco, dominus eiusdem loci). RM. führt fort: Es haben min herren mins herren von Losan recep- torem und sin brüder für ir burger genomen und söllen geben jârlichen jeder ein gulden (Michael, Wilhelmus Minsardi de Staviaco). ANSHELM II 427.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1506-01-01" to-custom="1506-12-31" calendar="julian">1506</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/4.1 (Das Stadtrecht von Bern IV, S. 664–665), Nr. 185i; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_4.1/BE_I_4.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="664" facs="0688"/>
+      <div>
+        <p><lb/>Ego Philippus de Staviaco, condominus eiusdem loci, presentium tenore
+<lb/>notum facio, quod cum nobiles et magnifici domini, scultetus et consules
+<lb/>urbis Bernensis, me in ipsorum civem et burgensem susceperint, ut ex
+</p>
+        <p><pb n="665" facs="0689"/><lb/>literis ob id confectis et manibus meis presentatis planius constare videtur,
+<lb/>volensque ego jamdictis dominis Bernensibus reciprocas impendere vices,
+<lb/>quare juramento corporali ad sancta dei evangelia prestito promisi, harum-
+<lb/>que serie promitto, honorem et commodum prefatorum dominorum Bernen-
+<lb/>sium promotorum et damnum et nocementum ipsorum precavendum,
+<lb/>etiam occasione eiusdem civilegii singulis annis duos florenos Rhenenses in
+<lb/>festo sancti Andree apostoli meis missionibus et expensis ad manus ipso-
+<lb/>rum solvendum, in ceterisque omne et totum id adimplendum, quod fide-
+<lb/>lem civem et burgensem decet et spectat, superioritate tamen et jurisdic-
+<lb/>tione inclitissime domus Sabaudie semper salva et reservata, omni dolo et
+<lb/>fraude exclusis. In quorum efficaciam has literas ob inde fieri et sigillo meo
+<lb/>appenso duxi muniendas, datas quinta decima die mensis maij anno a
+<lb/>nativitate domini millesimo quingentesimo sexto.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">presentan, wohl verschrieben aus prestandum.</hi> </p>
+      </div>
+      <div>
+        <p>Original: St, Fach Savoyen. Pergament 29,2 × 17,3 cm und Falz 5,7 cm. Siegel wohlhalten an Pergamentstreifen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zweiter Eintrag</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-310.2-1</idno>
+        <idno type="uuid">8b63cf7d-2f8b-4994-a87d-619d53d15e25</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 6 fol. 261v: Eintrag Melchior Russ d. Ä</idno>
+          </msIdentifier>
+          <head>Zweiter Eintrag</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1488-10-09" calendar="julian">1488 Oktober 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 315), Nr. 310b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="315" facs="0363"/>
+      <div>
+        <p><lb/>Von des <placeName>Bürgenbergs wegen</placeName> zu behütten.
+<lb/>Rätt und hundert hant geordnet, als ouch dz von alter her komen ist von des
+<lb/><placeName>Bürgenbergs wegen</placeName>, das niemann da holtzzen sol, er sig dann burger old hinder
+<lb/>sessen. Die mogen da holtzzen so vil und sy jn jr hüsren brennen wellen. Und sy
+<lb/>sōllen ouch dz holtz nit verkouffen noch dehein eichyn holtz höwen<note>Vgl. oben Nr. 211 und die dort in der Bemerkung erwähnten weiteren Bestimmung zum Schutze 5 der Eichen.</note>. Und wz<note>Davor gestrichen holtz.</note>
+<lb/>holtz einer höwt und das nit mit jm enweg fürt und me dann ein nacht da ligen
+<lb/>latt, da mag ein ander, er sig burger<note>Davor gestrichen er si.</note> old hinder sås, dz än sträff dannen fürrren
+<lb/>und bruchen, es wer dann sach, dz einer von wind dz holtz nit da dannen gefüren
+<lb/>noch bringen möcht. Es sōllen ouch die stuben knecht old stuben junpfrowen uff
+<lb/>den trinckstuben ouch nit da holtz höwen, des glich die pfister, doch die hinder
+<lb/>sessen, so der hindersessen eid nit geschworen hant und der hinder sessen gelt
+<lb/>nitt geben hant, die sollen ouch nit da holtzen. Und wer dz über sicht, der sol v
+<lb/>lib. ze buß verfallen sin. Und die, so dar über gesetzt sint, die sollen dz by jra
+<lb/>eiden eim rätz richtter leiden, des glich sol je einer den andrenn by sim eid
+<lb/>ouch eim rätz richtter leiden. – Dz ist am kanzel verkünt. Actum uff donstag
+<lb/>von<note>So RP 6.</note> <persName>Galle</persName> jm lxxxvij jar<note>1488 Oktober 9 = Donnerstag nach St. Leodegar.</note>. Sint dar zū gesetzt Rudolf von Winckel und Ülly zur
+<lb/>Mülle.
+<pb facs="0364"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 6 fol. 261v: <hi rend="italic">Eintrag Melchior Russ d. Ä.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

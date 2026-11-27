@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wucherstier</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_5-143-1</idno>
+        <idno type="uuid">787f8608-25d9-4256-90c4-75209b47c10a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Wucherstier</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1341-09-12" calendar="julian">1341 IX. 12</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/5 (Grafschaft Baden. Äussere Ämter, S. 247–248), Nr. 143; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_5/AG_II_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="247" facs="0261"/>
+      <div>
+        <p><lb/>Allen den, die disen brief an sehent lesent oder hörrent lesen,
+<lb/>künden wir der . . rat vnd die burger gemainlich | ze Clingenowe
+<lb/>vnd vergehen offenlich an disem gegenwürtigen brief, das wir vmb
+<lb/>die stöffe vnd ansprach, so wir | vnd die gebursami von Tettingen
+<lb/>hatton gegen . . den erbern herren den chorherren ze Zurzach, vmb
+<lb/>ain wücher-|rind, ainen eber vnd ainen wider ze hände vff irem güte,
+<lb/>das da haiffet das <placeName>pfründlehen</placeName>, gelegen ze Tettingen, | durch v̄sers
+<lb/>vihes nütz erkenne v̄s haben vnd mit disem brief erkennen, das
+<lb/>wir dar zů gen inen enkain reht haben noch zů | dem . . gotzhüs,
+<lb/>vnd da von durch die liebi diennst nütz vnd fürdrung, die si von v̄s
+<lb/>hant gehept vnd öch hinanhin haben sont | vollechlich, hat vnser
+<lb/>gnediger herr . . bischof <persName>Nycolaus</persName> von Costentz durch v̄ser bett vnd
+<lb/>wir gemainlich si gebetten, das si ain | wücherrind haben bi vnser
+<lb/>stat, das öch die vorgenanten chorherren went tūn durch die vor-
+<lb/>geschrieben bett. Wir die vorgenanten | burger vergehen öch, das das
+<lb/>selb wücherrind haben sol ellv̄ dh reht vnd gewonhait, dh andrh
+<lb/>wücherrinder an andren stetten hant mit | allen rehten. Das dis war
+<lb/>si vnd stehte belibe, so han wir die vorgenanten der . . rat vnd die
+<lb/>burger gemainlich ze Clingenowe | v̄ser statt insigel gebenket an
+<lb/>disen brief, der geben wart an der mitwüchen vor des hailigen crucis
+</p>
+        <p><pb n="248" facs="0262"/><lb/>tag ze herbeft, | do man zalt von gottes geburt drüzenhundert jar
+<lb/>dar nach in dem ain vnd viertzgoftem jare.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 27,2/10,9 cm im Stiftsarchiv Zurzach; das sehr schön erhaltene Siegel ist abhangend. Abschriften: Urbarium decimarum 505; Urbarium Klingnau (Wucherftier) daselbst. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

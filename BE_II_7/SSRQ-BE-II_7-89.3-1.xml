@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hasle. Revers der Stadt Bern</title>
+        <editor>
+          <persName>
+            <forename>Josef</forename>
+            <surname>Brülisauer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_7-89.3-1</idno>
+        <idno type="uuid">0c7ca7e9-64b3-4417-9860-155b259bab56</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Hasle. Revers der Stadt Bern</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1515-12-14" calendar="julian">1515 Dezember 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/7 (Das Recht des Amtes Oberhasli, S. 127–128), Nr. 89c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_7/BE_II_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="127" facs="0171"/>
+      <div>
+        <p><lb/>Schultheis unnd rátt zú Bernn. Unnsern grús zúvor ersamenn liebenn getruwenn.
+<lb/>Wir habenn verstandenn das anbringenn úwer botten unns jetz bescháchenn
+<lb/>unnd an dem, das ir von unserm venner Hannsen <persName>Kuttler</persName> etlicher gestalt anzogenn
+<lb/>sind, nit gevallens gehapt, dann wir glaubenn, das uwer nachzug im bestenn unnd
+<lb/>usß deheiner argenn meynung sye bescháchen, unnd haltenn uch deßhalb für ent-
+<lb/>schuldiget unnd als getrúw gut from Berner unnd die, so an einer statt Bernn nie
+<lb/>gefallt habenn unnd begárenn deshhalb an úch úwern unwillen abzústellenn unnd
+<lb/>gerúwiget zúsind, dann úch in gnaden zúbedenckenn unnd allzit gnädigenn gut-
+<lb/>tenn willenn zúbewysenn sind wir wol geneigt. Datum fritag nach Lucye anno etc
+<lb/>xvi<hi rend="sup">o</hi>.
+<lb/>[Adresse]: Den ersamenn unnsern lieben getrúwenn ammann unnd landtlúten
+<lb/>zú Hable.
+<pb n="128" facs="0172"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>LA Meiringen C 11. Original. Papier. 32 × 18. Siegel: aufgedrückt, ab. Dorsal: «Ein endtschuldigung an clegten und daß sy ein landtschafft für güte Berner und rechte undertanen sigen. 132» [Schrift 16. Jh.]. </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Die Gründe für die Vorwürfe des Venners Kuttler sind nicht klar. Vielleicht handelte es sich um einen verzögerten Auszug nach Mailand (vergleiche StABern UP 66 N 57). Über den Auszug siehe auch Emil Usteri, Marignano. Die Schicksalsjahre 1515/1516 im Blickfeld der historischen Quellen. Zürich 1974, 354f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

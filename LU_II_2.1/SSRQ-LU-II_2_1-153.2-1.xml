@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bittschrift der Sechser an die Obrigkeit</title>
+        <editor>
+          <persName>
+            <forename>August</forename>
+            <surname>Bickel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2002-01-01" to-custom="2002-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-II_2_1-153.2-1</idno>
+        <idno type="uuid">86e9003f-973f-4069-abde-86e55224ea48</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU StALU, AKT 13/3510</idno>
+          </msIdentifier>
+          <head>Bittschrift der Sechser an die Obrigkeit</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1660-05-04" calendar="unknown">1660 [zu Mai 4.–31.]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.1 (Vogtei Willisau 1407-1798. Erster Halbband: Freiamt, Grafschaft, Landvogtei
+    Willisau, S. 638–639), Nr. 153b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.1/LU_II_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="638" facs="0657"/>
+      <div>
+        <p><lb/>Bitten und Begehren der Amtssechser des Landes und gemeiner Grafschaft Wil-
+<lb/>lisau an ihre Obrigkeit der Stadt Luzern:
+<lb/>Am 4. Mai 1660 waren die Sechser beieinander versammelt wegen der gros-
+<lb/>sen Kosten, welche das Amt Willisau zu tragen hat, wie diese mit Hilfe der Ob-
+<lb/>rigkeit zu mindern wären.
+<lb/>1. hat man für gut befunden, die Obrigkeit zu bitten, dass man mit ihrem Ein-
+<lb/>verständnis den Landvogt für die Kosten des Auftrites mit einem bestimmten Be-
+<lb/>trag bezahlen könne.
+<lb/>2. hat man eine alte Pergamenturkunde aus dem Jahr 1590 ablesen lassen;
+<lb/>aus diesem von Luzern zwischen der Stadt und den Landleuten der Grafschaft
+<lb/>Willisau vermittelten Vertragsbrief<hi rend="sup">3</hi> geht klar hervor, dass die Stadt ohne Bewil-
+<lb/>ligung durch die Obrigkeit keine Gewalt besitzt, das Land für den Unterhalt der
+<lb/>Stadtgebäude zu besteuern. Trotzdem muss, wie aus der letzten Rechnung zu er-
+<lb/>sehen ist, an das Schützenhaus, Rathaus und anderes gezahlt werden.
+<lb/>3. findet man es am besten, weil der Amtssäckel nun leer ist, den letzten Rech-
+<lb/>nungsrodel der Obrigkeit vorzulegen, damit diese zwischen den beiden Parteien
+<lb/>entscheiden und sagen könne, was unbillig und was notwendig sei.
+<pb n="639" facs="0658"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: StALU, StALU, AKT 13/3510. Pap. Schrift, Formulierung und Orthographie des Textes sind sehr schwerfällig. Rückseitiger Vermerk des Luzerner Stadtschreibers Ludwig Hartmann: Begeren der sechseren uß der graffschafft Willisow, vor mgh. yngelegt und verhört den 31. may 1660. Es handelt sich offenbar um das von Sechser Gut eigenhändig verfasste und am 25. Mai dem Landvogt vorgelegte Schriftstück (vgl. Ann. 2). Es ist nicht datiert, muss aber kurz zuvor in Hinsicht auf den erwähnten Tag entstanden sein. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Entwurf eines Burg- und Landrechts mit Österreich</title>
+        <editor>
+          <persName>
+            <forename>Eugen</forename>
+            <surname>Gruber</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZG-1_1-363-1</idno>
+        <idno type="uuid">fa7c3cc3-8cd2-4412-b0d3-e704116b2782</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Entwurf eines Burg- und Landrechts mit Österreich</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>363. Entwurf eines ewigen Burg- und Landrechts des Herzogs Friedrich von Österreich mit den VI Orten (ohne Bern und Schwyz):</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1409-01-01" to-custom="1412-05-28" calendar="julian">1409-1412 vor Mai 28<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt, S. 209), Nr. 363; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="209" facs="0247"/>
+      <div>
+        <p><lb/>Ouch so sällen
+<lb/>die von Zug und das ampt daselbs gemainlich, die von <placeName>Glarus</placeName> noch
+<lb/>ir lantleut, noch die von <placeName>Sempach</placeName>, uns noch unsern erben enkain
+<lb/>stewr, noch ouch den, so dieselben stewren von uns oder von unsern
+<lb/>vordern seliger angedéchnüsse, weilent herzogen ze Österr[eich],
+<lb/>verschaffet waren, nymermer geben, und ensol man sy ouch fur-
+<lb/>basser darumb nymermer angeraichen, doch den obgenanten stet-
+<lb/>ten und Waltstetten oder den iren an iren briefen und rechteungen
+<lb/>unschedlichen …
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Unbeglaubigte Kop. Perg. im Arch. Minist. d. Innern, Wien. – Druck: Thommen, USG II, Nr. 684. – Reg. Schnyder, Quellen zur Zürch. Wirtschaftsgesch. I, 346; UBZG Nr. 501. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

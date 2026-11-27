@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Marchen zwischen der Grafschaft Willisau und Zofingen</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1923-01-01" to-custom="1923-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_1-8-1</idno>
+        <idno type="uuid">89afa37d-04df-4424-ae9a-0d6d3047f9b1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Marchen zwischen der Grafschaft Willisau und Zofingen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1456-11-06" calendar="julian">1456 XI. 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/1 (Amt Arburg und Grafschaft Lenzburg, S. 21–22), Nr. 8; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_1/AG_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="21" facs="0041"/>
+      <div>
+        <p><lb/>Schiedspruch zwischen <placeName>Luzern</placeName> vnd Zoffingen von der marchen
+<lb/>wegen, so da sin folent zwüschent der graffschafft Willifow vnd der
+<lb/>statt zu Zoffingen von der jetz genannten graffschafft Willifow hohen
+<lb/>20
+<lb/>25
+<lb/>80
+<lb/>35
+</p>
+        <p><pb n="22" facs="0042"/><lb/>gerichten wegen, dahin: das die hohen gericht der gräffschafft Willifow
+<lb/>herab gen der statt <placeName>Zoffingen</placeName> vntz an die marchstein, so wir jetz an
+<lb/>dis nachbenempten end vnd stett gestelt vnd gesetzt hand, gån fól-
+<lb/>lent, item das ist vntz an den marchstein, den wir gestelt vnd ge-
+<lb/>setzt hand in Hansen Cünen von Zoffingen aker by dem bach, den
+<lb/>man nempt die <placeName>Altach¹</placeName>; item von dem selben marchstein die richty
+<lb/>hin vff vntz an den marchstein, den wir gesetzt hand oberhalb in
+<lb/>die landstráß zů dem zun des Sigristen, des wirtz zů Zoffingen, by-
+<lb/>fang; item von dem selben marchstein die richty hin vff nestent der
+<lb/>von Zoffingen galgen, der da stást an dem <placeName>Galgenberg</placeName>, an den march-
+<lb/>stein, den wir daselbs oberhalb dem egenanten galgen gesetzt hand;
+<lb/>item von dem jetzgenanten marchstein die richty hin vntz an den
+<lb/>marchstein, den wir in dem holtz, das man nempt der Galgenberg,
+<lb/>gestelt vnd gesetzt hand; item von dem selben marchstein hin vntz
+<lb/>an den marchstein, so wir vff die höchi by dem anuung des holen
+<lb/>krumen wegs gesetzt hand, item von da dannen vntz an den march-
+<lb/>stein, den wir zů dem Riettelbach gesetzt hand, vnd von da dannen
+<lb/>den selben Riettelbach vff vntz gen <placeName>Bottenstein</placeName> an den turn.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 72/50 cm (inbegr. 12 cm Falz) im Städtarchiv Zofingen: Urk. 298. Doppel: (Perg.) im StALuzern: Willisau. Druck: Stadr. von Zofingen 187 n° 89 Diese March bildet das verbindende Stück für die beiden im Spruche vom 24. VIII. 1420 (oben S. 19 n° 4) festgelegten Hoheitsgrenzen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

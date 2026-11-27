@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Nächtlicher Unfug auf den Gassen</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-329-1</idno>
+        <idno type="uuid">46f837f7-4f81-4a34-b07e-3caef72a7b85</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 7 pag. 26: Eintrag Petermann Etterlins, zu mentag vor Martinj = [1489] November 9</idno>
+          </msIdentifier>
+          <head>Nächtlicher Unfug auf den Gassen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1489-11-09" calendar="julian">1489 November 9</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 368), Nr. 329; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="368" facs="0416"/>
+      <div>
+        <p><lb/>Jtem man sol ouch ein rüff jnn der kilchen tün, wer dye syent, so ze nacht uff der
+<lb/>gassen gôrbsent, schrigent und sust ungefür trihent, des gelichen den lütten dz jr
+<lb/>geschendent und karren und anders umb die weg stellent, dz man den oder die
+<lb/>sol und wil jnn turn leggen und dar zů jecklichen umb ein pfund sträffen. Und sol
+<lb/>ouch jecklicher den andern, wer sōmlichs von eym sicht oder hōrtt, by sinem
+<lb/>eyde leyden minen heren oder eym rätz richter oder schriber.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 7 pag. 26: <hi rend="italic">Eintrag Petermann Etterlins, zu mentag vor <persName>Martinj</persName> = [1489] November 9.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Vgl. oben Nr. 221 Art. 2. – Dem Eintrag geht auf pag. 25 voraus (zum gleichen Tag, mit dem Vermerk r. und c, <hi rend="italic">Hand Petermann Etterlins</hi>): Als dann Claß <persName>Hütter und sin knecht</persName> und der <persName>jung Hanß</persName> <persName>Schiffman, Uōly</persName> Schiffmans sun, ze nacht uff der gassen karren umb die weg gestelt und affter der stat gefuōrtt und ouch uff der Kappell brugg ein wild geschreyg gemacht hand, sol man Clāsen Hütter jnn turn legen, und sol j lib. minen heren ze buß geben. – Und dar umb, dz Hanß Schiffman ungehorsam gesin und nit für rātt komen jst, sol man jnn ouch jn turn leggen und dar umb umb zwifaltte buß sträffen, dz jst ij lib. Und als dann Claß Hütters knecht gewichen sol sin, sol man uff jnn acht han, und wann er jnn die statt kumpt, so sol man jnn ouch jnn turn leggen und buōssen, wye ob stātt. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

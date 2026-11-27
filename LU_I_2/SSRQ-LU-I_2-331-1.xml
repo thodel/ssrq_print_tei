@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eid derer, die mit dem Bannwein betraut sind</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-331-1</idno>
+        <idno type="uuid">a22e36aa-4ccc-4749-a414-6dd47dc35e90</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 76v: Eintrag Johannes Etterlins zu 4a post Judica 1446 = 1446 April 6</idno>
+          </msIdentifier>
+          <head>Eid derer, die mit dem Bannwein betraut sind</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1446-04-06" calendar="julian">1446 April 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 294), Nr. 331; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="294" facs="0344"/>
+      <div>
+        <p><lb/>Jtem Hans Fuchsen, Hansen <placeName>Fridberg</placeName>, <persName>Hansen Helmlin</persName> und Wellnow jst der ban-
+<lb/>win bevohlen, den uß ze richten nach dem besten. Die hand gesworn, jr bestz und
+<lb/>wegstz ze tünd und mit miner herren güt mit truw und mit warheit umb ze gand
+<lb/>und mit den wirtzen ze rechnen und ze tünd jr bestz, als verr si könnend oder mo-
+<lb/>gent, und win ze kouffen und minen herren umb das jr rechnung ze geben.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 76v: Eintrag Johannes Etterlins zu 4<hi rend="sup">a</hi> post Judica 1446 = 1446 April 6. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Ebenda fol. 66v, Eintrag Johannes Etterlins zu sexta post Omnium sanctorum = [1445] November 5: Jtem wenn unser bottzen von Costentz komend, so sol man nit vergessen, man rede von ban wins und von münzens wegen. 2. Vermutlich bezogen sich die Einträge auf ein Projekt, das nicht umgesetzt wurde. Jedenfalls ist danach nie mehr von Bannwein die Rede. – Vielleicht beabsichtigte man, Wein im Namen der Stadt zu kaufen und an die Wirte abzugeben. Oder ging es um den Schenkwein, den die Stadt bei den Wirten zu kaufen pflegte? Vgl. Nr. 370b. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

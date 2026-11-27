@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bürgerrecht und Hausbesitz</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-12-1</idno>
+        <idno type="uuid">317d8858-c25a-43d3-a1ba-c5e144fde876</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU SUrban, Zofingen 20 A no 3</idno>
+          </msIdentifier>
+          <head>Bürgerrecht und Hausbesitz</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1280-01-01" to-custom="1280-12-31" calendar="julian">1280</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 21), Nr. 12; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="21" facs="0041"/>
+      <div>
+        <p><lb/>Ego Hart[mannus] comes de Vroburg notum fieri volo presentium
+<lb/>inspectoribus vnieris, quod ego aream sitam in villa | Zouingen
+<lb/>iuxta <placeName>ripam</placeName> sub cymiterio nulli attinentem vel* quouis iure obnoxiam
+<lb/>de voluntate burgensium dicte ville | dedi et tradidi libere et absolute
+<lb/>viris religiosis .. abbati et conuentui domus sancti <orgName>Vrbani</orgName>, vt ibidem
+<lb/>domum | struerent, sicut et fecerunt, promittens eis tam ego quam
+<lb/>dicti burgenses, quod occasione dicte domus iust burgensie | liberum
+<lb/>habeant in ipsa villa et quod ipsos tanquam nostros dilectos con-
+<lb/>burgenses pro viribus defendamus, obligans | me et L[udowicum] filium
+<lb/>meum, ipsis prestare warandiam legitimam dicte aree, prout exigit
+<lb/>ordo iuris. In cuius rei | testimonium meo sigillo presentem literam
+<lb/>ipsis tradidi consignatam. Datum Zouingen anno domini m<hi rend="sup">o</hi> cc<hi rend="sup">o</hi>
+<lb/>octogesimo, tercio idus aprilis indictione viij.<hi rend="sup">a</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Perg. 20,5/7,6 (bzw. 6,5) cm im Staatsarchiv Luzern: SUrban, Zofingen 20 A n<hi rend="sup">o</hi> 3. Das Siegel, abhangend, ist beschädigt (Gen. Handb. I Taf. IV n<hi rend="sup">o</hi> 4). Abschrift: das Schwarzbuch fol. 1v–2 (mit der irrigen Jahrzahl 1283). Druck: Hergott Gen. dipl. II<hi rend="sup">2</hi> 493 n<hi rend="sup">o</hi> 594. Zur Sache vgl. W. Merz Bürgerrecht und Hausbesitz in den arg. Städten (Argovia XXXIII 1909). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

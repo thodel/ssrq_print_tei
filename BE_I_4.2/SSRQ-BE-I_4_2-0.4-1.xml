@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Aubonne</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1956-01-01" to-custom="1956-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_4_2-0.4-1</idno>
+        <idno type="uuid">4f4def9f-ae88-4dfa-88ec-db3436c19b86</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Aubonne</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Beschluß der R und B: Die Herrschaft wird gekauft um 70000 Reichstaler von Marquis du Quesne, und am 22. April 1701 zu einem neuen welschen Amt erhoben und mit Schloß, Gütern und Einkommen ausgestattet am 27. April 1701.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1701-01-01" to-custom="1701-12-31" calendar="unknown">1701</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/4.2 (Das Stadtrecht von Bern IV, S. 802–803), Nr. 191cc; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_4.2/BE_I_4.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="802" facs="0098"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="803" facs="0099"/>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Aus einem hier weggelassenen, vorausgegangenen Zwischensatz ergänzt. </p>
+      </div>
+      <div>
+        <p>Policcyb. 9.525–530; RM 2.464f. Bemerkungen: Bern hatte die baronnie <placeName>d'Aubonne</placeName> 1614 als verwirktes Lehen an sich gezogen, aber 1620 wieder an Th. von <persName>Mayerne</persName> verkauft (Pol. b. 4. 256; Dict. histor. du Ct. de Vaud I [1914] 109f.). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

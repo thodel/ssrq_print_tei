@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Testierfreiheit für den Leutpriester</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-56-1</idno>
+        <idno type="uuid">6aa34fc7-bed3-42f8-8909-1e80732ec16a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A I 374, 110v</idno>
+          </msIdentifier>
+          <head>Testierfreiheit für den Leutpriester</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1500-01-16" calendar="julian">1500 Januar 16</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 163), Nr. 56; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="163" facs="0272"/>
+      <div>
+        <p><lb/>SchuR von Bern urkunden, wie sie auf Ansuchen der Stadt Burgdorf Herrn Adam
+<lb/><persName>Stäger</persName>, Kirchherr in Burgdorf, der pflicht, so uns dann als patronen derselben
+<lb/>pfründ zu sinem nach tod verlàsßnen gütt zůständig sin möcht, gefrygt und ledig
+<lb/>gesagt haben, allso das er sôlich sin gütt, so er jetz hatt oder hinfür uberkuumpt
+<lb/>durch gott, und er sinen fründen und andern verordnen, vergaben und hin-
+<lb/>schickenn und damit tün, handlen und lãsenn mag nach sinem willenn und ge-
+<lb/>vallen, doch mitt dem underscheyd, das er der pfründ hus in gütem buw, nutz
+<lb/>und erenn hallten. Und dartzů, ob er uber zechenn jâr lebenn und in sôlichen die
+<lb/>pfründ wurde besitzenn, das dannethin nach sinem tod und von sinem verlàsßnen
+<lb/>gütt unns zůhanden der obgemeldten pfründ und zůwiderbringung der güllt, so
+<lb/>von derselben verkouff und zů buw der obgemeldten pfründ huß verwendt sind,
+<lb/>vervollgen, geben und ußgericht sôllen werden hundert pfund und das ubrig alles
+<lb/>sin gütt gevollgen, denen so er das näch obangezôugter fryheitt wirdt bescheiden.
+<lb/>Und allso hieby wellen wir den genannten herren Adam Stäger lãsenn belibenn
+<lb/>und wie sich gebürt handthaben und schirmen in crafft disß brieffs. Siegelver-
+<lb/>merk. Datum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABE, A I 374, 110v. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG 1507 Juni 28. SchuR von Bern stellen dem Kirchherrn <persName>Ludwig</persName> Schwab in Kirchberg eine gleiche Bewilligung aus, indessen ohne die Verpflichtung, daß bei einer über zehnjährigen Nutzung dieser Pfrinde 100 Pfund aus dem Erbe zurückzuzahlen seien (StABE, A I 376, 44). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

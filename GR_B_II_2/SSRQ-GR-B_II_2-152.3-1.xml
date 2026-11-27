@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zinsrodel / Verzeichnis der Herrschaftsrechte aus der Montforterzeit</title>
+        <editor>
+          <persName>
+            <forename>Elisabeth Meyer-Marthaler unter Mitarbeit von Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Evelyn</forename>
+            <surname>Ingold</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2008-01-01" to-custom="2008-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GR-B_II_2-152.3-1</idno>
+        <idno type="uuid">2cf68514-84d9-47d4-99f0-985187142562</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zinsrodel / Verzeichnis der Herrschaftsrechte aus der Montforterzeit</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1466-01-01" to-custom="1466-12-31" calendar="julian">[vor 1466]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GR B II/2 (Landesherrschaft und Bundesrecht, S. 174), Nr. 152c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GR_B_II_2/GR_B_II_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="174" facs="0301"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original: (A) Bibliothek von Sprecher, Maienfeld, Fonds Fideris (Engel), Bd. IV, Nr. 115. –</hi> <hi rend="italic">Pap.heft, hochformatig, 10 Bll. – Datierung am oberen Rande zu 1451 von einer Hand des 18. Jh.</hi> <hi rend="italic">– Erwähnt ebd. Bd. XII, Nr. 946.</hi> <hi rend="italic">A ist mit dem Montforter Archiv nach Innsbruck gelangt und wurde 1649 an die Acht Gerichte aus-</hi> <hi rend="italic">geliefert. Erw. TLA Innsbruck, Rep. Schatzarchiv VI, S. 238 mit Vermerk hinauß und Marginalie</hi> <hi rend="italic">Montfort: Ain urbarpüch graf Haügens von Montfort <placeName>herrschaft</placeName> Rotenfels und der gericht, so er in</hi> <hi rend="italic"><placeName>Prettigew</placeName> hett, gemacht ungevarlich anno 1451.</hi> <hi rend="italic">Druck: Jecklin / Muoth, Aufzeichnungen, S. 14 Nr. III.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">BEMERKUNG</hi> <hi rend="italic">Der Rodel ist vermutlich im Hinblick auf die Verkaufsverhandlungen von 1466 aufgenommen. Auf-</hi> <hi rend="italic">geführt sind a. a. O., S. 22 die Hoheitsrechte in den einzelnen Gerichten sowie Gewässer- und</hi> <hi rend="italic">Bergrechte.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

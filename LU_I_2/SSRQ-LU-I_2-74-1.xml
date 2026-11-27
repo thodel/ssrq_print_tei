@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kessler</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-74-1</idno>
+        <idno type="uuid">ee31746b-b01c-43a2-9b79-80a0ad44f4a4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 4 fol. 133r</idno>
+          </msIdentifier>
+          <head>Kessler</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1428-08-13" calendar="julian">1428 August 13</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 55), Nr. 74; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="55" facs="0105"/>
+      <div>
+        <p><lb/>Jtem kesslern ist gönnen, der von <placeName>Bern</placeName> noch frömd kessler nienannt jn ir kreiß<note>Könnte auch mit kreis[en] aufgelöst werden.</note>
+<lb/>lassen wandeln, etc., doch untz uff unser widerrüffen und ouch, ob es die von
+<lb/><placeName>Zürich und von Zug</placeName> ouch jnen gönnen<note>nn mit überzähligem Schaft.</note> wellend.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 4 fol. 133r (alt 104r): <hi rend="italic">Eintrag Johannes Fründs zu 6^{a} post Laurencij = [1428] August</hi> <hi rend="italic">13.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Registereintrag des Hans Kiel, RP 4 fol. 21v: Von der kessleren wegen. 2. Das Berner Territorium lag in einem anderen Kesslerkreis als die Luzerner Landschaft (Dubler, Handwerk, Gewerbe 87 f., 90 f.). Bern hatte den in seinem Gebiet tätigen Kesslern am 1. Juli 1427 Schutz vor fremden Konkurrenten gewährt (RQ BE 1/8/1 S. 455 f. Nr. 184a). Der Beschluss der Luzerner Behörden stellt wohl eine Reaktion auf diese Massnahme dar. – Zürich und <placeName>Zug</placeName> befanden sich in der zweiten Hälfte des 15. Jh. im gleichen Kesslerkreis wie Luzern. Nach Dubler (a. a. O.) hätten die beiden Städte 1428 noch einem separaten, dritten Kesslerkreis zuge- hört. 3. Vgl. Nr. 147. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

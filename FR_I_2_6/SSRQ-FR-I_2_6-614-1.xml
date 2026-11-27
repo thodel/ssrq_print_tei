@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>La justice doit se tenir tous les jours. - Ordonnance révoquée en 1459 (n. st.) février 14</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-614-1</idno>
+        <idno type="uuid">d247776e-f525-47cc-a740-aed4cf1bbe25</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc001060" xml:lang="de">Fribourg</settlement>
+            <repository xml:lang="de">Staatsarchiv Freiburg</repository>
+            <idno xml:lang="de">StAFR Manual, 2, fol. 83v. B^{1}: AEF, Législation et variétés 5 a</idno>
+          </msIdentifier>
+          <head>La justice doit se tenir tous les jours. - Ordonnance révoquée en 1459 (n. st.) février 14</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Ordonnance pour tenir la justice tous les jour pour toutes choses</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1459-02-14" calendar="julian">1459 (n. st.) février 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 473–474), Nr. 614; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="473" facs="0486"/>
+      <div>
+        <p><lb/>Le XVe jour de janveir, l'an mil CCCCLII pris scelun le stile de <placeName>Lausanne</placeName>, est
+<lb/>ordonna par messeigneurs l'avoyé, consel, LX^ta, II^c, que dixoravant la grand
+</p>
+        <p><pb n="474" facs="0487"/><lb/>justice se tignie tous les jors pour toutes choses, excepta par le temps des feyres
+<lb/>de <placeName>Geneve</placeName>, tellement que le quel qui sera a Geneve sus les feirez ou par le chemin
+<lb/>ne soit damaigie par la justice ne contre luy ne soit procedi par icelle jusque ou
+<lb/>retor de la fery, sans tout agait et mal engin. <note>Cancellé.</note>
+<lb/><note>Addition dans la marge gauche.</note>-Le XIII jor de fevrier, l'an LVIII secundum stilum <placeName>lausannense</placeName>, est re-
+<lb/>voquee par <hi rend="italic">consel</hi>, LX<hi rend="sup">ta</hi>, II et <note>Suivi de que biffé.</note> est ordonné que tant duix que l'on sera a <placeName>Geneve</placeName>,
+<lb/>la grand justise cessoit de tout point, mas por fravellie et lez estranges l'on poura
+<lb/>tenir tout les jors justice se non quant l'on jugera sus le sang et non aultremant. <hi rend="sup">-b</hi>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Minute</hi>: AEF, <hi rend="italic">Manual</hi>, 2, fol. 83v. <hi rend="italic">B^{1}</hi>: AEF, <hi rend="italic">Législation et variétés</hi> 5 a (dite 1<hi rend="sup">ère</hi> collection des lois), fol. 169, n° 614. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

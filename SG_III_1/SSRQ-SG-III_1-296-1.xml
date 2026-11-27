@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schutzbrief für das Frauenkloster</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-296-1</idno>
+        <idno type="uuid">8a49a02c-1df2-44d1-a563-b00719a4d5f3</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Schutzbrief für das Frauenkloster</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1383-11-02" calendar="julian">2. November (?) 1383</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 406–407), Nr. 296; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="406" facs="0439"/>
+      <div>
+        <p><lb/>Nos Leupoldus, dei gratia dux Austrie, Styrie, Karinthie et Carniole, comes
+<lb/><placeName>Tyrol</placeName>. etc. notum facimus per presentes universis, quod devotas in Christo
+</p>
+        <p><pb n="407" facs="0440"/><lb/>ancillas et sorores singulas de congregatione apud Wesen, <placeName>Curiensis</placeName> dioecesis,
+<lb/>ob participationem omnium bonorum operum earundem nostris Predeces-
+<lb/>soribus et nobis subvenientibus coram deo una cum personis, possessionibus et
+<lb/>omnibus bonis in protectionem et tutelam nostras suscepimus et suscipimus
+<lb/>per presentes, ipsis concedentes et confirmantes omnia iura, libertates, gratias
+<lb/>et favores, quales a predecessoribus predictis per eorum patentes litteras
+<lb/>hucusque dinoscuntur habuisse. Quapropter omnibus et singulis advocatis,
+<lb/>nobilibus et aliis nostris officialibus et subditis quibuscunque presentibus et
+<lb/>futuris, necnon specialiter advocato et consilio in Wesen, qui etiam tunc
+<lb/>temporis fuerint, districtè precipiendo mandamus, quatenus ipsi predictas
+<lb/>sorores, domum, capellam et alias carum possessiones et bona ab omni injuria
+<lb/>et molestatione manuteneant et defendant, nec quomodolibet gravari vel
+<lb/>turbari permittant, nec per se gravent vel perturbent, nostre gratie sub obten-
+<lb/>tu. Harum testimonio literarum. Datum in <placeName>Brugg Ergocie</placeName> [!], die II novem-
+<lb/>bris, anno domini millesimo CCC^o octogesimo tertio.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original, vormals im Archiv der Ortsgemeinde Wesen, verloren. Abschrift durch P. Justus Landolt OSB. im Stiftsarchiv Einsiedeln. Nach Landolt hing das Siegel beinahe unverletzt. </p>
+      </div>
+      <div>
+        <p>Anmerkung: Das handschriftliche UB. Fräfel, Bd. I, S. 141, enthält unter 1383, September 11., folgendes Titelregest: Herzog Leopold III. verlangt von der Bürgerschaft zu Wesen Schutz und Schirm für die Sammlung in Widen mit dem Vermerk: Gemeindearchiv Wesen. Die Urkunde selbst hat Fräfel nicht abgeschrieben, sondern nur Platz offengelassen. Offenbar handelt es sich um die oben abgedruckte Urkunde; einer der Abschreiber hat das Datum falsch gelesen. Vgl. Nr. 291 hievon und den dortigen Bericht von Herrn Prof. Lhoteky. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

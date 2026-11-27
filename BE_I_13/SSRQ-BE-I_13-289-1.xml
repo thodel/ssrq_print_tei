@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jahrmarktsordnung (Daten)</title>
+        <editor>
+          <persName>
+            <forename>Paul</forename>
+            <surname>Bloesch</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Achilles</forename>
+            <surname>Weishaupt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_13-289-1</idno>
+        <idno type="uuid">a19f8415-b3dc-4c6b-bf28-64e892e4e6cb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Jahrmarktsordnung (Daten)</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1732-03-31" calendar="unknown">1732 März 31</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/13 (Die Rechtsquellen der Stadt Biel it ihren "Äusseren Zielen" Bözingen, Vingelz und
+                Leubringen, S. 731–732), Nr. 289; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_13/BE_I_13.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="731" facs="0772"/>
+      <div>
+        <p><lb/>Der 1. marckt, der erst mittwoch im mertz,
+<lb/>der 2. " der lest mittwoch im aprill,
+<lb/>der 3. " der erst mittwoch im brachmonat,
+<lb/>der 4. " der zweyte mittwoch im herbstmonat,
+</p>
+        <p><pb n="732" facs="0773"/><lb/>der 5. marckt der zweyte mittwoch im wintermonat,
+<lb/>der 6. " der letzte donstag im christmonat.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StdtA Biel, RP 34, fol. 92r. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Zu den bisher fünf Jahrmärkten war neu ein sechster, derjenige vom April, festgesetzt und mit Mandat vom 4. April 1732 deutsch und französisch publiziert worden (StdtA Biel, CXXII 1 [Mandatenbuch], 46). </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> Titel in der Vorlage: Neisw angesetzt marckts tagen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

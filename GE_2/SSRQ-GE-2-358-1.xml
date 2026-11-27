@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lépreux et pestiférés</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1930-01-01" to-custom="1930-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-2-358-1</idno>
+        <idno type="uuid">afd5f055-4d1f-44ae-9aca-c0ac292bbd8a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Lépreux et pestiférés</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1488-03-06" calendar="julian">6. III. 1488</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 2 (De 1461 à 1550, S. 99–100), Nr. 358; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_2/GE_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="99" facs="0123"/>
+      <div>
+        <p><lb/>Fiat crida … ne leprosi et infecti incedant per civitatem.
+<lb/>R. C., vol. 11, fol. 70 (t. IV, p. 103).
+<pb n="100" facs="0124"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Le procès-verbal de l'élection des syndics du 8 février 1489, dressé par le même notaire <persName>Favier</persName>, ne diffère de celui-ci que par quelques légers changements de rédaction. Après les mots actus quoscunque (p. 98, l. 12) on a ajouté tam in civilibus quam crimina- libus … exercendi (ibidem, fol. vij<hi rend="sup">xiiij</hi> et vij<hi rend="sup">xiiij</hi>; — copie, XV<hi rend="sup">e</hi> s., P. H., n° 75<hi rend="sup">bis</hi>). <hi rend="sup">2</hi> Du 16 mai 1488: «In facto illorum qui ludunt guilleis, non fiat prohibicio ne ludant, sed duntaxat ne iurent et blasfement nomen Dei» (R. C., vol. 11, fol. 82; t. IV, p. 122). 35 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

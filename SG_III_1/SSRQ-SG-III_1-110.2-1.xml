@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Befugnisse des bischöflichen Kommissars</title>
+        <editor>
+          <persName>
+            <forename>Ferdinand</forename>
+            <surname>Elsener</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1951-01-01" to-custom="1951-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SG-III_1-110.2-1</idno>
+        <idno type="uuid">93841f48-f006-4d72-8298-05ac971cf823</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000082" xml:lang="de">St. Gallen</settlement>
+            <repository xml:lang="de">Staatsarchiv St. Gallen</repository>
+            <idno xml:lang="de">StASG Gaster, Fasz. 10, Nr. 7</idno>
+          </msIdentifier>
+          <head>Befugnisse des bischöflichen Kommissars</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1742-08-14" calendar="unknown">14. August 1742</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/1 (Landschaft Gaster mit Wesen, S. 206–207), Nr. 110; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_III_1/SG_III_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="206" facs="0239"/>
+      <div>
+        <p><lb/>Multum reverendo in Christo nobis dilecto <persName>Dominico Brentano</persName>, commis-
+<lb/>sario nostro et parocho Schönisii, salutem in domino.
+<lb/>Cum potestatem auctoritatemque, quam tibi a primo commissariatus collati
+<lb/>ingressu attributam volumus, non modo rerum circumstantiis id exigentibus
+<lb/>corroborandam, sed et certis de causis permoti tam ad subordinati cleri quam
+<lb/>saecularium curae tuae commissorum directionem, pluribus in praesentiaram
+<lb/>renovandam articulativique explicandam esse censuimus: hinc de perspecta
+<lb/>nobis hucusque tua prudentia, probitate et integritate confisi, auctoritate qua
+<lb/>fungimur, te commissarium nostrum in districtu nostrae dioecesis infra lacum
+<lb/>Wallenstadiensem, jam antehac cum omnibus honoribus, oneribus, emolu-
+<lb/>mentis, praerogativis in forma solitis et consuetis constitutum, per praesentes
+<lb/>confirmamus, deputamus, cum potestate omnes depravatos mores in personis
+<lb/>ecclesiasticis tibi subditis corrigendi et emendandi, informationes et processus
+<lb/>in rebus levioribus cum ratificatione tamen nostra contra eos formandi, illosque
+</p>
+        <p><pb n="207" facs="0240"/><lb/>formatos ad nos transmittendi, causas matrimoniales exclusive usque ad
+<lb/>sententiam definitivam (quam nobis aut vicario nostro generali reservamus)
+<lb/>cognoscendi, partes et testes citandi, non comparentes debito modo compel-
+<lb/>lendi, ecclesiis per absentiam vel infirmitatem beneficatorum vacantibus
+<lb/>aliisque ministeriis destitutis idoneos vicarios cum honesta fructuum assi-
+<lb/>gnatione substituendi, jura ecclesiastica manutendendi et, si deperdita fuerint
+<lb/>reparandi, et tandem omnia faciendi ac exercendi, quae similes commissarii
+<lb/>episcopales facere, gerere et exercere solent, mandantes omnibus et singulis
+<lb/>parochis, presbyteris, clericis caeterisque ad quos spectat, ut te in commis-
+<lb/>sarium ut supra recipiant, admittant, recognoscent ac oediant, sub poenis
+<lb/>nobis arbitrarlis. (Schlußformel.)
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Kopie im Staatsarchiv St. Gallen, Gaster, Fasz. 10, Nr. 7. Rückseite: Copia Diplomatis Commissariatus confirmati infra lacum Wallenstadiensem. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sceau</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2190-1</idno>
+        <idno type="uuid">ad0787b3-59b3-4501-9cac-e1e4e1a9b6f6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Sceau</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1665-08-16" calendar="unknown">16. VIII. 1665</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 330–331), Nr. 2190; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="330" facs="0370"/>
+      <div>
+        <p><lb/>A l'égard de la ferme du seau … [arresté] que toutes personnes
+<lb/>qui prendront en mariage des femmes en cette ville, quoy qu'ils
+<lb/>veuillent aller habiter ailleurs seront tenues d'y passer leur contract,
+<lb/>à peine de payer le seau comme s'il y estoit passé.
+<lb/>Que de tous contracts de vente, achempts et transactions des
+<lb/>choses existantes en la ville et dans les franchises, se devront passer
+<lb/>en icelle, à peine que dessus.
+<lb/>Que de toutes adjudications tant par sentence de ceans que du
+<lb/>magnifique Conseil des Deux Centz, comme aussi de toutes pronon-
+</p>
+        <p><pb n="331" facs="0371"/><lb/>ciations declarées executaires, en sera payé le seau comme de celles
+<lb/>de premiere et de seconde instance.
+<lb/>Que l'expedition [de la ferme du seau] se fera façon accous-
+<lb/>tumée.
+<lb/>R. C., vol. 165, fol. 126.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

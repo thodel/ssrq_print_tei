@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Übergriffe derer von Hergiswil</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_2-241.1-1</idno>
+        <idno type="uuid">f95660df-c93d-495b-bc43-7800811588e0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 71v–72r: Eintrag Egloff Etterlins mit der Überschrift Consules et c zu 2^{a} p</idno>
+          </msIdentifier>
+          <head>Übergriffe derer von Hergiswil</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1436-05-14" calendar="julian">1436 Mai 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/2 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (1426-1460), S. 218–219), Nr. 241a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_2/LU_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="218" facs="0268"/>
+      <div>
+        <p><lb/>[1] Wir sint jn ein komen und hant uns erkennt, dz wir unser allment wellent ha-
+<lb/>ben von den von <placeName>Hergiswil</placeName> unbekünbert. Und wellen wir zem halbteil zünen, das
+<lb/>si ouch zem halbteil zünent.
+<lb/>[2] Jtem und als die von Hergiswil  und von <placeName>Stans</placeName> <note>Am Rande nachgetragen (wohl von Egloff Etterlin).</note> uff unser züg<note>Davor gestrichen fryen.</note> jn dem
+<lb/>sew varent und an unser land und sefuren heftent und aber die unsern nit wellent
+<lb/>lassen an jr furen heften noch ziehen, darumb haben wir uns erkent, dz wir nit
+<lb/>wellen, dz si iena an unser land und<note>u korr.</note> sefuren heftent oder da iena ziechent, als
+<lb/>wenig als die unsern jn jren zügen ziehen getörrren, etc.
+<pb n="219" facs="0269"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 71v–72r: <hi rend="italic">Eintrag Egloff Etterlins mit der Überschrift Consules et c zu 2^{a} post</hi> <hi rend="italic">Vocem jocunditatis = [1436] Mai 14.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Vgl. EA 2 S. 105 Nr. 162. – StALU RP 4 fol. 104v (alt 75v), <hi rend="italic">Eintrag des Heinrich Golz zu feria quar-</hi> <hi rend="italic">ta post Crucis = [1427] Mai 7</hi>: Als die von Hergiswil bittent, ein fridzun ze machen im walde – für bed ret. – Ebenda fol. 161r (alt 132r), <hi rend="italic">Eintrag Johannes Fründs zu 4^{a} post octavas Corporis</hi> <hi rend="italic">Christi = [1431] Juni 13</hi>: Wir haben den von Hergiswil gönnen, mit ir vech ze varn untz an die eggen, etc., untz uff unser widerrüffen. Des sond sy uns ein versigelten brieff geben. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

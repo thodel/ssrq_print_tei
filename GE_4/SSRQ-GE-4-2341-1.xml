@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pasteurs</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-2341-1</idno>
+        <idno type="uuid">dcff226a-bc36-4816-91cf-b5b7a718687d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Pasteurs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1672-12-10" calendar="unknown">10. XII. 1672</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 393), Nr. 2341; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="393" facs="0433"/>
+      <div>
+        <p><lb/>Monsieur le premier ayant fait deliberer si on permettra à la
+<lb/>V. C. de proceder à l'élection d'un ministre à Jussy, arresté qu'on
+<lb/>luy permet et qu'on face entendre au sp. modérateur que le Conseil
+<lb/>n'entend pas que la <orgName>Compagnie</orgName> en nomme à nombre double, mais
+<lb/>chacun un, ne s'agissant que de pourveoir une seule place, sans neant
+<lb/>moins prejudicier au droit et liberté d'indication à haute voix, en
+<lb/>tel nombre que les electeurs voudront, et ce avant que venir à la
+<lb/>nomination par billets. Et proposé si les pretendans à ladite charge
+<lb/>pourront s'inscrire sur le livre de la V. C., a esté dit qu'il leur suffit
+<lb/>de l'indication à haute voix.
+<lb/>Deliberé encore si on permettra aux apostres et envoyés d'excuser
+<lb/>dans les occasions les pasteurs de la ville, a esté dit qu'ils le pourront
+<lb/>faire, pourveu que ce ne soit pas les dimanches.
+<lb/>R. C., vol. 172, p. 416.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

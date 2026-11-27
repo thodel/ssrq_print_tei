@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kirchliche Zugehörigkeit</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_5-7-1</idno>
+        <idno type="uuid">fd2cd327-2bd0-4759-a70c-d15ba4230117</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Kirchliche Zugehörigkeit</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Nach dem Liber decimationis cleri Constanciensis pro papa von 1275 gehört Zofingen zum archidiaconatus in Argoya und zum decanatus Altelishouen; hier ist vermerkt:</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1275-01-01" to-custom="1275-12-31" calendar="julian">1275</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 10), Nr. 7; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="10" facs="0030"/>
+      <div>
+        <p><lb/>Prepositus Zouingensis iurauit et debet pape de prepositura sua
+<lb/>ibidem, item de plebanatu et prebenda ibidem, item de ecclesia in
+<lb/>Reiden xxvi libras communium denariorum. Soluit xiii libras. Item
+<lb/>secundo termino soluit xii lib. comm. den.
+<lb/>Capitulum Zouingense soluit xiiii lib. comm. den. minus v den.
+<lb/>Sed debent ante terminum taxare redditus eorum et quantum vnus
+<lb/>quisque de capitulo dare teneatur. Item secundo termino soluit
+<lb/>xii lib. ix sol. et iii den. comm. den. et cum ista pecunia dixerunt
+<lb/>per iuramentum, ipsos decimam persoluiffe.
+<lb/>Außerden bezahlten von ihren Pfründen in Zofingen (die Beträge
+<lb/>sind von denjenigen ihrer andern Pfründen nicht ausgeschieden): ma-
+<lb/>gister <persName>Hainricus</persName> quondam scolasticus Basiliensis und der plebanus
+<lb/>in <placeName>Incelingen</placeName> et in Matra.
+<lb/>Unter den nomina crucesignatorum erscheinen auch prepositus et
+<lb/>capitulum Zouingense.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Erzbischöfl. Archiv in Freiburg i. B. Druck: Freiburger Diöcesan-Archiv I (1865) 171, 175, 200, 238. Der Name des Dekanats war später Pfaffnach, dann Willifow sive Richental (das. I 241). Nach dem Liber Quartarum in dioecesi Constanciensi anno 1324 heißt es decanatus <placeName>Vfhulen</placeName> mit dem späteren Beizatz Willisow (das. IV 38), im Liber taxationis ecclesiarum et beneficiorum von 1353 decanatus Richental mit der Beischrift <placeName>Pfaffnach</placeName> (das. V 83). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

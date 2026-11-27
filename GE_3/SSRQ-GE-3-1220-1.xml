@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Scholarque</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1220-1</idno>
+        <idno type="uuid">7fdc7bf6-0021-4e64-9b1a-d7a8387124d1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Scholarque</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1581-11-20" calendar="julian">20. XI. 1581</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 391), Nr. 1220; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="391" facs="0415"/>
+      <div>
+        <p><lb/>Estant proposé par messrs de <persName>Beze</persName> et <persName>Jaquemot</persName> qu'il seroit
+<lb/>bon s'il plaist à messrs commettre quelque s^r de ceans pour estre
+<lb/>scolarque, c'est à dire superintendant sur le College, à exemple de
+<lb/>plusieurs aultres villes, comment <placeName>Strasbourg</placeName>, <placeName>Berne</placeName> et <placeName>Basle</placeName>, afin
+<lb/>d'avoir soing avec le recteur des bastimens dud. College et de pro-
+<lb/>voir aussi à la recepte des deniers du College, pour puyss après les
+<lb/>rapporter à la <orgName>Chambre des comptes</orgName>, a esté arresté qu'on y commet
+<lb/>le s^r. Chabrey<hi rend="sup">1</hi>.
+<lb/>R. C., vol. 76, fol. 183.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Les Ormonts</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-0.1.50-1</idno>
+        <idno type="uuid">28e5189a-67b1-4a7f-ac96-df7df3be68f6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Les Ormonts</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 506), Nr. Paragraphe 18; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="506" facs="0542"/>
+      <div>
+        <p><lb/>On ne sait rien de certain sur l'histoire des Ormonts avant le XIII<hi rend="sup">e</hi> siècle. A ce
+<lb/>moment, la vallée est divisée en plusieurs fiefs appartenant au comte de Savoie,
+<lb/>à l'abbaye de St-Maurice, aux nobles de <persName>Saillon</persName>, de Pontverre, puis aux nobles
+<lb/>de Vallèse et au comte de Gruyère dès le XV<hi rend="sup">e</hi> siècle. Dès 1475, les <placeName>Ormonens</placeName>
+<lb/>furent sous la souveraineté des Bernois et organisés en deux communautés
+<lb/>distinctes: Ormont-Dessus et Ormont-Dessous. Les habitants des Ormonts réus-
+<lb/>sirent très tôt à obtenir des droits de leurs seigneurs, puisqu'en 1277 Jacques de
+<lb/><persName>Saillon</persName> affranchit ses hommes d'Ormont-Dessus<note>Très détaillée, la sentence se poursuit, organisant minutieusement les détails techniques et géographiques de l'endigement de la Gryonne. Cf. également les documents relatifs à Bex, § 5 supra.</note>, puis ses sujets des Ormonts en
+<lb/>1279<note>cf. doc. 428.</note>. En 1349, Amédée VI confirme les franchises des Ormonts<note>cf. doc. 430.</note>; alors qu'en
+<lb/>1441, François et Antoine de Vallèse octroient deux foires annuelles au Sépey<note>cf. doc. 432.</note>.
+<lb/>Les Bernois confirmeront les franchises des Ormonts en 1486.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Bibliographie: Eugène CORTHÉSY, La vallée des Ormonts. Lausanne 1902. (Thèse de doctorat). – Edouard FAES, 700<hi rend="sup">e</hi> anniversaire à Ormont-Dessus de la charte d'affranchissement de 1277, s. l. 1977. </p>
+      </div>
+      <div>
+        <p>1 cf. doc. 427.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

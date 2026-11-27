@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verwandte</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_3-0.8.3-1</idno>
+        <idno type="uuid">1162ef84-ec41-4b3b-a7ad-b5bace98650d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Verwandte</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1688-01-01" to-custom="1688-12-31" calendar="unknown">1688</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate, S. 1031), Nr. 12A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1030" facs="0056"/>
+      <div>
+        <p><lb/>Ist ermeßret worden, dass das regiment mit vatter und söhnen old gebrüöder,
+<lb/>die dermahlen in rath verordnet sindt noch fürbasshin ihr rath plaaz haben
+<lb/>sollen bis dahin, dass eintweders ein abenderung durch den zeitlichen todt oder
+<lb/>durch befürderung geweusser ehren embteren under selbigen abgeben möchte.
+<lb/>Nach zuetragenheit desenn dann fürskhünfftig ein vatter nit mehr weder mit
+<lb/>einem noch zwein söhnen wie dann auch zwei gebrüderenn und leibliche
+<lb/>schwäger von den tagwen und kilchörnen in rath promoviert und verordnet
+<lb/>werden sollen, damiten das regiment gleich wie an anderen ohrten für unpar-
+</p>
+        <p><pb n="1031" facs="0057"/><lb/>theisch geachtet und gehalten werden köne, vorbehalten, dass wann ein vatter
+<lb/>old sohn zuevor im rath wäre und der eintweder under denselben, so auerss
+<lb/>dem rath wehre, zue der landtvogtei Baden gefürderet wurde, weilenn unser
+<lb/>gegentheill der catholischen religion sich danachen des raths genoss und fächig,
+<lb/>gleicher gestalten des rathsplazens sich bedienen und darin gehen mag. Zue
+<lb/>verhalt desenn dann die herren und gemeine tagwens leuth fürs khünftig mit
+<lb/>besazung des regiments alls ihrer herren räthen sich darnach zuerichten
+<lb/>weussen werden, das zue gehorsamen bei mgh und obern und gemeiner
+<lb/>evangelischer landtleuthen erwerbender höchster straaß und ungnadt.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ELGPI Bemerkungen: Am 28. April 1695 wurde diese Satzung bestätigt, wobei im Nichtbefolgungsfall eine Busse von 100 Louis Thalern festgelegt wurde. 1695 ist dagegen von Schwägern nicht mehr die Rede (ELGPI). 1778 fasste die Landsge-meinde einen ähnlichen Beschluss wie 1688, da das Regiment zurzeit zu einer schönen Anzahl von Vätern, Söhnen, Brüdern und leiblichen Schwägern besetzt sei (ELGPIII vom 28. April). Bereits im folgenden Jahr wurde dieser Beschluss dann wieder aufgehoben (ELGPIII vom 29. April). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

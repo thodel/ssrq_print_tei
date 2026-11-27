@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Unkostenbeitrag für den Vogt in Baden</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-126-1</idno>
+        <idno type="uuid">2bcda64d-6989-4bd7-a872-8aeefecb62b5</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 370r: Gestrichener Eintrag Melchior Russ d. Ä</idno>
+          </msIdentifier>
+          <head>Unkostenbeitrag für den Vogt in Baden</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1475-04-24" calendar="julian">1475 April 24 — Mai 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 154), Nr. 126; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="154" facs="0202"/>
+      <div>
+        <p><lb/>Jtem Hans Ferr ist vogt worden ze
+<lb/>Baden. Des costen halb sol er minen
+<lb/>herren wol getrûwen, wz erlicher cost
+<lb/>dar uf gatt, jm abzetragen,  – dann sy
+<lb/>vogt Ritzze nit hant lausen verliere<note>Am Rande nachgetragen (von Russ d. Ä.).</note>.
+<lb/>Heinrich Tannmann ist der statt ve-
+<lb/>ner worden. Des glich wellen sy jn
+<lb/>ouch nit laussen verliere.
+<lb/>Als wir rât und hundert <persName>Hanssen</persName> Fer-
+<lb/>ren zû eim vogt gan Baden gesezt hant,
+<lb/>des er sich gewidret und gemeint, die
+<lb/>vogty sig jm zû über legen, dann eben
+<lb/>vil costen uff und über ein vogt gange
+<lb/>mit schenckenen und sust, den er nit er-
+<lb/>tragen noch erliden mog, alssso haben
+<lb/>wir jm zû gesagt, wz er erlicher costen
+<lb/>hatt und über jn gatt, so er hinder haben
+<lb/>und verliere müste, dz wir jm den ge-
+<lb/>ben und abtragen wellen. Des sol er uns
+<lb/>getrûwen, dann wir haben Hansen
+<lb/>Ritzze<note>Ritzi hatte das Amt, das jeweils für zwei Jahre vergeben wurde, 1459 angetreten. Vgl. Kur- mann, Führungsschicht S. 95; Mittler, Geschichte der Stadt Baden 1 S. 73.</note>, unserem forden<note>Davor gestrichen vogt.</note> vogt zû Ba-
+<lb/>den, ouch nitt laussen verliere.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 370r: Gestrichener <hi rend="italic">Eintrag</hi> Melchior Russ d. Ä. (Druck, linke Spalte). – Ebenda fol. 469v: <hi rend="italic">Eintrag</hi> desselben nach mendag nach sant Jôrgen tag anno etc. lxxv<hi rend="sup">o</hi> = 1475 April 24, vor fritag nach Corporis Christi anno etc. lxxv<hi rend="sup">o</hi> = 1475 Mai 26 (Druck, rechte Spalte). </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Die Version auf fol. 370r wurde nach der Nr. 120 und vor der Nr. 121 eingetragen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

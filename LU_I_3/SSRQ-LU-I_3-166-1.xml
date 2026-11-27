@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verleihung eines privat zu betreibenden Steinbruchs</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-166-1</idno>
+        <idno type="uuid">df9940ad-a007-4d15-a4e1-bb6eebf6ea52</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5B fol. 323r: Eintrag Johannes Schillings</idno>
+          </msIdentifier>
+          <head>Verleihung eines privat zu betreibenden Steinbruchs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1478-04-17" calendar="julian">1478 April 17</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 187–188), Nr. 166; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="187" facs="0235"/>
+      <div>
+        <p><lb/><persName>Vortisch</persName> und Ulrich <persName>Steinhouwer</persName> umb den nūwen stein bruch.
+<lb/>Uff fritag vor dem sonndag Cantate anno lxxvijj<hi rend="sup">o</hi>, als Vortisch und Ulrich der
+<lb/>Steinhouwer für unnsern rât komenn sind und uns gebetten haben, jnen zūverwil-
+<lb/>ligen, einen steinbruch uszegand, damit sy ouch biderblüt desterbas gefürdern
+</p>
+        <p><pb n="188" facs="0236"/><lb/>mögend, so wöllend sy den jn jrem eynen costen rumen und mit irem eynen
+<lb/>geschirr ön unnsen engeltnis zebrechen ein stuck umb dry pla. – des sind wir jnen
+<lb/>zů willen worden also, dz sy den steinbruch ettwa jnmas usgan söllen an enden,
+<lb/>da er unns auch gevalle und nütz sye, und ob sy den alsdenn jn irem costen rumen
+<lb/>und mit irem eynen geschirr brechen wöllend und ein stuck umb dry plaphart
+<lb/>rechnen, so wöllend wir jnen den zů nutz und trost unnsen statt lichen und zuhan-
+<lb/>den komenn lassen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5B fol. 323r: <hi rend="italic">Eintrag Johannes Schillings.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Zum bereits vorhandenen, städtischen Steinbruch vgl. RQ LU 1/1 Nr. 209, RQ LU 1/2 Nr. 37 Bemerkung 2. 2. StALU RP 5A fol. 509v, <hi rend="italic">Eintrag Melchior Russ d. Ä. nach mitwuchen ante Vite et Modestij</hi> = [1480] Juni 14: Werchmeister <persName>Vortisch</persName>. – Uff der obgeschribnen mitwuchen so hant min herren zů jrem murer und werchmeister entpfangen Vortisch und sollen jm geben jerlich ein rock und x lib. jar lon. Und dar zů hant sy jm den steinbruch gelichen. Und min herrenn söllen jm, umb ein werschafft stuck stein ze brechen, zwen pla. ze lon geben. Doch sond min herren jn jrem costen jm den stein bruch rumen. – Vgl. dazu oben Nrn. 7, 121. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,2626 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Das erste Eidbuch der Stadt Luzern</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-338-1</idno>
+        <idno type="uuid">1d02758a-f4e7-4355-a860-06f71b27565a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Das erste Eidbuch der Stadt Luzern</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1477-01-01" to-custom="1477-12-31" calendar="julian">[ca. 1477 und Folgezeit]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 377–436), Nr. 338; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="377" facs="0425"/>
+      <div>
+        <p><pb n="378" facs="0426"/><lb/>Inhaltsverzeichnis
+<lb/>fol. II
+<lb/>[1] Eins schultheissen eyd j
+<lb/>[2] Der rätten eyd j
+<lb/>[3] Der hundertten eyd ij
+<lb/>[4] Der gemeind eyd  und burger eyd  ij
+<lb/>[5] Des ratzrichtters eyd iij
+<lb/>[6] Des siglers eyd iij
+<lb/>[7] Eins gerichtweibels eyd iiij
+<lb/>[8] Fürsprechen eyd iiij
+<lb/>[9] Miner herren amplüt eyd jn der statt v
+<lb/>[11] Der nûnen eyd v
+<lb/>[12] Der nûnen fürsprechen eyd vj
+<lb/>[13] Dero jn emptern eyd vj
+<lb/>[13] Dero von Münster eyd vij
+<lb/>[14] Der vögten eyd vij
+<lb/>[15] Der statt rechner eyd viij
+</p>
+        <p><pb n="379" facs="0427"/><lb/>[16] Des buwmeisters eyd viij
+<lb/>[17] Des spittals, sentj- und spendmeister eyd viij
+<lb/>[18] Der <persName>kornbesecher</persName> eyd viij
+<lb/>[19] Der pfundtzoller eyd x
+<lb/>[20] Winschetzer eyd x
+<lb/>[21] Brotbesecher eyd xj
+<lb/>[22] Der ober- und undersinner eyd xj
+<lb/>[23] Der winsticher eyd und wachmeister eyd  xij
+<lb/>[24] Eins schiffmeisters eyd xij
+<lb/>[25] Ungeltter eyd xij
+<lb/>[26] Des wägmeisters eyd xij
+<lb/>[27] Kås-, ziger- und holtzbesecher eyd xiiij
+<lb/>[28] Des kouffhusmeister jm kornhus eyd xiiij
+<lb/>[29] Des schützenmeisters eyd xv
+<lb/>[30] Des vleischschetzers eyd xv
+<lb/>[31] Der grempper eyd xvij
+<lb/>[32] Der hodlen eyd, so vaßmis veil hand xvij
+<lb/>[33] Des kouffhusmeister eyd xvij
+<lb/>[34] Der vischbesecher eyd xvij
+<lb/>[35] Der burger eyd xvij
+<lb/>[36] Des stattschreibers eyd xvij
+<lb/>[37] Des underschreibers eyd xviiij
+<lb/>[38] Der hebamenn eyd xviiij
+<lb/>[39] Der weibeln eyd und ordnung xx
+<lb/>[40] Der statt werchmeister eyd xxij
+<lb/>[41] Der statt piffer eyd xxij
+<lb/>[42] Der statt zoller eyd under dem tor xxiiij
+<lb/>[43] Der statt wächter eyd xxv
+<lb/>[44] Der uff dem <placeName>Lûgisland</placeName> eyd xxv
+<lb/>[45] Der fürbesecher eyd xxvj
+<lb/>[46] Winziecher eyd und lon xxvj
+<lb/>[47] Dero eyd, so torschlüssel hand xxvij
+<lb/>[48] Der eyd umb das strichmeß zum win, zum ôlli und
+<lb/>das jagvierterl xxvij
+<lb/>[49] Galtzners eyd und ordnung xxvij
+<lb/>[50] Der statt löffer eyd xxviiij
+<lb/>[51] Der sigristen eyd xxviiij
+<lb/>[52] Der schifflütten eyd xxx
+<lb/>[53] Des totengrebers eyd xxx
+<lb/>fol. II' [54] Der saltzlütten eyd xxxj
+<lb/>[55] Müller und wägmeister eyd xxxj
+<lb/>[56] Der pfister eyd xxxij
+<lb/>[57] Des seevogts eyd von Sempach xxxij
+</p>
+        <p><pb n="380" facs="0428"/><lb/>[58] Der vischer eyd von Sempach xxxij
+<lb/>[59] Der von <placeName>Entlibüch</placeName> eyd xxxv
+<lb/>[60] Der wirtten eyd xxxvij
+<lb/>[61] Der^c ballenbinder eyd xxxvij
+<lb/>[62] Der goldschmiden eyd lxij^d
+<lb/>[63] Der metzger nüwe ordnung xxxviiiij
+<lb/>[63] Die schatzung des vleisches xxxviiiij
+<lb/>[67] Der vischer ordnung xxxv
+<lb/>[68] Der <persName>rüßvischer</persName> eyd xlviij
+<lb/>[69] Zoll xlviij
+<lb/>[71] Von des zolls wegen zü Gestenen xlviij
+<lb/>[74] Eins schu[l]theis[se]n eyd von <placeName>Sursee</placeName> liij
+<lb/>[75] Der^c fischer eyde und nüwe ordnung liij
+<lb/>[77] Der wirtten eyd und ordnung lv
+<lb/>[78] Die nüwe ordnung der grempers lvj
+<lb/>[79] Der eyde, so der schweren sol, so über die grempers
+<lb/>und mertzler gesetzt ist lvij
+<lb/>[80] Der vaß sigler eyde lvij
+<lb/>[81] -Der schiflüten am nidern wasser eid lix
+<lb/>[82] Der pfründer jm spital eid-, -der sentty lütten eid- -lix-
+<lb/>[84] -Der malycygen geschöwer eid lxj-
+<lb/>[85] -Der eid – die, so velsiechen geschowent, was man
+<lb/>jnen zelon gebe sol lxij-
+<lb/>[87] -Der goldschmiden und jr knecht eid, lxij blat-.
+<lb/>[93] -Der scherrer und bader eid, stä am lxviiiij blat-.
+<lb/>[95] -Der hauptlüten und venrichenn eid, ouch der, so jn
+<lb/>dz veld züchen, am lxx blad-.
+<lb/>[100] -Des frowenwirtz eid lxiiij-.
+<lb/>[88–91] -Schlosser, kannengiesser, vischer am nidren
+<lb/>wasser, der stat zeichner eid lxij
+<lb/>[92–93] Hinder sessen, scherrer und bader eid lxiiij
+<lb/>[94] Nidelmann eid lxv
+<lb/>[96–99] Stachel us schlacher, die so stachel veil hant,
+<lb/>segensser meister und knecht, segensser zeichner eid lxxij-
+<lb/>[101] -Der müller nüwe ordnung lxxij
+<lb/>[103] Der fischern uff mir herrn sew eid lxxv-
+</p>
+        <p><pb n="381" facs="0429"/><lb/><note>fol. j</note>[1] Eins schultheissen eyd.
+<lb/>Der schultheiß sweret, der statt nutz und ere züfürdern und jren schaden
+<lb/>zewe̊nden und ein gemeiner richter zesind dem armen als dem rychen und dem
+<lb/>rychen als dem armen und der bottten wer zesind und zeleiden und fürzebringen,
+<lb/>als verr jnn sin eid und sin ere wiset, und keinen gevarlichen rât zesamennn,
+<lb/>sunder, wenn er die nüwen rât haben wil, das er denen allen, so er gehabt
+<lb/>mag, dahin zekomenn gebietten lâssen und darjnn nieman sündren sol, deßglich,
+<lb/>wenn er beid rât haben, das er dann jnen ouch, als obstât, zum rât gebietten
+<lb/>lâssen sol, getrûwlich und ungefarlich.
+</p>
+        <p><lb/><note>fol. j'</note>[2] Der râtten eydt.
+<lb/>Ein rât sweret, unnsrer statt nutz und ere zefürdern und jren schaden
+<lb/>zewe̊nden, unnsrer stattrecht, jr fryheit und gütte gewonheit zehalten und den
+<lb/>geswornen brief zerichten, als er geschrieben ist, und zeheln und zeleiden und
+<lb/>schuldig zegend und urteil zesprechen oder zevolgen und zum rât zegand, der
+<lb/>lütten red zethûnd, als si jr eid und ere wiset, oder zevolgen und das nit zelân,
+<lb/>weder durch lieb noch leid, durch frûndtschafft noch durch vigentschafft noch
+<lb/>durch nid, durch hasß, durch miet oder mietwon noch durch keinerley sach wil-
+<lb/>len, das nit zelân, wann das recht zü sprêchen oder zevolgen, als verr sy jr eyd
+<lb/>und ere wyset.
+</p>
+        <p><lb/><note>fol. ij</note>[3] Der hundert eydt.
+<lb/>Jtem die hundert sond sweren, unnsrer stattrecht, jr fryheit und gütte gewon-
+<lb/>heit zehalten und zem rât zegând an gevêrd und da helffen zerichten und zerâtten
+<lb/>nach unnsrer statt nutz und eren und zehelent, was zehelent ist, und zeleiden, was
+<lb/>jnen gebotten wirrt zeleiden, und eim rât gehorsamm zesind und der statt nutz
+<lb/>und ere zefürdern und jren schaden zewenden und den geswornen brief zerich-
+<lb/>ten, als verr er an sy kumpt.
+</p>
+        <p><lb/><note>fol. ij'</note>[4] Der gemeind eydt.
+<lb/>Jtem ein gemeind sweret, unnsrer statt nutz und ere zefürderen und jren
+<lb/>schaden zewenden und unnsrer stattrecht, jr fryheit und gütte gewonheit zehalten
+</p>
+        <p><pb n="382" facs="0430"/><lb/>und den geswornen brief zerichten, als verr der an sy kumpt, und eim rät ge-
+<lb/>horsamm zessin.
+<lb/>a–Die burger.
+<lb/>Jtem so eir erst burger wird, der sol schwerrren, unnsr statt nutz und er
+<lb/>zefurdren und jren schaden zewenden, unnsr stattrecht, jr friheit und güte ge-
+<lb/>wonheit zehalten und den geschwornen brief ze richten, als ferr er an jn kumpt.
+<lb/>Und wer er yemans eigen, vor dem schirmen wir jmn nit. Hette er rhein alten
+<lb/>krieg oder vyentschaft uff jmm, des nemen wir unns nit an. Und hinnanthin tünd
+<lb/>wir jmm als eim andren burger. Und sol schwerrren, alle die pund, die wir unnd
+<lb/>unnsr Eidgno[sse]n züsamen hand, stät zehalten. Und were, das er verne, das
+<lb/>yman der unnserrn rhein ander gelüpt zů yeman täte, anders dann wir zwuren jm
+<lb/>jar zur Capell schwerrren, das sol er dem rät leiden, oder sin lib und gü were dem
+<lb/>rät verfallen, und dem rät gehorsam zesin de.
+</p>
+        <p><lb/>[5] Des rätzrichters eydt.
+<lb/>fol. ij
+<lb/>Jtem der rätzrichter sol sweren, ein gemeiner richter zesind und zerichten
+<lb/>dem armen als dem rychen und dem rychen als dem armen, als verr jnn sin eid
+<lb/>und ere wist, und das nit zelän, weder durch lieb noch leid noch durch fründt-
+<lb/>schaft noch vyentschaft noch durch miet noch mietwann noch durch forcht
+<lb/>noch durch keinerley sach wegen, und der bottten wer zesind und zeleiden und
+<lb/>fürzebringen, als verr jnn sin eyd und ere wißt und jm geclagt und für jnn
+<lb/>gebracht wirrt, und die büßen, so von des räts wegen jn der nüwen ordnung
+<lb/>gesetzt ist, by dem eyde jnzeziechemn.
+</p>
+        <p><lb/>[6] Des siglers eydt.
+<lb/>fol. ij'
+<lb/>Der statt sigler schwerret, ein gemeiner sigler zesind und mit der statt sigel
+<lb/>mit trüw und warheit umbzegân, und was me von eim brief zesiglen dann ein
+<lb/>plapphartt gefalt, das jn ein büchssen zestossen by dem selben eyd und das dann
+<lb/>jërlich einem seckelmeister zů der statt handden ze anntwurtten. – Was aber von
+<lb/>eim brief ze siglen ein plapphart ald darunder gefalt, sol des siglers und damit sol
+<lb/>jm gelonet sin. Doch so sol er gewalt haben, umb das sigel zetedigen nach gestalt
+<lb/>der sach.
+</p>
+        <p><pb n="383" facs="0431"/><lb/>fol. iiij [7] Eins gerichtzweibels eydt.
+<lb/>Jtem der gerichtzweibel swerret, ein gemeiner richter zesind und zerichten
+<lb/>dem armen als dem richen und dem richen als dem armen, als verr jnn sin eid und
+<lb/>sin ere wist, und das nit zelân weder durch lieb noch durch leid noch durch
+<lb/>fründtschafft noch vyentschafft noch durch miet noch mietwonn noch durch
+<lb/>forcht noch durch keinerley sach wegen. Und was argwenig für jnn oder das
+<lb/>gericht keme, das sol er für min herren bringen – und das gericht uffschlan und der
+<lb/>botten were zesin.  – Und by dem eid dehein brieff, so von dem gericht har rürt,
+<lb/>noch detingsbrieff mit sim sigel siglen åne miner herren eins schulth[eisse]n und
+<lb/>eins rätz erlouben, sunder unseren schulth[eisse]n die siglen laussen . –  – Und
+<lb/>was bußwirdig ist, das sol er eim stattschreiber leiden .
+</p>
+        <p><lb/>fol. iiij [8] Fursprechen eydt.
+<lb/>Jtem die fursprechen sond swerren, zů dem gericht zegan und der lütten red
+<lb/>zethün und urteil zespreechen oder zevolgen und das nit zelân, weder durch lieb
+<lb/>noch durch  leid noch durch fründtschafft noch durch vyentschafft noch durch
+<lb/>nid noch haß noch miet noch mietwann noch durch keinerley sach willen das nit
+<lb/>zelan, wann das recht zespreechen oder zevolgen, als verr sy jr eid und ere wist.
+</p>
+        <p><lb/>fol. v [9] Jtem miner herren amplütt jn der statt, als sy hernach ständ, mitnammen
+<lb/>mülmeister , bôspfenning ufnemer, saltzmeister, bûsuffnêmer und allment-
+<lb/>meister.
+<lb/>Diß sônd sweren, mit miner herren gût mit trûw und warheit umbzegân und
+<lb/>minen herren jr gelt jnzeziehenen trûwlich und das einem seckelmeister oder
+<lb/>minen herren zeanntwurtten und das gelt nienan zebruchen, dann zů der statt
+<lb/>hannnden, jn sôlicher måß: wann man das gelt an sy ervorderrt, das sy es haben
+<lb/>ußzerichten und minen herren ald eim seckelmeister das zeanntwurtten. – Und
+<lb/>das der mülmeister den kernen geben sol den burgern und nit den pfistern, ob
+<lb/>jnn die burger begeren zekouffen. –  – Die alment meister sond so vil witter
+<lb/>schwerren, dz sy nit sôllen laussen meyen vor sant Frennen tag, als dz von alter
+<lb/>her komen ist .
+</p>
+        <p><pb n="384" facs="0432"/><lb/>[10] a-Eines seckelmeisters eid-a.
+<lb/>b-Ein¹ seckelmeister sol sweren, mit der statt gůt und gelt c-mit trůwen-c umb
+<lb/>zegan, das trůlich zů der statt handen jnzezūhen, und wz jm je wirt, so der statt
+<lb/>zů gehůrd, das angentz jn die gegenbücher lassen schriben. Und sol vil witter:
+<lb/>Alles das gold und gelt, wie das genempt mag werden, wie jm das jngerechnet
+<lb/>wird old sust wird und er das usgibt old verwechslct, was daran zů fůrling und
+<lb/>vor wechsel für wirt, das sol er by sim eid zů der statt handen zů samen legen,
+<lb/>und wann er sin rechnung gibt, by dem selben eid das ōgen und zōgen und er-
+<lb/>warten, was jm von dem vorwechsel zů lon geschōpft wird. Da wellen dann rātt
+<lb/>und hundert jm ein lon ordenen und geben nach dem und dann des vorwechsels
+<lb/>ist und bringen mag-b.
+</p>
+        <p><lb/>[11] Der nūnen eydt.
+<lb/>Jtem die am nūnen gericht sōllen sweren, unnsrer statt nutz und ere zefürdern
+<lb/>und jren schaden zewenden und unnsrer stattrecht, jr fryheit und gůtte gewonheit
+<lb/>zgehalten und den geschwornen brief zerichten, als er geschrieben ist, und zum ge-
+<lb/>richt zegan und zeheln und urteil zsprechen oder ze volgen und das nit zelān,
+<lb/>weder durch lieb noch durch leid noch durch frůndtschafft noch durch vyent-
+<lb/>schafft noch durch nid noch haß noch miet noch mietwonn noch durch keinerley
+<lb/>sach willen das nit zelān, wann das recht zsprechen oder zevolgen, als verr sy jr
+<lb/>eid und ere wist, und by sim eid all dornstag zů dem gericht zegan, es were dann
+<lb/>firrtag, ald uff eim andern tag, ob das nōt und jnen das gepotten wird. – Beschee
+<lb/>aber, das der nūnen einer von der statt welt ald mūst und uff dem dornstag nit zů
+<lb/>dem gericht komenn möchte, so sol er vorhin einen andern dargeben, das der an
+<lb/>siner statt zů dem gericht gang und da richte, bitz einer wider erheim kōme, alles
+<lb/>by dem eid. Und welher also dargeben wirrt, der sol ouch dargān. Und sol ein
+<lb/><persName>weibel</persName> jm dargebietten by sim eid. Doch ist jnen vorbehalten ehaffte hern und
+<lb/>libs nōt. Und ob einer enweg ritt und verges, ein andern an sin statt zegeben,
+<lb/>und das redet by sinem eid, das er des vergessen hatt, dem a und denselben sol es
+<lb/>an jren eiden und eren dhein schad sin.
+</p>
+        <p><lb/>[12] Der nūnen fůrsprechen eidt.
+<lb/>Jtem die nūnen a fůrsprechen sond sweren, all dornstag, ob es nit firrtag ist,
+<lb/>oder an eim andern tag, ob gericht wurd und sy das vernāmen, zů dem gericht
+<lb/>uff das hus zegan, da zewarten, der lūten rede und darjnn jr best und wegst
+<lb/>zethūnd, alles getrūwlich und ungefarlich.
+</p>
+        <p><pb n="385" facs="0433"/><lb/>fol. vj [13] Diß ist der eydt, als die jn å empter swerren sôllent.
+<lb/>Diß ist der eid, den man ein vogt sweren thût jn miner herren emptern:
+<lb/>Miner herren von Lutzern nutz und ere zefürdern und jr schaden ze b-warnnenn
+<lb/>und ze-b wênden und jr ampt zebehan, als verr sy mügent, untz an min herren.
+<lb/>Und were sach, das sy yemant sechen argwenlich durch jr ampt fûrren oder ob
+<lb/>man jemannt da fahen und usser miner herren gebiet fûrren wôltj, da sôllent sy alle
+<lb/>zûlouffen und geschrey machen mit mund oder mit gloggen, da einannndern
+<lb/>helffen, das sômlicher schad gewenndt werd, und dieselben, die den schaden
+<lb/>thûn wôlten, fachen und minen herren anntwurtten – ouch, wer das sy, kein krieg
+<lb/>oder mißhelling macht oder ufferstûnd, das sy trûulich zûlouffen und scheiden
+<lb/>und frid uffnêmen und die sachen zû gûtem bringen an alle akust, als verr sy das
+<lb/>vermögent – und das jr keiner den andern noch niemann, der minen herren
+<lb/>zûversprechen stât, uff kein frômd gericht laden sol, sunnder yegklicher von dem
+<lb/>annndern recht zenâmen an den ånnden, da er sitzet, er werde denn von minen
+<lb/>herren fûrer gewiût – und jr keiner jn den krieg zelouffen durch keinerley sach
+<lb/>willen on gunst, urlob, wissen und willen miner herren von Lutzern – d- und ob
+<lb/>jr deheiner sech old vernem, dz jemann sich wider min herren oder jr gebott
+<lb/>setzzen und ungehorsam sin welt old ob jemann hinder minen herren deheiner
+<lb/>ley antreg oder gelûpt dett, dz der statt zû schaden komen môcht, da sol je einer
+<lb/>den andrenn einem vogt von stunden an dz leiden – und minen herren, ouch eim
+<lb/>vogt, ouch jren botten gehorsam ze sind, alles trûlich und ungefarlich.
+<lb/>fol. vij Jtem der von Münster eyd wist, wie vorståt, denn sovil me: Das ein gemein
+<lb/>sol swerren, des gotzhus <placeName>zeMünster</placeName> und mines herren probst und miner herren
+<lb/>von Lutzern nutz und ere zefürdern und jren schaden zewenden.
+<lb/> Jtem die burger von Munster sond sweren, der statt Lutzern nutz und ere
+<lb/>zû furdern und jren schaden zewarnen und zewenden und jnen und jren vögten
+<lb/>old jren botten gehorsam sin, doch eim propst zû Münster und dem wirdigen ge-
+<lb/>stifft gerechtikeiten und herlicheiten gantz unschêdlich und unvergriffenlich und
+<lb/>trulich und ungevarlich.
+</p>
+        <p><lb/>fol. vij [14] Der eydt, so die vögt swerren sôllent.
+<lb/>Jtem miner herren vögt sweren, gemein richter zessin dem armen als dem
+<lb/>rychen, dem rychen als dem armen und das nit lân, weder durch lieb noch durch
+<lb/>leid noch durch frûndtschafft noch durch vyentschafft noch durch miet noch
+<lb/>mietwonn noch durch forcht noch durch keinerley sach willen, und mit miner
+</p>
+        <p><pb n="386" facs="0434"/><lb/>herren gůt mit trůw und warheit umbzegan und jnen das zů jren hannden jnze-
+<lb/>ziehen und jnen das zeantwurtten, wenn min herren das an sy erfodrent,
+<lb/>trůwlich, one geverd – und¹ by dem selben eid: dhein anddern brief zesiglen, so
+<lb/>von der vogty wegen berůret, dann so unnser stattschreiber und sin unnderschreiber
+<lb/>geschrieben hant ald denen er das zů schriben bevilcht, ußgenomen der vogt von
+<lb/><persName>Willisōw, der vogt</persName> von <placeName>Entlibůch</placeName>, der <persName>vogt von Ruswil und der vogt</persName> von sant
+<lb/>Michel und <placeName>Bůren</placeName> – jst vorbehalten jegklichem, jn sinem ampt zesiglen, was da
+<lb/>gevalt, usgenann die lehenbrief – a – und by dem selben eid: wz gefalt an kornn,
+<lb/>kernen und haber, es sig an zinsnen, zechenden und an fůtter haber, dz sy dz
+<lb/>zů samen legen und dz minen herren antwurtten. Und sōllen kein gelt dar für
+<lb/>nemen – a.
+</p>
+        <p><lb/>[15] Der statt rechner eydt.
+<lb/>fol. viij
+<lb/>Jtem der statt rechner sōllent sweren, mit miner herren gůt mit trůw und war-
+<lb/>heit umbzegan, und ob jnen út fürkeme, das argwenig were oder sy bedůchte
+<lb/>zebessren, das für min herren zebringen.
+<lb/>[16] Des buwmeisters eydt.
+<lb/>fol. viij
+<lb/>Jtem der statt buwmeister sol swerren, mit miner herren gůtte und gelt und
+<lb/>bůwen mit trůw und warheit umbzegan und kein grössen nůwen buw anzefachen
+<lb/>an miner herren wissen und willen. Und was abholtz nůtz zebruchen ist, sol ein
+<lb/>buwmeister nit zů abholtz nēmen, sunnder wider an miner herren bůw nutzen
+<lb/>und bruchen.
+<lb/>[17] Des spittal-, senttj- und spändtmeister eydt.
+<lb/>fol. viij
+<lb/>Diß sōllent swerren, jegklicher mit sines amptes gůt mit trůw und warheit umb-
+<lb/>zegan und die nůtz und zinß trůwlich jnzeziehen und das minen herren zever-
+<lb/>rechnende und anzelegen an der emptern nutz und ere, es sye zverkouffen oder
+<lb/>zekouffen, an geverd.
+<lb/>[18] Der <persName>kornbesecher</persName> eydt.
+<lb/>fol. viij
+<lb/>Jtem¹ die kornbesēher sond sweren, des a korn, den kernen, habren und annder
+<lb/>gůt zůbesechen am korn merckt. Und wo sy unglich gůt vindent, dem sōllent sy
+<lb/>desselben gůts ein viertel nēmen. Ouch sōllent sy geschōwen den lůtten jr zins
+<lb/>oder ob jeman tůtz kouffy. Doch ist dasselb nit by dem eid, und sol man jnen
+<lb/>darumb als lieb thůn. Und sōllent all wuchen jn das kornhus găn, das zů besechen
+<lb/>und schwingen.
+</p>
+        <p><pb n="387" facs="0435"/><lb/>fol. x [19] Der pfuntzoller eydt.
+<lb/>Jtem die pfuntzoller sônd swerren, den pfuntzoll uffzenèmen, wo sy das
+<lb/>vernèmint, und mit der burger gût mit trûw und warheit umbzegân und ouch, wo
+<lb/>jnen geleidet wurd ald vernèmen, das jeman den pfuntzoll verschlüg ald dartzû
+<lb/>hulffe, die sond sy ouch pfenden und eim rât fürbringen. – Diß stât jn dem
+<lb/>grössen alten râtzbüch.
+</p>
+        <p><lb/>fol. x' [20] Winschetzer eydt.
+<lb/>Jtem die winschetzer sônd swerren, den win zeküsten und zesechen, jegkli-
+<lb/>chen zeschetzen nach dem er ist und als sy jr eid und ere wißt, nach jr beduncken,
+<lb/>nieman zelib noch zeleid, weder durch miet noch mietwann noch durch vyent-
+<lb/>schafft noch durch fründtschafft. Und wie sy jegklichen win schencken heissent,
+<lb/>also sol man jnn gen, by eim pfunt. Und sy sond nit fragen: „Wie hast den win
+<lb/>koufft?“ ald: „Wie magst den geben?“ und dem nach dann den schetzen,
+<lb/>sunnder den schetzen nach dem und er gût ist, einer ald eine haben den tür ald
+<lb/>nach koufft, alles by dem eyd.
+</p>
+        <p><lb/>fol. xj [21] Brötbesecher eydt.
+<lb/>Jtem die brötbesecher sond swerren, das brött allwuchen zwürens zebese-
+<lb/>chen. Und welhes sy klein dunkt, das sôllent sy heissen tragen jnn spittâl und an
+<lb/>die Sennij, als das von alter har gebrucht ist.
+</p>
+        <p><lb/>fol. xj' [22] Der ober- und under sinner eydt.
+<lb/>Jtem der ober sinner swerret, mit miner herren gût mit trûw und warheit
+<lb/>umbzegân und die sinne recht zegeben, als verr jnn sin eid und sin ere wißt, und
+<lb/>by dem eyd dhein vaß zeverkouffen an eins schultheissen erlouben und den
+<lb/>frömnden und heimschen gliche, billiche sinne und rechnung zûgeben und darjnne
+<lb/>jr best und wegst zethûnd trûwlich und ungefarlich.
+</p>
+        <p><lb/>fol. xij [23] Der winsticher eydt.
+<lb/>Jtem der winsticher sol swerren, keinen win weder tags noch nachts uß den
+<lb/>fessren zeziehen, den er jenahin tragen welle, es sig dann sach, dz ein wage-
+<lb/>mann dz heist und erloupt. Dann so er den win sticht, den mag er die lütt
+<lb/>laussen versüchen. Er mag ouch wol sim selber kouffen und den schencken, doch
+</p>
+        <p><pb n="388" facs="0436"/><lb/>wölte dheiner unnsen burger den win umb denselben pfennig, dem sol er jn
+<lb/>laussen. – Er sol ouch alle nacht, wenn er jn der statt ist, zů allen toren und zů
+<lb/>den wechtern jnn der statt gån und dartzů getrůwlich warten und acht haben sol,
+<lb/>an alle gevërd –  – und by dem eid zů dem gericht ze gan der luten red ze tūn,
+<lb/>urttel ze sprechen oder ze volgen, als ver jn sin eid und ere wist<hi rend="sup">–d</hi>.
+<lb/>c–Wachtmeister.
+<lb/>Jtem der wachtmeister, so ein winsticher ist, der sol schweren so vil me:
+<lb/>Wann es vast weyt, dz er uff stånd und rüffe: „Hütten fürs und des liechtz, dz
+<lb/>lůch gott behütt!“ und hie vor zu beliben und ze wachen, untz dz der wind uff
+<lb/>hört<hi rend="sup">–e</hi>.
+</p>
+        <p><lb/>[24] Eins schiffmeisters eydt.
+<lb/>fol. xij
+</p>
+        <p><lb/>Jtem der schiffmeister swerret, mit miner hern gůt mit trūw und warheit umb
+<lb/>zegånd und was jm wirrt, das unnsen herren zůgehört, es sye von den schiffen
+<lb/>oder von dem zoll, zestund jn die bůchssen zestössen und nienahin anders
+<lb/>zethünd. Und wër, das er ūtzit bedürffte uszegeben, es were warumb das welte,
+<lb/>so sol er zů den ungelttern gån an das ungelt oder zů dem sinner, ob es jm als nōt
+<lb/>tättj. Die söllent jm den je heruß geben, sovil als er dann bedarff, und söllent denn
+<lb/>das an ein zedel schriben und jnn die bůchssen legen.
+</p>
+        <p><lb/>[25] Ungelter eydt.
+<lb/>fol. xij
+</p>
+        <p><lb/>Jtem die umbgelter sōnd sweren, mit unnsen herren gůt und gelt mit trūw
+<lb/>und warheit umbzegang, und ob ūtzit argwenigs für si kēme, das söllen sy für ein
+<lb/>rāt bringen – und den nūwen umgeltern rechnung zů geben.  – Und ob eim
+<lb/>frōnden mer dan einist geschenckt wurd old uff den stuben eim stubenknecht
+<lb/>uf gerechnet wurd, das min herren bezalen sōlten, oder wan eir zů tagen zeryten
+<lb/>verordnet wird und wann er aweg ryten wyl oder erheim kumpt und jm selbs
+<lb/>und eim knecht für ein mål mer dann für jeden ij pla. rechnen wolt, sollen die
+<lb/>umbgelter jnen hieruber nit mer, dann ob stat, bezalung tūn, by dem eid<hi rend="sup">–a</hi>.
+</p>
+        <p><pb n="389" facs="0437"/><lb/>fol. xiiʳ [26] Des wagmeisters eydt.
+<lb/>Jtem der wagmeister sol swerren: Mit miner herren gůt mit trůw und warheit
+<lb/>umbzegan und ouch mit der wag und zewegen dem armen als dem richen und
+<lb/>dem gast als dem burger – und das gelt, das von der wag fallet, das er das zestund
+<lb/>jn die bůchszen zestössen und es nienahin anderswa zů leggen und minen herren
+<lb/>getrůwlich zeanntwurtten – und by demselben eid keinem gast keinen ancken
+<lb/>zekouffen one miner herren erlouben.
+</p>
+        <p><lb/>fol. xiiij [27] Keß- und ziger- und holzbesecher eydt.
+<lb/>Jtem diß sōnd swerren: Besechen yegklichs, das jm empfolchen ist, nach
+<lb/>dem ein sin eid und sin ere wißt, zeleiden darnach sy bedunckt und also zů
+<lb/>schetzen.
+</p>
+        <p><lb/>fol. xiiij [28] Des kouffhus meister jm kornhus eydt.
+<lb/>Jtem der kornhus meister sol swerren: Mit unnsern und anddern lůtten gůt mit
+<lb/>trůw und warheit umb zegan und unnsrem seckelmeister all manet jnzeannt-
+<lb/>wurtten, was jm jnn dem manot worden ist – und was er des dings geb, ouch mit
+<lb/>trůw und warheit jnzeziechen – und wenn es jm wird, ouch jn dem selben manot
+<lb/>zebetzallen – und dem kornhuß trůwlich zewarten ongeve̅rd – ouch sol er dester
+<lb/>bas gömen, dann wurde jnn der wuchen, än am zinstag, ūt verloren und das vint-
+<lb/>lich wurde, das müst er betzalen; uff wen er aber zwifflette, das er sōmlichs
+<lb/>gethan hette, das mag er einem schultheissen oder rätzrichter leiden – und den
+<lb/>kernen den burgern und nit den pfistern geben, ob die burger sin zekouffen
+<lb/>begeren und den also angends mit gelt oder pfanden, so darfür gůt sind, betzal-
+<lb/>lent und gnůg thůnd. – a–Und by dem eid: was vaßmis dar kumpt ze verkouffen
+<lb/>by müten, by den viertellen, bin halben fiertlen old bin fierlingen da verkoufft,
+<lb/>das er davon den lon, wie von anderm gůt genomen wirt, nemen sol – und was
+<lb/>davon gevalt, das einem seckelmeister zů der statt handen zů antwurtten. Was
+<lb/>aber von bechern und halben bechern von vaßmis so verkouffen ist, das sol jn
+<lb/>dem nüwen kouffhus verkoufft werden a–.
+</p>
+        <p><lb/>fol. xv [29] Des schützenmeisters eydt.
+<lb/>Jtem ein schützenmeister sol schwerren, mit miner herren gůtt und zůg mit
+<lb/>trůw und warheit umb zegan, das mit trůwen zů samenn haben und darumb rech-
+<lb/>nung zůgeben trůwlich und ungefarlich.
+</p>
+        <p><pb n="390" facs="0438"/><lb/>[30] Des fleischetzers eydt.
+<lb/><note>fol. xv'</note>
+</p>
+        <p><lb/>Jtem die fleischschetzer schwerrren, jegklich fleisch zeschetzen, nach dem
+<lb/>es ist und nach dem sy bedunckt und sy jr eid und ere wißt, und alltag zeschetzen,
+<lb/>so sy jn der statt sind und ein fleischtag ist, das es werrt sy nach der nüwen
+<lb/>schatzung ald wie es min herren dann ye ordnen und jnn das bevelchen.
+</p>
+        <p><lb/>[31] Der grämpper eydt.
+<lb/><note>fol. xvj</note>
+</p>
+        <p><lb/>[31.1] Jtem der grämperen und mertzleren eid. – Die sond swerrren, das sy jn
+<lb/>unnsrer statt vor mittage nit sölleñt kouffen, das sy wider verkouffen, weder
+<lb/>hünner, eyer, reben, sy noch niemant von jr wegen. Sy sond ouch das nit bestel-
+<lb/>len, weder <placeName>jnn der statt noch vor</placeName> der statt. Aber nach mittage mögent sy wol jn
+<lb/>unnsrer statt kouffen åne bestellen, wo sy das veil vindent. Aber ancken,
+<lb/>schmaltz, unschlitt, ziger und keß mögent sy wol kouffen vor mittag.
+<lb/>[31.2] Die grempper sölleñ ouch wegen, was sy verkouffen, an der wag und
+<lb/>mit miner herren gewicht, so mit der statt zeichen gezeichnet ist. Und was sy ver-
+<lb/>kouffen an ancken, schmer, unschlitt, ziger und keß, wie sy dera dheins verkouf-
+<lb/>fen, da sölleñ sy rechnen, was das cost, und sölleñ von eim pfund ein angster und
+<lb/>nit me zů gewünn nèmenn. Doch das swinen und sieden mögen sy wol abrechnen.
+<lb/>[31.3] Sy sölleñ ouch zibellen, saltz, nuß, kestinen, vasmis, habermel und
+<lb/>haberkernen by dem becher ußmessen und von dem becher nit me zů gewinn
+<lb/>nèmenn denn ein angster. Deßlich so sond sy an eim zinstag vor mittag dehein
+<lb/>ops kouffen an miner herren urloub by dem eid. – Und die, so sênnf machen, die
+<lb/>sond da by schwerrren, das sy darjn nitz thûn sölleñ dann sênnfsomen und win
+<lb/>und das der win gût und gerecht sye.
+<lb/>[31.4] Und disen eid sond mann und wyb swerrren für sich selb, jr kind und
+<lb/>hußgesind. – Sy sond ouch uff keinen tag jn der wochen weder vor dem spittal,
+<lb/>am <placeName>Fischmerckt</placeName> noch sunst an keinem andern ånnden gantz nützit uff fürkouff
+<lb/>uffkouffen.
+</p>
+        <p><lb/>[32] Dis ist der hodlen eydt, so vaßmis veil hond.
+<lb/><note>fol. xvj'</note>
+</p>
+        <p><lb/>Jtem die hodel, so vaßmis harjn füren, die sölleñt nüt verkouffen am mentag
+<lb/>ze abent noch am zinstag frü, vor und ee das kouffhus uffgethân wirrt. Und wann
+<lb/>das kouffhus uffgethân wirrt, so mögen sy dann wol verkouffen samenthafft,
+<lb/>by dem vierteil und by dem halben vierteil, by dem fierling und ouch by dem
+<lb/>becher, wie jnen das eben ist.
+</p>
+        <p><pb n="391" facs="0439"/><lb/>fol. xviij [33] Des kouffhus meister eydt.
+<lb/>Jtem der jm kouffhus sol swerren minen herren, der statt nutz und ere zefür-
+<lb/>dern und jren schaden zewenden, des hus und des zolls zewarten und den jnze-
+<lb/>ziehen nach sag des rodels, und was gefalt, jn die bůchssen zestoussen und zů
+<lb/>der statt handen zebehalten – und wenn das gevorderrt wirrt, das er das eim
+<lb/>seckelmeister anntwurtten sol trůwlich und ungefarlich –– und auch, was gevalt
+<lb/>ab vaßmiß, welcherley das ist, davon den lon zenemen jnhalt des rodels, und das
+<lb/>so gevalt, zů gelt bringen und dann sõmlich gelt von stunden an jn die buchsen
+<lb/>stossen, wie sust obgemeldet ist.
+</p>
+        <p><lb/>fol. xviij [34] Diß ist der vischbesecher eydt.
+<lb/>Jtem die vischs geschöwer sond swerren, zů den vischtagen an den visch-
+<lb/>merckt zů gån, die fischs zů beschöwen, und welch ful und des mercktes nit wir-
+<lb/>dig sind, das sy dieselben fisch jn die <placeName ref="loc010214">Ruß</placeName> schütten und dann dieselben fischer,
+<lb/>so da ful fisch hand, einem rätzrichter ald stattschreiber das zů leiden. Die sõllen
+<lb/>dieselben heissen pfennnden jegklichen umb ein pfund.
+</p>
+        <p><lb/>fol. xviiij [35] Der burger eydt.
+<lb/>Welher burger wirrt, der sol swerren, unser statt nutz und ere zefürdern und
+<lb/>jren schaden zewenden, unser stattrecht, jr fryheit und gůtte gewonheit ze hal-
+<lb/>ten und den geschwornen brief zerichten, als verr er an jnn kunt. Und were er
+<lb/>jemans eigen, vor dem schirmen wir jnn nit. Hette er dhein alten kriege uff jm,
+<lb/>des nēmen wir unns nit an. Und hinmenthin thůnd wir jm als eim annndern burger.
+<lb/>Und sol sweren, alle die pūnt, die wir und unser Eitgenossen zů einannndern
+<lb/>hant, stet zehalten, und were, das er vernēme, das jemannt der unsern dhein
+<lb/>annnder gelůpt zů jemannt tette, anders denn wir zwůrent jm jar jn der Cappell
+<lb/>swerrent, das sol er dem rāt leiden, oder sin lib und gůt wār dem rāt verfallen –
+<lb/>und dem rāt gehorsam zesinde. –– Des glichen: min herrn schulth[eis]s[e]n, rāt
+<lb/>und hundert by irem alten loblichen herkommen und stattrecht bliben ze lassen,
+<lb/>wider sy nutzit handlen, tůn noch schaffen getan werden, weder mit worten,
+<lb/>wercken noch mit einichem jn- oder antrag, wie das were, sunders sy regieren
+<lb/>zelassen, wie sy von alterhar kommen sind. –– Des glichen sol eir sin harnisch
+<lb/>und gewer haben, als sich dann eim jeden man zehaben geburt.
+</p>
+        <p><pb n="392" facs="0440"/><lb/>[36] Des stattschreibers eydt.
+<lb/><note>fol. xvii r</note>
+<lb/>Der stattschreiber swerret, eim rât gehorsamm zesind und getrûwlich mit der
+<lb/><placeName>statt</placeName> gelt, bûchern und briefen umbzegand und zewerben und unnser statt Lutzern
+<lb/>nutz und ere zefürdern und schaden zewênden und zû helen, was gebotten wirrt
+<lb/>oder sunst ze helen nôdturftig ist, on alle gevêrde. Und ob deheinerley briefe für
+<lb/>jnn kement, die jnn beduchtent valsch oder argwenig sin an sigeln oder an ge-
+<lb/>schrifft, das sol er an ein schultheissen und rât bringen.
+</p>
+        <p><lb/>[37] Des underschreibers eydt.
+<lb/><note>fol. xviii r</note>
+<lb/>Jtem der underschreiber sol swerren, das er mit unnsern bûchern und brie-
+<lb/>fen, als verr sy für jnn komennt, mit trûw und warheit umbgange und ze helen,
+<lb/>was er darjnn vindet oder was er sunst jn râttes wyse vernimpt, nun und harnach
+<lb/>ewengklich, und unnser statt nutz und ere zefürdern und jren schaden zewênden
+<lb/>und minen herren gehorsamm zessin und warten, diewyl er by unns ist, und
+<lb/>niemant über miner herren bûcher noch die enweg tragen laussen, er sye miner
+<lb/>herren râtten, burger oder gast, ouch nût usser miner herren bûcher oder briefen
+<lb/>abzeschriben âne urlob des stattschreibers oder des schultheissen und daby
+<lb/>minen herren und eim stattschreiber trûwen dienst halten, trûwlich und unge-
+<lb/>farlich.
+</p>
+        <p><lb/>[38] Der hebamman eydt.
+<lb/><note>fol. xviii r</note>
+<lb/>Jtem die hebammen sond swerren, wann sy berûfft werden, es sye von rychen
+<lb/>ald armen, das sy zû denen gån und sy nit laussen engelten, ob dieselben sy vor
+<lb/>nit berûfft hetten, und dann derselben ald denen personen das best und wegst
+<lb/>helffen und râtten zû eim frôlichen anblick, so verr und sy das vermôgen, und sy
+<lb/>nit laussen engelten noch jren weder vyentschafft, nyd, haß, miet noch miet-
+<lb/>wann, sunnder wie vor, jr bests und wegsts zethûn und trûwlich und redlich
+<lb/>zûwarten, als jrem ampt gezimpt, trûwlich und ungefarlich.
+</p>
+        <p><lb/>[39] Dis ist der weibl en eydt, lôn und ordnung. Uff mêntag vor der Uffart anno
+<lb/><note>fol. xx</note>
+<lb/>dominj etc. lxxvij 1.
+<lb/>[39.1] Jtem dis sôllent die weibel swerren: Vorab der statt nutz und ere
+<lb/>zefürdern und jren schaden zewarnen und zewênden und eim schultheissen und
+<lb/>rât zewarten und gehorsamm sin und daby zeheln, zeleiden, fürzûbringen und
+</p>
+        <p><pb n="393" facs="0441"/><lb/>schuldig zugeben, als verr sy jr eidt und ere wist; und daby uff den dryen rätz-
+<lb/>tagen ald so man sunst rät hât, alle vier warten, der <persName>grôß weibel</persName> jn der stuben,
+<lb/>die andern dry vor der râtstuben, und nit on urlob eins schultheissen oder sines
+<lb/>stathalters oder eins râtrichters von dem rât gån, untz das der rât uffstât. Dann
+<lb/>sôllen sy mit eim schultheissen oder sinem stathalter heim gôn. Und was dann
+<lb/>ein schultheis ald ein stathalter oder ein râtrichter jnen dann empfilcht, das ein
+<lb/>rât gerâttschlagett hatt, das sôllen sy angends und so erst sy môgent, volênden.
+<lb/>Deßglich sôllen sy an büssen, by den nûnen, by dem ungelt und jn andern der
+<lb/>statt sachen – das, so jnen empfolchen wirt – gehorsamm und emsig sin, damit
+<lb/>die ding nit vertzogen noch gesumpt werden. Und besunder so sôllen sy sich an
+<lb/>das umbgelt dheins gewaltz annêmen, besunder sitzen und losen, was die
+<lb/>umbgelter jnen empfelchen, dem nach zegan und zewarten, untz das das umb-
+<lb/>gelt uskumpt, ouch den -umbgeltern jn den  sachen, so umb das umbgelt
+<lb/>berûrt, nit zereden noch darjnn wider sy nûtzit ze handlen.
+<lb/><note>fol. xx'</note>[39.2] Jtem wann ouch tag und frômd lûtt hie sind, so sôllent sy alle vier eim
+<lb/>schultheissen ald sinem stathalter und eim rât warten – und jr keiner sol von
+<lb/>der statt gån noch ritten, da er über nacht usbliben wil, one eins schultheis[se]n,
+<lb/>sines stathalters ald râts erlouben – und mit eim schultheis[se]n oder sinem statt-
+<lb/>halter zegân zekilchen, rât und merckt. Und besunder, wenn frômd lûtt hie
+<lb/>sind, so sôllen sy der statt zeichen und rôck tragen.
+<lb/>[39.3] Jtem was schenckwins sy durch die wuchen schencken, den sôllen sy
+<lb/>eimem  sinner an dem sampstag ald davor jngeschrifft geben, der sol das an das
+<lb/>umbgelt bringen, damit man den all wuchen wiß zerechnen. – Und kein win ze-
+<lb/>schencken, er werd sy dann von eim schultheis[se]n ald sinem stathalter oder
+<lb/>den retten empfolchen oder geheissen. – -Und wenn ein alter schulth[ei]s zû
+<lb/>eim nuwen schulth[ei]s[se]n gesetzt wirt, so sollen sy jm uff kein stuben den win
+<lb/>schencken, denn da, da er gsell ist .
+<lb/><note>fol. xxj</note>[39.4] Jtem wo ouch schênckannen uff trinckstuben ald sust sint, dahin sy
+<lb/>den schênckwin tragen, da sôllen sy nit zetisch sitzen zeessen, es wêrde dann
+<lb/>jnen erloubt. Dann so môgen sy das thûn und sunst nit. Und sunnder wann frômd
+<lb/>lût da sind, so sôllen sy helffen zetisch dienen. Und das sy den schênckwin
+<lb/>nêmen sôllen, wo der best win sye, und den selbs schencken und das nit eim wirt
+<lb/>ald den knechten empfelchen zûschêncken, sunnder die schêncke selbs thûn. –
+<lb/>-Und den schenck win nit von den wirtten nemen, da die gest zû herberg sint,
+<lb/>sy haben dan ein fûr bund von gûtem win, so mogen sy den win dann von wirtten
+<lb/>nemen und sust nitt .
+<lb/><note>fol. xxj'</note>[39.5] Jtem<note>Anm. 2. 2 Vgl. oben Nr. 5, die dort in der Bemerkung notierten Stücke sowie hier Art. 32.</note> sy sôllen ouch dheinerley spil thûn noch gelt zûlegen zespilen,
+<lb/>ouch selbs nit scholderen. Sy môgen aber wol andder setzen zescholdern und den
+<lb/>scholder nêmen wie vor. -Unnd was jnen von jr amptz wegen wird, sôllen sy
+<lb/>glichlich miteinandren teilen an all geverd .
+<lb/>[39.6] Jtem<note>Entspricht Nr. 74b Art. 6.</note> sy sôllen ouch eim schultheissen und den râtten uff der gassen
+<lb/>und sunst nach der zimblichkeit zucht und ere bietten.
+<lb/>Ouch<note>Entspricht Nr. 74b Art. 9.</note> so sôllen sy jm rât fûr niemann trôsten noch da trostung werden alß
+<lb/>vor.
+</p>
+        <p><pb n="394" facs="0442"/><lb/>Und<note>Vgl. hier Art. 23 Nachtrag e–e, Art. 43 und Nr. 340 Art. 54.</note> wann es jn der nacht vast weiget, so sôllen sy uff stân und durch die statt
+<lb/>gân, ouch wachen und rûffen: „Hütten fürs und liecht, das ûwer gott behütt! “ –
+<lb/>–Und by dem eid, dz sy dann die der stat lûffer sint, ouch uff wecken sôllen
+<lb/>ze wâchen. Doch so sôllen die wechtter sy ouch wecken. Und wann es weigt, es
+<lb/>sig tags old nachtz, so sôllen sy by jren eiden zû den schmiden gann und den
+<lb/>gebietten, nit me schmiden, bys dz der wind gelitt, by jren eiden –.
+<lb/>[39.7] Jtem<note>Entspricht Nr. 74b Art. 4 (mit Modifikationen).</note> sy sôllen ouch alle halbe jâr jr stab vor rât uffgeben und dann <hi rend="italic">fol. xxij</hi>
+<lb/>umb den dienst pitten und denn erwarten, ob sy wider empfangen werden oder
+<lb/>nitt. –Und ob eim urloub geben wird, sol keiner frâgen, war umb dz beschechen
+<lb/>sig, doch so sol das, dz eim urloub geben wird, an sinen eren dehein schad sin –.
+<lb/>[39.8] Diß ist der lon, so man jnen geben will:
+<lb/>Jtem man wil jegklichem weibell zum jâr für all ansprâchen uß dem seckel
+<lb/>zelon geben vierzig pfund und dartzû ein jâr rock für siben pfunt. Und die
+<lb/>vierzig pfunt sol man jnen geben alle fronvasten, zû yegklicher zehen pfunt,
+<lb/>und damit sol jnen gelônet sin.
+<lb/>Jtem dartzû so sol man jnen geben an unnsen Frôwen âbent jn der vasten<note>März 24 („Musegger“ Umgang). – Zu den an diesem Tag verteilten Fischen vgl. RQ LU 1/1 Nr. 83 sowie oben Nr. 154.</note> <hi rend="italic">fol. xxij</hi>
+<lb/>allen vieren ein teil fischen als den retten. Den môgen sy miteinanndern teilen.
+<lb/>Dartzû sol man jegklichem uff dann ein mäs win gebenn.
+<lb/>Jtem was jnen ouch gefelt umb schenckwin, scholder, von der allmend, ouch
+<lb/>turnlôsinen, von burgern ußerûffen, von pfründen ald annder frônder zûvâllen,
+<lb/>das sol jnen ouch werden und gelangen.
+</p>
+        <p><pb n="395" facs="0443"/><lb/>fol. xxij [40] Der statt werchmeister, murer und zimmerlütt, eydt.
+<lb/>Die werchmeister sond swerren, miner herren nutz und ere zefürdern und
+<lb/>jren schaden zewenden und mit miner herren büwen und werchgeschieer mit trûw
+<lb/>und warheit umbzegan und keyn nüwen buw anzefahen an eins buwmeisters
+<lb/>wissen und willen und rât – und jr werchgeschieer trûwlich zûsamenn halten und
+<lb/>das ân eins buwmeisters erlouben nieman zelyhen und an dheim anndern ênde
+<lb/>zebruchen, dann an jrem dienst an jrem werch – und ouch zû der <placeName>statt</placeName> büwen zû
+<lb/>lügen und dhein buw zûverdingen, by dem eid – das sy dhein holz, das gût
+<lb/>zebruchen ist, zû abholz thun noch nieman geben, es sye eim buwmeister noch
+<lb/>anndern, sunder sômolich holz wider an der <placeName>statt</placeName> nutz und buw bruchen
+<lb/>getrûwlich und ungefarlich. Sy sôllen ouch trûwlich zû der statt knechten und
+<lb/>werchlütten lügen und die anwisen zewerchen an der statt werch mit gûten
+<lb/>trûwen. Und ob die knecht das nit thûn ald das jnen ettwas argwênigs begegnete,
+<lb/>das sôllen sy eim buwmeister by jren eiden leiden.
+</p>
+        <p><lb/>fol. xxij' [41] Der statt pfiffer eydt.
+<lb/>Jtem die statt pfiffer sond swerren, miner herrn und der statt nutz und ere
+<lb/>zefürdern und jren schaden zewenden und nit von der statt zegân noch zefaren
+<lb/>zeroß oder zefuß an miner herrn urlob und miner herrn schilt nienen zeversetzen
+<lb/>noch zepfand geben oder verkouffen und eim rât gehorsamm zessin, als lang er
+<lb/>by unns und unser knecht ist – und ob er an jemanz ûtzit zesprechen gewunne,
+<lb/>das recht vor minen herrn zenêmen, min herrn wisen jn dann fürer, und an dem
+<lb/>rechten ald was urteil gibt, ein benügen zehaben an weigern und appellieren –
+<lb/>und minen herrn zewarten ze sant Johanss tag und ze Wiennnecht, ouch jn unser
+<lb/>meß und ze Faßnacht, deßglich jn reisen.
+</p>
+        <p><lb/>fol. xxijj [42] Der statt zoller under den toren eydt.
+<lb/>Jtem die zoller undern toren sôllent sweren, mit der burger gût mit trûw und
+<lb/>warheit umbzegan und sin best zetûn und sin wegst – und, was jm wirrt, angends
+<lb/>zeangesicht des, der jm den zoll git, jn die büchssen zestôssen und nieman usze-
+<lb/>laussen varen one worzeichen und den zoll all sambßtag an das umbgelt zeweren,
+<lb/>etc. – und den zoll nach sag des rodels jnzenêmen und des gevarlichen niemant
+<lb/>zeschênken und des zolls zewarten trûwlich und ungevarlich – doch so mögen
+<lb/>sy vier oder sechs haller hie vorbehalten, damit sy den lütten hinus zegeben
+<lb/>haben, sol jnen an dem eid nûtzit schaden – alles getrûwlich und ungefarlichen.
+<lb/> Und sy sôllen den zol von burgren und gesten nemen. Und wer den nit gitt, dz
+<lb/>sôllen sy by jren eiden den umgelttren leiden<hi rend="sup">–a</hi>.
+</p>
+        <p><pb n="396" facs="0444"/><lb/>Jtem der zoller an der Emenn sol ouch sovil witter swerren: das er von allen fol. xxiiij
+<lb/>denen, so über die bruggen ald durch das wasser varen, gänd ald rittent, das er
+<lb/>den zoll von jnen nēmen und des nieman nūtt schēncken, by dem eyd – und das
+<lb/>er den zoll all monot am sampstag den ungeltern anntwurten.
+</p>
+        <p><lb/>[43] Der statt wechter eydt.
+</p>
+        <p><lb/>Jtem sy sond swerren, allnacht uff die wacht zegän zefürgloggen und dan- fol. xxv
+<lb/>nenthin, so die angänd, die gēng zethünd und alle stunden zemelden allenthalben
+<lb/>jn der statt und den wechtern zerüffen uff den türnen alle stunden. Und welhe jm
+<lb/>nūtt entsprech, das sy das den ungeltern sōllent fürbringen und leiden. Und weller
+<lb/>ye die gēng thūt und widerumb jn die stuben kumpt, das sich derselb nit legen
+<lb/>sol, er wecke dann vorhin sin gesellen, das er uff stand und enweg gang, by dem
+<lb/>eyd. Und wenn es wind sye ald sorgklich von winds wegen, das sy dann beide
+<lb/>usgangen und rüffen, das man hütte des fürs und liechts, das unns gott behütt, als
+<lb/>dann nödturftig sye, als lanng, untz der wind dann zemäl uff höre, on gevērd.
+<lb/>Und wider ab der wacht zů gōn zů spittal gloggen ald so man den tag wol kiesen
+<lb/>mag, on gevērd. – a–a Und ouch by dem eid: wann es weigt und sorgklich ist wintz
+<lb/>halb, dz sy dann den winsticher, ouch der stat weibell uff wecken sōllen, da mit
+<lb/>ouch helffen wachen–a. – b–b Sy sōllen ouch, wan die glogg verschlecht und die
+<lb/>wachter mit dem horn oder mit der trumeten nit angent blasent und die stund
+<lb/>melden, das leiden den umgeltern umb den schilling – des glichen wan die
+<lb/>scharwächter ab der wacht giengen, ob sy die, so nach mitternacht wachen
+<lb/>sollen, nit wackten, ouch leiden umb j lib., oder die, so wachen sond, es sy vor
+<lb/>oder nach mitternacht, nit wacheten als sy aber zetūn schuldig weren, ouch ze
+<lb/>leiden–b.
+</p>
+        <p><lb/>[44] Die uff dem <placeName>Lūgislannd</placeName> eydt.
+</p>
+        <p><lb/>Jtem die uff dem <placeName>Lūgislannd</placeName> sond swerren, allnacht zů der spittal gloggen – fol. xxv'
+<lb/>a–a die uff dem Nūwen turn jm sumer umb die nūny und von des helgen Crūtz-
+<lb/>tag hin biß zum andren umb die sibny–a – angends uff den turn zegän und da
+<lb/>sin halbe nacht zewachen, die stunden mit dem horn zemelden und den wech-
+<lb/>tern, so uff den bruggen stopffen, zů entsprēchen – und als dick und einer, so
+<lb/>die wacht hāt, den wechtern nit entspricht, so mēngen schilling sol man eim an
+</p>
+        <p><pb n="397" facs="0445"/><lb/>sim lön abschlahen – und das für zemelden mit horn und gloggen, als von alter
+<lb/>harkomenn ist, und nit ee ab dem turn zegân, dann so man zü dem spittal frů
+<lb/>lüttet, und den tag und nacht zü blässen und darjnn sin best und wegst zethün,
+<lb/>der <placeName>statt</placeName> nutz und ere zefürdern und jren schaden zewenden trüwlich und unge-
+<lb/>farlich.
+<lb/>-Und mit sunderheit: Wann für vor der stat uff gat, dz sollen sy mit dem
+<lb/>hornn melden. Des glich, ob sy sechen jn der stat, es sig groß röch old anders, dz
+<lb/>zů besorgen, dz es für wer, dz sollen sy ouch mit dem hornn melden. Wo sy aber
+<lb/>sechen dz für jn der stat zů dem tach us brünnen old sust schinbar, dz sollen sy
+<lb/>mit der glogen melden-. – -Und al stunden uff dem thurnn umb gan und us- und
+<lb/>jnwendig besechen, wz arwenig ist, dz zů melden, wie ob städ-.
+<lb/>-Witer ist angesechen: so bald die glogg verschlecht, die selb stund dann
+<lb/>angentz mit dem horn old trumeten zemelden. Welcher das ubersicht, er sy uff
+<lb/>dem <placeName>Lügisland</placeName> oder uff andren türnen, sol verfallen sin j ß-. -Und sollen nit uff
+<lb/>den betten noch darneben ligen-.
+<lb/>-An welchem aber die wacht ist, es sy vor old nach, der selb sell nit uff dem
+<lb/>bett noch darneben ligen, sunder jm turn umbgan zů den pfenster usß sechen und
+<lb/>lügen alletthalben jn die statt, ob sy utzit sechen oder horren – das dann angentz
+<lb/>zemelden, ob es zů solichem [noch] reichen wurde, darus dann schad geberen
+<lb/>möcht-.
+<lb/>-Die uff dem Lügislandt sollen den wechternn uff der bruggen, wan sy
+<lb/>stopfent, angentz entsprechen mit dem hornn. Und demnach angentz sollent die
+<lb/>uff dem Nüwen turn uff sy mit der trumet melden und inen entsprechen. Ob aber
+<lb/>die uff dem Lügislandt das stopfen uff der brugg nit meldetin, nützit minder so
+<lb/>sollent die uff dem Nüwen turn sy melden mit der trumet-.
+</p>
+        <p><lb/>fol. xxvj [45] Der fürbesecher eydt.
+</p>
+        <p><lb/>Jtem die fürbesecher sond swerren, das sy das für allwuchen zwürent be-
+<lb/>sechen untz ze Ostern und dennenthin zwüren, untz es ein rât ändert. Und wo sy
+<lb/>ützit argwenigs sechen, das schaden bringen möcht, das sond sy heissen dennen
+<lb/>thün by zehen schillingen. Jst das nit bescheen, so sy wider dar komennt, das
+</p>
+        <p><pb n="398" facs="0446"/><lb/>sõnd sy leiden, das man die pfende. – Vindent sy dhin brett vor dem offen, das
+<lb/>sõnd sy ouch gebietten, dennen zethünt by zehen schillingen. Und sechent sy
+<lb/>yeman jn keim stuben offen bachen, das sõnd sy verbietten by eim pfund. –
+<lb/>Fundent sy aber holtz jm offen oder für nach vesper zyt oder das kein wasser jm
+<lb/>züber wåre, der jegklichen mögen sy pfenden umb dry schilling. Die bûs ist denn
+<lb/>jr, etc. – Diß stât jn dem grünen bûch ze vordrest.
+</p>
+        <p><lb/>[46] Winziecher eydt und lon.
+<lb/><note>fol. xxvj'</note>
+</p>
+        <p><lb/>[46.1] Jtem die winziecher sôllen swerren, kein win jnzelegen noch jnze-
+<lb/>ziehen, es sye jnen dann vor erloupt von dem, der den bõsen pfennig uffnimpt,
+<lb/>und keinen win jnn die schiff zeziehent, denn mit des sinners rât. Und sôllent
+<lb/>ouch keinen win nienahin legen noch ziehen, er sye dann vormâlß geschetzt,
+<lb/>denn mit des sinners rât. Und niemant kein win zekouffen. Und by demselben
+<lb/>eid: zeleiden, wo sy vernåment, das jemant selber win jnlege oder ob jemant ann-
+<lb/>ders den lûten win jnleitte, einem sinner oder râtzrichter, das man die darumb
+<lb/>kõnne gestrâffen unnd unns der bõs pfennig damit nût abgang – und nieman
+<lb/>keinen win uß den fassen zeziehen, einer geb jnen dann den win mit siner
+<lb/>hannd.
+<lb/>-Jtem sy sôllent ouch allen den win, so jnen wirt, es sig von den winfüren
+<lb/>old von andern, so den win kouffent, mit ein andern teilen und jegklichem sinen
+<lb/>teil heimtragen, es sig dann sach, dz sy alle einhellyklich des mit ein andern
+<lb/>trinckent. Das mögent sy wol tûn und sust nit.
+<lb/>-Witer hand min herrn by verlierung ir ampter gesetzt, das die winziecher
+<lb/>-vor jemanan dhein win nemen nemen sol. Wel aber jnen jeman gûtwillig win
+<lb/>geben und schencken, der mag jnen, so vil der win wert ist, gelt dar für geben.
+<lb/>Da mogen sy nemen. Doch sels jnen nieman schuldig sin.
+<lb/>[46.2] Jtem und diß ist der winziecher lôn: Wo si win ussern schiffen ent-
+<lb/><note>fol. xxvij</note>
+<lb/>laden und den lûten jnlegen jn der statt, sond sy von eim som zelân nemen sechß
+<lb/>haller und nit me. Wo sy aber die seil bruchen müssent, den win jnzelaussent, da
+<lb/>sôllen sy zelôn nemen von eim som acht hallen. Und von dem win, so sy am
+<lb/><placeName>Fischmerckt</placeName> entladen und eim heim zû sim hus fürent und jnlegent oder jn die
+<lb/>schiff, enweg zefüren, darvon sond sy jren lon nemen, als von alter harkomenn
+<lb/>ist. Und wann sy den wagenlûten die wågen ald karren an dem Vischmerckt ent-
+<lb/>laden uff die <placeName>Blatten</placeName> – .
+</p>
+        <p><pb facs="0447"/><pb n="400" facs="0448"/><lb/>[50] Der statt l̄ouffer eydt.
+<lb/>Jtem der <placeName>statt</placeName> l̄ouffer sol swerren, zeheln, was zeheln ist, und mit der statt
+<lb/>zeichen und b̄uchssen mit tr̄w und warheit umbzegan, das nit zeverkouffen noch
+<lb/>zeversetzen ald zevera̤ndern, und minen herren gehorsamm zessin und zewarten
+<lb/>getr̄wlich und ungevarlich – und kein brief mit miner herren briefen zetragen,
+<lb/>ein schultheis oder ein ra̤t hab den vor geho̤rt und erloupt – a- und niemann kein
+<lb/>louff von der statt t̄un noch durch sich selb, es werd jn dann vor erloupt – und
+<lb/>ouch by dem eid: wann es vast weigt, dz sy uff standen und wachen, wie der statt
+<lb/>knecht-a.
+</p>
+        <p><lb/>[51] Des sigristen eydt.
+<lb/>Jtem ein sigrist zur Capel sol swerren, der statt und der kilchen nutz und ere
+<lb/>zefṳrdern und jren schaden zewa̤nden und zewarten und z̄u der kilchen ḡut
+<lb/>zel̄ugen, zewarten, das das nit vera̤ndert werd, und darumb rechnung zgegeben
+<lb/>und darjnn sin aller best und wegst zeth̄un, getr̄wlich und ungefarlich, es sye mit
+<lb/>l̄uten ald anderm, uber das wetter und das fṳr und derglich, als andder sigrist
+<lb/>vor ouch getha̤n hant, volbringen. a- Und ob er sech old vernem ettwas argkwe-
+<lb/>nigs old der kilchen ḡuts ettwas entpfr̄omdet oder geendert wurd, das er das by
+<lb/>dem eid einem ra̤tzrichter oder stattschriber leiden sol-a.
+</p>
+        <p><lb/>[52] Der schiffl̄uten eydt, so gan Ure farent.
+<lb/>Jtem die schiffl̄ut, so gan Ure farent, sond swerren, das einer z̄u der wuchen
+<lb/>nit me ḡuts gan Ure ald uber see fṳre dann acht mṳtt schwer ḡutz ald zwen mṳtt
+<lb/>haber fṳr ein mṳtt schwer ḡutz, als vil als sich die acht mṳtt schwer ḡutz
+<lb/>gebṳrent, und nit daruber. Dartz̄u mag einer zwey fierteil va̤smis fṳren allerley
+<lb/>oder einerley. – Und by demselben eyd: was wins sy von Ure bringent jn den
+<lb/>na̤wen ald schiffen, er sy jr oder ander l̄uten, das sy den nit ṳf den schiffen ald
+<lb/>na̤wen laussen tragen noch z̄uchen, ee das ein sinner daruber kumpt und jn ge-
+<lb/>sicht, als das bi̤shar recht und gewonlich gesin ist. Und sol ye einer den anddern
+<lb/>leiden, by dem eyd. Sy sol̄len ouch ein burger und sin ḡut vor eim gast laden und
+<lb/>verggen, getr̄wlich und ungefarlich.
+</p>
+        <p><pb n="401" facs="0449"/><lb/>fol. xxxr [53] Des tottengrebers eydt und lon.
+</p>
+        <p><lb/>Jtem man sol jm geben von eim kint untz an sechß jâr ein plapphart und
+<lb/>darüber untz an zwölff jâr zwen plapphart und darüber untz an nüntzehen jâr dry
+<lb/>plapphart und dann darüber von eim vier plapphart. Doch wo er groß stein
+<lb/>lupffen und legen muß, sol man jm ouch desterbas lonen, nach dem und er arbeit
+<lb/>gehept hätt – und das man jm den lon bar ån verziechen geben sol. Und wêr das
+<lb/>nit thût, den sol ein stattknecht pfenden, und der pfandlon und was darüber gât,
+<lb/>sol uff die pfand gån, biß das dem tottengreberg für und umb sin lon gnüg be-
+<lb/>schicht. – Und sol swerren, die lûtt jn gütter tieffy zegraben, das darvon nit schad
+<lb/>komm, wie das sin ordnung wißt, getrûwlich und ungevarlich – das ist, das er sy
+<lb/>begraben sol jn sômlicher tieffe, das ob dem bomm das grab ob andertthalb elen
+<lb/>hoch bis uff das ertrrich sin und also gemacht werden sol.
+</p>
+        <p><lb/>fol. xxxj [54] Der saltzlûten eydt.
+</p>
+        <p><lb/>Jtem die saltzlût sond swerren, was saltzes sy jm kouffhus kouffen oder an
+<lb/>der <placeName>Egg</placeName>, da sond sy das umbgelt jm kouffhus laussen. Was saltzes sy aber
+<lb/>Zürich ald anderswa kouffent, jst denn, das sy ein meß gantz verkouffen, so
+<lb/>sol yetweder, der da koufft ald verkoufft, geben ein pfenning. Und sol der, der
+<lb/>verkoufft, denselben pfenning jn nêmen und den pfenning und den sinen wêren
+<lb/>by dem eyd jn unner kouffhus. Sy sôllent ouch fürbas hin kein ruch saltz uß-
+<lb/>messen, es werde jnen denn vor erloubt von eim rât. Und von einer schiben sol
+<lb/>man dry angster geben.
+</p>
+        <p><lb/>fol. xxxj [55] Müller wagmeister eydt.
+</p>
+        <p><lb/>Jtem der wagmeister sol swerren, mit miner herrn und der lûten gut mit trûw
+<lb/>und warheit umbzegân und ein gemeiner <persName>weger</persName> zessin und die gericht recht geben
+<lb/>dem armen als dem richen und den burgern und den gesten als den müllern und
+<lb/>die müller jren lôn laussen nêmen, als die ordnung wißt – und ob ûtzit argwenigs
+<lb/>für jnn kumpt oder er vernimpt, das er das an min herrn bringen sol – und daby
+<lb/>mit miner herren und der lûten gut mit trûw und warheit umbzegân. Und was sy
+<lb/>malen denen, so jnn Hoff ze kilchen gehôren, das sôllen sy alles wegen us und jn
+<lb/>und den lûten jr gewicht geben. Und ob jeman frônder, so by jnen malen, und
+<lb/>die begeren, jren kernen und mel zewegen, so sond sy das ungewegen nit maln
+<lb/>by dem eyd – und den eyd, so sy vor dem mülemeister vor gesworn, daby sol
+<lb/>ouch das bestân. Sy sôllen ouch by dem eyd den lûten jr mel reden und usbe-
+<lb/>reiten, als das die lûtt jnen bevelchen, und das mit dem mel jn eim sunndrigen
+<lb/>sack wegen und den lûten das volgen lâssen. Wann sy ouch den lûten jr korn
+<lb/>rellen, so sôllen sy den kernen ouch an die wâg tragen und wegen als den anddern
+<lb/>kernen.
+</p>
+        <p><pb n="402" facs="0450"/><lb/>[56] Der pfister eydt.
+<lb/><note>fol. xxxij</note>
+</p>
+        <p><lb/>Jtem die pfister sond swerren, das sy nit früer uff stân söllent zebachen, denn
+<lb/>so man zů den <placeName>Barfüssen</placeName> mettj lůtt. Und sond zem tag und zernacht nit mer
+<lb/>bachen denn zwůrent, jnen wurt dann von eim schultheissen und rât zebachen
+<lb/>fürer erloupt. Von Ostra untz ze sant Frenen tag so sond sy für zechne hin tags
+<lb/>nit anfachen zebachen. Und von sant Frenen tag für echtne hin sond sy nit an-
+<lb/>fachen bachen. – Und wenn einer gebacht, was glůt einer denn macht, die sol er
+<lb/>lân ligen ein tag und nacht, ee ers jenenthin trag. Und welcher mit sprůwer heitzt,
+<lb/>wenn denn einer die velsch ußzielt, das sol er zů stund an löschten mit wasser.
+<lb/>a–Was auch ye eim zebachen gegeben wird, das sol er jmm besonders bachen
+<lb/>und nit under einandren das gůt vermischen und jedem das, so eir jm geben hât,
+<lb/>wider kerren, und das sin und nit frõmdtz, noch ander lůten über antwurtten, da-
+<lb/>mit nieman das sin entpfrõmdet und entzuckt werd.
+</p>
+        <p><lb/>[57] Des seevogts eydt von Sempach.
+<lb/><note>fol. xxxij^{r}</note>
+</p>
+        <p><lb/>Ein seevogt swerret: Des ersten, mit miner herrn gůt mit trůwe und warheit
+<lb/>umbzegend und uff den see zefaren mit den vischern und alle die vische, die sy
+<lb/>vachend, mitnamenn balchen und bůndelin, zezellen und an die beyglen zeschla-
+<lb/>hen und jn sinen gegen rodel, den er dann gegen den vischern hân sol, als das jn
+<lb/>der vischer ordnung stât, zeschriben und das gelt, so jm die vischer von miner
+<lb/>hern wegen umb fisch gebent, niema zůverbruchen noch das zů vertůnde, sunnder
+<lb/>dasselbe gelt allen monat oder ee, ob er wil, unserm seckelmeister anntwurtten
+<lb/>oder an die end, dahin das min herrn heissent. Und wenn er also zům monat harjn
+<lb/>gan Lutzern und rechnung geben wil, so sol er das den vischern kund thůn, das
+<lb/>die, so sy dartzů mit den rodel ordnent, als das der vischer ordnung ouch wyset,
+<lb/>ouch harjn komennt und by dem seckelmeister und den rechnungen syent. – Und
+<lb/>das er by demselben eydt nieman kein gam heisse oder lausse anlegen, er
+<lb/>sye, wer der wölle, uff kilchwyhinen, an hochzytten und an ersten messen, sy
+<lb/>wöllentz denn betzalen, damit sy minen herrn verrechnet und betzalt werden,
+<lb/>danne er sy alle zellen, darjnn niemantz schonen und minen herren verrechnen
+<lb/>sol. – Er sol ouch nit mer dann vierundzweintzig berren und sechßzehe netzen
+<lb/>setzen. Und wa er mit den netzen der balchen jnnen wirrt, da sol er wychen. Was
+<lb/>er ouch balchen jn netzen facht, die sol er ouch anschlachen und schriben und die
+<lb/>eim seckelmeister verrechnen und betzalen. Er sol ouch by dem eydt jm balchen
+</p>
+        <p><pb n="403" facs="0451"/><lb/>leich kein netzen setzē – als die vischer. Und was er argwenigs vernimpt, sicht,
+<lb/>hört oder von den vischern vernimpt oder jnnenen wirrt, anders denn jr eydt und
+<lb/><note>fol. xxxij</note>ordnung / wyset, das sol er by sim eydt eim seckelmeister leyden. –  – Und sol
+<lb/>dhein schult[ei]s noch dhein seckelmeister gewalt haben sol, dheinerley ob-
+<lb/>gemelter articklen nach- noch abzelassen one eins geseßnen ratz wüssen und
+<lb/>willen.
+</p>
+        <p><lb/>1 Art. 58.
+<lb/><note>fol. xxxij</note>[58] Diß ist der vischer eydt von Sempach
+<lb/>Item diese ordnung sollen die fischer zů Sursee und Sempach swerren: Des
+<lb/>ersten, so sollen z swerren, mit miner hern gůt mit trůw und warheit umbzegänd
+<lb/>und das gelt all vierzehen tag dem seevogt bar zegeben. Und was gelts sy zů
+<lb/><placeName>Basel</placeName> lösent oder an andern ënden, das sollen sy nit verwechsslen, besunder
+<lb/>also dem seevogt zeanntwurten, sy mögen dann gold darumb kouffen, das
+<lb/>mögen sy wol thůn. – Ouch so sollen sy kein garn anleggen, es sy wër der well,
+<lb/>schultheis, vögt, priestern, seevogt, uff kilchwichinen, hochzyt ald andern,
+<lb/>wann das man die visch betzalt. Dann was vischen sy von balchen und bůnde-
+<lb/>linen vachent, es sye jn garnen, jn netzen ald sunst, die sollen sy alle dem seevogt
+<lb/>vorzellen, verrechnen, ouch an die beylen schlan und jm die zů unssern handen
+<lb/>betzalen. – Und sollen die vischer zů Surseëw einen rodel haben und die von
+<lb/>Semppach ouch einen, ouch der seevogt einen gegen jnen. Darjn sollen sy schri-
+<lb/>ben, wie vil vischen sy vahent, als an den beylen angeschlagen ist. Und sollen
+<lb/>die vischer zů Sursee und Sempach an jetwedrem ënd einen dargeben, der das
+<lb/>schrib und den rodel hab, also wenn ein seevogt harjn gan Lutzern all monat gåt,
+<lb/>das gelt eim seckelmeister zeanntwurten und mit jm rechnen wil, das dann die
+<lb/>zwen mit den rôdlen mit dem seevogt harjn gån, by der rechnung sin. Und sol die
+<lb/>rechnung uß den dryen rôdlen vor eim seckelmeister beschechen. Und den
+<lb/>zweyen sol yegklichem von der fart und rechnung dry schilling haller zelôn wer-
+<lb/>den. – Und by dem eyd so sollen sy die visch nit ab dem see füren noch niena
+<lb/>verhalten, untz das sy dem seevogt fůrgezelt und an die beylen geschlagen wer-
+<lb/>den. Ob aber der seevogt nit by den garnen gesin mag und er jnen das erloupt, so
+<lb/><note>fol. xxxij</note>mögen und sollen sy die visch selber zellen und / by dem eydt das dem seevogt
+<lb/>sagen und das an die beylen schlachen. – Ouch by dem eyde: Wann sy summer
+<lb/>garn zů den füren ziehen, was balchen sy vachent, es sy jn garnen ald netzen,
+<lb/>sollen sy eim seevogt vorzellen und anbeylen. Und wann sy mit denselben gar-
+<lb/>nen und netzen der balchen jnnen werden, so sollen sy mit demselben geschie-
+<lb/>wichen. – Und jn dem leich so sollen sy dhein netzen setzē  – noch mit dem garn
+<lb/>nit ziehen. – Und yegklich garn sol nit mer denn vj  berren und sechß  netzen
+<lb/> – und iiij balcharen setzē, by dem eydt. – Und sol yegklicher vischer den
+<lb/>andern leiden, by dem eydt, einem seevogt, ob er ùtzit argkwenigklichen vom
+</p>
+        <p><pb n="404" facs="0452"/><lb/>annern, sech, hort ald vern̄, anders denn obstāt und ditz ordnung wißt, ge-
+<lb/>trūwlich und ungefarlich.
+<lb/>Jtem und was vischen sy also gevachent und die vom seevogt gezellt, ange-
+<lb/>beylet und angeschrieben werden, mögen sy dann fūren, war si wend, und ver-
+<lb/>kouffen, mit wem sy wend, des glichen was sy vachent, als hecht, egly, trischen
+<lb/>ald annder derglichen visch, darumb sōllen sy dhein rechnung geben noch die
+<lb/>betzalen, ußgenomenn die balchen und bündelin, die sōllen sy anschlachen und
+<lb/>betzalen, wie sy die ye von unns kouffent und alß obstāt. Doch sol ein seevogt
+<lb/>yegklichem garn allwuchen, wann sy zū see faren fünfzig balchen lasßen, die
+<lb/>sōllen sy nitt verrechnen und nit me sōllen sy unverrechnet nēmen. -Und sōllen
+<lb/>geben umb ein hundert balchen -umb ij pla- und umb ein hundert bündely-
+<lb/>-ouch ij pla-. - -Und dz deheiner ein knecht han sol, sunder mögen sy die, so
+<lb/>dz clein gschir bruchen, berūffen, dz die selbigen jnen sōllen helfen ziehen-.
+<lb/>-Jtem sy sollen ouch die netzen nit witer setzen dann so wyt, so ein netz vom
+<lb/>ror hinuß gelangen mag, und sollen nit / zwo aneindren setzen. Des glichen mo-
+<lb/>gen sy schnūr setzen, doch jedes nit me dann zwo schnūr. Und wann ein sevogt
+<lb/>ye zezüchen gūt bedunckt, das sy als dann mit den garnen zūchen sollen, by den
+<lb/>eyden, den sy getan hand.
+<lb/>Witer die, so das klein geschirr gebruchen oder werben, sollent es selbs wer-
+<lb/>ben. Und welcherr das nit tūn wolt, die sollent von dem geschir sin.
+<lb/>Jtem die vischer uff dem sew sollen ouch dhein nūw schif machen, dann die
+<lb/>sy selbs uff dem sew fūren wollen, und nit verkouffen, die jenan ein halb mil
+<lb/>wegs umb den sew stand-.
+<lb/>-Jtem die vischer sollen och dheim krettler kein visch geben, vor und e die
+<lb/>gezelt sind. Wenn dz beschiht, so mogen sy jnenn wol geben.
+<lb/>Jtem die vischer sollen och die cleinnn visch nit verkoffen. Und wa sy der
+<lb/>jnne werden, dz sy bi iren eiden nit darzū ziehen, sonnder von dannen faren.
+<lb/>Und wz vischen sy dannocht der cleinnn fachent, die sollen sy eim sevogt ant-
+<lb/>wurten.
+<lb/>Jtem alle die, so uff den se varennd und netzen, berren, schnūr old anderß
+<lb/>setzen und sich damit werbent, die sollen alle an heilgen sweren, ditz ordnung
+<lb/>zu halten und der nach zū komenn und zū geleben.
+<lb/>Und wann die vischer von Surse und Sempach uff den se varennd und mit den
+<lb/>garnen ziechnd, so sōllen sy bi ein andern bliben, damit ein sevogt sy bi ein /
+<lb/>andern möge ergriffen. Und dz nieman, er sig meister old knecht, die visch nit
+<lb/>zellen sōllen, vor und e sy ditz ordnung zu haltenn gesworn hand. Und wann sy
+<lb/>die visch zellen wollen, sollen sy vor eim sevogt rüffen und sollen jm die visch
+<lb/>jnmasßen vorzellen, dz er wisß, wz sy zellen-.
+<lb/>-Deßglichenn so sol och ir dheiner kein garn nit verkoffenn noch veraber-
+<lb/>wandlen in keinen weg, sonder ob ir einer sin garn nit behaltenn noch diser ord-
+<lb/>nung geleben wōlt, der sol für min herrn kerenn und dz uffgeben-.
+</p>
+        <p><pb n="405" facs="0453"/><lb/>fol. xxxv' [59] Der von Äntlibüch eydt.
+<lb/>Jtem die von <placeName>Entlibüch</placeName>, welhe ob vierzehen jaren alt unnd mans namenn
+<lb/>sint, die söllent schwerren, einem vogt zů <placeName>Entlibüch</placeName> jn namen der statt Lutzern
+<lb/>getrůw, gehorsamm und gewärtig zessin jn allen sachen und darby der statt
+<lb/>Lutzern stattrecht, jr fryheit und gůtte gewonheit zůhalten und jr statt nutz, ere
+<lb/>und fromem zefürdern und jren schaden ze warnen und zewëndenn, als andder jr
+<lb/>burger zů Lutzern – und sunnderlich mit jren gerichten jm land zů Äntlibüch, das
+<lb/>die redlich besetzt werden und für sich gehalten, als nutzlich und nödturfftig ist
+<lb/>der statt Lutzern und dem land Äntlibüch – und daby, ob sy sechent yemant
+<lb/>argkwënicklich durch das land fůren oder ob man da yemant vachen und usser
+<lb/>miner herren gericht und gebiëtt fůren wölte oder ob yeman der statt Lutzern ald
+<lb/>dem land Äntlibüch an jren fryheitten, altem harkomenn bekrencken ald schaden
+<lb/>zůfügen wöllt, da söllen sy alle zůlouffen und geschrey machen mit mund oder
+<lb/>mit gloggen, da einanddern helffen, das sōmlicher schad gewendt werd, und
+<lb/>dieselben, so den schaden thūn wöllen, vachen, die ald den einem vogt zů der
+<lb/>statt Lutzern handen anttwurten – ouch wār sach, das sich dhein krieg oder miß-
+<lb/>hellung machte ald ufferstünde, da söllen sy trůwlich zůlouffen, scheiden und
+<lb/>frid machen und die sachen zů gůtem bringen, one all akust, soverr sy vermögen
+<lb/>– und das jr keiner den anddern noch nieman, so minen herren von Lutzern zů
+<lb/>versprëchen stât, uff kein frōmd gericht laden sol, sunnder yegklicher von dem
+<lb/>anddern recht zenëmen an den ånden, da er sitzt, er werd dann von minen herren
+<lb/>fůrer gewyst – und das jr keiner jn krieg louffen sol durch keinerley sach willen
+<lb/>fol. xxxvj / one gunst, wissen und erlouben miner herrn von Lutzern. – Und wer ouch
+<lb/>yëmant, der harwider tâtte ald wurbe, wie und als obstât, und besunnder das der
+<lb/>statt Lutzern ald dem land zů Äntlibüch an jrem harkomenn und gerechtig-
+<lb/>keiten schaden ald abbrůch beschehen ad bringen möcht, wer ald welhe das
+<lb/>vernëmen und jnnen werden, die söllen das angends und one vertzug einem vogt
+<lb/>sagen und leiden, by den eiden, so dann yegklicher gesworn und gethân hât,
+<lb/>getrůwlich und ungefarlich.
+</p>
+        <p><pb n="406" facs="0454"/><lb/>[60] Der wirtten eydt.
+<lb/>[60.1] Jtem die wirt sond swerren, allwuchen jr ungelt den ungeltorn
+<lb/>zewëren oder mit jr willen fürer zebehän und die fesser nienthin zesänden, sy
+<lb/>werdent denn vormals dem sinner an die sinne geanttwurt oder sy sändentz
+<lb/>denn fürer mit des sinners rät, by dem eydt.
+<lb/>[60.2] –Sy sond ouch kein win uffthün, by eim pfund, es werde jnen denn vor
+<lb/>erloupt–. Und was wins sy anstechent und der verlit, den sond sy nit witter
+<lb/>zfüllen. Sy mügent jnn aber wol abziehen jn ein andder feßlin, ouch by dem
+<lb/>eyd. Sy sond ouch kein win über see geben, es werde jnen dann vor erloupt, by
+<lb/>eim pfund. Und wer swert, der swert für sich selb und für sin wib, kind und
+<lb/>gesint. Und wenn einer den win jngeleit, den sol er also laussen belyben –ganz
+<lb/>unverendert, es sy dann, das eim ein faß mit win  seiger wurd oder breche, als
+<lb/>dann einer dem selben win wol mog  nach bescheidenheit helfen–. – Und by
+<lb/>demselben eydt: Das jr keiner selber win jnleg noch schaffe jngeleit werden, es
+<lb/>werde jm denn vorhin erloupt von dem, der den bösen pfennig uffnimpt.
+<lb/>[60.3] Alle die, so win ze Ure oder andderschwa kouffent und den harbrin-
+<lb/>gent, die sond swerren, denselben win nit uß den schiffen zeziehen noch zetragen
+<lb/>noch nieman von jr wegen, ee das ein sinner darüber kumpt und jnn gesähe,
+<lb/>als bißhar recht und gewonlich ist gesin.
+<lb/>[60.4] Es sol ouch kein wirt win kouffen denn uff der <placeName>Blatten</placeName>. Und sond jm
+<lb/>nit engegen gån noch bestellen. Und die wirt sond das eim sinner leiden by jr
+<lb/>eyden, und ein sinner sol ouch by sim eydt leyden eim schriber jn das büch.
+<lb/>[60.5] –Jtem sy sōnd ouch den win, so einer ufftütt und usruöffen låst,
+<lb/>schencken und den jn kein weg wider verschlachen, ouch nützet, weder win
+<lb/>noch wasser, darjn tün, er sye besser oder schwecher, sunder dem win also låssen
+<lb/>ze beliben und usgån, wie er angestochen worden jst–.
+<lb/>[60.6] –Und wan ein faß uß kumpt, sollen sy jr namen  an das faß schriben ,
+<lb/>wenn sy es an die sinne tünd–.
+<lb/>[60.7] –Des glichen sōllen sy dhein gantz faß kouffen und wider also gantz
+<lb/>verkouffen. Und welcherr win schenckt, sol dhein butzsch– –jn win tün noch
+<lb/>den dheimem gast weder jn senf, brates noch anderem geben–.
+<lb/>[60.8] –Und welcher win ußruffen last, ist es Elsiser– / –den sol eir ußruf-
+<lb/>fen lassen für Elsesser, ist es Brißgōwer, fur Brißgowwer ußzeruffen lassen, also
+<lb/>für und für, jeden win ußruffen zelassen, wie dann der, da er gewachsen ist,
+<lb/>namens hät, ongeverd–.
+<lb/>[60.9] –Jtem so ist von beden rāten treffelich angesechen, hin für zehalten,
+<lb/>das man dhein win uff den geselschaften schencken sol–.
+</p>
+        <p><pb n="407" facs="0455"/><lb/>⟦m:fol.
+<lb/>xxviiij⟧ [61] Der ballenbinder eydt.
+<lb/>Jtem die ballenbinder sond swerren zebinden, was kouffmans gůt ist – was
+<lb/>aber nit kouffmans gůt ist, das sond sy nit binden – und zeheln, was zeheln ist,
+<lb/>und zeleiden unsserm zoller, was zeleiden ist. Und was sy vernēment, dhein
+<lb/>merckt, das koufflüt oder gest mercktend, das sond sy leiden denen, so den
+<lb/>pfundtzoll uffnēment. Doch so mögent sy eim sin gůt binden, als er heist, das er
+<lb/>nit verkoufft hatt, für kouffmans gůt – und da by mit der lůtten gůt mit trůw und
+<lb/>warheit umbzegān.
+</p>
+        <p><lb/>⟦m:fol.
+<lb/>xxviiij⟧ [62] Der goldschmiden eydt.
+<lb/>a–Jtem die golt Schmid sond swerren, fin silber zewercken ān zůsatz, was sy
+<lb/>wercken. Und was argkwenigs für sy kumpt, das sy das behaltent – und es an
+<lb/>einen schultheissen oder rātzrichter oder schriber zebringen – und nůt zegůlden
+<lb/>denn uff silber, es gehōre denn ze gotzdienst – ouch kein pfenning zegůlden, man
+<lb/>schlache dann ein loch dardurch. – b–Und wz guldin, tugatten old ander gold für
+<lb/>sy kumpt, dz von gold nit gerecht und falsch ist, dz sōllen sy zur schneiden, wie
+<lb/>von altert har gebrucht ist.
+</p>
+        <p><lb/>⟦m:fol. xxviiij
+<lb/>–xxxxv⟧ [63] Der metzger nůwe ordnung.
+<lb/><hi rend="italic">Es folgt eine Abschrift von oben Nr. 108. – Siehe dort.</hi>
+</p>
+        <p><pb n="408" facs="0456"/><lb/>[64] Uff frytag vor <persName>Urbani</persName> jm nūn und sibentzigisten jār hand rātt und hundert
+<lb/>den metzgern untz uff widerrüffen gönnen und erloupt, das sy mögent geben gūt
+<lb/>veiß ochssen fleisch, so ein uspund ist, ein pfund umb süben haller und gūt
+<lb/>kalben oder jung ochssen fleisch, so ein uspund ist, ein pfund umb sechß haller,
+<lb/>deßglich kalbfleisch, so ein uspund ist, ein pfund umb sechß haller, ob es alles
+<lb/>als gūt ist und die schetzer das also schetzen, dann die fleisch schetzer sond ge-
+<lb/>walt han, das fleisch zeschetzen nach dem es ist, ein pfund umb süben, sechß,
+<lb/>fünff, vier oder dry haller, ald – ist es als bōs, das es des mercks nit würdig ist –
+<lb/>heissen dannen tragen. Und rātt und hundert wōllen ouch die fleisch schetzer,
+<lb/>wie sy das fleisch schetzen, daby handthaben und schirmen. Man sol jnen ouch
+<lb/>/ by jren eiden gepietten, das fleisch zeschetzen nach dem es gūt oder arg ist, als
+<lb/>obstāt. Und sōmlichs sol bestan bis uff unser widerrüffen.
+<lb/><note>fol. xxxvj</note>
+</p>
+        <p><lb/>[65] <hi rend="sup">a–a</hi> Rātt und hundert hant geordnet, dz kein metzger keiner ley vāchs jn
+<lb/>unseren landen und gebietten kouffen sol, weder ochssen, rinder, kū, stier noch
+<lb/>kalber, die sy gan Costentz oder an andre end us unseren gebietten füren, by benn
+<lb/>und būs x guldin, die ein jegklicher, der dz übersicht, als dick das beschicht, än
+<lb/>alle gnād ze būs verfallen sin sol – und jr jegklicher dar umb den andren by dem
+<lb/>eid leiden sol, wie dz jn unseren empttren us wendig ouch verbottenn ist, etc.<hi rend="sup">–a</hi>.
+</p>
+        <p><lb/>[66] <hi rend="sup">a–</hi> Wjr rātt und hundert hand uns bekent, das alle die, so unser burger old
+<lb/>die unnsern sind, mögen den lūten jn jr hūser metzgen, doch so sōllen sy den
+<lb/>metzgern an jr kertzen jr kertzen recht tūn, und wann ouch das beschicht, so
+<lb/>mögen sy dann den luten jn jr hūser metzgen. – Und darby haben wir allen de-
+<lb/>nen, so den lūten jn jr hūser metzgen, ein lon geordnet und geschöpft, also das
+<lb/>man jnen zelon geben sol von eim ochsen, der da süben guldin costet und darob,
+<lb/>vier schilling haller und nit me. Was aber koufft wirt, es syen ochsen, kū, stier
+<lb/>old kalben, so under süben guldin ein höpt costet, da sol man zelon von eim höpt
+<lb/>zemetzgen geben dry schilling, und dann von eim swin, so da zwey pfund haller
+<lb/>und darob costet, sol man zelon geben zwen plaphart, und von eim, so under
+<lb/>zwey pfund haller costet, zwen schilling haller. Und man ist / jnen nit gebunden,
+<lb/>mer zelon geben, dann obstāt, weder würst, fleisch noch anders, so sy bis har ge-
+<lb/>nomen old man jn geben hat, dann sy sōllen weder fleisch noch würst für sich
+<lb/>selb nemen – jnen sol ouch dz zū geben hinfür nieman gebunden noch schuldig
+<lb/>sin. Was aber jnen jeman von gnaden old frūntschafft wegen gibt, låst man be-
+<lb/>schechen. Die metzger sōllen ouch eim die ochsen, kū, rinder, kalben und swin
+<lb/><note>fol. xxxvj'</note>
+</p>
+        <p><pb n="409" facs="0457"/><lb/>mit trüwen metzgen und us bereittem mit hoven und würst machen, als dz vor
+<lb/>gewesen ist, trülich und ungevarlich.
+</p>
+        <p><lb/><note>fol. xxxvij</note>[67] Der vischer ordnung.
+</p>
+        <p><lb/>[67.1] Unnser herren schultheis und rātt sind einhelliglich überein
+<lb/>komenn, das man sol eins schneis albeln gen umb sechß angster und ein
+<lb/>schneys spitzen umb dry angster und zwo und dryssig albeln oder spitzen für
+<lb/>ein sneys. Und sol yegklicher albeln und spitzen voneinander erschiessen und
+<lb/>albeln gen für albeln, spitzen für spitzen, edel fisch für edel fisch, müglin für
+<lb/>müglin. Und ditz ist gebotten rātt und hundertten, yederman by sinem eid,
+<lb/>zeleiden, das yegklicher vischer umb zwöy pfund on gnad komenn sol, als dick
+<lb/>einer die visch nit erschusse, und yegklichen darfür geben, als er ist.
+<lb/>Und alle die vischer, die unnsern merckt niessent, söllent die visch ditz vasten
+<lb/>untz zeOstra uff unnsern merckt bringen oder schaffen und nienan anderswa
+<lb/>hin, es werd jnen denn erloupt von denen, die darüber gesetzt sind.
+<lb/>Es sol ouch kein vischer jnnert den örttern visch kouffen von dem anndem,
+<lb/>by dem eydt, ußgenomenn vasel visch, die einer jn ein wiger wölte thūn, und nit
+<lb/>fürer.
+<lb/>Es sol ouch keiner ditz vasten visch saltzen, by eim pfund, es werde jm denn
+<lb/>erloupt. Wurde es jm ouch erloupt, dennoch sol ers hie am merckt verkouffen
+<lb/>und nienenthin fürer, es werd jnen denn erloupt. Und sol ein sneysse der gesaltz-
+<lb/>nen albeln gen umb achtzehen pfenning.
+<lb/>Sy sond ouch niemant kein visch zekouffen gen denn am vischmerckt, by
+<lb/>dem eydt, on gnäd.
+<lb/>Sy sond ouch niemant me sneissen gen eins tags denn zwo sneysssen albulen
+<lb/>und spitzen, by zehen schillingen, ald einer hette denn ein begrebte oder jartzyt,
+<lb/>dem mögent sy wol me geben.
+<lb/>Und welher vischer vernimpt oder weist von dem anndem, das er sin vische
+<lb/>annderschwahin gēbe oder fürte oder visch kouffte jnnert den örttern oder visch
+<lb/>sieltze, das sol er dem rātt leyden, by dem eydt.
+<lb/>Und welher bōs visch veil hett, den söllent die anndem ouch leiden by dem
+<lb/>eydt.
+<lb/>Was vischen jn der nacht gefangen werdent, die töd sint, sol einer glich uff
+<lb/>den merckt tragen und verkouffen und nit lānger behalten.
+<lb/>Was aber jm tag gefangen wirt, mag einer wol am anbent merckt verkouf-
+<lb/>fen.
+<lb/>Und welher vischer ditz nit welt halten, der sol eins gantzen jārs nit uff den
+<lb/>merckt komenn, und sol ouch einkein vischkouffer ein gantzen jars nütz von
+<lb/>demselben kouffen, by dem eydt. Er sol ouch darby kein gemeinder hān.
+</p>
+        <p><pb n="410" facs="0458"/><lb/>[67.2] Es sol ouch kein vischer keinen hecht vachen, er habe denn das mesß.
+<lb/>Welher aber nit das meß hette, den sôllent sy wider jn den see werffen und
+<lb/>laussen gån. Und sôllent ouch einannndern darumb leyden, alles by dem eydt.
+<lb/>Ouch hand die vischer alle gesworn, welher tod visch uff unnsern mergkt
+<lb/>bringet, der sol sy verkouffen desselben måls. Kan ers aber nit verkouffen, so sol
+<lb/>er dieselben visch nit me uff den mergkt bringen. Wol mag einer sy denn saltzen.
+<lb/>Ditz ist gesworn, durch das jare ze hallten, von allen vischern.
+<lb/>Es sol ouch nieman nachts visch vachen, by eim pfund, als dick es geschicht,
+<lb/>und ouch hûrling, untz uff sant <persName>Verenen</persName> tag.
+<lb/>Als dick einer bôß visch veil hått, die sol man jm nêmen und jn die <placeName ref="loc010214">Rûsse</placeName>
+<lb/>schûtten, und sol dartzû ein pfund zebûssen gen, on gnåd.
+<lb/>Es sol ouch niemant für unnser Frôwen tag hin zer Liechtmesse, es sye burger
+<lb/>oder gast, dhein visch weder tod noch levent, weder hinnen von unnser statt noch
+<lb/>gebiettenen fûren, schicken noch sênden, by zehen pfunden, one eins râts urlob.
+<lb/>Fürte aber yeman darûber visch enweg, wurden jm die genomenn, darumb
+<lb/>wôlt man nit richten.
+<lb/>Das gebott sol ewigklich stân, und ob mans nit alle jâr als eben verbutte,
+<lb/>dennoch wil man die bûs nêmen on gnad, wer sy verschultj.
+<lb/>Ouch ist allen vischern gebotten by eim pfund, das jr keiner sol jnneret
+<lb/>Trûpschen und <placeName>Wirtzbach</placeName> einer vom andern visch kouffen noch jr keiner sol
+<lb/>von niemant visch kouffen uff gewin noch gesten jnneret denselben ôrtern und
+<lb/>ouch für Abiko harjn, by eim pfund, als dick es geschicht.
+</p>
+        <p><lb/>[68] Der <persName>Rûßfischer</persName> eydt.
+<lb/>Die <persName>Rûßfischer</persName> sôllent swerren, kein kûrtzling zefachen und zwischen der
+<lb/>Rûßbrugg und dem <placeName>Linden tor</placeName> jn den grûben nit zûn barben zûziehen noch sunst
+<lb/>jn kein annder wege gefarlich nit zûn barben zevischen noch die ab jren stênden
+<lb/>nit zûvertriben zû keiner zyt jm jâr. Sy sôllent und môgent aber wol vischen und
+<lb/>ziehen zûnn eschen oder andern vischen mit dem geren, aber mit dem garrn
+<lb/>megen sys wol fachen. Und ob sy als denn jn eim zug ungefarlich ein barben
+<lb/>oder sechß viengent, desglichen, was barben sy jn den rûschen fachent, die
+<lb/>môgent sy jnen selbs behalten oder verkouffen als jr eigen gût, doch das sôlichs
+<lb/>frommglich und on alle gevård zûgang. – Und was vischen sy durch das gantze
+<lb/>jâr us fachent, die sôllent allwegen alle hie bliben und uff miner herren visch-
+<lb/>merckt verkoufft werden, doch das sy die fisch niemant zekouffen geben sôllent,
+<lb/>der sy hinweg fûre, jn dhein wys, damit sôlich fisch alle hie verbrucht und miner
+<lb/>herren vischmerckt damit desterbas jn eren gehalten werden, alles getrûwlich
+</p>
+        <p><pb n="411" facs="0459"/><lb/>und ungefarlich. – Dartzů sölent sy niemant weren, zů groppen zefischen, denn
+<lb/>die groppen sond fry sin, das yederman ob der Sprüerbrugg die mag fachen<hi rend="sup">2, b</hi>- so
+<lb/>verr und eir die jn sim huß essen wel, und zů jnen fischen one mêngklichs
+<lb/>verhindern. – Und sol <persName>Tõnye Sidler</persName> hafft und gůlt sin umb den zins, denn min
+<lb/>herren wend ein gůlten hân. – - Des glichen sollen sy dhein rüschen noch
+<lb/>netzen für die kett setzen - noch hencken- noch dhein stein uff die kett werfen
+<lb/>noch druffen bolen, dheinerley, damit dann die fisch möchten verwildet werden,
+<lb/>ungeverd-. – - Sy sölten ouch, wenn sy klein barben jn den rüschen fachen, so
+<lb/>nit das meß hand, wider jn die <placeName ref="loc010214">Ruß</placeName> werfend-.
+</p>
+        <p><lb/><note>fol. xxxviiij</note>[69] Zoll.
+</p>
+        <p><lb/>Unnser herren rât und hundert sind einhelligklichen überein komenn von
+<lb/>der wullballen wegen: Welse wullball wiget vier zentner, die sol sechß alt plapp-
+<lb/>hart zoll geben. Welse ball aber zwen zentner wiget, die sol dry alt plapphart ge-
+<lb/>ben. Was aber darüber oder darunder wiget, on gevërde, sol man die koufflüt
+<lb/>fründtlich halten.
+<lb/>Umb den zoll zů <placeName>Röttemburg</placeName> von den wullballen, etc.: Da sol ein ball ein
+<lb/>schilling halber geben. – Und sol man die koufflüt mit zöllen und andern dingen
+<lb/>fründtlich und bescheidenlich halten. Und sond ouch sy und jr gůtte sicher sin jn
+<lb/>allen unnsern gebiotten. – Das alles ist den von Basel geschrieben und geanntwurt
+<lb/>uff jr schriben, den koufflüten das ze verkünden. – Actum ipsa die sanctj Thome
+<lb/>anno dominj etc. m cccc und jm xx järe.
+<lb/>Unnser herren hand sich erkennt, das unnser schneider sond zollen vom ge-
+<lb/>wand zů Rottemburg.
+</p>
+        <p><lb/>[70] Jtem der von Swytz, von <placeName>Unnderwalden</placeName> ob und nit dem wald, von <placeName>Zug</placeName> bot-
+<lb/>ten und ouch wir hând den von Ure von jr pett wegen vergônnen, das der zoller
+<lb/>zeGestinen wüchenklich vier ledinen zů den andern vier ledinen, die von alter
+<lb/>har über gangen sint, mag laussen übergan, doch das sy ouch wüchengklichen
+<lb/>geführt und nit zesament gespart werdent und ouch nit mer lausse gân, by dem
+<lb/>eydt, als er gesworn hatt. Umd sol ditz bestân untz uff unnser und der Eitgenos-
+<lb/>sen bottten widerrüffen und nit lenger. Actum quarta post Pasca anno domini m
+<lb/>cccc xl<hi rend="sup">mo</hi> 2. – Renotatum est per confederatores jn Baden Pent[ecoste] 1442.
+</p>
+        <p><pb n="412" facs="0460"/><lb/>[71] Von des zolls wegen ze Gestenen.
+<lb/><note>fol. xxxviiiʳ</note>
+</p>
+        <p><lb/>[71.1] Anno domini m cccc xxix uff mittwochen nach sant Ülrchs tag
+<lb/>sind unnser Eitgenossen von Ure, von Switz, von <placeName>Underwalden</placeName> ob und nid dem
+<lb/>wald hie gesin und hand uns da alle miteinandern geinbert, das der zoller
+<lb/>zeGestinen sol den Eitgenossen swerren, als von alter har komenn ist. Und
+<lb/>söllent wüchigklichen vier ledin gan, nemlich dem zoller dry und dem spittal zů
+<lb/>sant Gotthart eini. Und sol der zoller die ledinen allwuchen hie oder zeAlttorff
+<lb/>kouffen und dannen füren oder einem anndern empfelchen zekouffen, also das
+<lb/>er nit lausse ein ledin zů der anndern zůsamenn stân. Wenn aber er das nit
+<lb/>tâtte, so sol er der wuchen kein ledin mer kouffen und dieselben wuchen von den
+<lb/>ledinen sin.
+<lb/>[71.2] Wir hand unns ouch fürer geembaret umb ein zoller zee wellen, also
+<lb/>das wir und die dry waltstette söllent gemeinlich einen zoller us dem land ze
+<lb/>Ure erwellen und setzen, umb welchen es denn unnder unns, den obgenanten Eit-
+<lb/>genossen, das merr wirt und als dick das nôt beschiht. Und der sol ouch denn
+<lb/>den Eitgeno[sse]n swerren, uns, den obgenanten, als vorstât und von alter har-
+<lb/>komenn ist.
+<lb/>[71.3] Wir haben unns ouch fürer geeinbaret, als der zoller, der yetz da ist,
+<lb/>denen von Ure müst zweintzig pfund pfenning geben jerlichen, das er das fürsa
+<lb/>nit me thün sol, weder er noch annder, so da fürdißhin zoller werden. – Und
+<lb/>von der von Ure pett wegen, so wöllent die anndern Eitgeno[sse]n den zollb, so
+<lb/>die von Ure yezet gesetzet hand, mitnammen <persName>Rûdin Tallikan</persName>, laussen bliben
+<lb/>untz uff unnser widerrüffen. – Und also hett ouch derselb zoller uff hüttigen tag
+<lb/>vor unns, den obgenanten Eitgeno[sse]n, geschworn, unnser land zehütten,
+<lb/>zegömend und sin best und wegstes zethünd und nit über die vier ledj noch
+<lb/>keinerlej laussen übergân, dann untz gen <placeName>Ursuren</placeName> und als von alter harkomenn
+<lb/>ist.
+</p>
+        <p><pb n="413" facs="0461"/><lb/><note>fol. 1</note>[72]-Von zols wegen ze Gestenenn jn Ure.
+<lb/>-Wir, der <placeName>schultheis</placeName>, rǎtt und die burger gemeinlich der statt Lutzern, die
+<lb/>landtamann und die landtlütte gemeinlich der dryer lender Ure, Switz und
+<lb/><placeName>Underwalden</placeName>, künden mêngklichem, das wir gemeinlich und einhelligklich
+<lb/>durch unnsr aller und unnsr lǎnder gemeinen nutz überein sind komenn, das
+<lb/><persName>Jennj Rüdger</persName>, der yetzzemǎl hütter und gǒmer ist ze Gestelen von Ure und dartzǔ
+<lb/>uͦgenomenn und erwelt von der Eitgeno[ss]en von Ure ernstlichen pette willen,
+<lb/>unns gesworn hett liplich zǔ gotte mit uffgehepter hand, dise stuck, so hie nach
+<lb/>verschriben stond, stǎtt und vest zehaltende von disem hüttigen tag hin, als ditz
+<lb/>brief ist geben, untz uff den heilgen Crütz tag zemeyen, der nêchst kumpt, wann
+<lb/><note>fol. 1'</note>ditz also unnsr vereinung ist: Des ersten sol er kein ledi weder mit korn, habern,
+<lb/>mel noch vaͦsmis, wie das geheissen und genant ist, laussen über den <placeName>Gotthart</placeName>,
+<lb/>noch lǔtzel noch vil, wann die ledinen, die erloubt sind oder werdent mit
+<lb/>unnsrm briefe und der versiglet sye mit unnsr, der obgenanten von Lutzern
+<lb/>statt und der dryer lǎnder jngesigeln. Und wer es, das der jnsiglen dheins gebrest,
+<lb/>so sol er doch durch des briefs krafft nǔt, als davor, überlaussen. – Dartzǔ ist
+<lb/>vorbehept, das er mag yegklich person überlaussen mit zwoͦy blapphart wert
+<lb/>essiges dinges, uͦgenomen kes, ziger, swinen fleisch und vich, ob gǎs ist, das
+<lb/>die person dz uff jr selbs libe treit us dem lande ze Ure untz gen Oriols, und
+<lb/>annnders nǔt. – Dartzǔ sol er kein essig ding, als es davor bescheiden ist, laussen
+<lb/>füren noch tragen us dem lande ze Ure jn das tal ze <placeName>Urseren</placeName> untz an die stunde,
+<lb/>das die von <placeName>Urseren</placeName> zwen erber manne dargebent, die liplich zǔ gotte schwe-
+<lb/>rent, was ditz essigs dings jn jr tal komme, das sy by denselben eiden verhǔtten,
+<lb/>das das nit daruß komme, denne als verr das, als davor, von unns allen erloubt
+<lb/>ist. – Welher ouch ein sǒm pherit geladen über den Gotthart fǔrt oder yenenthalb
+<lb/>wil laden, der mag wol zǔ der pheriden yegklichem ein halb viertel habern Ure
+<lb/>meß mit jm füren von Ure oder von <placeName>Urseren</placeName> und nit darü̦ber. – Dartzǔ ist beredt,
+<lb/>weller veile rittpherit über den berg fǔrt, der mag zǔ der pherittten yegklichem
+<lb/>nêmen und mit jme überfüren zwoͦy fierteil habern <placeName>Lutzerner</placeName> meß und nit me. –
+<lb/>Dartzǔ sol der obgenant / Jenni Rudger kein essig ding laussen gen <placeName>Kurwall</placeName>
+<lb/>untz an die stunde, das sy unns gezǒgent und verhǒrent laussent jr briefe, so sy
+<lb/>meinent von unns zehabende, und dennoch nǔt, denne als vil wir jnen mit
+<lb/>unnsrm brief, als davor, erlouvent. – Dǔchte aber Jennin, das yemant me über
+<lb/>den berg füren wolt, als davor uͦgelaussen ist oder erloubt wirt, den mag und sol
+<lb/>er hefften mit dem sinen, untz das er swere zǔ den heiligen, das er nit me
+<lb/>überfǔre, denne als usgelaussen oder jm erloupt ist. Wer aber das jnn yemant
+<lb/>zwingen wǒlt oder zwunge, dz er jnn me liesse überfüren, denne als vor gelǔttert
+<lb/>ist, das sol er unns alle gemeinlich by dem vorgenanten sinem eydt zestund
+<lb/>laussen wissen.
+<lb/>Wenne nu des obgenanten heilgen Crütz tag kumpt, so han wir gemeinlich
+<lb/><persName>Jacoben von Gestellen</persName> an des obgenanten Jennis statt gesetzt und erwelt, ob er
+<lb/>lebet, untz an unnsr widerrǔffen, also das er oder welen wir denne ye gemein-
+<lb/>lich dartzǔ erwellent, liplich ze gotte sweren sol, alle die stuck stǎtt und vest ze-
+<lb/>halten, als sy vorgeschriben sind und sy Jennj nuzemal hett gesworn.
+</p>
+        <p><pb n="414" facs="0462"/><lb/>[73] a<hi rend="sup">-a</hi> Aber von des zols wegen ze Gestenenn<hi rend="sup">-a</hi>.
+<lb/><note>fol. 1j</note>
+<lb/>Item ditz sind die gesetzet und stuck, so die Eitgenossen vo Lutzern, von Ure,
+<lb/>von Switz, von <placeName>Unnderwalden</placeName> geordnet und gesetzet hand, die ein yegklicher
+<lb/>hütter und zoller, den die von Ure ye ze der obgenanten Eitgenossen und jren
+<lb/>hannnden gen Geschinen setzent zegömen, swerren und darnach stätt halten sol,
+<lb/>das hienach stätt geschrieben: Des ersten so sol er kein ledi, weder mit korn, mel,
+<lb/>habern noch vaßmis, wie das geheissen ist oder genêmt, laussen über den <placeName>Gott</placeName>-
+<lb/>hart, noch lützel noch vil, wann die ledinen, die erloubt sind oder noch werden
+<lb/>erloubt mit unnsern briefen, die versiglet syen mit unnsen, der obgenanten von
+<lb/>Lutzern statt und der dryer lênder jngesigeln. Und wâre, das der jngesigeln
+<lb/>dheins gebrest, so sol er durch der andern briefen willen nütz überlaussen.
+<lb/>Dartzù ist vorbehept, das er mag yegklich person überlaussen mit zwöyer plapp-
+<lb/>hart wert essigs dinges, usgenomenn käs, ziger, schwini fleisch und vich, ob das
+<lb/>ist, das die person das uff jr selbs libe treitt us dem lande ze Ure untz gen Öriolt,
+<lb/>und annnders nit. – Dartzù sol er kein essig ding, als es davor bescheiden ist,
+<lb/>laussen füren noch tragen uß dem land ze Ure jn das tal ze <placeName>Urseren</placeName> untz an die
+<lb/>stunde, das die von <placeName>Urseren</placeName> zwen erber manne ye dar gebent, die lipplich zegotte
+<lb/>swerent, was ditz essigs dinge jn jr tal kômmme, das sy by denselben eyden das
+<lb/>verhütten, das das nit darus komm, denne als ferr das, als davor, von unns allen
+<lb/>erloubt ist oder wirrt. – Welher ouch ein som pferit geladen über den Gotthart
+<lb/>fürt oder yenenthalb wil laden, der mag wol zù der pferitten yegklichem ein halb
+<lb/>fiertal habern Ure meß mit jm füren von Ure oder von <placeName>Ursuren</placeName> und nit darüber.
+<lb/>– Dartzù ist beredt, welher veile rittpferit über den berg fürt, der mag zù der
+<lb/>pferitten yegklichem nêmen und mit jm füren zwôy fiertal habern <placeName>Lutzerner</placeName> meß
+<lb/>und ouch nit mer. – Dartzù sol ouch der obgenant zoller kein åssig ding laussen
+<lb/>gen <placeName>Kurwal</placeName> untz an die stund, das sy unns gezôgent und verhören laussent jr
+<lb/>briefe, so sy meinent von unns zehabent, und dennoch nit, denn als vil wir jnen
+<lb/>mit unnsrem brief, als darvor, erlouhent. – Dichte aber den zoller, das niemant
+<lb/>mer über den berg füren wôlt, denne als davor ußgelassen ist / oder erlouht wirrt,
+<lb/><note>fol. 1j'</note>
+</p>
+        <p><pb n="415" facs="0463"/><lb/>den mag und sol er hefften mit dem sinen, untz das er swere zů den heiligen, das
+<lb/>er nit me über füre, denne als ußgelaußen oder jm erloupt ist. Were aber, das je-
+<lb/>mant zwingen wölti oder zwunge, das er jnn me über liesse faren, denne als vor
+<lb/>gelütert und erloupt ist oder wirrt, das sol er unns alle gemeinlich by dem vor-
+<lb/>genanten sinem eyde fürderlich laussen wissen.
+<lb/>Und ouch also, welher zoller von den von Ure also ye erwelt und genomenn
+<lb/>wirrt, der sol jnen und den obgenanten Eitgenossen schwerren zů den heiligen,
+<lb/>alle die stuck stätt und vest zehaltten, als sy vorgeschriben sind.
+<lb/>Und wäre, das der zolleren keiner sich also unnutzlich mit den Eitgenossen
+<lb/>hielti, das sy gemeinlich bedüchte, die zů bekeren, so sond die von Ure allwegen
+<lb/>einen nüzen zoller erwellen und darsetzen also, das dise obgenanten stuck
+<lb/>vestiglich gehalten werden, als davor stätt geschriben.
+<lb/> Jtem uff zinstag nach Sebastiani anno domini m cccc lxxxxvij hat Andres
+<lb/><persName>Schüli</persName> von <placeName>Uri</placeName>, zoller ze Gestenen, jn byweßen der vier waltstetten bottenn, nam-
+<lb/>lich von Lutzern Werher von Meggen, alt schulth[ei]s, von Ury vogt <persName>Muheim</persName>,
+<lb/>von <placeName>Schwytz</placeName> <persName>vogt Berner</persName>, von <placeName>Underwalden nid dem wald</placeName> <persName>Marquart Zelger</persName>, alt
+<lb/>lan amman, dise obemelte ordnung an helgen geschworen zehalten.
+</p>
+        <p><lb/><note>fol. lij</note>[74] Eins schultheissen eydt von <placeName>Sursee</placeName>.
+<lb/>Ein schultheis zů <placeName>Sursee</placeName> sol swerren, unnser statt Lutzern nutz und ere
+<lb/>zefürdern und jren schaden a-a ze warnnenn und-a zewennnden und ze <placeName>Surse</placeName> ze-
+<lb/>richtent an unnser statt und yederman ein gemeiner richter und unns gehorsamm
+<lb/>zesind umb all unnser rechtung ze Surse, als dz von alter har vor der herrschafft
+<lb/>von <placeName>Österrich</placeName> an unns komenn ist.
+</p>
+        <p><lb/><note>fol. liij</note>[75] Dis ist der vischer eyde und nüwe ordnung.
+<lb/>[75.1] Die vischer söllent alle an heiligen swerren, das sy alle die visch, so sy
+<lb/>fachen, sy syent klein oder grös, das sy die nit von unnser statt füren noch von
+<lb/>der statt verkouffen söllen, sunder die an unnser mergkt tragen, die da verkouffen
+<lb/>und feil haben. Und by demselben eyd, so söllent min herren rātt noch hundert
+<lb/>sy nit bitten noch nieman von jr bevelhens wegen, jnen zů erlouben, die fisch
+<lb/>enweg zefüren. Sy sond ouch minen herren noch nieman annderm dhein fisch
+</p>
+        <p><pb n="416" facs="0464"/><lb/>zekouffen geben, jn den burg grabenn ald jn jr wyger zetünd, sunder die fisch
+<lb/>alle, so sy fachen, an unnsern fischmerckt tragen und da veil haben und verkouf-
+<lb/>fen, jnmäs und obstät. Doch so mögen sy wygerfisch, so sy die vachen, wol jn jr
+<lb/>wyer tün; also wenn sy dieselben fisch ouch uß jren wygern ziechent, so söllen
+<lb/>sy dieselben fisch ouch an unnsrem fischmerckt veil haben und verkouffen und
+<lb/>die ouch von unnsrer statt nit füren noch von der statt verkouffen, wie und das
+<lb/>oben von den anddernn fischen geschrieben stät. Doch so söllent sy jnnert den
+<lb/>schwierien by der Hoff brugg nit garn züchen.
+<lb/>[75.2] Jtem es sol ouch dhein fischer jn der fasten öne erlouben dhein fisch jn
+<lb/>saltzen, es werd jm dann erloupt. Und ob jm das erloupt wirt, dennoch sol er die
+<lb/>nit von unnsrer statt füren noch darvon verkouffen, sunder die als andder fisch hie
+<lb/>laussen und verkouffen.
+<lb/>[75.3] Jtem sy söllent ouch jnnert den ortten, das ist <placeName>Trübschen</placeName> und der <placeName>Wirtz</placeName>-
+<lb/>bach, dheiner von dem anddern fisch kouffen, die wider zeverkouffen; desglich
+<lb/>söllent sy jnnert denselben zylen ouch dheim fischkõuffer fisch zekouffen
+<lb/>geben, by eim pfund, än gnäd.
+<lb/>[75.4] Jtem was fisch die fischer jn der nacht fachen, die töd sind, die sol
+<lb/>einer glich uff den merckt tragen und verkouffen und nit lennger behalten. Was
+<lb/>sy aber der jm tag fachen, mag einer wol am äbend mergkt verkouffen und die
+<lb/>fürer nit me uff den merckt tragen, veil haben noch verkouffen, by dem eyd.
+<lb/>Doch mag einer die saltzen, ob sy frisch und nit ful sind. Das söllen sy durch das
+<lb/>jär halten. Doch wann sy töd fisch an eim fleisch tag fachen, die mögent sy wol
+<lb/>saltzen, ob sy yoch die nit an den merckt tragen.  Sy sollent ouch minen herrn
+<lb/>umb den zins trostung geben, so darfür güt syen und min herrn nemen mogen .
+<lb/>[75.5] Jtem welher fischer ful fisch feil hatt ald bõs fisch, so des merckts nit
+<lb/>wirdig sind, die sol man jm nemen und jn die <placeName ref="loc010214">Rüß</placeName> schütten. Und sol dartzü ein
+<lb/>pfund zebüs geben, on gnäd.
+<lb/>[75.6] Jtem es sol ouch nieman vor sant Laurentzen tag nacht  fisch fachen,
+<lb/>by eim pfund, so dick das beschiçht.
+<lb/>[75.7] Jtem was hechtten sy fachen, so kürzer sind dann das mesß, die
+<lb/>söllen sy by jren eyden wider jn den seen und jn die Rüß werffen und gån
+<lb/>laussen.
+<lb/>[75.8] Jtem welher fischer sicht oder vernimpt, das dhein fischer sõmlich eyd
+<lb/>ald ordnung nit hielte und die bräche jn eim stuck oder mer, da sol ye einer den
+<lb/>anddern darumb leyden, by dem eyd, eim rätzrichter ald eim schriber.
+<lb/>[75.9] Jtem welher fischer dis nit halten noch schwerren wölte, der sol ön
+<lb/>gnäd ein gantz jår uff miner herren fischentz nit fischen, desglich eins gantzen
+<lb/>jårs uff unnsrem merckt nit fisch veil haben. Es sol ouch kein fischkõuffer jn eim
+<lb/>gantzen jår dhein fisch von jnen kouffen, by jren eyden. Einer sol ouch darby
+<lb/>dhein gemeynder hån, als ouch das die alt ordnung  wyst.
+<lb/>[75.10] Jtem uff sõmlich ordnung hand sich min herren råt und hundert
+<lb/>geeynt und gesetzt, das sy hinfür nieman wöllen erlouben, visch von unnsrer statt
+<lb/>zeverkouffen noch darvon zefüren. Sy hand ouch füer gesetzt, das sy dheim
+<lb/>wirtt wöllent dhein vischentz noch garn lychen.
+</p>
+        <p><pb n="417" facs="0465"/><lb/>[76.1] Jtem min herren rātt und hundert hand gesetzt und geordnet, das sy jren
+<lb/>seen fry wöllent laussen sin, also das mengklich mit den garnen da fischen und
+<lb/>zūchen mōg und einer von eim garn jerlich geben acht pfund und die ob und
+<lb/>nachgeschribnen ordnung halten, mit geding, das sy den see noch die zūg nit teil-
+<lb/>len sōllen, sunder yegklicher, der ein garn hatt, mag zūchen, wo jm das eben ist,
+<lb/>also das yegklicher zūchen und fischen mag, wo und uff welhem zug einer des
+<lb/>ersten ist, da mag einer zūchen, yemmerdar, der erst uff dem zug den ersten zug,
+<lb/>demnach der andder den anddern zug und demnach durch uß ye einer dem ann-
+<lb/>dern nach, bis sy alle gefischent, ob sy also uff eim zug zesamenn komen
+<lb/>dent. Und welher also mit eim garn vischen / wil, der und die sōllen minen herren
+<lb/>umb den zins trostung geben, die darfür gūtt syg und min herren die genement.
+<lb/>[76.2] Jtem sy hand ouch fürer gesetzt und geordnet, das die, so man licht
+<lb/>den netzensatz, das sy die netzen uff die zūg nit setzen sōllen, und wo sy das
+<lb/>übersächen und darüber die netzen uff die zūg satzten, ob dann die mit den gar-
+<lb/>nen jnen die netzen zerziehen, darumb so sōllent sy jnen nūtzit ze amtwurten
+<lb/>haben. Darnach mōgent sy wissen zesetzen. Und welher netzen setzen wil, der
+<lb/>sol zum jar ein guldin geben und sol doch nit über zechen netzen setzen. Was
+<lb/>aber einer under zechen netzen setzt, nit desterminder sol einer ein guldin ge-
+<lb/>ben. Sy sōllen ouch die netzen nit über und über jm <placeName>Schachen</placeName> setzen.
+<lb/>[76.3] Jtem und min herren behaltten jnen selbs vor, es sy über kurz oder
+<lb/>lang, ob sy bedunckt, dise ordnung zemindern, ze merren, ze enndern ald gantz
+<lb/>abzūthūn, das sy das thūn mōgen, wann ald welher zytt das ist und sy das gūtt sin
+<lb/>beduncket. Doch das man die fisch nit sol erlouben enweg zefūren.
+<lb/>[76.4] Jtem von der schnūren den ålen satz wegen, wer den empfachen und
+<lb/>setzen will, dem wōllen min herren den lychen ein jār umb acht pfund. Doch wer
+<lb/>und welhe die setzen und empfachen wōllen, die sōllen minen herren für den zins
+<lb/>ein tröstung geben.
+</p>
+        <p><lb/>fol. lv [77] Der wirtten eyd und ordnung.
+<lb/>[77.1] Die, so gan Ure farent und da win kouffent, die sōnd an heiligen swer-
+<lb/>ren, was wins sy kouffent, ein mas umb vij angster, ein mās umb ein plapphart
+<lb/>fol. liijj'
+</p>
+        <p><pb n="418" facs="0466"/><lb/>und ein mäss umb viij angster, den mögent sy jn ein faß zusammen schütten. Des-
+<lb/>glich wenn sy kouffent ein mäss wins umb viijj angster, ein mäss umb x angster
+<lb/>oder ein mäss umb x angsterr, den mögen sy jn ein vaß zusammen schütten. Des
+<lb/>glich, wenn sy kouffen ein mäss wins umb xj angster, ein mäss umb xij angster
+<lb/>oder ein mäss umb ij ß, den mögent sy ouch jn ein vaß zusammen schütten und nit
+<lb/>witter, sy noch nieman von jr wegen.
+<lb/>[77.2] Desgelich so hand rātt und hundert gesetzet und geordnet, das man
+<lb/>einen zů eim sinner ordenen will. Die bede sōllen alle vaß, daruß man win
+<lb/>schenckt, die bunten und zapfen versiglen. Und die wirt sōllent by jren eyden
+<lb/>dhein win uffthūn, schencken noch uß rüffen laussen noch sust hinus geben, die
+<lb/>zwen haben dann vor das vaß besiglett, wie das ob stātt. Und sy sōllent die sigel
+<lb/>also unverendert bliben laussen untz an ein sinner, etc. – Und <persName>Hanns von Mos</persName> sol
+<lb/>mit dem sinner die vaß siglen.
+</p>
+        <p><lb/>[78] Die nüwe ordnung und eyde der grempper.
+<lb/><note>fol. lvj</note>
+</p>
+        <p><lb/>[78.1] Jtem min herren rātt und hundert hand gesetzet und geordnet, das die
+<lb/>grempper alle, so vaßmüss veil hand und by den bechern veil hand, es syent bur-
+<lb/>ger oder gest, das die am zinstag jn dem nüwen kouffhus veil haben sōllen und
+<lb/>nit jn jr hūsern noch an dheim andern end. Doch durch die wochen, dann allein
+<lb/>am zinstag, mögen sy jn jr hūser veil haben. –  – Und welcher vor unser stat ge-
+<lb/>sessen ist, der sol nit by dem becher dehein vasnis verkouffen noch us messen,
+<lb/>es sig dann sach, dz jm dz vasnis gewachssen sig und dz selb gebuwen hab, dz
+<lb/>mogen sy by den bechern verkouffen und sust nüt.
+<lb/>[78.2] Jtem aber die übrigen, so vaßmüss veil hant und nit by den bechern, sun-
+<lb/>der by den vierteln oder halben viertelen oder vierlingen verkouffen, die sōllent
+<lb/>vor dem rechten kornhus veil haben und am mentag und am zinstag, ob man das
+<lb/>kornhus uff gethān hatt, nütz verkouffen und dem husmeister das meßlin geben
+<lb/>als ein annder hodel.
+<lb/>[78.3] Jtem man hatt ouch ein gesetzet, der umbgān und besechen sol, das die
+<lb/>grempper die ordnung, die alten und nüwen, haltend und nit me zů gewin nemen
+<lb/>sōllent, dann von eim pfund ancken, unschlitt, kåß, ziger und dergelich ein
+<lb/>angster und von eim becher vaßmüss ein angster nach der alten ordnung sag.
+<lb/>Und wo er findt, das sōmlichs von den grempperen nit gehalten wirdt, das sol er
+<lb/>leyden by sim eyd eim schriber in das bůch. Und ist yetz dartzů gesetzet Hanns
+<lb/>Hug  – und Uly Schifman.
+<lb/>[78.4] Jtem so hand sy geordnet, das die grempper by jren eyden jn unnsr
+<lb/><note>fol. lvj'</note>
+<lb/>statt durch die wochen dhein opß – noch anders, so zů jr grempery sy gebrü-
+<lb/>chen, me kouffen noch bestellen sōllen, jnen zebringen. Doch am zinstag
+<lb/>mögen sy unbestelt nach mittag wol opß – und anders kouffen. Aber vor mitag
+<lb/>sōllen sy dheinerley, das sy zů grempery gebruchen, kouffen, wie das jr ord-
+</p>
+        <p><pb n="419" facs="0467"/><lb/>nung<note>Vgl. oben Nr. 176 und unten Nr. 340 Art. 8. 7 Entspricht Nr. 74b Art. 5. 8 Entspricht inhaltlich der Nr. 17; vgl. Nr. 209 Art. 1. 9 Entspricht Nr. 74b Art. 7 (mit Modifikationen).</note> wyst. – f- Und<note>pag. 117, zu 1490 Oktober 6.</note> das nieman dhein argwenigs opss von denen, so niena
+<lb/>gütter hand, kouffen sol- f g- noch yeman von jrtwegen- g.
+<lb/>[78.5] b- Jtem als dann etlich underständ, von den hodlen old andren vasnis
+<lb/>ze kouffen old anders, es sig vor dem kouff huß old dar jn, ouch uff der stråß,
+<lb/>oder das sy dz bestellen und dz dann wider verkouffen, dz sol nit me sin, und sy
+<lb/>sond by v lib. buß dz nit me tün. Und wer dz über sicht und dz bricht, dem sol
+<lb/>man die buß än gnäd abnemen- b.
+<lb/>[78.6] b- Jtem als da vor stąd, dz die grempper die ordnung zů haltten an
+<lb/>helgen schwerrenn sollen, wil mann jetz jm besten laussen an stån. Aber die
+<lb/>fröwenn sond schwerrenn. Und den mannen sol mann by jren eiden gebietten, wo
+<lb/>sy jnen werden old sechent, dz jemanst die ordnung, so ob stąd, breche jn eim
+<lb/>stuck old me, dz sollen sy by den h eiden dem, so über sy gesetz i ist, old eim rätz
+<lb/>richter oder eim stat schriber von stund an lieden i. Die sond dann die, so dz ge-
+<lb/>brochen, jegklichs umb j lib. pfenden, so dick dz beschicht, und des nieman nut
+<lb/>schenken- b.
+<lb/>[78.7] k- Jtem die gremper, so kertzen feilhaben, sollen ouch by dem eyde
+<lb/>dehein ander kertzen machen, dann dz xij uff ein lib. gangent- k.
+<lb/>[78.8] k- Jtem sy sond ouch mit deheinem becher messen dann mit den flachen
+<lb/>und nit mer mit den spitzen, wie dann min heren dz geordnet und gesetzt hand<note>sowie die entsprechenden Passus in den jüngeren Versionen von RQ LU 1/1 Nr. 277 (oben Nr. 16n Art. 3, Nr. 83c Art. 6, hier Art. 67.2, 75.5).</note>.
+<lb/>Und welliches ouch von dem andren sicht, dz es dise nüwe und alte ordnung i nit
+<lb/>halttet, sunder zerbricht, dz sol dz ander, so dz getan hätt, leiden by sinem eyde,
+<lb/>wie dann da vor ouch geschrieben stätt- k.
+</p>
+        <p><pb n="420" facs="0468"/><lb/>[79] Der, so über die grempper und mertzler gesetzt ist, sol disen eyd schwerrren.
+<lb/>[79.1] Jtem der über die grempper und mertzler gesetzt ist, sol schwerrren zů
+<lb/>erkonnen, was das giliet, so die grempper kouffent, desglich, wie die grempper
+<lb/>das geben, und darjnn jr gewinn überschlachen und daran sin, das jr ordnung, so
+<lb/>er jn geschrifft hatt, gehalten werd. Und wo er vindt, das das nit gehalten wurd,
+<lb/>von wemm das beschiht, und sōmlichs türer, dann die ordnung wüst, gebend,
+<lb/>das sol er eim rätzrichter ald eim schryber leyden. Sōmlichs sol er thūn by dem
+<lb/>eyde, nieman zů lieb noch zů leyd, dann allein durch des gemeinen nutzes willen,
+<lb/>als verr jnn sin eyd und ere wüst, trūwlich und ungefarlich. –– Und wer dz bricht,
+<lb/>der sol ein lib. ze buß gen, dz sol mann von eim zūchen und des niemann nūt
+<lb/>schenken.
+<lb/>[79.2]– Die nūw ordnung, so min herrn den gremnneren gesetz hand, die sy
+<lb/>ouch schwerrren sond – und welchi oder welcher das nit tūn wil, sol by dem eid
+<lb/>nit mer veil haben. Und welche dann der hernach gemelten stucken eins oder mer
+<lb/>ubersech, sol die selb dann als dick ij lib. geben und iij manot nit mer veil haben.
+<lb/>Und sol ieclichy die andren leiden by dem eid ungevarlich.
+<lb/>Jtem des ersten sond die gremnner xij kertzen uff ein lib. machen und ein lib.
+<lb/>geben umb xj angster, jtem j lib. ancken umb x angster, jtem j lib. altes gůtz
+<lb/>Schwitzer kåß umb j β. Wenn aber sy grūn sind, sōllend sis als dan geben umb v
+<lb/>angster. Die ubrigen kåß, Underwaldner und derglich, sollen sy geben j lib. umb
+<lb/>v angster. Jtem Schwitzer ziger j lib. umb iijj angster, jtem j lib. mūger ziger umb
+<lb/>v angster.
+</p>
+        <p><lb/>[80] Der eyd der, so die vaß siglen sōllen.
+<lb/>Jtem die, so die vaß siglent, die sōnd schwerrren, wann sy von den wirtten
+<lb/>berūfft werdent ze siglen, das sy dann dargån und siglen sōllen zů dem besten –
+<lb/>und darjnn jr bests und wegsts zethūnd und darjnn nieman zeschonen, nieman zů
+<lb/>lieb noch zů leyd, so verre sy jr eyde und ere wüst, trūwlich und ungefarlich. Und
+<lb/>by demselben eyd: Ob sy ūtzit jn den dingen argkwenigs finden oder das dhein
+<lb/>wirt win schanckte und die vaß nit besiglett wåren, das sōllen sy eim rätzrichter
+<lb/>oder eim schryber leyden.
+</p>
+        <p><lb/>[81]– Der schiffluten eyd uff dem nidren wasser.
+<lb/>– Rātt und hundert hand geordnet und gesetzt, das sy wellent vier schifflūt
+<lb/>meister haben. Die selben vier meister sōllen unnser burger und jnn unnser statt
+</p>
+        <p><pb n="421" facs="0469"/><lb/>gesessen sin. Sy söllen ouch zů jnen mit unnserrn rātt und willen nemen vier
+<lb/>knecht, die unnserr jngesessen burger syent, und die söllent sy getrūwlich leren
+<lb/>und keinen frōmden knecht. Und söllent denn die vier meister und ouch knecht
+<lb/>jnen selber nūtzit anlegen. Und wenn sy nit selber schiff und geschirr habent, so
+<lb/>söllen sy die lūt fertigen und fūren umb ein bescheidnen lon, als von alter her
+<lb/>komen ist.
+<lb/>Und söllent sweren, nienahin zefaren, e die pfund zoller die schiff ge-
+<lb/>schōwent, die ouch darumb sweren söllent – und das sy dafurhin nūtz merr
+<lb/>darjnn tūn söllent, so es geschōwet wirt, än der geschōweren urloub, und kein
+<lb/>visch enweg ze fūren än unnserr urloub und kein holtz ob der bruckg ze <placeName>Gisikon</placeName>
+<lb/>enweg zefūren än unnserr urloub und ouch keinen gemeinder zenemen, der nit
+<lb/>unnserr jngesessen burger sy, alles by dem eid.
+<lb/>Und die schifflūt sollen den pfund zolleren von jegklichem schiff zů
+<lb/>geschōwen sechs angster ze lon gebenn. – Und dz die meister ouch hie by
+<lb/>schweren söllen, wann me dann zwen meister jn eim schiff zu faren nottūrlifig
+<lb/>sint, dz sy dann alwegen zů jnen ein knecht zu jnenn nemenn und dz umb gan
+<lb/>laussen, dz nit alwegenn ein old zwen zu bruchen nemen söllen. – Und sollen
+<lb/>jr best unnd wegst tūn.
+</p>
+        <p><lb/>fol. lviii<hi rend="sup">r</hi> [82] Der pfrūnder jm spittal eid.
+<lb/>Die pfrūnder jm spital, die sond sweren, des spitals nutz und ere zefürdern
+<lb/>und sinen schaden zewarnen und zewenden und nūtzit dem spital zů entragen
+<lb/>noch zů verendern – und daby, ob jra dheins sehe, hortte old verneme, das jeman
+<lb/>dem spital ungetrūw sin und das sin entragen old verendern welte, das einem
+<lb/>spitalmeister zů sagen old zů leiden by dem eid.
+</p>
+        <p><lb/>fol. lx [83] Der sentty lūten old der malitzzigen eid.
+<lb/>[83.1] Bed rātt sind uberein komenn von der ussetzigen lūten wegen, das
+<lb/>die nit söllend gan jn die statt, denn allein fur die kilchen. Und söllent jn der statt
+<lb/>an keinem brunnen trincken noch am Sentj brunlj trincken noch jn kein huß gan
+</p>
+        <p><pb n="422" facs="0470"/><lb/>noch an kein sprach hus sitzen, da gesund lüt an sitzent, noch selber visch noch
+<lb/>fleisch kouffen noch keiner hand dings by den grepemern noch sust handlen, das
+<lb/>gesund lüt handlent und niessen müssen. Tåtent sy es aber daruber, welche die
+<lb/>werent, die wölt man von dem huß stossen än gnad.
+<lb/>[83.2] Es sol ouch kein mõnsch, der gesund ist, zů jnen jn dz huß gan noch sy
+<lb/>jn sin hus füren oder lassen gan noch darjn essen oder trincken geben. Wer es
+<lb/>aber daruber täte^c, dem wil man alle gemeinsame verbietten, zeglicher wise als
+<lb/>den siechen verboten ist, ane alle gnad.
+<lb/>[83.3] Und sölent ouch die siechen weder tegen noch messer tragen, denn ein
+<lb/>stumpf abgebrochen scheidmesser, damit sy brott schnidet, by der vorgenanten
+<lb/>buß.
+<lb/>[83.4] Und sölent nit über die <placeName>Hoffbruck</placeName> noch Spruwer- noch <placeName>Kappelbruck</placeName>,
+<lb/>sunder durch die statt über die Ruß bruck den <placeName>Weguß</placeName> uß jn Hoff gan und alweg
+<lb/>jr klaffen offenlich tragen.
+<lb/>Dis alles sölent sy sweren zehalten^b.
+<lb/>[83.5] ^d- Und by dem selben eid: des huses nutz und ere zefurdern und sin
+<lb/>schaden zewenden und zewarnen und by dem huß bliben zelassen, das darzů
+<lb/>gehört, und nützit davon zeentpfrömden, sunder, ob sy vernemend, dz jeman
+<lb/>utzit davon abziehen wölt oder einicherley anders, davon dem huß schad be-
+<lb/>schechen möcht, das sy sölchs angends by dem selben eid eim sentimeister
+<lb/>leiden und furbringen sölent.
+<lb/>[83.6] Und ob gesund lüt jn das huß giengent und ob ouch jeman der obge-
+<lb/>schribnen stucken deheins nit ståt hielte, das sölent sy ouch eim sentimeister by
+<lb/>jrem eid leiden^d.
+</p>
+        <p><lb/>[84] ^a- Der malizigen beschower eid.
+<lb/><note>fol. lx'</note>
+</p>
+        <p><lb/>Die^1 malyzigen beschower die sond an helgen sweren, die verlumdetten
+<lb/>mõnschen, so jnen zů geschowen zů geordnet werden, nach aller nottdurft zů
+<lb/>beschowen nach dem besten, es sy jm blüt, mit griffen und stüpfen allenthalben,
+<lb/>wo dz not ist, und die mõnsc[hen], so sy besehen, schuldig old unschuldig ze gen
+<lb/>angentz, nach dem und sy die vinden, und das nit zelan, weder durch lieb noch
+<lb/>durch leid, weder durch früntschafft noch vyentschafft, noch durch vorcht, miet
+<lb/>noch mietwan, sunder die geschöw warhafft und gerecht zů geben, als sy die
+<lb/>vinden und sy jr eid und ere wist, trülich und ungevarlich^a.
+</p>
+        <p><pb n="423" facs="0471"/><lb/><note>fol. lxj</note>[85] – Der eid, was man denen zelon geben sol, so die veltsiechen beschowent.
+<lb/> – Bed rātt hand sich bekent und den dryen, die sy geordnet hand, die velt-
+<lb/>siechen zeversūchen, jr lōn also gesezt: Namlich so dick und vil und sy jeman
+<lb/>der unssern versūchent, sol man jnen allen dryen iij lib. haller zelon geben, diß
+<lb/>ist, jr jegklichem j lib. haller. Und ob man zū dem versūchen ettwas bruchen
+<lb/>müste, das jr einer dar gebe, was das costet ungevarlich, sol jnen ouch vor uß
+<lb/>werden. Ob aber sy jeman frōmder, der uns nit zū gehōrd, von denen sol man
+<lb/>jnen baß lonen, als je die sach ist. Doch ob sy sich ouch gegen den selben
+<lb/>uberhōischen wolten, so sol die sach an uns stan. Sy sōllent ouch jr bestes tūn
+<lb/>jederman, armenn und richen, und gehorsam, wie der eid wiset, den sy dar umb
+<lb/>gesworen hand.
+</p>
+        <p><lb/><note>fol. lxj'</note>[86] – Der goldschmiden halb hand sich min herrn erkent, das es by der ordnung,
+<lb/>so jnen gesezt ist, beliben sol.  – Doch so ist jnen nachgelassen, wann sy vergul-
+<lb/>den wellen, das sy wol mögen gold kouffen und smeltzen, damit sy vergulden
+<lb/>mögen, und sust dehein – gold schmelzen, das sy also geschmelzt wider
+<lb/>verkōuffen. Des glich sōllent sy kein mūntz usswechslenn und das versmelzen
+<lb/>und das widerumb ze werchen. Doch ist jnen erloupt, wann jeman, burger old an-
+<lb/>der, komen, die ettwas machen welten und die selben jnen muntz brechten, die
+<lb/>selben muntz mögen sy wol schmelzen und den selben jr werch machen.
+</p>
+        <p><lb/><note>fol. lxij</note>[87] – Der goldschmiden eid, meister und knechten.
+<lb/>[87.1] – Das ist der goldschmiden ordnung und eyd, so sy sweren sollen: Des
+<lb/>ersten, das sy kein pfennig seigen noch beschroten sōllen, es syen guldin oder
+<lb/>silber pfennig und der glichen.
+<lb/>[87.2] Sy sollen ouch kein pfennig vergūlden, den das ein loch dardurch
+<lb/>slachen, sy haben was prēcht sy wellen. Und das loch sol jn massen sin, das ein
+<lb/>gemeiner gufen knopf dardurch gan mag.
+</p>
+        <p><pb n="424" facs="0472"/><lb/>[87.3] Sy sollen ouch silber werchen und jn semlicher maß: Wann das jn dz für
+<lb/>kumpt und man das versüchet und darus getan, das es wiß funden werd, das sol
+<lb/>werschafft sin und sust nit. Und min herren wellen und sond zwen von jrem rät
+<lb/>darzů geben; dieselben sollen ein goldsmid zů jnen nemen, welhen sy wend, und
+<lb/>das silber by den goldsmiden uß jren silberbüchsen oder ab dem werchbanck old
+<lb/>bret nemen und das zum jâr viermâlen beschâwen – und welhes nit wiß funden,
+<lb/>das min herrn gewalt haben, den zu strâffen nach dem und das silber funden und
+<lb/>werschafft ist. Das mögen die zwen wol tûn, wann sy wellen.
+<lb/>[87.4] Sy sollen kein gold werchen, das swecher sig dann rinisch gold; besser
+<lb/>mögen sy das wol werchen. Des glich wie jnen das gold hin jn zewerchen geben
+<lb/>würd, also und nit swecher sollen sy hinuß dz geben, als das der strichstein wißt
+<lb/>und uß gezogen ist. –– Wie aber ein burger jnen geld gibt, das selbig mogen sy
+<lb/>jm wol verwerchen.
+<lb/>[87.5]– Was silbers einer fin verwerchen wyl, es sy, das er fin köffe oder jm
+<lb/>fin zewercken geben werd oder einer selbs fin brenne, das sol er also fin ver-
+<lb/>werchen, mit dem underscheid: Wz er mit dem hammer wercket, da mag er einer
+<lb/>finen mark j lod oder minder und nit me zů setzen. Was er aber zů abgossner
+<lb/>arbeit davon machen wil, da mag er einer march j lot und j quintlin oder minder
+<lb/>und ouch nit me zůsetzen.
+<lb/>[87.6]– Ouch sollend sy kein glas, ouch toblet oder sust argwenig stein jn <hi rend="italic">fol. lxij</hi>
+<lb/>gold versetzen mit wüssen. Und wer dz ubersicht, / den will und sol man strâffen
+<lb/>als ein valsch, dan es ein valsch ist. Man sol ouch dhein stein geben für anders,
+<lb/>dann er ist.
+<lb/>[87.7] Sy sollend ouch kein mōsch noch kupfer vergulden, usgenomen das zů
+<lb/>der kilchen und gotzdienst gehōrt, ouch zů settlen und zoumen, wie von altar har
+<lb/>gebrucht worden ist.
+<lb/>[87.8] Sy sollen ouch dhein len gold silber uff strichen. Doch mögen sy dz
+<lb/>wol uff stossen jm für uff fin silber und nit anders.
+<lb/>[87.9] Jtem sy sollen ouch kein sigel noch slusseln abformiren, die argwenig
+<lb/>sind, by dem eyd.
+<lb/>[87.10] Und was guldin old tuggaten ald ander gold, was gebrech für sy
+<lb/>kumpt, das silber, kupfer ald von mōsch ist, das sollen sy zerschniden. Was aber
+<lb/>sust gold der glich für sy kumpt, so nit gerecht und valsch ist, das sollen sy be-
+<lb/>halten und an ein schulth[eisse]n ald ratzrichter bringen.
+<lb/>[87.11] Und was ouch sust für sy kumpt, es sig gold, silber, edel gesteín, ouch
+<lb/>annnders derglich, das argwenig ist, das sollen sy uffheben, es sig welherley das
+<lb/>sig, und das eim rât anntwurtlen und dem sagen, wie das an sy komen und das arg-
+<lb/>wenig syg.
+<lb/>[87.12]– Witer ist ouch angesechen, das dheiner sol einicherley mūntz
+<lb/>schmelzen by dem eid. – Und ob der knechten eir oder mer, so sy jetz hand, hin
+<lb/>weg giengen, so bald dann jnen ander komenn, sollen sy die zum statschriber
+<lb/>fürten, vor und e sy die knecht an stellen zewercken, und obemelte ordnung ouch
+<lb/>schwerren lasse. Und ist hiezu verordnet <persName>Hans Marty</persName> und<hi rend="sup">g i</hi>–meister Heinrich
+<lb/>von Alickon.
+</p>
+        <p><pb n="425" facs="0473"/><lb/>fol. lxij [88] a–a Der slosser eid.
+<lb/>Die¹ slosser sond sweren, kein uffgedruckten noch abgetruckten slüssel
+<lb/>zemachen und das sy kein knecht dingen sōnd, esᵇ swer den dis ouch. Und ob
+<lb/>jeman dis an sy brēchte, das sōnd sy fur rātt bringen, by dem eid. – Sy sond ouch
+<lb/>by jr eiden kein slüssel abtrucken und machen. c–c Wol mögen sy ein slüssel by dem
+<lb/>andern machen, die wil der slüssel da ist–c. Und ob dehein miner herrn geschir
+<lb/>fur sy kom, das miner herrn zeichen hab, das sy das nit verschmident, sy bringen
+<lb/>es dann vor an ein büwmeister–a.
+<lb/>d–d Sy sond ouch by dem eid kein slüssel machen, so jnen frowen bringen, es
+<lb/>syen efrowen old ander, ane jrs mans wissen und willen. Des glich knechten,
+<lb/>jungfrowen, sūnen und dochtren old sust argwēiger personen sond sy ouch kein
+<lb/>slüssel machen, by dem eid, an jr herrn und frowen wissen und willen. Und wer
+<lb/>jnen also argwēig slüssel bringt, dz sōllen sy eim ratzrichter old statschreiber by
+<lb/>jren eiden leiden. Sy sond ouch by dem eid kein dietrich nieman machen noch
+<lb/>kein slos mit eim dietrich ufftūn, es sig dann ein herr und meister darby und seche
+<lb/>das–d.
+</p>
+        <p><lb/>[89] a–a Der kannengiesser eid.
+<lb/>Jtem¹ die kannengiesser sond sweren: Was sy giessen und machent von zin,
+<lb/>da sond sy under funff pfund zin ein pfund bly tūn. Jr sol keiner bly jn hefen tūn.
+<lb/>Sy sond ouch darzū lūgen, ob jeman hefen brechte, darjn bly wer und die nit ge-
+<lb/>recht weren. Das sond sy dem ratt leiden. – Kem ouch jnen kein zerbrochen hefen
+<lb/>oder ander geschir zū, das argwenig zerbrochen old gantz wer, das sond sy
+<lb/>leiden. Sy sond ouch alles geschir, so von knechten und jungfrowen fur sy bracht
+<lb/>wirᵇ, das sond sy beheben und den stubenmeistern old jren meistern old frowen
+<lb/>das sagen und sy darjn warnen–a.
+</p>
+        <p><pb n="426" facs="0474"/><lb/>[90] a-Der vischer am nidern wasser eid.
+<lb/>Die¹ vischer am nidern wasser sond sweren, was vischen sy ob <placeName>Gisiker</placeName> brugg
+<lb/>fachen, welcherley vischen das sind, das sy die harjn uff unsernᵇ mergt füren old
+<lb/>tragen und da veil haben und usserthalb der statt die nieman zekouffen geben, es
+<lb/>sig dann den closterfrowen zů Õschibach und <placeName>Rathusen</placeName>. Den mögen sy zů
+<lb/>kouffen geben, so sy selbs essen wellen, fur ein mal und nit me, – die andren sust
+<lb/>jn die statt zů mergt tragen. Und das sy noch nieman von jren wegen die jeman
+<lb/>anhenccken sōllent, das wasser abzufüren, noch vergunsten old jr willen darzů
+<lb/>geben, das die enweg old verkoufft werden, sunder das die hie an unsern visch-
+<lb/>merckt verkoufft werden sōllen. Und wer swert, der swert fur sich und die sinen,
+<lb/>das zů halten trulich und ungevarlich-a.
+</p>
+        <p><lb/>[91] a-Der statt zeichner eid.
+<lb/>Der statt zeichner sol sweren, mit der statt zeichen mit trüw und warheit
+<lb/>umbzegan und dehein ungefochten geschir zů zeichnen, des glich dehein geschir
+<lb/>zů zeichnen, der fechter hab das dann gefochten und sin zeichen daran gemacht,
+<lb/>alles trulich und ungefarlich-a.
+</p>
+        <p><lb/>[92] a-Der hindersässen eid.
+<lb/>Jtem¹ welcher unser hindersaß wirt, der sol sweren, unser statt nutz und ere
+<lb/>zefurdern und jren schaden zewarnen und zewenden, unser stattrecht, jr fryheit
+<lb/>und güte gewonheit zehalten, ouch unsern gebotten und verboten gehorsam zů
+<lb/>sin als ein burger. Und wer er jemans eigen, vor dem schirmen wir jn nit. Hat er
+<lb/>ouch dehein alten krieg uff jm, des nemen wir uns nit an. Und hinnethin tůnd
+<lb/>und halten wir jn als ein burger, ußgenomen umbᵇ den todschlag und an unser
+<lb/>almenden. Darjn sol er gehalten werden als ein gast. Sy sond ouch sweren, die
+<lb/>wil sy unser hindersässen sind, alle die bünd, die wir und unser Eidg[e]no[s-
+<lb/>se]n zů ein andern hand, stât zů halten. Und ob einer ützit hortte old verneme, das
+<lb/>jeman gelüpt oder antrag dâte, das wider der statt recht sin möchte oder wider die
+<lb/>rât, das sol er eim rât leiden oder sin lib und güt were dem rât verfallen – und
+<lb/>dem rât gehorsam ze sin-a. –c-Sy² mogen jm <placeName>Bürgenberg</placeName> holtzen wie ein burger,
+<lb/>doch sōllen sy jn der Capell noch an andren enden nüt zemerren noch zemindern
+<lb/>haben als ein burger, sunder darvon gan und nüt damit zeschaffen haben dann
+<lb/>als ein gast-c.
+</p>
+        <p><pb n="427" facs="0475"/><lb/>fol. lxii r [93] a–a Der scherrer und bader eyd.
+<lb/>Jtem die scherrer und bader sölten alle schwerren, wo sy jemannt sechent, der
+<lb/>sy bedunckt ussetzig sin oder des bresten argwenig, sy sechentz jm blüt oder
+<lb/>sust, dz sond sy eim rätzrichter leiden by jren eiden – und das nit ze lăssen, we-
+<lb/>der durch lieb noch leid, durch frünshaftt, vigentschaftt, miet noch mietwann,
+<lb/>dz nit ze laussen, dann dem nach ze komenn, etc..
+</p>
+        <p><lb/>fol. lxv [94] a– Der nidelman ordnung und eid ist also:
+<lb/>[94.1] Des ersten wann sy kouffen ein mutten mit nidlen umb ein schilling,
+<lb/>so sölten sy der selben mutten zů einer nidloten nemen nūn mutten die nidlen ab-
+<lb/>nemen. Und wo die selb nidlen an den stupf gat, so sol man kein milch darjn tūn.
+<lb/>Gat aber die nidlen nit an den stupf old das zeichen, so mag einer dann so vil
+<lb/>milch darjn tūn, bis das an stupf gang, und nit me.
+<lb/>[94.2] Jtem welcher aber ein mutten nidlen koufft umb xij heller oder umb
+<lb/>suben angster, der sol zů einer nidloten acht mutten mit nidlen abnemen. Gat es
+<lb/>dann an den stupf old das zeichen, so bestat es daby. Gat es aber nit daran, so mag
+<lb/>einer ouch sovil milch darjn tūn, damit es an den stupf gang, und nit me.
+<lb/>[94.3] Jtem welcher aber ein mutten nidlen koufft umb ein pla. old umb acht
+<lb/>angster, der sol zů einer nidloten suben mutten die nidlen abnemen. Gat dan die
+<lb/>nidlen an den stupf old an das zeichen, so sol das bestan, und das einer dann kein
+<lb/>milch darzů nemen, bis das es gat an den stupf, und nit me.
+<lb/>[94.4] Jtem und jr jegklicher sol ein brenten han, darjn er die nidlen ab nimpt.
+<lb/>Die sol mit unsserm sinner gefochten und gezeichnet werden, vor und ee und
+<lb/>sy die bruchen. Und wann die gefochten und gezeichnet wird, so mags einer bru-
+<lb/>chen und sust nit. Und sol die ouch dem nach nit endren und die und kein andren
+<lb/>bruchen, nidlen darjn abzenemen.
+<lb/>fol. lxv r [94.5] Jtem sy sölten ouch die löffel, damit sy die nidlen uß messen, zeichnen
+<lb/>an zweyen enden, am stil und an der laffen. Das sol von unssern fechttern
+<lb/>gezeichnet werden. Und wel nit also gezeichnet sind, mit denen sölten sy nit
+<lb/>messen.
+</p>
+        <p><pb n="428" facs="0476"/><lb/>[94.6] Jtem alles das, so obstätt, sôllen sy zů halten an helgen sweren. Und by
+<lb/>dem eid: das sy sust deheinerley, dann obstat, jn die nidlen tûn sôllen, wie das
+<lb/>genempt old genant ist, nutzit vorbehalten noch vorbehept – und by dem eid jn
+<lb/>jr huser und zinsen nieman spilen noch karten lassen. Und welcher das bricht,
+<lb/>so sol je einer den andern darumb eim ratzrichter old schreiber by dem eid lei-
+<lb/>den. – Des glich so sôllen sy jn den hûsren dehein fryen merck haben noch
+<lb/>gan laussen, ouch by dem eid.
+<lb/>[94.7] Jtem jn die brenten sol gan bis an den stupf xij maß.
+</p>
+        <p><lb/>[95] Die eidt jn das veld.
+<lb/><note>fol. lxx</note>
+</p>
+        <p><lb/>[95.1] Jtem ein hauptman sol schweren, des gemeinen volckes nutz und ere
+<lb/>zů fürdern und iren schaden zů wenden und das volck niena zů verfürren noch
+<lb/>dhein zug für sich selb für zenemenn ane der râtten wüssen und willen und dar
+<lb/>jnne sin bestes und wegstes zů tûnd, getrûlich und ungevarlich.
+<lb/>[95.2] Jtem ein fennrich sol schweren, mit der panner old mit dem fennly
+<lb/>mit trûw und warheit umb zů gan und an eins hauptmans wüssen und willen
+<lb/>niena hin zů ziehen und die panner und das fennly uff recht zů haben und
+<lb/>ouch by panner old by dem fennly zů sterben und zů gnesen und dar jnne sin
+<lb/>bestes und wegstes ze tûn, getrûlich und ungevarlich, so verr sin lib und leben
+<lb/>gelangen mag.
+<lb/>[95.3] Jtem ein undervenner schwertt, mit der panner old mit dem fennly
+<lb/>mit trûw und warheit umb zů gan, so verr sin lib und leben gelangen mag, und
+<lb/>ane eins hauptmans und eins venners wüssen und willen niena hin mit der pan-
+<lb/>ner old dem fennly zů ziehen und dar jnn sin bestes und wegstes zů tûn, trûlich
+<lb/>und ungevarlich.
+<lb/>[95.4] Jtem die, so zů der panner old fennly geben sind, sond schwerenn,
+<lb/>by der panner old fennly zů beliben und des acht zů haben, ob ein venner
+<lb/>krank wird oder nützit môcht oder umb keme, dz sy denn zů<note>Weitere Nachträge Kiels.</note> der panner
+<lb/>old zů dem fennly griffen und das uff recht haben und ye einer dem andern das
+<lb/>biette – und dar by zů sterben und zů genesen, getrûlich und ungevarlich.
+<lb/>[95.5] Jtem der schûtzen hauptman schwertt, des gemeinen volckes nutz
+<lb/>und ere zů fürdern und schaden zů wenden und dar jnne sin bestes und wegstes
+<lb/>zů tûn und die schûtzen nit zů verfürren noch mit jnen dhein sundrigen zug fur
+<lb/>zů nemen ane eins hauptmans wüssen und willen. – Des glich sôllent die andren
+<lb/>haupt lût ouch halten und schwerenn, was jetlichem bevolchen wirt, dar jnne sin
+<lb/>bestes und wegstes zů tûn und den sinen, der hauptman einer ist, niena hin
+<lb/>von der panner old<note>Verschrieben für geben.</note> dem fennly oder usß dem leger zů zichen oder zů louffen
+</p>
+        <p><pb n="429" facs="0477"/><lb/>erlouben än eins obresten hauptmans wüssen und willen, trülich und unge-
+<lb/>varlich.
+<lb/>[95.6] Jtem ein schützen venrich schwert glich als der recht venrich und so
+<lb/>vil me: dz er dem schützen hauptman mit dem ziehen gehorsam sin und sol ouch
+<lb/>an sin wüssen und willen mit dem fennly niena hin ziehen.
+<lb/><note>fol. lxx'</note>[95.7] Jtem die, so für und hinder  die panner und  das fennly geordnet
+<lb/>werden, schwerent, vor oder hinder  der panner old  dem fennly, als jetlicher
+<lb/>geordnet ist, zů beliben  und das helfen schirmen und behütten, so verr jr lib und
+<lb/>leben gelangen mag.
+<lb/>[95.8] Die schützen schwerent, nienahin zů louffen ane jrs hauptmans wüssen
+<lb/>und willen.
+<lb/>[95.9] Jtem die wachmeister sōnd schweren, all nacht, so man jn vyenden ist,
+<lb/>die wacht zů besetzen und dar zů ze lügen, dz die wol besetzt und versorget sye,
+<lb/>und dar jnn jr bestes und wegstes zů tūn, getrulich und ungevarlich.
+<lb/>[95.10] Dar  nach gott dem almechtigen und siner wirdigen mǖtter magt
+<lb/>Marien zů lob und ere, so setzen und orden wir, das nieman in kein kilchen
+<lb/>frävelich louffen noch gan sol, die zů enteren, und mit sūnderheitt, wz zů der
+<lb/>kilchen gehȫrt und kilchen gū̄t ist, von der kilchen nit zů tragen noch da dan-
+<lb/>nen nit ze verenderrn, ouch die wirdigen priesterschafft, frowen und kind nit
+<lb/>ze schmechen noch frevel hand an sy legen, sy ouch nit zů enteren noch nūtzit
+<lb/>arges zů ze fǖgen. Und wer das über sicht, denn sol man straffen an lib und an
+<lb/>gū̄t.
+<lb/>[95.11] Jtem <note>Nachtrag a–a. 2 Vgl. oben Nr. 16a Art. 1, Nr. 41 und öfter.</note> es sol ouch nieman fliuchen noch dhein flucht machen. Und
+<lb/>wer das über sicht, da sol der nechst, so by eim sōmlichen ist, so verr er mag, den
+<lb/>selben flüchtigen vom leben zū̄m tod bringen. Darumb sol nieman gefecht noch
+<lb/>mit dheiner bǖß oder beschwermiß gestrafft werden noch dhein gericht verschul-
+<lb/>det han. Und ob ein sōlicher flüchtiger jn dem entrünne, ab dem sol man richten,
+<lb/>ob er gefangen wurde, als ab einem meineiden schelman und bȫßwicht.
+<lb/>[95.12] Jtem <note>Entspricht Nr. 74b Art. 3.</note> und ob unß gott das glück gebe, dz wir ein stritt behüben, dz da
+<lb/>niemant denn andern uß ziehen oder plündern sol, untz das der stritt gantz zer
+<lb/>gatt und wir den sig gantz gewünnon und dz veld behehent. Und dem nach sol
+<lb/>man mit rātt die lüt usß züchen. Und was erobret wird, sol man zů semen tūn und
+<lb/>das glichlich yederman nach marchzall getrulich mitteilen. Dann von sōmlichem
+<lb/>us züchen und plündern, wo das jm gefecht beschiht, denn lūten dick grosser
+<lb/>schad und schand zů gefüget wirdt.
+<lb/><note>fol. lxxj</note>[95.13] Jtem ein jetlicher sol in siner ordnung, als eim zů ziehen bevolchen
+<lb/>wirdt, beliben und die nit brechen noch vor dannen än urloub nit louffen, sunder
+<lb/>vor und hinder  der panner old  dem fennly beliben, wie dann ye die ordnung
+<lb/>wiset.
+<lb/>[95.14] Jtem wenn ouch ein roub genommenn oder gewunnen wirdt, so essig
+<lb/>ding ist, es sy fech oder anders, das sol niemant an urloub sins hauptmans und
+<lb/>der rātten us dem veld füren, umb dz ein gmeind dester baß gespiset werd – und
+<lb/>das ouch umb ein glichen, billichen pfennig geben, die gemeinden nit ze über-
+<lb/>schetzen.
+</p>
+        <p><pb n="430" facs="0478"/><lb/>[95.15] Jtem es sol ouch nieman brennen an eins hauptmans und der rätten er-
+<lb/>louben. Und dennoch sol man das nit tûn in den vorhütten, sunder beitten, untz
+<lb/>das volck für oder durch zücht, da mit die nach hût<note>Nachtrag Melchior Russ d. Ä., gestrichen.</note> an der spis nit gehindert
+<lb/>werdt.
+<lb/>[95.16] Jtem es sol ouch nieman spelen dheinerley<note>Nachtrag Ludwig Feers.</note> spils, wie dz genant oder
+<lb/>geheissen ist, gantz dheins usß genomen noch hindan gesezt, an eins hauptmans
+<lb/>willen und erlouben, dann von spil vil unfrüntschaftt und unrûw ufferstan mag.
+<lb/>Und sol ouch nieman dhein bösen schwûr thûn.
+<lb/>[95.17] Jtem es sol ouch mengklich jm veld jn der vyent land sin harnäsch an
+<lb/>han und sin weri by jm tragen, er gang zû kilchen, zû rât oder zû strasß, tags und
+<lb/>nachtes.
+<lb/>[95.18] Jtem es sol och nieman uß dem veld oder sust von der panner und
+<lb/>vom fennly züchen an eins hauptmans wüssen und erlouben, weder ußher oder
+<lb/>hein. Und weler das übersicht, der hatt sin sold, so er des zugs verdient hatt, ver-
+<lb/>lorn.
+<lb/>[95.19] Jtem ob es ouch zû einem stritt oder gefecht kommen<note>Weitere Ergänzung Ludwig Feers.</note> wurde, so sol
+<lb/>nieman dhein gschrey noch rüffen machen, sunder gott und sin<note>Davor gestrichen die.</note> wirdige müttter
+<lb/>Maria anrüffen und die vor ougen han und da mit manlich und ritterlich fechten,
+<lb/>als unserr altforderm ye welten getan handt.
+<lb/>[95.20] Jtem ob ouch die gesellen under ein andern stössig würden, einer <hi rend="italic">fol. lxxj</hi>
+<lb/>oder me, da sôllen mengklich scheiden und sich nit partigig machen, einem teil
+<lb/>fürer zû helffen oder by stand zû tûn denn demm andern, sunder die stôß trûlich
+<lb/>zerlegen und frid uff nemen. Und sol der frid umb all sachen geben werden, und
+<lb/>sol nieman dem andern frid versagen, sunder den für wortt und werck geben.
+<lb/>Und wer den friden bricht<note>korr. aus n.</note> mit worten, eim flücht oder schiltet, denn sônd die
+<lb/>houptlüt by iren eiden an sinen eren oder an sim lib und gût straffen. Wer aber
+<lb/>den bricht mit wercken, demm schlacht man ab sin houpt. Têt<note>Weiterer Nachtrag Feers mit brauner Tinte (in grossem Abstand zum Vorhergehenden). 1 Die Art. 60.1–60.4 (ohne die Nachträge) entsprechen grösstenteils RQ LU 1/1 Nr. 274b. – Er- gänzt unten in Art. 77. 2 Vgl. Art. 52. 3 Vgl. etwa RQ LU 1/2 Nr. 219 oder oben Nr. 262. 4 Vgl. RQ LU 1/2 Nr. 272 Art. 2.</note> aber einer den
+<lb/>andern im friden libloß, der ist ein morder, und setzt man jn uff ein rad, an argen
+<lb/>list. Und by dem eid sol nieman an dem andern kein tod gefecht rechen jn dem
+<lb/>zitt, als wir jm feld sind. Und wer das über sâch, zû des lib und gût sol man
+<lb/>richten nach recht.
+<lb/>[95.21] Jtem vor allen dingen: das niemant für sich selb dhein ufflouff noch
+<lb/>uffbruch mach, ob ioch die vigent gegenwürtig werendt, dann<note>Mit überflüssigem Kürzungszeichen.</note> mit urloub der
+<lb/>houpt lüten und mit ordnung, als das unserr vorderm ouch gebrucht und har
+<lb/>bracht hand.
+<lb/>[95.22] Jtem es sol ouch nieman dhein müly brechen noch das geschirr, so
+<lb/>zû der müly werck gëhört, enweg tragen an eins hauptmans wüssen und er-
+<lb/>louben.
+<lb/>[95.23] Jtem und da by sol mengklich schweren, unserr vyent an lib und an
+<lb/>gût zû schedigen, so verr unser aller lib und gût gelangen mag, und einem haupt-
+<lb/>man und sinem botten gehorsam zû sin, ouch dhein zug noch antrag zû tûn an
+<lb/>eins hauptmans und der rätten wüssen und willen und da by unser fründ nit zû
+<lb/>schedigen<note>sch korr. aus sg oder dgl.</note>, weder an lib noch an gût, und ouch by dem eid an eim gefecht oder
+<lb/>stritt niemant zû fachen, sunderr, so verr man mag, unserr vygent zû tôten.
+</p>
+        <p><pb n="431" facs="0479"/><lb/>fol. lxxij [96] a-a Dis ist des stachel ußslachers eide.
+<lb/>Er sol sweren, den stachel uß zů slachen und darjn dz best und wegst zetünd,
+<lb/>damit frömnden und heimschen gelange, wz billich und recht ist, und mit
+<lb/>sunderheit den gerechten und güten stachel an ein ortt besunder zů legen und den
+<lb/>uffslag auch besunder, damit der gü und bôß stachel nit under einandern kome
+<lb/>und jederman werden und gelangen möge, das billich ist, und darjn mit truw und
+<lb/>warheit umbzegan, als verre jnn sin eid und ere wiset, ungevarlich.
+</p>
+        <p><lb/>[97] a-a Der, so stachel veil hand, eide.
+<lb/>Das sy den stachel lassent bliben, wie der von dem stachel slacher gesundert
+<lb/>wirt, und den nit wider under einandern tůent. Und wer von jnen koufft, dz sy
+<lb/>dann den güten stachel fur gü und den usslag fur ußslag gebent. Und weders
+<lb/>einer je koufft, so söllent sy niemand lassend ußziechen, sunder ungevarlich ab
+<lb/>dem huffen geben unußgezogen. Und söllent den stachel niena dann jm kouff-
+<lb/>hus veil haben.
+</p>
+        <p><pb n="432" facs="0480"/><lb/>[98] a– Der segenssen meister und knechten eide.
+<lb/>Die söllent sweren, an ein jegklich segissen zů legen besunder ein pfund und
+<lb/>ein fierling gůt luters und ußgeslaguen kern stachels und die segissen suber und
+<lb/>wol zum besten und gerechtesten ußzůbereiten, ouch des besten isens, so man
+<lb/>gehaben mag, daran zů legen – es sol ouch jr keiner anderswa segissen kouffen
+<lb/>und dann hie ußbereitien noch sin zeichen anderswa nit uff segissen slachen, sy
+<lb/>syent dann hie zů Lutzern ußgemachet; und sy söllent ouch dehein segissen ver-
+<lb/>kouffen, untz das die mit miner herm zeichen gezeichnet werden, ußgelassen
+<lb/>gůnhart; und wan die, so segissen zeichnent, berüfft werden, die segissen zů
+<lb/>zeichnen, welche sy dann bezeichnent, daby sol dz bestan; – welche sy aber uß-
+<lb/>werffent und fur gůnhart gebent, die selben söllent ouch für gůnhart verkoufft,
+<lb/>besunder veil gehept und nit under die gůten zeichneten segissen geleit oder ver-
+<lb/>mischlet werden; – sy söllent ouch kein affen smaltz zů den segissen nit bruchen,
+<lb/>bis dz die gezeichnet und fur gerecht geben werdent – und dar jnn dz aller best
+<lb/>und wegst zetůn, trůlich und ungevarlich.
+</p>
+        <p><lb/>[99] a– Den eide söllent die sweren, so die segissen zeichnent:
+<lb/><hi rend="italic">fol. lxxij</hi>
+<lb/>Das sy die segissen besechen, und welche gůt und gerecht sind, die söllent
+<lb/>sy zeichnen; welche aber nit gantz gůt und gerecht sind, die selben söllent sy mit
+<lb/>miner herm zeichen nit bezeichenen; des glich segenssen, so anderswa gemacht
+<lb/>sind, söllent sy ouch mit miner herm zeichen nit bezeichenen; – und jn allweg mit
+<lb/>dem zeichen mit truw und warheit umb zegan und dz best und wegst tůn, so verre
+<lb/>sy jr eid und ere wiset, trůlich und ungevarlich.
+</p>
+        <p><lb/>[100] a– Dis ist des frowenwirtz eid.
+<lb/><hi rend="italic">fol. lxxij</hi>
+<lb/>Jtem des ersten so sol er nieman sin ehalten als gedinget jungfrowen ab-
+<lb/>ziehen. Zum andern sol er kein jungfrow uffnemen, die vor nit geswecht noch
+<lb/>verfelt sint. Er sol ouch von keim burgers sun noch von keim gedingten knecht
+<lb/>kein essige spis nemen jm slafftrunck oder sust anders nůt, wann den baren pfen-
+<lb/>nig. Er sol ouch all sambstag ze nacht oder an zwölffbotien abent sin hus nit offen
+<lb/>lassen bis am morgen, so die frů meß geschicht. Er sol ouch von keim, er sig
+</p>
+        <p><pb n="433" facs="0481"/><lb/>frõmd old heimsch, kein unfertig gůt noch pfand nemen noch nüt daruff lichen.
+<lb/>Wer ouch sach, das ein nachrichter nit by der statt wer, das er schuldig sin sol,
+<lb/>jn jm turn zůverwesen, ob es minen herrn not tât, die lůt zů fragen und gichten.
+<lb/>Ouch sol er vom keim kein frowen kouffen noch lōsen, denn es sig jr gůtter will
+<lb/>oder es sig ein gemeiner frowenwirt. Ouch sol er sweren, unnser statt nutz und
+<lb/>ere zefurdern und jren schaden ze warnen und zewenden, und ob er ūtzit hōrt,
+<lb/>seche oder vernēme, es were von frõmden oder heimschen, das wider min herrn
+<lb/>oder ein statt were, das sol er einem schulth[eisse]n, eim ratzrichter oder stat-
+<lb/>schreiber leiden – und daby eim ratt gehorsam zessin – und das er ouch jn dem zit,
+<lb/>so er hie ist, mit jeman ūtzit zů schaffen hette old gewunne, es were umb gelt-
+<lb/>schuld old anders, das er niena dz recht nemen noch geben sol dann allein vor
+<lb/>uns und das er ouch uns noch die unnsern mit deheinem frõmden gericht nit be-
+<lb/>kumbern, sunder sich vor uns des benūgen lassen sol.
+</p>
+        <p><lb/>fol. lxxij<hi rend="sup">r</hi> [101] a–Jtem diß hernach ist der eid, den die müller, jr wiber, kinder oder knecht
+<lb/>schweren sōllen, es syen die oder ander, alle dy wil es unser herrn nit endren.
+<lb/>Jtem des ersten so sōllen die müller schwerrren, den lůten ir gůt, das inen
+<lb/>bracht wird, ze malen, ze rōllen und zestampfen mit gůten trūwen, sufer zesa-
+<lb/>men haben und inen das zenuz und ze eren bringen und ziehen und darvon nit
+<lb/>mer nemen, dann den rechten lon, nemlich von eim mūtt kernen zwey yme, von
+<lb/>zweyen vierteilen ein yme, von einem fiertel j yme, des glichen von roggen,
+<lb/>gārsteren, habern und von habermel und von jetlichem, als das dann hie vor ouch
+<lb/>jn der ordnung geschrieben stat. – Und sond den lůten das ir widerumb antwurtten.
+<lb/>– Und sond den lon jn die kasten tūn, da sy der mūlimeister dann das heist. – Die
+<lb/>müller sōllen ouch keinen knecht, weder wiber, kinder noch jumpfrōwen oder
+<lb/>ander ir gesinde nit lassen jn die mūly wandlen, sy haben dann alles diß, so hie
+<lb/>vor und hie nach geschrieben stat, geschworren vor dem mūlimeister oder an-
+<lb/>dern, denen es dann bevolchen were. – Sy sōllen ouch dhein gůt kouffen, das sy
+<lb/>wōllen wider verkouffen, alles an gevert. Sy sōllen ouch nieman frõmder nūtzit
+<lb/>kouffen, weder korn, kernen, haber noch fasnis. – Sy sōllen ouch den lůten, so
+<lb/>sy rōllent oder malent, jr sprūwer und krūsch geben. Ob aber dheiner siner
+<lb/>sprūweren oder krūsch nit wolte, die mogen sy haben, wann sy die fragent, dera
+<lb/>das dann ye ist; das schadet jnen dann an ir eiden nūtz. – Jtem ein jetlicher
+<lb/>müller sol ouch nit mer dann ein rosß haben, es sy dann sin oder ander lůten, und
+<lb/>sol ouch fūrbaßhin kein schulth[ei]s gewalt haben, jnen das ze erlouben. Desgli-
+<lb/>chen so sol ir keiner nit mer dann zwey schwin haben. Und sond weder hūner
+<lb/>noch genß oder ander fe han. – Und wann ye ein nūwer mūlimeister wirt, so
+<lb/>sōllen die müller mitsampt jrem gesinde, als vor stat, alle dise ordnung zehalten
+<lb/>schwerren. – Und<note>Vgl. RQ LU 1/2 Nr. 103.</note> by dem selben eyde sond die müller alle halbe jar ir mūlinen
+</p>
+        <p><pb n="434" facs="0482"/><lb/>uffgeben vor minen herrn und dem nach erwarten, ob man jnen die wider liche
+<lb/>oder nit. Und welcherr das nit tüt, den wend min herr an gnad von der müly
+<lb/>stossen. – Jtem min herr wellen auch die Melser stein uff den mülinen haben,
+<lb/>und welcherr müller die nit bruchen oder haben wil, der old die sond angent von
+<lb/>den mulinen sin. – Und sond auch einem mülimeister gehorsam sin, trulich und
+<lb/>ungefarlich.
+</p>
+        <p><lb/>[102]–Jtem dis ist der müller ordnung und ouch, was sy swerren sôllent nach der <hi rend="italic">fol. lxxiiij</hi>
+<lb/>alten und nüwen ordning, so min herrn rât und hundert gemacht hand. Und
+<lb/>wöllend ouch, dz solichs vesticklich von den müllern gehalten werd.
+<lb/>Wir<note>überein; vgl. Nr. 318 Art. 52. 2 Der Nachtrag stimmt, abgesehen von kleinen Abweichungen, mit unten Art. 35 überein.</note> schulth[ei]s, der rat und die hundert der statt Lucernn tûnt kund, das wir
+<lb/>unser mülinenn haben gelichen solicher maß, als hie nach geschrieben stat. Jtem
+<lb/>das ist also, das die müller das gânde geschirr sônd in eren han solicher maß, wie
+<lb/>das gânde geschirr yetz ist, es syent stein, reder, ussen und jnnen, mit kamen,
+<lb/>schufflen, schiben, spillen, ysen und <placeName>borchenn</placeName> und andre stuck, so zû dem gânde
+<lb/>geschirr gehôrt, jn solicher maß: Alle die wil yedem stuck zehelffen ist, das sond
+<lb/>sy machenn und versorgenn jn irem costen, das es nit verwarloset werd. Und
+<lb/>wann eim stuck nit me zû helfen und es von den müllern nit verwarloset ist, so
+<lb/>sond wir es aber nüw machenn, und sol es der müller da für hin in eren haben,
+<lb/>als vorstat, etc. Hette aber ein müller ein stuck verwarloset, das sol er ablegen,
+<lb/>als gemâß ist, doch sond wir alle zyt geben und machen boden, hus und tach und
+<lb/>das wasser leitten, doch sond die müller helffen swellen, so es not ist.
+<lb/>Jtem man sol ouch jn yeklicher müly ein casten han oder wo dann min herren
+<lb/>wend, darjn man den lon tûn sol. Und sol ein müly meister den slüssel dar zû
+<lb/>haben.
+<lb/>Jtem der müly meister sol ouch alle sampstag mit yeklichem müller teylen
+<lb/>und jm sinen teyl des lons geben.
+<lb/>Jtem es sol ouch kein müller eins mals mer dann zwey schwin und ein roß
+<lb/>haben und kein ander vech.
+<lb/>Jtem die müller, die röllenn hand, die sônd ouch allen denenn rôllen, so zû <hi rend="italic">fol. lxxiiij'</hi>
+<lb/>jnen koment, und die fürdern, ob einer joch nit sin kund ist, und darumb hinder
+<lb/>sich schalten.
+<lb/>So dann ist dis der lon von dem gût: von einem mût kernen zwey yme kernen,
+<lb/>von zwey vierteln ein yme, von eim viertel ein halb yme, etc. Des glichen von
+<lb/>rocken, von gersten, von haber und von haber mel, von yedem als vor stat. Sy
+<lb/>sond ouch den zins geben von rôllen und blûwen, als da har gewanlich ist gesin
+<lb/>und ein müly meister jnen die lichten.
+</p>
+        <p><pb n="435" facs="0483"/><lb/> Und dann ob yeman gůtt kouffty und angends zur muly fürte und nit jns kouff-
+<lb/>hus, damit minen herren jr zoll abg̃t, etc., sōllen sy by demm eyd, was und wie
+<lb/>fil sōlhs gůt, dz nit verzollet, einem husmeyster sagenn und angē, der sol dann
+<lb/>sōlhen zoll zů miner herren handen nēmenn.
+</p>
+        <p><lb/><note>fol. lxxv</note>[103] Jtem<note>Wörtlich wie Nr. 116b Art. 3; vgl. Nr. 318 Art. 53.</note> die fischer uff mir hermn sew, so anfacht am <placeName>Kritz</placeName> zug, so ouch mir
+<lb/>hermn ist, und da dannen grad uber und da dannen biß zur <placeName>Statt</placeName>, sond schwerren
+<lb/>zů gott an helgen, der statt nutz und er zefürdren und iren schaden zewenden
+<lb/>und mitt mir hermn gůt mit trūw und warheit umbzegan. Und was sy von fischen
+<lb/>fachen, ußgenomen hecht – die sollen sy jn die wyer teilen, well dann nach der
+<lb/>grossy zůsamen gehōren, damit sy einandren nit schaden tūgen –, mogen sy ver-
+<lb/>kouffen. Und was sy oder wie vil sy darab lösen, sōllen sy demnach angentz
+<lb/> jn die buchsen stossen<note>Nachtrag Melchior Russ d. Ä.</note> und dar umb rechnung geben  alle xiiij tag<note>Ab hier eine Spur enger geschrieben. Möglicherweise beginnen an dieser Stelle die nachgetra- genen Teile des Inhaltsverzeichnisses.</note> umb ir
+<lb/>jn nemen und minen hermn den halbenteil davon, was sy gelōsent, uberantwurten.
+<lb/>Wann min hermn dann die hecht uß dem wyerrn zuchen, so sol jnen der halbteil
+<lb/>und minen hermn der ander halbteil, wie sy angeschlagen verden<note>Die Foliozahl auf Rasur nachgetragen.</note>, gelangen. Und
+<lb/>ob sy yemantz jnnen wurden, der jn mir hermn sew fischet, es sy mit dem garm,
+<lb/>netzen, schnūren, schōben ald sust, wie das were, oder mit dem geren, den oder
+<lb/>die selben sōllen sy eim stattsschreiber leiden umb j lib. Sy sōllen ouch jn leichen,
+<lb/>es syen dann karpfen, brachßman old egly, mit dem garm zūchen und darzů gůt
+<lb/>acht haben. Und jn sunders sōllen sy jm brangeten mit dem garm zūchen. Und
+<lb/>wans sys sust jm jar zezuchen gůt bedunck sin oder sy fisch wūseten, sōllen sis
+<lb/>vor den umbgelteren erscheinen. Was dann die selben sy heissen, sōllen sy tūn.
+<lb/>Des glichen sōllen sy selbs kein netzen setzen. Ob sy aber ander lūten netzen jm
+<lb/>sew oder umb das ror funden oder scheub, da schnūr und derglich an weren,
+<lb/>sōllen sy ußzūchen und eim<note>Spätestens hier beginnen Kiels Nachträge (kleine Schrift).</note> ratzrichter uberantwurten und nūzit minder eim
+<lb/>stattsschreiber, wie ob stat, leiden umb die buß, des glichen die, so den sew uber-
+<lb/>fachen witer, dann sy sōllen, ungeverd<note>Nachtrag einer Hand des 16. Jh.</note>.
+<pb n="436" facs="0484"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>VORBEMERKUNGEN 1. Das grösstenteils von Hans <persName>Kiel</persName> geschriebene Eidbuch, StALU COD 1550, weist auf der Vorderseite des Einbandes folgende Aussenanschriften von einer oder mehreren Händen des 16. Jh. auf: Das eydt büch – altt eyd büch – eyd büch. – Im Inneren besteht es aus Pergamentblät- tern im Format 29–30 cm x ca. 20,5 cm, welche wohl grösstenteils von Kiel selbst foliiert worden sind. Kiels Foliiierung beginnt auf dem 5. Blatt (fol. j) und reicht wohl bis fol. lxij (wobei fol. lxvj–lxvij fehlen und die Foliozahl lxv aus lxviii korrigiert ist). Zwei weitere Blätter (fol. lxzij, lxzijj) hat eine andere zeitgenössische Hand foliiert. In neuester Zeit sind schliesslich noch die ersten und die letzten Blätter mit Bleistift von I bis IV und von LXXV – XCII foliiert worden. Den Text des Eidbuches überliefern die in der Zeit selbst foliierten fol. j – lxzijj sowie fol. LXXV. Auf fol. II, II' findet sich das Inhaltsverzeichnis. Die übrigen Blätter sind leer. Zwischen fol. XC und XCI sowie zwischen fol. XCI und XCII ist je ein Blatt eingeklebt. Beim ersten von ihnen handelt es sich um einen 1747 bei <persName>Joseph Christoff Rüttimann</persName> in Luzern hergestellten Druck mit dem Titel: Auslegung deß Eydt-Schwuhrs nach denen heiligen Lehrern mit ernstlicher Be- deüftung und Warnung eines falschen Eytds. – Das zweite Blatt ist handgeschrieben (16. Jh.). Seine Überschrift lautet: Nottwendige erinnerung einem jeden Christen menschen, was er für be- trachtus und warnung deß eyd schwörens halb vor ougen haben soll. 2. Kiels Einträge in das Eidbuch stammen nicht alle aus der gleichen Zeit. Für einen Teil der Aufzeichnungen verwendete Kiel die Schönschrift, welche für seine ersten Kanzleijahre typisch ist. Andere sind in den schwungvolleren, teilweise flüchtigeren Zügen gehalten, in die sich Kiels Schrift in den 1480er Jahren verwandelte. Am deutlichsten tritt der Wechsel in Kiels Schrift im letzten Teil des Bandes zutage, vor allem ab fol. lvijj bzw. ab Art. 81. Ungefähr mit dem gleichen fol. lvijj endete auch die bis dahin recht einheitliche Randvorzeichnung. Darüber hinaus sind im Inhaltsverzeichnis die Angaben zu Art. 81 und den folgenden Artikeln ohne allen Zweifel nachgetragen worden. Doch schon weiter vorne im Band lassen sich Zäsuren erkennen. Die ältesten Einträge Kiels, welche sich durch eine gleichmässige, verhältnismässig lockere Schrift auszeichnen, reichen bis etwa fol. xxxvij (Art. 61/62). Danach wird die Schrift bald enger, bald breiter. Beim Inhaltsver- zeichnis scheint Kiel spätestens nach Art. 74 zum ersten Mal die Arbeit unterbrochen zu haben, möglicherweise weil zu der Zeit, als er das Inhaltsverzeichnis schrieb, noch nicht mehr Artikel im Band vorhanden waren. Es ist wohl kein Zufall, dass mit Art. 75 eine Reihe von Artikeln beginnt, welche drei weiter vorne eingetragene Artikel (Art. 31, 60, 67) ersetzen oder ergänzen. 3. Zur Datierung von Kiels Basiseinträgen: Die herkömmliche Zuordnung des Bandes zu 1477 geht auf ein Schildchen aus der Zeit <persName>Renward Cysats</persName> zurück, das ursprünglich aussen auf dem Band befestigt war, heute aber auf die Innenseite des vorderen Buchdeckels geklebt ist: Das altt Eidsbüch der statt Lucern de anno 1477. Bekanntlich hat sich Cysat bei seinen Zeitangaben häufig geirrt. Ausserdem besteht der Ver- dacht, er habe die Jahreszahl aus der Datierung in der Überschrift des Art. 39 übernommen (12. Mai 1477). Diese Datierung wurde sicherlich aus der Verordnung mitabgeschrieben, welche dem Art. 39 zugrunde lag. Man kann sie deshalb höchstens als Datum post quem in Erwägung ziehen. </p>
+      </div>
+      <div>
+        <p>Auf der anderen Seite erscheint die traditionelle Zuordnung zu 1477 keineswegs als abwegig. Soweit ich sehe, gibt es keinen Grund zur Annahme, im ersten Teil (bis fol. xxxvij bzw. bis Art. 61/62) hätten (abgesehen von den Nachträgen) irgendwo Vorlagen Verwendung gefunden, welche sind die Nrn. 146, 149a die jüngsten (vgl. die Anm. zu Art. 5, 9). Sie sind zwischen dem Januar und Mai 1477 erlassen worden. – Ein Hinweis auf die untere Grenze ergibt sich vielleicht daraus, dass man die Nr. 176 vom 26. Dezember 1478 erst nachträglich eingearbeitet hat (als Ergänzung zu Art. 39.3). Ein ähnlicher Fingerzeig verbirgt sich möglicherweise hinter der Tatsache, dass in Art. 56 die Nr. 160 vom 26. November 1477 oder aus der Zeit danach noch unberücksichtigt geblieben ist. 4. Die Zuweisung zu ca. 1477 kann aber nicht für <persName>Kiels</persName> übrige Einträge gelten: Der Art. 64 überliefert eine Rechtssetzung vom 21. Mai 1479 (Nr. 182a). Der Art. 76 geht nicht vor den sog. Generalankauf vom 13. November 1479 zurück, der Art. 78 nicht vor den Januar 1482. Der Art. 85 beruht auf Nr. 241 vom Juni 1484. Es fällt auf, dass der Unterschreiber <persName>Johannes</persName> Schilling, der zwischen 1468 und 1487 in der Kanzlei neben dem Stadtschreiber die Hauptrolle spielte, keine einzige Zeile zu dem Band beisteu- erte. Man könnte sich deshalb vorstellen, dass Kiel bis 1487 oder darüber hinaus mehr oder weni- ger allein für das Eidbuch zuständig war, dass es zwischen seinen Eintragungen vielleicht lange Pausen gab und dass die übrigen Angehörigen der Kanzlei sich in der Regel erst nach 1487 an den Aufzeichnungen beteiligten. Doch müssen sowohl die Nachträge Kiels als auch die von anderen Händen geschriebenen Partien noch zu einem sehr grossen Teil zu den Lebzeiten von <persName>Melchior</persName> Russ d. Ä. († 1493) ent- standen sein. Darauf deuten die Ergänzungen, welche Russ zu den Texten hinzufügte; mindestens ebenso deutlich zeigt es sich im Inhaltsverzeichnis, wo viele der nachgetragenen Artikel von Russ eigenhändig vermerkt worden sind. – Noch vor dem Tode Melchior Russ d. Ä. hielt man es bereits zum ersten Mal für nötig, den Einband zu erneuern. Dies dokumentiert eine Notiz in der von Kiel geschriebenen Ungeldrechnung vom 30. Juli (= samstag nach Jacobj) 1491 (StALU COD 8530 fol. 8r): Jtem x pla. Johannes (d. h. vermutlich: <persName>Kiel</persName>) vom eid büch nüw jn zebinden. Sicher erst aus der Zeit nach dem Tode Melchior Russ d. Ä. stammen die Beiträge Feers und <persName>Schradins</persName>. Feer trat 1493 in die Kanzlei ein, Schrading sogar erst 1500. Schrading schrieb nur noch wenige Ergänzungen zu diesem Band; dafür nahm er wohl schon bald nach seinem Amtsantritt die erste Neubearbeitung des Eidbuches in Angriff (StALU COD 1555; vgl. Einleitung S. XXXIV f.). </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> w auf Rasur. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Folgt dem Wortlaut von Nr. 116b Art. 1 (mit Umstellungen); vgl. Nr. 318 Art. 49. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> rsamm auf Rasur. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Gleicher Wortlaut wie RQ LU 1/1 Nr. 230a (rechte Spalte) und hier Nr. 317b Art. 2; vgl. Nr. 313 Art. 5, Nr. 318 Art. 50. </p>
+      </div>
+      <div>
+        <p>a–a <hi rend="italic">Gestrichener Nachtrag, wohl von der Hand <persName>Ludwig</persName> Feers.</hi> </p>
+      </div>
+      <div>
+        <p>1 Stimmt im Wortlaut mit RQ LU 1/1 Nr. 275b und (nur eine Spur weniger genau) mit hier Nr. 116b Art.</p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Wohl Nr. 146.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Vgl. oben Nr. 68.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a–a</hi> Nachtrag Melchior Russ d. Ä. <hi rend="sup">b–b</hi> Nachtrag <persName>Ludwig</persName> Feers. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Entsprechet teilweise RQ LU 1/2 Nr. 233. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> c auf Rasur. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Die Formel erwähnt oben in Nr. 11a Art. 4; vgl. Nr. 116b Art. 1. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> Davor gestrichen seckelmeister (vgl. Art. 10). <hi rend="sup">b–b</hi> Nachtrag Melchior Russ d. Ä. </p>
+      </div>
+      <div>
+        <p>1 Vgl. RQ LU 1/2 Nr. 38. 2 Entsprechet der Nr. 149a. Vgl. hier Art. 28 sowie Nr. 340 Art. 23.</p>
+      </div>
+      <div>
+        <p>a-a Nachtrag Melchior Russ d. Ä. b-b Nachtrag Hans Kiels. c-c Von Melchior Russ d. Ä. über der Zeile für gestrichen trůlich. </p>
+      </div>
+      <div>
+        <p>¹ Vgl. RQ LU 1/1 Nr. 187. </p>
+      </div>
+      <div>
+        <p>a</p>
+      </div>
+      <div>
+        <p>a Rasur nach dem zweiten n. </p>
+      </div>
+      <div>
+        <p>fol. v' fol. vj </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> Verschieben für ein. <hi rend="sup">b-b</hi> Von Melchior Russ d. Ä. am Rande nachgetragen. <hi rend="sup">c</hi> Es folgt gestrichen: und eim vogt und sinen botten gehorsamm zessin. <hi rend="sup">d-d</hi> Nachtrag Melchior Russ d. Ä. <hi rend="sup">e-e</hi> Nachtrag Hans Kiels. </p>
+      </div>
+      <div>
+        <p>1 Vgl. unten Art. 59. 2 Vgl. Nr. 253 Art. 1. 3 Die Formel findet sich nahezu wörtlich auch in einem Eintrag Petermann Etterlins, RP</p>
+      </div>
+      <div>
+        <p>a – a Nachtrag Melchior Russ d. A. </p>
+      </div>
+      <div>
+        <p>¹ Vgl. RQ LU 1/1 Nr. 132. </p>
+      </div>
+      <div>
+        <p>a So COD 1550. </p>
+      </div>
+      <div>
+        <p>¹ Mit Ausnahme des letztes Satzes gleicher Wortlaut wie RQ LU 1/2 Nr. 106. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">RP IB</hi>; vgl. <hi rend="italic">RQ LU 1/1 Nr. 207b</hi>. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Vgl. RQ LU 1/1 Nr. 302</hi>. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Ähnlicher Wortlaut wie in RQ LU 1/1 Nr. 116a, RQ 1/2a Nr. 2 (nach denen die Brotschau</hi> <hi rend="italic">allerdings dreimal pro Woche stattfinden sollte). – Vgl. auch RQ LU 1/2 Nr. 115 und oben</hi> <hi rend="italic">Nr. 131 Art. 3.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Ein Untersinnereid mit anderem Wortlaut in RQ LU 1/1 Nr. 314. Vgl. oben Nr. 82.</hi> </p>
+      </div>
+      <div>
+        <p>a–a Von Melchior Russ d. Ä. am Rande nachgetragen. b Nach wage zwei gestrichene Zeichen. c So COD 1550. d–d Von Melchior Russ d. Ä. angefügt. e–e Weiterer Nachtrag Melchior Russ d. Ä. (wohl später als d–d). f Davor gestrichen und die wechter uff weck. g Über der Zeile (von Melchior Russ d. Ä.). h Davor, über der Zeile und gestrichen der. </p>
+      </div>
+      <div>
+        <p>1 Im ersten Teil (bis zum Gedankenstrich) ähnlicher Wortlaut wie die RQ LU 1/2 Nr. 337. 2 Vgl. RQ LU 1/1 Nr. 302 Bemerkung 2 und hier Art. 39.6, Art. 43. </p>
+      </div>
+      <div>
+        <p>1 Beinahe wörtliche Wiederholung von Nr. RQ LU 1/2 Nr. 205 Art. 5. </p>
+      </div>
+      <div>
+        <p>a–a Von <persName>Ludwig</persName> Feer angefügt. </p>
+      </div>
+      <div>
+        <p>1 Bis zum Gedankenstrich entspricht der Wortlaut demjenigen von RQ LU 1/2 Nr. 38. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Beinahe wörtliche Abschrift von RQ LU 1/2 Nr. 285. – Anderer Waagmeistereid: unten</hi> <hi rend="italic">Art. 55.</hi> </p>
+      </div>
+      <div>
+        <p>a–a <hi rend="italic">Nachtrag Hans Kiels.</hi> </p>
+      </div>
+      <div>
+        <p>1 Vgl. Art.</p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Vgl. unten Nr. 340 Art. 20.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> w über der Zeile nachgetragen. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Vgl. Nr. 182a, Nr. 232 Art. 2, Nr. 236 Art. 3. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Die Art. 31.1 – 31.4 basieren im wesentlichen auf RQ LU 1/1 Nr. 313. – Ergänzungen dazu finden sich unten in Art. 78, 79. <hi rend="sup">2</hi> Vgl. RQ LU 1/2 Nr. 298. <hi rend="sup">3</hi> Vgl. Nr. 186 Art. 3. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Vgl. oben Art. 28 Nachtrag a–a, Art. 33 Nachtrag b–b. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> So COD 1550. <hi rend="sup">b–b</hi> Nachtrag Hans Kiels. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Vgl. RQ LU 1/1 Nr. 191, oben Nr. 277, unten Nr. 340 Art. 75. </p>
+      </div>
+      <div>
+        <p>1 Vgl. RQ LU 1/1 Nr. 277 Art.</p>
+      </div>
+      <div>
+        <p><hi rend="sup">a–a</hi> Nachtrag von der Hand <persName>Ludwig</persName> Feers. <hi rend="sup">b–b</hi> Zweiter Nachtrag von der Hand Feers. <hi rend="sup">c</hi> Davor getilgter Buchstabe. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Vgl. RQ LU 1/1 Nr. 277 Art. 8 sowie die entsprechenden Passus in den jüngeren Versionen von RQ LU 1/1 Nr. 277 (oben Nr. 16n Art. 3, Nr. 83c Art. 6, hier Art. 67.2, 75.5). <hi rend="sup">2</hi> Vgl. RQ LU 1/1 Nr. 277 Art. 8 sowie die entsprechenden Passus in den jüngeren Versionen von RQ LU 1/1 Nr. 277 (oben Nr. 16n Art. 3, Nr. 83c Art. 6, hier Art. 67.2, 75.5). </p>
+      </div>
+      <div>
+        <p>1 Der ursprüngliche Text (ohne die Nachträge) weist den gleichen Wortlaut auf wie RQ LU 1/1 Nr. 274a Art. 1. – Wiederholt hier in Art.</p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Vgl. RQ LU 1/2 Nr. 40.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Bis burger oder gast wie RQ LU 1/2 Nr. 167, vgl. oben Nr. 129 Bemerkung 2.</hi> <hi rend="sup">2</hi> <hi rend="italic"><persName>Johannes Etterlin</persName> wurde um 1472 bezichtigt, er besitze privat Abschriften oder Auszüge aus</hi> <hi rend="italic">den Büchern der Stadt (Wanner, Schreiber, Chronisten 26).</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> <hi rend="italic">e über der Zeile nachgetragen.</hi> </p>
+      </div>
+      <div>
+        <p>a–a Irrtimlich wiederholt. b–b Das letzte Wort von Melchior Russ d. Ä. nachgetragen c Verschrieben für einem. d–d Nachtrag von der Hand Niklaus <persName>Schradsins</persName>. e–e Nachtrag Melchior Russ d. Ä. f–f Nachtrag, wohl von der Hand <persName>Ludwig</persName> Feers. g Auf Rasur. h Über der Zeile nachgetragen (von Russ). i Über der Zeile nachgetragen (vielleicht von Kiel). </p>
+      </div>
+      <div>
+        <p>1 1477 Mai 12. – Die nur hier überlieferte Ordnung (Art. 39.1–39.8) wurde wohl im Hinblick auf die Neubestellung der Weibel am 21. Mai 1477 erlassen (Nr. 151a). 2 Vgl. RQ LU 1/2 Nr. 44, Nr. 326b Art. 2. 3 Ab hier folgt der Text Nr. 74b Art. 1 (mit Modifikationen). 4 Entspricht Nr. 74b Art. 2 (mit Modifikationen).</p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> Davor gestrichen ôn eins buwmeisters erlouben und. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Vgl. Nr. 121. <hi rend="sup">2</hi> Der Anfangspassus entspricht in etwa RQ LU 1/2 Nr. 242 und oben Nr. 7. <hi rend="sup">3</hi> Vgl. die Nr. 220b. <hi rend="sup">4</hi> Vgl. RQ LU 1/2 Nr. 155b, Unten Nr. 340 Art. 38. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Ältere Eidesformeln: RQ LU 1/1 Nrn. 237, 270, RQ LU 1/2 Nr. 73. – Vgl. oben Nr. 208. </p>
+      </div>
+      <div>
+        <p>a–a Nachtrag Melchior Russ d. Ä. 1 Ältere Eidesformeln: RQ LU 1/1 Nr. 190 Art. 2, RQ LU 1/2 Nr. 156. – Vgl. oben Nrn. 24, 42a, 101. </p>
+      </div>
+      <div>
+        <p>a–a Nachtrag Melchior Russ d. Ä. b–b Nachtrag <persName>Ludwig</persName> Feers. c Davor gestrichen melden. d Davor gestrichen soll. </p>
+      </div>
+      <div>
+        <p>1 Der ursprüngliche Text (ohne die Nachträge) stimmt grösstenteils wörtlich mit RQ LU 1/2 Nr. 260 überein. </p>
+      </div>
+      <div>
+        <p>a-a Mit Verweiszeichen auf dem Rande nachgetragen (wohl von der Hand Ludwigs Feers). b-b Erster Nachtrag Melchior Russ d. Ä. c-c Zweiter Nachtrag Melchior Russ d. Ä. d-d Erster Nachtrag Ludwig Feers. e Davor gestrichen ze. f-f Zweiter Nachtrag Ludwig Feers, auf Rasur. Danach folgt radiert (Hand Ludwig Feers, wohl Teil seines ersten Nachtrages): ... ... welchem dann die wacht nit ist, mag darauf rüwen. g-g Gestrichen, Hand Ludwig Feers, die ersten Worte auf Rasur. h Davor gestrichen lr oder b. i Unleserlich, vielleicht auch doch oder ein anderes Wort.</p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Vgl. RQ LU 1/2 Nr. 42; ebenda Nr. 326a Art. 1 und Bemerkung 2.</hi> 2 <hi rend="italic">Vom 14. September (Kreuzerhebung) bis zum 3. Mai (Kreuzauffindung).</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> So COD 1550. <hi rend="sup">1</hi> Ungefähr gleicher Wortlaut wie RQ LU 1/1 Nr. 64a. – Vgl. auch RQ LU 1/2 Nr. 159, Nr. 303 <hi rend="sup">2</hi> RP 3 oder wohl eher RP 4. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a-a</hi> Nachtrag Hans Kiels. <hi rend="sup">b-b</hi> Nachtrag Ludwig Feers. <hi rend="sup">c-c</hi> So COD 1550. <hi rend="sup">d</hi> Bricht ab. </p>
+      </div>
+      <div>
+        <p>a So COD 1550. b Wohl verschrieben für jm. c Wohl nachträglich eingefügt (von Kiel). </p>
+      </div>
+      <div>
+        <p>1 Vgl. RQ LU 1/2 Nr. 170. </p>
+      </div>
+      <div>
+        <p>a-a Nachtrag Melchior Russ d. Ä. </p>
+      </div>
+      <div>
+        <p>1 Vgl. RQ LU 1/2 Nr. 90. </p>
+      </div>
+      <div>
+        <p>a-a Nachtrag (wohl von der Hand Kiels). </p>
+      </div>
+      <div>
+        <p>1 Im ersten Teil (bis zum Gedankenstrich) ungefa̤hr gleicher Wortlaut wie in RQ LU 1/2 Nr. 360. – Zum zweiten Teil vgl. unten Art. 60.3, 77.1. </p>
+      </div>
+      <div>
+        <p>fol. xxviii fol. xxviii' fol. xxx </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Vgl. RQ LU 1/2 Nr. 31, 281, oben Nr. 284. <hi rend="sup">2</hi> Nicht überliefert. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Ungefähr gleicher Wortlaut wie RQ LU 1/1 Nr. 82 (in der Fassung des RP 4). – Vgl. ferner RQ LU 1/2 Nr. 81, 168, 277, 369, 378, oben Nr. 102. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> Verschrieben für gewicht. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Während Art. 26 den Eid des Waagmeisters an der Butterwaage überliefert, haben wir es hier mit dem Eid des Waagmeisters an der Getreidewaage zu tun. Vgl. dazu oben Nr. 123. – Der Eid der Müller findet sich unten in Art. 101. </p>
+      </div>
+      <div>
+        <p>a–a Nachtrag <persName>Ludwig</persName> Feers. b Schluss-n unleserlich, vielleicht r. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Der ursprüngliche Text (ohne Nachtrag) weist ungefähr den gleichen Wortlaut auf wie RQ LU 1/2 Nr. 10a; vgl. oben Nr. 87. – Die Nr. 160 vom 26. November 1477 oder aus der Zeit danach scheint noch nicht berücksichtigt zu sein. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> 1 nachträglich eingefügt. <hi rend="sup">b</hi> Korr. aus anlangen oder dgl. <hi rend="sup">c-c</hi> Nachtrag <persName>Ludwig</persName> Feers. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a-a</hi> <hi rend="italic">Nachtrag <persName>Ludwig</persName> Feers am Rande (mit Verweiszeichen).</hi> <hi rend="sup">b</hi> <hi rend="italic">Nachtrag Feers auf dem Rande; ersetzt vier und zweintzig (gestrichen).</hi> <hi rend="sup">c</hi> <hi rend="italic">Korr. aus sechßzehn.</hi> </p>
+      </div>
+      <div>
+        <p><note>fol. xxxij</note> <note>fol. xxxv</note> </p>
+      </div>
+      <div>
+        <p>d Von Feer über der Zeile nachgetragen; ersetzt ein vierling (gestrichen). e Von Feer über der Zeile nachgetragen; ersetzt geben (gestrichen). f-f Nachtrag Melchior Russ d. Ä. g-g Nachtrag Feers über der Zeile; ersetzt und spitzten iii β (gestrichen). h-h Nachtrag Feers auf dem Rande; ersetzt acht angster (gestrichen). i-i Nachtrag Hans Kiels (an f-f angefügt). k-k Nachtrag Ludwig Feers. l Über der Zeile für gestrichen das. m-m Erster Nachtrag Niklaus <persName>Schradsins</persName>. n Korr. aus die. o-o Zweiter Nachtrag Niklaus <persName>Schradsins</persName>. </p>
+      </div>
+      <div>
+        <p>a So COD 1550 statt ald. b Es folgt eine leere Seite (fol. fol. xxxvj'). </p>
+      </div>
+      <div>
+        <p>1 Der Teil bis zum zweiten Gedankenstrich stimmt in etwa mit der Aufzeichnung in StALU RP 4 fol. 4v überein (dazu bereits RQ LU 1/1 Nr. 274 Vorbemerkung). Der Rest des Artikels entspricht ungefähr Art. 13. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a–a</hi> <hi rend="italic">Durch eckige Markierungen hervorgehoben.</hi> <hi rend="sup">b–b</hi> <hi rend="italic">Nachtrag <persName>Ludwig</persName> Feers auf dem rechten Rande für gestrichen und nüt darjn thün, das den win</hi> <hi rend="italic">geergem mōg. – Feer ergänzte zunächst nach geergem (auf dem linken Rande, mit Verweiszei-</hi> <hi rend="italic">chen) und dem mōnschen schaden geberen. Dann strich er sowohl den ursprünglichen Passus</hi> <hi rend="italic">als auch die Ergänzung und ersetzte sie durch den Nachtrag auf dem rechten Rande.</hi> <hi rend="sup">c</hi> <hi rend="italic">Danach Tintenwechsel.</hi> <hi rend="sup">d</hi> <hi rend="italic">Korr. aus moge.</hi> </p>
+      </div>
+      <div>
+        <p>fol. xxxvij fol. xxxvij' </p>
+      </div>
+      <div>
+        <p>e–e Nachtrag Petermann Etterlins. f–f Nachtrag Ludwig Feers mit blasser Tinte. g Davor gestrichen z (wohl als Anfang des Wortes zeichen). h sc korr. (wohl aus m). i–i Nachtrag Feers mit brauner Tinte, es folgt gestrichen: jn sinem huß haben und dhein win selbs jn züchen. k–k Nachtrag Feers mit schwärzlicher Tinte. l–l Nachtrag Feers mit gelblicher Tinte. m–m Nachtrag Feers mit brauner Tinte.</p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Grösstenteils gleicher Wortlaut wie RQ LU 1/1 Nr. 235a; vgl. aber auch RQ LU 1/2 Nr. 70.</hi> </p>
+      </div>
+      <div>
+        <p>a–a <hi rend="italic">Gestrichen.</hi> b–b <hi rend="italic">Nachtrag Melchior Russ d. Ä., zusammen mit a–a gestrichen.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Es ist keine ältere Fassung überliefert. Vgl. Rittmeyer, Luzerner Silber– und Goldschmiede-</hi> <hi rend="italic">kunst S. 2 f. – StALU RP 4 fol. 84r (alt 55r), (unvollständiger?) Eintrag des Heinrich Golz zu</hi> <hi rend="italic">oder nach feria sexta, ipsa die Crucis = [1425] September 14: Jtem von der golt smiden: Die</hi> <hi rend="italic">sond swerenn, etc. – Jüngere, ausführlichere Fassung: unten Art. 87.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> <hi rend="italic">So COD 1550.</hi> <hi rend="sup">1</hi> <hi rend="italic">Abschrift von oben Nr. 182a.</hi> <hi rend="sup">2</hi> <hi rend="italic">1479 Mai 21.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a–a</hi> <hi rend="italic">Nachtrag Melchior Russ d. Ä.</hi> <hi rend="sup">1</hi> <hi rend="italic">Abschrift von oben Nr. 216.</hi> </p>
+      </div>
+      <div>
+        <p>a–a Nachtrag, wohl von der Hand Kiels. b hů nachgezogen. c e korr. </p>
+      </div>
+      <div>
+        <p>1 Entspricht inhaltlich weitgehend Nr. 16b Art. 2, 3. </p>
+      </div>
+      <div>
+        <p>a Mit überflüssigem er-Abkürzungszeichen. b So bereits in RQ LU 1/1 Nr. 277. c So COD 1550. </p>
+      </div>
+      <div>
+        <p>1 Der ganze Text ist eine Wiederholung von RQ LU 1/1 Nr. 277 und weist nur geringfügige Abweichungen von der Vorlage auf. – Vgl. Nr. 16n Art. 3 und Nr. 83c. – Eine etwas jüngere Neubearbeitung findet sich unten in Art. 75. </p>
+      </div>
+      <div>
+        <p>fol. xxxvij fol. xxxviiij </p>
+      </div>
+      <div>
+        <p>a-a <hi rend="italic">Nachtrag <persName>Ludwig</persName> Feers am Rande (ohne Zuordnungszeichen).</hi> b-b <hi rend="italic">Nachtrag Feers am Rande (mit Zuordnungszeichen).</hi> c-c <hi rend="italic">Ergänzung Feers unter dem Text.</hi> d-d <hi rend="italic">Von Feer über der Zeile nachgetragen.</hi> e-e <hi rend="italic">Zweite Ergänzung Feers mit anderer Tinte. – Es folgt eine leere Seite (fol. xxxviiij)</hi>. </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Vgl. RQ LU 1/2 Nr. 317 Art. 4, oben Nr. 59, 83a, b.</hi> 2 <hi rend="italic">Vgl. oben Nr. 252.</hi> 3 <hi rend="italic">Vgl. hier Nr. 59a.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Wörtliche Abschrift von RQ LU 1/1 Nr. 213.</hi> 2 <hi rend="italic">1420 Dezember 21.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Wörtliche Abschrift von RQ LU 1/1 Nr. 213.</hi> 2 <hi rend="italic">1420 Dezember 21.</hi> 3 <hi rend="italic">1442 Mai 25.</hi> </p>
+      </div>
+      <div>
+        <p>a <hi rend="italic">Vgl. RQ LU 1/2 Nr. 317 Art. 4, oben Nr. 59, 83a, b.</hi> b <hi rend="italic">Vgl. oben Nr. 252.</hi> c <hi rend="italic">Vgl. hier Nr. 59a.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Wörtliche Abschrift von RQ LU 1/1 Nr. 213.</hi> 2 <hi rend="italic">1420 Dezember 21.</hi> 3 <hi rend="italic">1442 Mai 25.</hi> </p>
+      </div>
+      <div>
+        <p>[BLANK] </p>
+      </div>
+      <div>
+        <p>a So (und nicht renovatum) auch RP 1. b confederatos RP 1. </p>
+      </div>
+      <div>
+        <p>1 Kopie einer Notiz auf einem nachträglich in das RP 1 eingefügten Zettel (StALU RP 1 fol. 295a, dort von der Hand Egloff Etterlins). – Vgl. EA 2 S. 139 Nr. 222, S. 149 Nr. 245b. 2 1440 März 30. 3 1442 Mai 20. </p>
+      </div>
+      <div>
+        <p>a So COD 1550; fürer RP 1. b So COD 1550; zoller RP 1. </p>
+      </div>
+      <div>
+        <p>1 Es handelt sich um das bereits in RQ LU 1/2 Nr. 189 Bemerkung 5 erwähnte Abkommen. Die Vorlage für die Abschrift war der Eintrag Johannes Frinds in StALU RP 1 fol. 296r (alt 1B fol. ccj). – Die Fassung in StALU TA 1 (Allgemeine Abschiede A) fol. 34r–v, welche von Segesser benützt hat (EA 2 S. 77 f. Nr. 116), ist eine weitere Kopie von der Hand Kiels. An diese schliesst dort der Urkundentext an, der auch hier in Art. 72 folgt (fol. 34v–35r). Unmittelbar danach (fol. 35v–36r, gleiche Lage) findet sich dann eine von Melchior Russ d. Ä. und Petermann Etterlin geschriebene Luzerner Tagsatzungsinstruktion von ca. 1490. 2 1429 Juli 6. </p>
+      </div>
+      <div>
+        <p>a<hi rend="sup">-a</hi> <hi rend="italic">Überschrift von der Hand Melchior Russ d. Ä.</hi> b<hi rend="sup">-b</hi> <hi rend="italic">In einem anderen Schriftduktus als die Artikel davor und danach, aber wahrscheinlich eben-</hi> <hi rend="italic">falls von Hans Kiel.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Vgl. Art. 71 Anm. 1. – In StALU TA 1 fehlt der letzte Abschnitt. A. Ph. von Segesser, der sich</hi> <hi rend="italic">vor allem auf diese Überlieferung stützte, fasste deshalb den Urkundentext als Teil des Abkom-</hi> <hi rend="italic">mens von 1429 auf (EA 2 S. 78 Nr. 116e, f).</hi> 2 <hi rend="italic">Mai 3.</hi> 3 <hi rend="italic">Gemeint war wohl <persName>Klaus von Rüttli</persName> aus Unterwalden.</hi> 4 <hi rend="italic">September 22. – Nach den Namen der Zeugen zu schliessen, muss die Urkunde in den 1390er</hi> <hi rend="italic">Jahren entstanden sein.</hi> </p>
+      </div>
+      <div>
+        <p>Testes: <persName>Wissenwegen</persName> minister, Jo. Mose, <persName>Wilhelm Meyer</persName>, <persName>Egerder</persName>, Walther Büler minister, Walther <persName>Meyer</persName>, <persName>Jost</persName> Jacob minister, Ulrich Kuppfersmit, C. Rüttlen<hi rend="sup">3</hi> minister, <persName>Heinr. de Zuben</persName>, <persName>Jennj Wirtz</persName>, <persName>Hans Zelger</persName> minister, <persName>Willi</persName> an Steinen. Actum Mauricy<hi rend="sup">-b</hi> 4. </p>
+      </div>
+      <div>
+        <p>a-a <hi rend="italic">Überschrift von der Hand Melchior Russ d. Ä.</hi> b <hi rend="italic">Wohl verschrieben.</hi> c-c <hi rend="italic">Nachtrag <persName>Ludwig</persName> Feers.</hi> d <hi rend="italic">Das erste er durch Kürzungszeichen verdoppelt.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Abgesehen von der Einleitung und den beiden letzten Abschnitten entspricht der Wortlaut weit-</hi> <hi rend="italic">gehend dem Art. 72.</hi> 2 <hi rend="italic">1497 Januar 24.</hi> </p>
+      </div>
+      <div>
+        <p>a-a <hi rend="italic">Nachtrag Melchior Russ d. Ä. auf dem Rande.</hi> b <hi rend="italic">Verschrieben für von.</hi> c <hi rend="italic">Es folgt eine leere Seite (fol. lij').</hi> </p>
+      </div>
+      <div>
+        <p>fol. liij fol. liij </p>
+      </div>
+      <div>
+        <p>a) Sy sollent ouch minen herrn umb den zins trostung geben, so darfür güt syen und min herrn nemen mogen. b) vor sant Laurentzen tag nacht 2) alt ordnung </p>
+      </div>
+      <div>
+        <p>1) fol. liij 2) fol. liij </p>
+      </div>
+      <div>
+        <p>Original/Abschrift/Druck/Siegel/Dorsualnotiz/Literatur, archive signatures, commentary </p>
+      </div>
+      <div>
+        <p>register/index/glossary entries (one entry per line, keep page<hi rend="sup">line</hi> references) </p>
+      </div>
+      <div>
+        <p>title pages, tables of contents, introductions, bibliography, anything else </p>
+      </div>
+      <div>
+        <p>a-a Nachtrag <persName>Ludwig</persName> Feers. b Danach radiertes Zeichen. </p>
+      </div>
+      <div>
+        <p>1 Die Art. 75.1–75.10 ersetzen offenbar die alte, auf RQ LU 1/1 Nr. 277 zurückgehende Fischverkaufsordnung, von der sich weiter vorne im Eidbuch ebenfalls eine Abschrift findet (Art. 67). Vermutlich zählte bereits jene Abschrift nicht mehr zu den Ersteinträgen in das Eidbuch (vgl. Vorbemerkung S. 377 f.); mit Sicherheit gilt dies für die hier vorliegende Version. – Die Art. 75.1–75.9 kehren oben in Nr. 273 wieder (zu den Modifikationen s. dort Bemerkung 2). Diese ist wohl jünger als der Text hier, entstand aber mit einiger Wahrscheinlichkeit noch vor dem 16. August 1486. – Zur Sache vgl. Nr. 16n Art. 3 sowie Nrn. 52, 83c, 188. 2 RQ LU 1/1 Nr. 277 Art. 6. </p>
+      </div>
+      <div>
+        <p>1 Die Art. 76.1–76.4 sind wohl nach dem sog. Generalauskauf von 1479 formuliert worden. Vgl. Winiker, Fischereirechte am Vierwaldstättersee S. 28 ff., hier Vorbemerkung S. 377 f.; ferner oben Nr. 321b. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> <hi rend="italic">Es folgt eine leere Seite (fol. lv^{r})</hi>. <hi rend="sup">1</hi> <hi rend="italic">Die beiden Art. ergänzen den Art. 60.</hi> <hi rend="sup">2</hi> <hi rend="italic">Vgl. oben Art. 22, unten Art. 80.</hi> </p>
+      </div>
+      <div>
+        <p>a Davor gestrichen nit. b-b Nachtrag Melchior Russ d. Ä. c-c Gestrichen und von wenig jüngerer Hand ersetzt durch und <persName>Hans an der Almend</persName>. d-d Ergänzung <persName>Ludwig</persName> Feers auf dem rechten Rande. e-e Zweite Ergänzung Feers auf dem rechten Rande, danach überflüssiges kouffen. f-f Nachtrag Melchior Russ d. J. g-g Nachtrag Feers. h Irrtümlich wiederholt. i So COD 1550. k-k Nachtrag Petermann Etterlins. </p>
+      </div>
+      <div>
+        <p>1 Der Art. 78 ergänzt den Art. 31. – Die ältesten, noch von Kiel geschriebenen Textteile wurden frühestens im Januar 1482 in den Band eingefügt (vgl. Anm. 5). – Ob es die in Nr. 215 Art. 1 erwähnte Kommission war, welche diese Textteile formulierte, erscheint als ungewiss. Eher wird man annehmen, dass die von Kiel geschriebenen Textteile noch vor der Zeit dieser Kommission entstanden waren und dass vielmehr einige der Nachträge auf diese Kommission zurückzuführen sind. In Frage käme ganz besonders der von Russ d. Ä. geschriebene Nachtrag zu Art. 78.1, der offenbar auf Nr. 217 beruht (vgl. Anm. 2). 2 Entspricht der Nr. 217. 3 Vgl. Art. 79. 4 Vgl. hier Art. 31.2, 31.3. 5 Die Einsetzung Hans Hugs in dieses Amt notierte Melchior Russ d. Ä. in StALU RP 5A fol. 550v unter den Einträgen aus der Zeit vom 11. bis 30. Januar 1482. <persName>Hug</persName> wurde dabei eine Entschä- digung von 5 Pfund pro Jahr zuerkannt. 6 Vgl. hier Art. 31.1, 31.3. 7 Vgl. RQ LU 1/2 Nr. 213. 8 Vgl. Nr. 191 Bemerkungen. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a–a</hi> <hi rend="italic">Nachtrag Melchior Russ d. Ä.</hi> <hi rend="sup">b–b</hi> <hi rend="italic">Nachtrag <persName>Ludwig</persName> Feers. – Danach eine leere Seite (fol. lvij').</hi> <hi rend="sup">c</hi> <hi rend="italic">So COD 1550.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Vgl. Art. 78.3.</hi> <hi rend="sup">2</hi> <hi rend="italic">Wohl die Ordnung, welche hier in Art. 31 kopiert ist, vielleicht auch diejenige in Art. 78.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a</hi> <hi rend="italic">Es folgt eine leere Seite (fol. lvijj').</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Vgl. oben Art. 77.2.</hi> </p>
+      </div>
+      <div>
+        <p>a–a <hi rend="italic">Überschrift von der Hand Melchior Russ d. Ä.</hi> b–b <hi rend="italic">Hand Kiels. Der Eintrag ist aber wohl nochmals ein Stück jünger als Kiels Basiseinträge in</hi> <hi rend="italic">den Artikeln davor (vgl. Vorbemerkung S. 377 f.).</hi> c–c <hi rend="italic">Erster Nachtrag Melchior Russ d. Ä. (mittelgrosse Schrift).</hi> d–d <hi rend="italic">Zweiter Nachtrag Melchior Russ d. Ä. (kleine Schrift).</hi> e <hi rend="italic">Davor gestrichen söllen.</hi> f–f <hi rend="italic">Weiterer Nachtrag, wohl von der Hand <persName>Ludwig</persName> Feers.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Der von Kiel geschriebene Teil hat ungefähr den gleichen Wortlaut wie RQ LU 1/2 Nr. 317</hi> <hi rend="italic">Art. 1, 2. – Vgl. oben Nr. 24 Art. 1, Nr. 83b.</hi> </p>
+      </div>
+      <div>
+        <p>a–a <hi rend="italic">Überschrift von der Hand Melchior Russ d. Ä.</hi> b–b <hi rend="italic">Hand Kiels, verhältnismässig junger Eintrag.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Eine wörtliche Kopie der Formel (samt Überschrift) von der Hand Kiels findet sich in StALU</hi> <hi rend="italic">COD 2555 (Urbar, Rechnungen des Spitals, 1467–1493) fol. 2r.</hi> </p>
+      </div>
+      <div>
+        <p>a-a <hi rend="italic">Überschrift von der Hand Melchior Russ d. Ä.</hi> b-b <hi rend="italic">Hand Kiels, flüchtige Schrift.</hi> c <hi rend="italic">Davor gestrichen g.</hi> d-d <hi rend="italic">Nachtrag Kiels in verändertem Duktus und mit anderer Tinte.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Der Art. 1–4 haben den gleichen Wortlaut wie RQ LU 1/2 Nr. 196 (rechte Spalte). Der ganze</hi> <hi rend="italic">Text kehrt mit wenigen Abweichungen in Nr. 195 wieder (vgl. dort Bemerkung 2).</hi> </p>
+      </div>
+      <div>
+        <p>a-a <hi rend="italic">Eintrag Kiels, Schrift der Nachträge.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Der Text findet sich – wörtlich gleichlautend – auch als Aufzeichnung von der Hand Melchior</hi> <hi rend="italic">Russ d. Ä. auf einem Einzelblatt, das als fol. 20c in StALU RP 5B eingebunden ist. <persName>Cysat</persName> hat</hi> </p>
+      </div>
+      <div>
+        <p>das Blatt zu 1462 datiert. Die Schrift ist jedoch nicht diejenige, welche Russ in seinen ersten Kanzleijahren verwendete; eher würde sie in die Zeit passen, in der Kiel seine Nachträge zum Eidbuch schrieb und in der auch die Nrn. 195, 241, 265 und 278 entstanden. Es ist deshalb anzunehmen, dass es sich bei der Aufzeichnung in RP 5B entweder um die Vorlage für das Eidbuch oder um eine Kopie aus dem Eidbuch handelte. – Vgl. auch Art. 93. </p>
+      </div>
+      <div>
+        <p>a–a Möglicherweise nach b–b angefügt, Hand Kiels. b–b Eintrag Kiels, Schrift der Nachträge. </p>
+      </div>
+      <div>
+        <p>1 Mit Ausnahme der Überschrift beinahe der gleiche Wortlaut wie in Nr. 241. </p>
+      </div>
+      <div>
+        <p>a–a Hand Kiels, Schrift der Nachträge. b–b Mit dunklerer Tinte, aber von Hand Kiels (wohl auf Platzaussparung nachgetragen). c–c gold bis ver mit dunklerer Tinte (wie b–b). </p>
+      </div>
+      <div>
+        <p>1 Vielleicht der nachfolgende Text. Es ist durchaus möglich, dass der Art. 86 erst als Ergänzung zu Art. 87 eingefügt wurde. </p>
+      </div>
+      <div>
+        <p>a–a <hi rend="italic">Überschrift von der Hand Melchior Russ d. Ä.</hi> b–b <hi rend="italic">Eintrag einer nicht identifizierten Hand.</hi> c <hi rend="italic">jn korr.</hi> d <hi rend="italic">bret (oder evtl. brēt) wohl nachträglich korr. aus brot.</hi> e–e <hi rend="italic">Nachtrag <persName>Ludwig</persName> Feers am Ende des Abschnitts.</hi> f–f <hi rend="italic">Nachtrag Feers auf dem unteren Rande von fol. lxij (kein Verweiszeichen).</hi> g–g <hi rend="italic">Nachtrag Feers auf dem unteren Rande von fol. lxij'</hi>. h <hi rend="italic">Davor gestrichen so.</hi> i–i <hi rend="italic">Mit dunklerer Tinte (Hand Feers).</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Vgl. hier Art. 62. – Am 9. und 31. Januar 1486 beriet die Tagsatzung in Zürich und Zug über</hi>    eine gemeinsame Goldschmiedordnung der Eidgenossen. Luzern und Zürich wurden gebeten,** *   ihre Goldschmiedordnungen vorzulegen (EA 3/1 S. 227 f. Nrn. 255 l, 256 e).* </p>
+      </div>
+      <div>
+        <p>a–a <hi rend="italic">Eintrag Kiels, Schrift der Nachträge.</hi> b <hi rend="italic">Verschrieben für er.</hi> c–c <hi rend="italic">Gestrichen.</hi> d–d <hi rend="italic">Nachtrag Kiels in engerer Schrift.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Im ersten Abschnitt gleicher Wortlaut wie RQ LU 1/1 Nr. 180 (rechte Spalte). Zum letzten Satz</hi>    des ersten Abschnittes vgl. auch unten Nr. 340 Art. 39.* </p>
+      </div>
+      <div>
+        <p>a-a Eintrag Kiels, Schrift der Nachträge. b Verschrieben für wird. </p>
+      </div>
+      <div>
+        <p>1 Mit Ausnahme des letzten Satzes fast gleicher Wortlaut wie in RQ LU 1/1 Nr. 164 (rechte Spalte). Vgl. auch oben Nr. 119. </p>
+      </div>
+      <div>
+        <p>a-a Eintrag Kiels, Schrift der Nachträge. b Das erste n korr. aus j. </p>
+      </div>
+      <div>
+        <p>1 Entspricht inhaltlich der Nr. 83a sowie Nr. 83b Art. 1, 2. </p>
+      </div>
+      <div>
+        <p>a-a Eintrag Kiels, Schrift der Nachträge. </p>
+      </div>
+      <div>
+        <p>1 Jtem¹ 2 Sy² </p>
+      </div>
+      <div>
+        <p>fol. lxij fol. lxiiij </p>
+      </div>
+      <div>
+        <p>a–a Eintrag Kiels, Schrift der Nachträge. b auf Rasur. c–c Nachtrag <persName>Ludwig</persName> Feers. </p>
+      </div>
+      <div>
+        <p>1 Die Formel lehnt sich an den Eid der Neubürger an (hier Art. 4 Nachtrag a–a, Art. 35). – Das älteste überlieferte Verzeichnis der Hintersässen (StALU COD 3800) umfasst mehr als hundert Namen. Es stammt von der Hand Melchior Russ d. Ä. und ist von einem anderen Schreiber (wohl vor der Zeit Renward Cysats) zu 1472 datiert worden. – Weitere Hintersässenverzeichnisse sind aus den Jahren 1490, 1494, 1495 sowie aus der Folgezeit auf uns gekommen (ebenda). 2 Vgl. Nr. 310. </p>
+      </div>
+      <div>
+        <p>a–a Eintrag Melchior Russ d. Ä. b So COD 1550. </p>
+      </div>
+      <div>
+        <p>1 Vgl. oben Art. 84. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a–a</hi> <hi rend="italic">Eintrag Kiels, Schrift der Nachträge.</hi> <hi rend="sup">b–b</hi> <hi rend="italic">Nachtrag Melchior Russ d. Ä.</hi> <hi rend="sup">c</hi> <hi rend="italic">Verschrieben für merckt.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Die Verordnung und der auf dieser Verordnung beruhende Eid werden am Schluss von Nr. 231</hi> <hi rend="italic">erwähnt. Es ist denkbar, dass Kiel den Text zu der Zeit von Nr. 231 in das Eidbuch eintrug.</hi> </p>
+      </div>
+      <div>
+        <p>a-a Hand Heinrichs von Alikon. – Die fol. 66–69 fehlen (vermutlich Foliiierungsfehler); vgl. Vorbemerkung S. 377. b-b Von Melchior Russ d. Ä. auf dem Rande mit Verweiszeichen nachgetragen. c-c Von Melchior Russ d. Ä. auf dem Rande (wie b-b), das Verweiszeichen irrtümlich nach statt vor mit. d Korr. aus dem. e-e Nachtrag Melchior Russ d. Ä. über der Zeile. f Korr. aus züm. g-g Nachtrag Melchior Russ d. Ä. auf dem Rande. h hüt auf Rasur (wohl von Melchior Russ d. Ä.) i Davor zwei radierte Buchstaben, wohl en. k Wohl verschrieben für kommen. l s korr. aus e oder aus einem anderen Zeichen. m t über der Zeile nachgetragen (wohl von Melchior Russ d. Ä.). n Schluss-e auf Rasur.</p>
+      </div>
+      <div>
+        <p>1 Der Eid (wahrscheinlich eine ältere Fassung) wird oben in Nr. 139 sowie in EA 3/1 S. 78 Nr. 81b (9. August 1480) erwähnt. Vgl. RQ LU 1/2 Nrn. 329, 376 sowie unten Nr. 340 Art. 4. 2 Zu den Nachträgen dieser Art (Anm. b-b, c-c, e-e, g-g) vgl. Stanzer Verkommenis Art. 4, wo der Wortlaut des Sempacher Briefes in der Weise ergänzt wurde, dass nicht mehr nur von Auszügen mit Bannern, sondern auch von Auszügen mit Fähnlein die Rede ist (Walder, Stanzer Verkommenis 165, vgl. 39 f., 170 f.) 3 Vgl. Stanzer Verkommenis Art. 4. 4 Inhaltliche Entsprechungen im Sempacherbrief (EA 1,327 ff. Beilage Nr. 41). 5 Vgl. Sempacherbrief und Stanzer Verkommenis Art. 6. 6 Der Artikel wird in EA 3/1 S. 78 Nr. 81b paraphrasiert (vgl. Anm. 1). Dazu auch von Segesser, Rechtsgeschichte 2,419 Anm. 3. </p>
+      </div>
+      <div>
+        <p>a-a Eintrag Kiels, Schrift der Nachträge (wohl gleichzeitig mit Art. 97–99). </p>
+      </div>
+      <div>
+        <p>1 Zu Art. 96, 97 vgl. Nr. 340 Art. 72, 73, 76. </p>
+      </div>
+      <div>
+        <p>a–a <hi rend="italic">Eintrag Kiels, Schrift der Nachträge (wohl gleichzeitig mit Art. 96 und Art. 98, 99).</hi> b <hi rend="italic">Mit überflüssigem Kürzungszeichen.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Wie Art. 96 Bemerkung 1.</hi> </p>
+      </div>
+      <div>
+        <p>a–a <hi rend="italic">Eintrag Kiels, Schrift der Nachträge (wohl gleichzeitig mit Art. 96, 97 und Art. 99).</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Alte Fassung des Eides: RQ LU 1/2 Nr. 100 Art. 2, 3. Vgl. oben Nr. 16i Art. 7, 8, unten Nr. 340</hi> <hi rend="italic">Art. 76.</hi> </p>
+      </div>
+      <div>
+        <p>a–a <hi rend="italic">Eintrag Kiels, Schrift der Nachträge (wohl gleichzeitig mit Art. 96–98).</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Alte Fassung des Eides: RQ LU 1/2 Nr. 100 Art. 1. Vgl. ebenda Nr. 118a, b und oben Nr. 16i</hi> <hi rend="italic">Art. 7, 9, unten Nr. 340 Art. 76.</hi> </p>
+      </div>
+      <div>
+        <p>a–a Eintrag Kiels, Schrift der Nachträge. b Verschrieben für von. </p>
+      </div>
+      <div>
+        <p>1 Vgl. hier Nr. 183. 2 Vgl. hier Nr. 268 Bemerkung 1. </p>
+      </div>
+      <div>
+        <p>a–a <hi rend="italic">Eintrag <persName>Ludwig</persName> Feers.</hi> b <hi rend="italic">p korr. aus f.</hi> c <hi rend="italic">Davor gestrichen haben.</hi> </p>
+      </div>
+      <div>
+        <p>1 <hi rend="italic">Vgl. RQ LU 1/1 Nrn. 118c, 154, 235c, RQ LU 1/2 Nrn. 13, 76, ferner oben Nr. 80.</hi> 2 <hi rend="italic">Beruht auf oben Nr. 123.</hi> 3 <hi rend="italic">Jährliche Verleihung vorgeschrieben: oben Nr. 257.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a–a</hi> <hi rend="italic">Hand nicht identifiziert.</hi> <hi rend="sup">b–b</hi> <hi rend="italic">Nachtrag Heinrichs von Alikon.</hi> <hi rend="sup">1</hi> <hi rend="italic">Die alte Müllerordnung, welche bereits oben in Nr. 80 erwähnt ist?</hi> <hi rend="sup">2</hi> <hi rend="italic">Wohl als Ersatz für Leiheurkunden. Entspricht teilweise dem Art. 101.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">a–a</hi> <hi rend="italic">Eintrag <persName>Ludwig</persName> Feers.</hi> <hi rend="sup">b–b</hi> <hi rend="italic">Über der Zeile (wohl von der Hand Feers) für gestrichen an das umgelt tragen.</hi> <hi rend="sup">c–c</hi> <hi rend="italic">Über der Zeile (wohl von der Hand Feers).</hi> <hi rend="sup">d</hi> <hi rend="italic">Verschrieben für werden.</hi> <hi rend="sup">e</hi> <hi rend="italic">Davor gestrichen un.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Vgl. oben Art. 321b und hier Art. 75, 76.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

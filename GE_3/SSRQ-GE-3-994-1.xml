@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Monnaies</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-994-1</idno>
+        <idno type="uuid">e102610b-ba4f-4c7a-a1cd-d07a91a3fbcf</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Monnaies</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1560-05-21" calendar="julian">21. V. 1560</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 122), Nr. 994; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="122" facs="0146"/>
+      <div>
+        <p><lb/>Les s^rs^ de la <orgName>Chambre des Comptes</orgName> et commis ont fait relation
+<lb/>d'avoir advisé sus le fait de la monnoye et qu'ilz sont d'advis que
+<lb/>affin que les billons ne soient transportés ailleurs et que la Sei-
+<lb/>gneurie ne souffre plus si grande jacture par faute de battre monnoye,
+<lb/>que l'on augmente sus le marc des solz deux pieces; et sus celuy
+<lb/>des pieces de neufz deniers deux pieces; et sus celuy de troy solz une
+<lb/>piece, affin que par ce moien les maistres ded^te^ monnoye pourront
+<lb/>bailler six solz de fin davantage que n'estoit paravant ordonné, que
+<lb/>n'estoit qu'à trente troy florins quatre solz, et maintenant pourra
+<lb/>estre à trente troy florins dix solz. Et toutesfois que cela soit tenu
+<lb/>secret, affin qu'il ne puisse prejudicier à la Seigneurie. Arresté qu'on
+<lb/>se tient aud. advis et qu'ainsi soit fait.
+<lb/>R. C., vol. 56, fol. 41 v°.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

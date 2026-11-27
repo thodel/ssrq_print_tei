@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Würste und Schweinefleisch</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-169.2-1</idno>
+        <idno type="uuid">186d80f8-ed77-4895-a28b-f9bcf5d2a5d2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 479r: Eintrag Johannes Schillings zu mitwochen nach Bartolomej anno etc. lxvii</idno>
+          </msIdentifier>
+          <head>Würste und Schweinefleisch</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1478-08-26" calendar="julian">1478 August 26</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 191), Nr. 169b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="191" facs="0239"/>
+      <div>
+        <p><lb/>Swinen würst.
+<lb/>Uff hütigen tag hand sich râte und hundert bekent, doch uff ir widerruffen, dz
+<lb/>die metzger ietzmaln vj wurst umb j ß geben und viij umb ein plaphart. Und sônd
+<lb/>die machen jnmas, dz vj ein pfund völliig wegend. Und sônd ouch by dem eid die
+<lb/>den lûten wegen, wer des begeret.
+<lb/>Sy sônd ouch die wirst gût und gerecht machen, als dz die nûwe ordnung<note>Nr. 108.</note>
+<lb/>jnhaltet. Und gût swinen fleisch sônd sy j lb. umb viij haller geben. Die râte sônd
+<lb/>ouch gewalt han, angends über die sachen zesitzen und die vordrigen ordnungen
+<lb/>fursich nemen und die dinge ordnen und setzen nach dem und denn das unnser
+<lb/>gemeind nutz und billich syg.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 479r: <hi rend="italic">Eintrag Johannes Schillings zu mitwochen nach Bartolomej anno etc.</hi> <hi rend="italic">lxviiij^{o} = 1478 August 26.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Vgl. RQ LU 1/2 Nrn. 107b, oben Nr. 108 Art. 12, 14, ebenda Anm. i–i, unten Nr. 276. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

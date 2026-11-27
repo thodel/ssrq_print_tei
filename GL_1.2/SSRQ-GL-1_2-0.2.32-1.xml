@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sie müssen verteilt werden</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-0.2.32-1</idno>
+        <idno type="uuid">2acb71a8-6ba5-4e05-bd10-db64aaacb36e</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Sie müssen verteilt werden</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1550-01-01" to-custom="1550-12-31" calendar="julian">1550</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679, S. 865), Nr. 63A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="865" facs="0357"/>
+      <div>
+        <p><lb/>So dan ist auch das mer worden, das man die pensionen, so sonderbaren
+<lb/>personen zugehörend, solle inn des landtsseckel nemen und dieselben nach
+<lb/>anzal einem jeden landtman glichlig usgetheilt werden, und so das von einem
+<lb/>oder mer übersehen wurde, das man vonn einem oder mer innen wurde,
+<lb/>demselben soll man on alle gnad an lib und leben straffen und im das haupt
+<lb/>abhouwen, und so der küning sollich gelt nit inns landt seckel welte geben, das
+<lb/>man im die vereinung darumb usshin gebe und nit schuldig sige zehalten.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>GRP 5 S. 199 </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Am 25. Februar 1551 behielt sich die Landsgemeinde ausdrücklich vor, um die pensionen zu mindern und meren, was das best sige (GRP 5 S. 386). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

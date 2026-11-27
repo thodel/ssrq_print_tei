@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Engagement du comte de Neuchâtel en tant que bourgeois de Payerne, moyennant vingt hommes armés. Payerne</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-211-1</idno>
+        <idno type="uuid">90a651be-a56d-4d27-97f9-2733f22eb1ce</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Engagement du comte de Neuchâtel en tant que bourgeois de Payerne, moyennant vingt hommes armés. Payerne</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1355-01-24" calendar="julian">1355 janvier 24</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 237–238), Nr. 211; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="237" facs="0273"/>
+      <div>
+        <p><lb/>Nous Loys conte et sire de <placeName>Nuefchastel</placeName> faczons savoir ad touz que nous sumes
+<lb/>bourgeois de Paiierne et par raison de la dite bourgeoisie nous sumes entenuz et pro-
+<lb/>metons par nostre bone foy en nom de seyrement la vile de Payerne, les bourgeois
+<lb/>et la communité et les sugez ensemble leurs biens de la dite vile haydier et con-
+</p>
+        <p><pb n="238" facs="0274"/><lb/>seillier en tout et pour tout ad toute nostre force petite et grand per disey delay et
+<lb/>par dilay en toutes bonnes foy durant la dite bourgesie, en ce que par raison de la
+<lb/>dite bourgesie li dit de Paiérne nous doyvent et sunt tenuz servir et haydier quant
+<lb/>il serrent requiru de nous de XX homes armez ad pie, deis quez li X haent jesar-
+<lb/>mes et li X arbelestes ad garnir nostres chastel par diver nous outre lu lay, lesquez
+<lb/>XX homes nous ne devons ne poons passer la jour et auxi nous doyvent et sunt
+<lb/>enteneuz servir et haydier par lour poer par dissey dou lay, c'est adsavoir par diver
+<lb/>lour villa de Paiérne en tout et par tout en bone foy. Et non sunt tenuz passer lu
+<lb/>lay par diver nous for que li XX homes dessus dit.
+<lb/>On temogniage deis queles choses dessusdites, nous li diz Lloys conte et sire
+<lb/>de Nuefchastel havons mis nostre propre seel en pendent en cete lettre.
+<lb/>Donne ad <placeName>Payerne</placeName> lu XXIII<hi rend="sup">e</hi> jour dou mois de janvyer l'ant de grace courant
+<lb/>M CCC et LV.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC Payerne, E 4/3, <hi rend="italic">parchemin original</hi> 28 x 12 cm, sceau pendant du comte de Neuchâtel. – <hi rend="italic">Co-</hi> <hi rend="italic">pie</hi>: AC Payerne, E 7, no. 23. Ed. Jules JEANJACQUET, <hi rend="italic">Traités d'alliance et de combourgeoisie de Neuchâtel avec les villes et</hi> <hi rend="italic">les cantons suisses (1290–1815), Neuchâtel 1923, p. 16–17.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

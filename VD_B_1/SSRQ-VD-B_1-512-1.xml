@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Concession de bois au chapitre</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-512-1</idno>
+        <idno type="uuid">0543c7a7-507e-46a4-bcdb-339f9cfe0357</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Concession de bois au chapitre</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1461-01-01" to-custom="1461-12-31" calendar="julian">15 IV 1461</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 512; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="721" facs="0753"/>
+      <div>
+        <p><pb facs="0754"/><lb/>Die mercurii post Quasimodo in refectorio predicorum, dum consi-
+<lb/>lium ibidem teneretur, venerabilis vir dominus Stephanus <persName>Garnerii</persName> cano-
+<lb/>nicus et magister fabricae ecclesie cathedralis Lausanne, ex parte venera-
+<lb/>bilis capituli, requisivit venerabile consilium quatenus sibi largiri vellent
+<lb/>de martino tam quercus quam alio necessario pro ascendendo grossam cam-
+<lb/>panam ad campanile.
+<lb/>Quod pro eo tantum sibi fuit largitum.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AVL D 1, p. 264 </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Sur les droits de la ville inférieure dans les raspes, cf. notamment AVL D 1, p. 1, 1383 mai 5 ; 2, 1383 mai 17 ; 4, 1388 juillet 19 ; 6, 1398 octobre 24 ; 13, 1400 mars 18 ; 19, mai 27 ; 24, 1401 mai 5 (<hi rend="italic">MDR</hi> XXXV, p. 132) ; 25-27, 1401 décembre 19 ; 29, 1409 juin 27 ; 31-32, 1414 janvier 11 ; 63, 1431 ; 102, 1437 mars 1er ; 238-239, 1459 août. <hi rend="sup">1</hi> Cf. dans le même sens AVL Poncer Évêques n° 27, 1532. <hi rend="sup">1</hi> Sur les droits de la ville sur les bois du Jorat. Cf. <hi rend="italic">MDR</hi> XXXV, pp. 127-128, 130, 143, 158, 164. <hi rend="sup">2</hi> Cf. dans le même sens AVL D 5, p. 105, 1520 avril 26 (publié in <hi rend="italic">MDR</hi> XXXVI, p. 21). </p>
+      </div>
+      <div>
+        <p>46 721 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Graf Rudolf von Nidau</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1983-01-01" to-custom="1983-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_1-0.3.7-1</idno>
+        <idno type="uuid">0bad62c6-b3e3-461b-911d-3c93f46aef51</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Graf Rudolf von Nidau</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1370-01-14" calendar="julian">1370 Januar 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.1 (Urkunden, Vereinbarungen und Gerichtsordnungen), Nr. 31F; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.1/GL_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="47" facs="0099"/>
+      <div>
+        <p><lb/>F Im Bündnis der Herzoge von Österreich mit der Stadt Basel geht der
+<lb/>Hilfskreis gen Sangans, von dannen ob Glarus die richte über gen Luczern. Als
+<lb/>österreichischer Landvogt erscheint möglicherweise Graf Rudolf von Nidau.
+</p>
+        <p><lb/>G Pfleg- und ambtbrieff von Herzog Leupolden den mitlen: Auf graf Rue-
+<lb/>dolfen von Habsburg<note>Über Rudolf von Habsburg-Rapperswil vgl. Nr. 18.</note> umb die reichs landdvogthei in Elsaß und die houbt-
+<lb/>manschafft und landtvogthei der erblichene lannd in Swaben, Ergew, Tur-
+<lb/>gew, zu Glarus, auf dem <placeName>Schwartzwald</placeName>, zu Ober-Elsaß, in Preißgew, in
+<lb/>Sungkew und ze Elicurt, wie das alles darvor herr Ruedolff von Walsee<note>Rudolf von Wallsee von Enns ist 1372 bis 1374 als österreichischer Landvogt in den Vordern Landen überliefert.</note> von
+<lb/>Enns verwalten hat. Der sold für als ist järlich siben tausend gulden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StA Basel Nr. 386 und 387 Orig. Perg. Druck: UB Basel IV 315–319. Reg.: Fontes IX Nr. 371. </p>
+      </div>
+      <div>
+        <p>Schatz A Innsbruck 2 S. 518 Eintrag aus dem 16. Jh. Druck: Thornmen II Nr. 54. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

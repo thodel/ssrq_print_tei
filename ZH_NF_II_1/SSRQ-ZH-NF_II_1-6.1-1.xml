@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zeugenaussagen</title>
+        <editor>
+          <persName>
+            <forename>Thomas</forename>
+            <surname>Weibel</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-NF_II_1-6.1-1</idno>
+        <idno type="uuid">7d142afb-d9b6-46f8-b26b-a9bb15ff0e57</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH A 135.1 Nr. 5</idno>
+          </msIdentifier>
+          <head>Zeugenaussagen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1471-01-01" to-custom="1471-12-31" calendar="julian">s. d. [1471]<precision precision="medium" match="@from-custom @to-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 26), Nr. 6a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="26" facs="0054"/>
+      <div>
+        <p><lb/>Růdy Tärer von Oberglat d[icit], dz er wol wüsse, das der rodel, der zů Nerrach
+<lb/>verbrunnen sye, der denn underscheid von der hohen gerichten wegen gebe, und
+<lb/>wüsse wol, das derselb rodel lutter jnnhielte [?] under anderem, das die hohen ge-
+<lb/>richt der grafschaft Kyburg an der letzy under Keyserstůl, als man von <placeName>Zurzach</placeName>
+<lb/>heruff welle, gangint am Rin heruff bis gen Keyserstůl an den winberbom, und
+<lb/>da dannen den Rin uff gen <placeName>Eglissow</placeName> bis an die sandgrůben, von der sandgrůben
+<lb/>hin bis gen <placeName>Wagenbrechen</placeName>; und das an dem Hilteberg, Lobperg von ettlichen von
+<lb/><placeName>Zürich</placeName>, von Bulach<hi rend="sup">a</hi> und<hi rend="sup">a</hi> gejagt sye worden by der graffen von Tengen zitten<hi rend="sup">2</hi>,
+<lb/>und das es jnen nit gewert sye von niemant, desglichen habint die graffen an dem
+<lb/>end och ettwan dan gejagt, und habe nit gehört, das kein stoß je da gewesen sye
+<lb/>und das minen herren von Zürich an dem end jnen der hohen gricht jemannt ützit
+<lb/>tragen hab.
+<lb/>Jtem me d[icit] er, das die Gradner zů Glatfelden nit hoher zů gepietten ha-
+<lb/>bint, denn an viijj lb.
+<lb/><persName>Wernly Koffel von Oberhasle</persName> d[icit] wie Růdy Tärer und sovil me, das er
+<lb/>Wernly Engels<hi rend="sup">3</hi> seligen, der vor zitten miner herren vogt zů Kyburg were gewe-
+<lb/>sen, und das der selb Engel, wo er übeltätter jn der obgen[an]ten zilen wüste, das
+<lb/>er die hiesse vachen bis jn den Rin.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: StAZH A 135.1 Nr. 5, Papier. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

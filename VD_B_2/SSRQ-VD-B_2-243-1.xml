@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Le comte Amédée VI de Savoie renonce à la mainmorte sur ceux des habitants de la Tour-de-Peilz qui y étaient astreints. Ripaille</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>mise au point Dominique</forename>
+            <surname>Reymond</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2001-01-01" to-custom="2001-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_2-243-1</idno>
+        <idno type="uuid">b59734dc-d08e-45ff-bee3-3f1524cb9496</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Le comte Amédée VI de Savoie renonce à la mainmorte sur ceux des habitants de la Tour-de-Peilz qui y étaient astreints. Ripaille</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1378-06-08" calendar="julian">1378 juin 8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 2 (Bailliage de Vaud et autres seigneuries vaudoises, S. 270), Nr. 243; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_2/VD_B_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="270" facs="0306"/>
+      <div>
+        <p><lb/>Nos Amedeus comes Sabaudie notum facimus universis quod cum nos nuper
+<lb/>certam graciam, libertatem et privilegium concesserimus burgensibus et homini-
+<lb/>bus nostris ville <placeName>Turris Viviaci</placeName> de et super successionibus talliabilium et censi-
+<lb/>torum et aliorum pro futuro tempore, ut in suis libertatibus et literis dicitur
+<lb/>contineri, hinc est quod nos volumus et nostre intencionis existit quod dicta
+<lb/>gracia, libertas et privilegium sicut ad tempus futurum eciam ad preteritum se ex-
+<lb/>tendant, ita quod pro tempore preterito usque ad diem hodiernam in successioni-
+<lb/>bus burgensium, hominum talliabilium et aliorum predictorum pro aliquo casu
+<lb/>qui contingerit, nullum ius nullamque actionem petere, requirere vel exigere va-
+<lb/>leamus per nos vel per alium expresse vel tacite quovismodo, sed omnia iura
+<lb/>nobis adversus eos competencia pro tempore preterito quoquo modo, ratione
+<lb/>successionis predicta, eisdem burgensibus et hominibus nostris quictamus et re-
+<lb/>mictimus de gracia speciali.
+<lb/>Datum Ripallie die octava iunii anno domini millesimo tercentesimo septua-
+<lb/>gesimo octavo.
+<lb/><persName>Michaelis de Croso</persName>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>AC La Tour-de-Peilz, Série Parchemins, P55, parchemin original, 27 x 14,5 cm, sceau pendant de cire rouge manquant. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

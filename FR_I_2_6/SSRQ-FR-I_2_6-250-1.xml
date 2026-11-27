@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Interdiction aux étrangers de vendre des pains trop petits à Fribourg</title>
+        <editor>
+          <persName>
+            <forename>Chantal</forename>
+            <surname>Ammann-Doubliez</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Index mit Yann</forename>
+            <surname>Dahhaoui</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Marianne</forename>
+            <surname>Derron</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_2_6-250-1</idno>
+        <idno type="uuid">1170cd69-d895-475f-8a50-6ac7dbabd329</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc001060" xml:lang="de">Fribourg</settlement>
+            <repository xml:lang="de">Staatsarchiv Freiburg</repository>
+            <idno xml:lang="de">StAFR Législation et variétés 5 a</idno>
+          </msIdentifier>
+          <head>Interdiction aux étrangers de vendre des pains trop petits à Fribourg</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1414-11-12" calendar="julian">[1414 novembre 12]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/2/6 (La «Première collection des lois» de Fribourg en Nuithonie, S. 193–194), Nr. 250; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_2_6/FR_I_2_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="193" facs="0206"/>
+      <div>
+        <p><lb/><hi rend="italic">Que</hi> l’on regardeit lo pittit pain que ly estrange ameinont et s’il
+<lb/>est trop pittit, que l’on <hi rend="italic">condempneit</hi> cillui <hi rend="italic">qui</hi> lo vendra ensi <hi rend="italic">com</hi>
+<lb/>cellour de l’ale
+<lb/>Est concordablemant ordina <hi rend="italic">ou</hi> jor <hi rend="italic">quel</hi> desus et <hi rend="italic">per</hi> les <hi rend="italic">quel</hi> desus que l’on doit
+<lb/>regardar tot lo pittet pain <hi rend="italic">que</hi> l’on ameine de defurs en la ville por vendre et que
+<lb/>cil se regardei <hi rend="italic">per</hi> les maistres qui sont ordinaz ensi <hi rend="italic">com</hi> ly pan de la ville. Et <hi rend="italic">que</hi>
+<lb/>celluy <hi rend="italic">qui</hi> se troveré <hi rend="italic">qui</hi> vendré pittet pan, qu’i soit <hi rend="italic">condempnei</hi> ensi <hi rend="italic">com</hi> l’on
+<lb/><hi rend="italic">condempnez</hi> les autres resident in la ville<hi rend="sup">1, a</hi>
+<pb n="194" facs="0207"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>B¹: AEF, Législation et variétés 5 a (dite 1ère collection des lois), fol. 74, n° 250. – B²: AEF, Législation et variétés 6 (dite 2ème collection des lois), fol. 32. Reg.: R.D., 7, p. 245. </p>
+      </div>
+      <div>
+        <p>a Dans la marge gauche: f. f. – Dans la marge droite: B. ¹ Voir n° 62. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Cuirs</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-1858-1</idno>
+        <idno type="uuid">d1ab99e4-f2d7-4a57-80f4-11c5df824ad4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Cuirs</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1645-03-26" calendar="unknown">26. III. 1645</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 177–178), Nr. 1858; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="177" facs="0217"/>
+      <div>
+        <p><lb/>Les fermiers du revenu de la marque des cuirs … supplient
+<lb/>que, conformément aux ordonnances, defences soient faites à son
+<lb/>de trompe, à tous citoyens, bourgeois, habitans et estrangers, mar-
+<lb/>chands taneurs, couroyeurs, courdonniers, chamoiseurs, selliers, bour-
+<lb/>reliers, guainiers et tous autres, de vendre ni acheter aucuns cuirs
+<lb/>de boeufs, vaches de Roussie et autres, tant en couche qu'à l'esguille,
+<lb/>cuirs de chevaux et autres accoustrés en blanc, peaux de veaux et
+<lb/>de porcs, sans premierement les avoir fait visiter et marquer par
+<lb/>lesd. fermiers, et payé ce qu'est ordonné, à peine de confiscation de
+<lb/>telles marchandises et de l'amande. — Arresté qu'on ottroye aux
+<lb/>suppliants leur requeste.
+<lb/>R. C., vol. 144, fol. 36.
+<pb n="178" facs="0218"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>12 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Aimon, comte de Genève, confirme à l'abbaye de Saint-Oyen de Joux (Saint-Claude) la possession des alleus qu'elle tient des hommes libres dans la seigneurie de Cessy</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-1-1</idno>
+        <idno type="uuid">e45e1af7-359c-4969-a8ef-2fd9c2e2ef4a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Aimon, comte de Genève, confirme à l'abbaye de Saint-Oyen de Joux (Saint-Claude) la possession des alleus qu'elle tient des hommes libres dans la seigneurie de Cessy</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1091-01-01" to-custom="1091-12-31" calendar="julian">Vers 1091</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460), Nr. 1; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="1" facs="0023"/>
+      <div>
+        <p><lb/>In nomine <persName>sancte</persName> Trinitatis. Ego Aymo, Dei gratia Genevensium
+<lb/>comes, cogitans casum humane fragilitatis simulque perpendens quan-
+<lb/>tum ecclesiarum augmentationes saluti prosí[n]t animarum, concedo
+<lb/>ecclesie Sancti Eugendi, cui venerabilis <persName>abbas Unaldus</persName> praeesse videtur,
+<lb/>alodos illos quos ab ingenuis hominibus in potestate <placeName>Sesciacensi</placeName>
+<lb/>monachi praefate ecclesie actenus obtinuerunt et a modo obtenturi sunt;
+<lb/>ab illis videlicet ingenuis qui dies consuetudinales, quos esse duo-
+<lb/>decim tradunt, et alia debita, exceptis araturam<hi rend="sup">2</hi> boum in corvata et
+<lb/>observatione placiti generalis consuetudinaliter, mihi<hi rend="sup">3</hi> non debent.
+<lb/>Retinemus autem, in hac concessione, ut si in terra quam hujuscemodi
+<lb/>acquisitione praefati monachi obtinuerint rusticanus aliquis habitat,
+<lb/>boves suos in corvata mea exhibeat, et in placito generali vicinorum
+<lb/>suorum more semetipsum praesentet. Ut autem hec nostra concessio
+<lb/>rata permaneat, ab uxore mea et a filio meo eam laudari facio, et tam
+<lb/>scripto quam testibus confirmari praecipio. — S. Aymonis comitis.
+<lb/>S. Ite, uxoris ejus. S. <persName>Geraldi, filii</persName> ejus.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: perdu. Copie: B, XII<hi rend="sup">e</hi> s.; Arch. Jura, Série H, Fonds de Saint-Claude, Prieuré de Cessy, Inv. 1745, lay. 31, pièce 11. Impr.: Guichenon, Bibliotheca Sebustiana, cent. II, cap. 46, d'après B. Regeste: R.G., n° 221. 25 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

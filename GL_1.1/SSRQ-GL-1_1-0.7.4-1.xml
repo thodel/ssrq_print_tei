@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Aussöhnung mit Herzog Albrecht</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1983-01-01" to-custom="1983-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_1-0.7.4-1</idno>
+        <idno type="uuid">58f9f87f-6299-41c4-8015-4aba43ca8852</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Aussöhnung mit Herzog Albrecht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1352-09-14" calendar="julian">1352 September 14</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.1 (Urkunden, Vereinbarungen und Gerichtsordnungen), Nr. 43A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.1/GL_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="84" facs="0136"/>
+      <div>
+        <p><lb/>Wir Albrecht von gottes gnaden hertzog ze Oesterrich, zu Styr und zu
+<lb/>Kerndten tuond kund mit disem brief, das wir dero von Glarus, die unser
+</p>
+        <p><pb facs="0137"/><lb/>lechen vom Gotzhus zu Seckingen sind, guot fründ sin wellend um alle die
+<lb/>sache, die sich in disen kriegen unz uff disen hütigen tag verlouffen habend
+<lb/>oder si getan habend, also das si des von uns, unsern erben und von unsern
+<lb/>amptlüten jetzt und und hienach an ir lib und an ir güetern unengulten und
+<lb/>unbeschwert sollend beliben on alle gevärd, also das si uns und unsern erben
+<lb/>fürbas dienen und gehorsam sin sollend. Und des ze urkund geben wir disen
+<lb/>brief besigelten mit unserm insigel, der geben ist zu Brugg im Ergöw an des
+<lb/>heil. Crützes tag ze herbst, nach Christus geburt drüzechen hundert jar und
+<lb/>darnach in dem zwei und funffzigsten jare.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Nur überliefert durch Tschudi. Druck: QW I 3 Nr. 1008, Tschudi Chron. Ausgabe Iselin I S. 420. Im 2. Ergänzungsband Ausgabe Stettler findet sich S. 383 nur ein Hinweis. Für <placeName>Zug</placeName> ist ein fast identischer Brief im Original vorhanden (Druck: QW I 3 Nr. 1005). Es ist deshalb anzunehmen, dass auch Glarus einen solchen erhalten hat. Die vorliegende Glarner Version unterscheidet sich von der Zuger Version vor allem im Hinweis auf Säckingen (das wir dero von Glarus, die unser lechen vom gotzhus ze Seckingen sind). Dabei ist freilich gerade dieser Hinweis auf Säckingen etwas verdächtig und Frieda Gallati glaubt, dass es sich hier um eine Zugabe Tschudis handeln könnte (vgl. Jb 49 S. 323f.). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

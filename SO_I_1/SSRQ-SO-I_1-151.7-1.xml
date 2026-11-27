@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Verleihung durch Arnold von Rotberg</title>
+        <editor>
+          <persName>
+            <forename>Charles</forename>
+            <surname>Studer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1949-01-01" to-custom="1949-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-SO-I_1-151.7-1</idno>
+        <idno type="uuid">ef7a82c4-8d59-49f1-a22c-8e675accd122</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Verleihung durch Arnold von Rotberg</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1452-01-08" calendar="julian">1452 Januar 8</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SO I/1 (Die Rechtsquellen der Stadt Solothurn von den Anfängen bis 1434), Nr. 151g; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SO_I_1/SO_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="470" facs="0498"/>
+      <div>
+        <p><lb/>Arnold von Gottes gnaden bischof ze Basel verleibt an cinstag vor
+<lb/>dem zwölften tag, ze latin epiphania domini ... in unserem schloss Telsperg
+<lb/>dem Clausen von Wengi die vorgeanten Lehen.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Original: Pergament, 40,5 cm × 27 cm (+ 7,5 cm Umbug), im St. So. Auf dem Umbug: „<persName>Wunewaldus</persName>“. Siegel: eingehängt, 3,3 cm Durchmesser, mit Umschrift: „s’ arnoldi : episcopi basiliensis“, rot in gelbem Wachsbett. </p>
+      </div>
+      <div>
+        <p>Bemerkung: Gleichentags bestätigt „Claus von Wengi, zü disen ziten schultheiss ze Solottern“, das er die Lehen empfangen habe „als ein trager der stat Solottern“. Er erklärt „hieruff liplich ze Gott und den heiligen geschworen“ zu haben „dem ... bischofen ze Basel trüw und hold ze sin, sinen und sines stifts nuz ze fürdern und schaden ze wenden, im gehorsam und gewertig ze sind, und alles das ze tünd und ze vollfüren, was ein mann sinem herrn von lehens recht und gewonheit schuldig ist und tün sol getrüwlich und ongevarlich ...“ Original: Pergament, 26,5 cm × 19 cm (+ 5 cm Umbug), im St. So. Siegel: eingehängt, 3,3 cm Durchmesser, mit Umschrift: nicolaus // von : wengi, grün in gelbem Wachsbett. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

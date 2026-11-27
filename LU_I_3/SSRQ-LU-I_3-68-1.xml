@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Vertretung des Stadtsieglers</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-68-1</idno>
+        <idno type="uuid">6bc337c4-498f-4727-aa2b-05a5e5c2a9ad</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 5A fol. 254r: Eintrag Melchior Russ d. Ä. nach fritag vor^{b} der Palmtag anno etc. lx</idno>
+          </msIdentifier>
+          <head>Vertretung des Stadtsieglers</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1470-04-13" calendar="julian">1470 April 13 — Mai 11</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 73), Nr. 68; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="73" facs="0121"/>
+      <div>
+        <p><lb/>Jtem bed råt hant sich bekent, dz min herr alt schulth[ei]s <persName>Rüst</persName>, der stat sigler,
+<lb/>und sin nachkomen, dz sigel, wann er für stat old von der stat gat old vart, dz sigel
+<lb/>nieman befelechen, sunder das eim schulth[eisse]n old stathaltter geben und<note>Davor gestrichen bis. b Über der Zeile für gestrichen nach.</note>
+<lb/>entpfelchen, bis er wider jn statt kumpt.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 5A fol. 254r: <hi rend="italic">Eintrag Melchior Russ d. Ä. nach fritag vor^{b} der Palmtag anno etc. lxx^{o}</hi> <hi rend="italic">= 1470 April 13, vor fritag vor Jubilate anno etc. lxx = 1470 Mai 11.</hi> Zitiert: von Segesser, Rechtsgeschichte 2,197 f. Anm. 4 (irrtümlich zu 1472) </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Vgl. RQ LU 1/1 Nr. 258 Bemerkung, oben Nr. 51 und unten Nr. 338 Art. 6, 7, 14. – Das Amt des Stadtsieglers existierte nur bis Mitte 1473. Danach übertrug man die Aufgaben des Stadtsieglers dem Ratsrichter. Vgl. StALU RP 1 fol. 401v (Ämterliste 1473), COD 6855 („Rechnungsbuch Vogteien und Ämter, 1408–1479“) pag. 297 f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

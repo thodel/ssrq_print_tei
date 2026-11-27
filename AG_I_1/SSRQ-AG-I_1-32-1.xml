@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>König Sigmund verleiht an Arau den Blutbann</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1898-01-01" to-custom="1898-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_1-32-1</idno>
+        <idno type="uuid">fda5afa2-3fb4-44e8-8957-4c6f3fbf1a65</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>König Sigmund verleiht an Arau den Blutbann</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1418-01-01" to-custom="1418-12-31" calendar="julian">1418-01-29</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/1 (Das Stadtrecht von Aarau, S. 74–75), Nr. 32; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_1/AG_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="74" facs="0102"/>
+      <div>
+        <p><lb/>Wir <persName>Sigmund</persName> von gotes gnaden romischer kung zu allen zytten
+<lb/>merer des richs vnd zu Vngern, Dalmacien, Croacien etc. kung be-
+<lb/>kennen vnd tun kund offembar mit difem brief allen den, die in
+<lb/>lehen oder horen lesen, das wir den reten gemeinlich der stat Arow,
+<lb/>vnsern vnd des richs ließen getruen, befolhen vnd gewalt gegeben
+<lb/>haben, beuelhen vnd geben in craft diß briefs vnd | romischer kung-
+<lb/>licher maht, das fy einem iglichen irem schultheissen den ban über
+<lb/>das blut | zurichten verlihen mögen, als oft des not ist vnd sich das
+<lb/>geburct, als lang vnd wir oder vnser | nachkomen an dem riche das
+<lb/>nit widerrüffen. Mit vrkund diß briefs versigelt mit vnserm | kung-
+<lb/>lichen vfgedrucktem insigel. Geben zu Costentz nach Crifts geburt
+<lb/>vierczehenhundert | jare vnd dornach in dem achtzehenden jar des
+<lb/>nechsten samptags vor vnser frowentag | purificacionis vnser riche
+<lb/>des Vngrischen etc. in dem xxxj vnd des Romischen in dem achten |
+<lb/>jaren.
+<lb/>P. d. C de <persName>Winsperg</persName> |
+<lb/>Cameralium Johes. Kirchen.
+<pb n="75" facs="0103"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original</hi>: Perg., 26,8 : 18,6 cm im Stadtarchiv Aarau: Urk. 331. <hi rend="italic">Siegel</hi>: das hinten aufgedrückte Siegel ist gänzlich abgefallen, dagegen sind auf einem Kreis von 5 cm Durchmesser noch Spuren von rotem Siegellack sichtbar. Vom Siegel teilweise verdeckt war der Registraturvermerk R. <hi rend="italic">Abschrift</hi>: Kopialbuch I (Urbar) fol. 33. <hi rend="italic">Druck</hi>: UB Aarau 245 n. 277. RQ Aarau I 72 n. 55. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

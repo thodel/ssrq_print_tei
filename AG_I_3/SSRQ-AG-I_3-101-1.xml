@@ -1,0 +1,78 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zugrecht</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1905-01-01" to-custom="1905-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_3-101-1</idno>
+        <idno type="uuid">a793bb4e-a027-4ed7-bb33-dc6ce38eb9e2</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zugrecht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1593-01-01" to-custom="1593-12-31" calendar="unknown">1593, 1. VIII</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/3 (Die Stadtrechte von Kaiserstuhl und Klingnau, S. 133), Nr. 101; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_3/AG_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="132" facs="0148"/>
+      <div>
+        <p><lb/>Ist durch m. g. herren schultheiß vnd raath der statt, auch die
+<lb/>geschwornen des ampts Keylerstuol deß zugrechts halben beratschlagt
+</p>
+        <p><pb n="133" facs="0149"/><lb/>worden, daß bißhar allwegen in statt vnd ampt Keyserstuhl brüchig:
+<lb/>welcher ein guot erkouft, daffelbig vor gericht verfertiget lassen, auch
+<lb/>jar vnd tag innegehebt vnd beseffen, ihme soliches nit mehr abgezogen
+<lb/>werden möge.
+<lb/>StAKaiserstuhl: Ratbuch II.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Der Wortlaut dieses Briefes vnd der folgenden bischöflichen Freiheitsbriefe bietet kein besonderes Interesse. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

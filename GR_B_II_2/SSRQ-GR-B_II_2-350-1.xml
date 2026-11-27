@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Besiegelung eines Erbfalls</title>
+        <editor>
+          <persName>
+            <forename>Elisabeth Meyer-Marthaler unter Mitarbeit von Martin</forename>
+            <surname>Salzmann</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Register Evelyn</forename>
+            <surname>Ingold</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2008-01-01" to-custom="2008-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GR-B_II_2-350-1</idno>
+        <idno type="uuid">81d97f5f-51bb-4868-be96-ea6d31b90906</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000007" xml:lang="de">Chur</settlement>
+            <repository xml:lang="de">Staatsarchiv Graubünden</repository>
+            <idno xml:lang="de">StAGR B 1517, von der Hd. des Bun- desschreibers Hans Janett von Fideris</idno>
+          </msIdentifier>
+          <head>Besiegelung eines Erbfalls</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1530-08-21" calendar="julian">1530 August 21</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GR B II/2 (Landesherrschaft und Bundesrecht, S. 481–482), Nr. 350; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GR_B_II_2/GR_B_II_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="481" facs="0609"/>
+      <div>
+        <p><lb/>Nicolaus Tescher, Ammann im Gericht <persName>Schiers und Jacob</persName> Aliesch, Kapitelam-
+<lb/>mann daselbst besiegeln den von den von den Gemeinden für das Gericht Schiers
+<lb/>und unter ihrer Mitwirkung aufgesetzten Erbfall. [...] Und dis alles, wie in disem
+<lb/>erbfall brief gschryben stat zu aynen wahren offnen urkund der warheyt jetz und
+<lb/>hernach und steter fester ewiger sicherhayt etc. und so hand wir obgenant bayd
+<lb/>ambtlüt Nicolaus Tescher von Schiers, als diser zit kgl. mt. kinig <persName>Ferdinanden</persName>
+<lb/>aman in den gricht Schiers und Sewis und ich Jacob Aliesch diser zit der hoch-
+<lb/>würdigen und loblichen gstifts zu Chur capitelaman zu Schiers bayd jetlicher syn
+<lb/>aygen insygl öffentlich gehenkt an disen offnen erbfallbrief us bevelch und ernst-
+</p>
+        <p><pb n="482" facs="0610"/><lb/>licher bit unseren mitgesellen des gantzen rats und auch darzu gebnen von allen
+<lb/>gmaynden.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Druck: W/S, RQGR I, S. 157/160 Nr. IV nach Abschrift (B) StAGR, B 1517, von der Hd. des Bundesschreibers Hans Janett von Fideris. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG Über die Erbfälle der einzelnen Gerichte vgl. die Liste RQGR, Langwies, Nr. 130. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

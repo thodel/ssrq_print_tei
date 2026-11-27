@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Torhut und Schutz der Stadt</title>
+        <editor>
+          <persName>
+            <forename>Anne-Marie</forename>
+            <surname>Dubler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_9-193-1</idno>
+        <idno type="uuid">834343db-7686-4f58-b0ae-fa29793eaaca</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A II 680, 580 f</idno>
+          </msIdentifier>
+          <head>Torhut und Schutz der Stadt</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Nachdem wegen beßerer versicherung der statt Burgdorff gutfunden worden, die in dasigen ringmauren sich befundene villfalltige fenster, thüren und außgäng zuvermauwen und endtlichen vor dasigem großen rath auch zur frag kommen, ob das sogenannte Halden thürlj ohnweith dem Cronen wirthshauß auch ver- mauwret werden solle, darüberhin dan die stimmen in deren großen rath in zwey gleiche theill zerfallen [...], entscheiden SchuR von Bern auf Anfrage des Schult- heißen in Burgdorf: Daß dem spittehlvogt Fankhauser und andern besitzern deß an der ringmauwer liggenden erdtrichs disers thörplin alls ein nothwendiger ein- und außgang bey tags zeith noch fürbas vergünstiget und offen gelaßen, nachts</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1723-08-27" calendar="unknown">1723 August 27</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
+		Burgdorf, S. 302–303), Nr. 193; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="302" facs="0411"/>
+      <div>
+        <p><pb n="303" facs="0412"/><lb/>aber durch den thorwarter deß Sägen thörlins allwegen fleißig widerum zuge-
+<lb/>schloßen, die schlüßel aber nicht denen besitzeren deß erdtrichs, sondern dem
+<lb/>angezogenen thorwarter anvertrauwet und derselbe von denen, so sich dieses
+<lb/>thürlins zu ihrem erdtrich bedienen, für seine müeh belohnet werden solle [...]
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StABE, A II 680, 580 f. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

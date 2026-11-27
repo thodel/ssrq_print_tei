@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Taux des prêts</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-236-1</idno>
+        <idno type="uuid">b4025a2f-fad8-4f66-a642-fc517023d1c7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Taux des prêts</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1733-01-01" to-custom="1733-12-31" calendar="unknown">1733 III 19</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 228), Nr. 236; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="228" facs="0254"/>
+      <div>
+        <p><lb/>Le jour saint Joseph, 19<hi rend="sup">e</hi> mars 1733, en Grand Conseil.
+<lb/>…
+<lb/>Les argents tant de la bourgeoisie que de l'hospital se presteront
+<lb/>dès aujourd'huy au 4 et 1/2 pour cent moyennant bonnes cautions bien
+<lb/>cogneues, à condition que ladite cense ne se payant pas dans deux
+<lb/>mois inclusivement après l'escheutte, elle courrat et sera payable au
+<lb/>cinq pour cent, ce que les secrétaires marqueront dans les recognois-
+<lb/>sances et que les gouverneur et hospitalier marqueront et accuseront
+<lb/>exactement les censes qui leurs seront eschuttes et payées au cinq
+<lb/>pour 100.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Arch. de Gruyères, M. C. vol. K. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

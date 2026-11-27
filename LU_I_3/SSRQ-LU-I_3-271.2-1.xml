@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Definition der geforderten Länge</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-271.2-1</idno>
+        <idno type="uuid">52090e70-9f9b-42f8-8b9d-856b83038b91</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 6 fol. 130r: Eintrag Melchior Russ d. J. zu oder nach mitwochen vor Johannis baptiste</idno>
+          </msIdentifier>
+          <head>Definition der geforderten Länge</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1486-06-21" calendar="julian">1486 Juni 21 oder kurz danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 279), Nr. 271b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="279" facs="0327"/>
+      <div>
+        <p><lb/>Die ungehorsamen knecht von <placeName>Hörw</placeName> und <placeName>Kriens</placeName> der kürzten cleiderennhalb.
+<lb/>Als die vor uns uff hütigem tag vor uns erschinenn sind und sich jnmäs ver-
+<lb/>antwortet, dz sy minn herren nit verachtet, sunder so habe dis gejr, dz sy rhein
+<lb/>meß hand, und wo sy meß hettenn, so wöltenn sy demm nach komen, alssso
+<lb/>dunckt min herren, dz si sich jnmäsen verantwortet, dz mann jnen dis vergebenn
+<lb/>hatt. Und sol mann nü vonhin sōmlich rōck tragenn, dz die rōck so lang syend,
+<lb/>wann mann ein eln stab zwüschen denn beinen und underen hossen lapenn
+<lb/>durch stost und der rock daruff gatt, dz dann sōmlicher rock lang gnüg sin sol.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 6 fol. 130r: <hi rend="italic">Eintrag Melchior Russ d. J. zu oder nach mitwochen vor Johannis baptiste</hi> <hi rend="italic">anno lxxxvj^{o} = 1486 Juni 21.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

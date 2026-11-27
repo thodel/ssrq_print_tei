@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Lidlon inzezüchen</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_2-1.82-1</idno>
+        <idno type="uuid">e1cf7737-e550-46b0-8703-98b062e07b5b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Lidlon inzezüchen</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>1448 oder vorhera, LG [?]</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1448-01-01" to-custom="1448-12-31" calendar="julian">1448 oder vorher</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679), Nr. 1.82; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="589" facs="0081"/>
+      <div>
+        <p><lb/>Item wer sin lidlon nitt inzücht in jar und tag, als er den verdienott hatt, wie
+<lb/>lang er den an sinem meister latt stän, so mag er inen inzüchen, als ob er by
+<lb/>dem jar verdienott wäre, und umb lidlon gewonlich inezüchen recht ist.<note>Am Rand Bleistiftnotiz gilt …; die folgenden vier bis fünf Worte sind unleserlich.</note>
+<lb/>Blat 18 A, Bl Nr. 78, Heer Nr.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>a Die Artikel 82ff. haben mit dem Strafrecht und Prozessrecht nichts mehr zu tun. Gemäss unserer Praxis haben wir diese deshalb mit «1448 oder vorher» datiert.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

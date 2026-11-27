@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Dom Jacques, abbé d'Hauterive, confesse avoir reçu des bourgeois de Fribourg, de la main de Jean deis Prumiers, 25 ß dont ils devaient s'acquitter à Noël 1356 1357 (n. st.) janvier 18</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-515-1</idno>
+        <idno type="uuid">f435126b-5186-4b01-aedb-2a9bac2f8fba</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Dom Jacques, abbé d'Hauterive, confesse avoir reçu des bourgeois de Fribourg, de la main de Jean deis Prumiers, 25 ß dont ils devaient s'acquitter à Noël 1356 1357 (n. st.) janvier 18</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359)), Nr. 515; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="370" facs="0427"/>
+      <div>
+        <p><lb/>[ff. 54r (3)] Dominus Jacobus<note>V. no 100.</note>, abbas Alteripe<note>Abbaye cistercienne d’Hauteurive, v. no 100.</note>, confitetur se recepisse a burgen-
+<lb/>sibus Friburgi viginti et quinque / libras lausannensium per manus Johannis
+<lb/>deis Prumiers<note>Il s’agit de Jean deis Prumiers, qui agit vraisemblablement ici comme trésorier, v. no 7.</note>, solventis ex parte dictorum burgensium, videlicet / pro termino
+</p>
+        <p><pb facs="0428"/><lb/>elapso in festo Nativitatis Domini nuper elapso. Laudatum est XVIII<note>Corr. de Frib[urgensium].</note> die mensis
+<lb/>januarii / anno L<hi rend="sup">o</hi> sexto. <note>Instrument non cancellé.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>370 </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Imprimé: – manque chez Gumy.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hasliberg. Spruchbrief um Alpeinungen</title>
+        <editor>
+          <persName>
+            <forename>Josef</forename>
+            <surname>Brülisauer</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_7-23-1</idno>
+        <idno type="uuid">c323c75d-3c7b-4132-9d9b-5f571861c193</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Hasliberg. Spruchbrief um Alpeinungen</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1358-11-06" calendar="julian">1358 November 6</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/7 (Das Recht des Amtes Oberhasli, S. 26), Nr. 23; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_7/BE_II_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="26" facs="0070"/>
+      <div>
+        <p><lb/>Die <orgName>Boten</orgName> von Bern, Luzern, Uri, Schwyz und Unterwalden schlichten den Streit
+<lb/>zwischen den Leuten am <placeName>Hasliberg</placeName> in der <placeName>Golderun</placeName> und ze <placeName>Walde</placeName> und in der Ruti
+<lb/>und ze <placeName>Wasserwendi</placeName> in die gnossami ald was in die gnossami höret und Heinrich
+<lb/>ab dem <persName>Brunnen</persName> und dessen Familie und bestimmen das die vorgenanten berglüte
+<lb/>wol gemein einunge mit des meren teiles willen wol machen mugen umb uf trieben uf
+<lb/>den vorgenanten berge uffen die güter die da under dien hegen ligent. Und wie oder
+<lb/>welen wege die vorgenanten berglüte die einunge machent also daz sie gemein syen
+<lb/>einem als dem andern, daz sol der vorgenant Heinrich ab dem Brunnen stetê halten
+<lb/>und sin wirtin und ir erben ob si enweren. Wenne ouch die vorgenanten berglüte die
+<lb/>einunge wellent machen so sülent si den vorgenanten Heinrich ab dem Brunnen dar
+<lb/>zú laden ald sin erben ob er enwere. Wolte er aber denne zú dien vorgenanten
+<lb/>berglüten oder sin erben ob er enwere nüt komen, so mugent si die einunge wol
+<lb/>machen an in und an sin wirtin und an ir erben der mere teil. [– – –] Datum: an
+<lb/>dem nechsten zistag vor sant Martis tag.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>BA Hasliberg. Original. Pergament. 26 × 15. Siegel: Ruf von Bach, abhangend, hängt. Dorsal: «der berglüten» [zeitgenössisch]. Druck: F VIII. 271 N 734. Regest: EA I. 43 N 110 (mit dem Datum 1358 November 13!). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

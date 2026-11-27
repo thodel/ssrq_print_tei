@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rapperswil</title>
+        <editor>
+          <persName>
+            <forename>Fritz</forename>
+            <surname>Stucki</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1983-01-01" to-custom="1983-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GL-1_1-0.6.13-1</idno>
+        <idno type="uuid">3cc04a21-3691-4951-8c0c-1e8e929f21dc</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Rapperswil</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1464-01-10" calendar="julian">1464 Januar 10</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.1 (Urkunden, Vereinbarungen und Gerichtsordnungen, S. 192), Nr. 93D; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.1/GL_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="191" facs="0243"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="192" facs="0244"/>
+    </body>
+    <back>
+      <div>
+        <p>Vorbemerkung: Rapperswil wurde durch «Gesellen» aus den vier Orten bei der Heimkehr aus dem sog. Pappartkrieg durch einen Handstreich genommen. </p>
+      </div>
+      <div>
+        <p>StA Schwyz Orig. Perg. Druck: Tschudi Chron. Ausgabe Iselin II S. 639. Auszug: Abschn. II S. 338. Der Gegenbrief liegt im Stadt A Rapperswil. </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Durch den sog. Gnadenbrief vom 23. Juni 1532 wurden die Rechte Rapperswils weiter eingeschränkt (vgl. Abschn. IV 1 S. 1244), und am 13. August 1712 kam die Stadt unter Beibehaltung der Rechte von Glarus unter die Schirmherrschaft von Zürich und Bern (Abschn. VI 2 S. 2340ff.). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

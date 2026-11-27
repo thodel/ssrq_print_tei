@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zugrecht</title>
+        <editor>
+          <persName>
+            <forename>Walther</forename>
+            <surname>Merz</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-II_3-37-1</idno>
+        <idno type="uuid">6b8c562f-1fb8-4de0-975c-e2bd45b6b5b4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Zugrecht</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1600-01-01" to-custom="1699-12-31" calendar="unknown">17. Jhdt</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/3 (Das Oberamt Schenkenberg, S. 88), Nr. 37; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_3/AG_II_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="88" facs="0093"/>
+      <div>
+        <p><lb/>In einer Abschrift des Erbrechts von 1539 ist am Schlusse folgender
+<lb/>Nachtrag angemerkt: Hier wird auch appendiciert, daß bey allweglich
+<lb/>haltenden gerichten in hiesigem ampt bey verführung der gerichten
+<lb/>an den gerichtstellen in anfehen ligender güetheren, die verkauft und
+<lb/>gerichtlich gefergget werden, diese rechtsübungen ratione des zug-
+<lb/>rechts in usu, nämlich daß allen denjenigen, fo im land und vom
+<lb/>verkauf eint und anderen stuk lands wissenschaft haben können, ordi-
+<lb/>nari monathsfrist, denen aber, fo außert lands sich aufhalten, denen-
+<lb/>selbigen ihr zugrecht jahr und tag vorbehalten seyn solle.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Druck: Zeitschrift für schweiz. Recht XVIII² 65. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

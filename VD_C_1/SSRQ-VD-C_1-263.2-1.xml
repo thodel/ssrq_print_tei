@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Les ordonnances ecclésiastiques pour le Pays de Vaud</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-263.2-1</idno>
+        <idno type="uuid">0941e0fa-f5c9-4433-8cd8-1e4cfc200d3a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Bd 38</idno>
+          </msIdentifier>
+          <head>Les ordonnances ecclésiastiques pour le Pays de Vaud</head>
+          <msContents>
+            <summary xml:lang="fr">
+              <p>Nouveau recueil, traitant les matières ayant figuré dans le recueil de 1758, mais en les regroupant d'une façon plus systématique, et en cherchant à tenir compte des plaintes formulées par les communes et les pasteurs vaudois. Les dix articles du septième titre sont voués à l'organisation des écoles5.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1773-02-25" calendar="unknown">1773 février 25</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 707), Nr. 263b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="707" facs="0754"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Impr. sous forme d'un vol. de 136 p., AEB gedrM XX 13 (4); ACV Bd 38; Ha 507. Cité: Henri VUILLEUMIER, Histoire de l'Eglise réformée vaudoise, IV, p. 88; Monique FONTANNAZ, Les cures vaudoises, p. 16 et PANCHAUD, Georges, Les écoles vaudoises, p. 45–48. </p>
+      </div>
+      <div>
+        <p>REMARQUES Accordé aux localités suivant leurs privilèges ainsi que suivant l'usage établi<hi rend="sup">6</hi>, le droit à nommer des régents n'est concédé qu'aux villes qui en jouissaient déjà auparavant. Dans toutes les autres villes, ainsi que dans les communes, la nomination des régents reste réservée soit aux baillis, soit aux seigneurs, sur des propositions faites par les pasteurs<hi rend="sup">7</hi>. L'organisation de l'église vaudoise par les dispositions des ordonnances ecclésiastiques de 1773 reste en vigueur jusqu'à la promulgation de la loi ecclésiastique cantonale de 1839, entrée en vigueur en 1840<hi rend="sup">8</hi>. 1 Cf. Georges PANCHAUD, Les écoles vaudoises, p. 45. 2 Cf. ACV Bd 37, 1, titre 11e, art. IV. 3 Cf. PANCHAUD, ibid., p. 45. 4 Cf. PANCHAUD, ibid., p. 45. 5 Ils seront abolis seulement le 28.5.1806, lors de la promulgation de la loi sur l'instruction pu- blique, cf. ACV Ha 507, titre 7; Recueil des lois du Canton de Vaud, Lausanne 1806 ss, tome IV et PANCHAUD, ibid., p. 46. 6 Cf. ACV Ha 507, titre 7, art. 1. 7 Cf. l'ordonnance du 4.7.1748, ci-dessus, No 253, p. 685 s. 8 Cf. Henri VUILLEUMIER, L'histoire de l'église réformée du Pays de Vaud, IV, p. 88, n. 2. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

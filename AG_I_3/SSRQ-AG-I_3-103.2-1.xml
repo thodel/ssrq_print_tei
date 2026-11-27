@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Stadtschreiberei</title>
+        <editor>
+          <persName>
+            <forename>Friedrich Emil</forename>
+            <surname>Welti</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1905-01-01" to-custom="1905-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-AG-I_3-103.2-1</idno>
+        <idno type="uuid">b124d21a-bf9f-4c97-bbf9-6812f111aa29</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Stadtschreiberei</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Die zur Jahrrechnung versammelten Eidgenossen bestätigen der Stadt 25 Klingnau das vom Bischof von Konstanz bestrittene Recht, wonach ihre Stadtschreiberei in gericht, recht und rath wie von jewelten hero alles auszufertigen haben solle.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1710-01-01" to-custom="1710-12-31" calendar="unknown">1710, 4. VIII</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/3 (Die Stadtrechte von Kaiserstuhl und Klingnau, S. 369–370), Nr. 103; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_3/AG_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="369" facs="0385"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="370" facs="0386"/>
+    </body>
+    <back>
+      <div>
+        <p>Vgl. hierüber Bd. 75 des StABaden fol. 271–277 und Eidg. Absch. 6,2a S. 1943 n. 168. 30 169. S. 1944 n. 170. 171. S. 1955 n. 228. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">4</hi> <hi rend="italic">sic</hi>; statt nachbesehen? </p>
+      </div>
+      <div>
+        <p>Rechtsquellen des K. Argau I. 3. 24 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

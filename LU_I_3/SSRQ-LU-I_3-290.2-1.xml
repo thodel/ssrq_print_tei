@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eine Kommission, welche für eine (Steuer-?)Verordnung und eine Steuerveranlagung zuständig ist</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_3-290.2-1</idno>
+        <idno type="uuid">c5a1523b-5612-46ea-86b3-1c95dcdb14d6</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 6 fol. 199v: Eintrag Melchior Russ d. J. zu oder nach mitwuchen vor Mathee lxxxvij = 1</idno>
+          </msIdentifier>
+          <head>Eine Kommission, welche für eine (Steuer-?)Verordnung und eine Steuerveranlagung zuständig ist</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1487-09-19" calendar="julian">1487 September 19 oder danach</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/3 (Stadt und Territorialstaat Luzern. Satzungen, Eidbuch, Stadtrechtbuch und andere normative
+    Quellen (1461 - 1489), S. 295), Nr. 290b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_3/LU_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="295" facs="0343"/>
+      <div>
+        <p><lb/>Diß nachgenempten min herren sõnd ein ordnung und ein stūr anlegenn:
+<lb/>schulth[ei]s von <persName>Meggen</persName>
+<lb/>schulth[ei]s <persName ref="per000815">Kramer</persName>
+<lb/><persName>Wernhēr von Meggen</persName>
+<lb/><persName>Niclaus</persName> Ritze
+<lb/><persName>Sunnenberg</persName>
+<lb/><persName>Zogger</persName>
+<lb/><persName>Kündig</persName>
+<lb/><persName>Keller</persName>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 6 fol. 199v: <hi rend="italic">Eintrag Melchior Russ d. J. zu oder nach mitwuchen vor Mathee lxxxvij =</hi> 1487 September 19. <hi rend="italic">Auszug: von Segesser, Rechtsgeschichte 2,336 Anm.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN Die ersten vier Ausgeschossenen gehörten dem Kleinen Rat an, die übrigen dem Grossen Rat. – Zur Steuererhebung vgl. Nr. 298. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

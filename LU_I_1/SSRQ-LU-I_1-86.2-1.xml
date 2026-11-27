@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Zweites Verbot</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-86.2-1</idno>
+        <idno type="uuid">21fb64de-8887-4be2-a0bd-c167bf932e9a</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 1 fol. 309v</idno>
+          </msIdentifier>
+          <head>Zweites Verbot</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1412-01-01" to-custom="1412-12-31" calendar="julian">1412</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 190), Nr. 86b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="190" facs="0265"/>
+      <div>
+        <p><lb/>Ret und hundert hant heissen ein offen rüf tün, dz nieman us unser statt und emp-
+<lb/>tern in kein krieg louffen sol bi v lb., unser herren erlöben es denn. Actum anno
+<lb/>mccccxij<hi rend="sup">o</hi> etc.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU RP 1 fol. 309v (alt 1B fol. ccxv'): <hi rend="italic">Abschrift des Heinrich Golz (Druck).</hi> – StALU COD 1245 von 1573, fol. 68r: <hi rend="italic">Paraphrase Renward Cysats mit der Überschrift Von reiß oder jn krieg louffen</hi> <hi rend="italic">und der Datierung montags nach Nicolaj [= Dezember 12] anno 1412.</hi> <hi rend="italic">Zitiert: von Segesser, Rechtsgeschichte 2,404 Anm. 1.</hi> </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. Die Kopie in RP 1 ist die letzte einer Gruppe von Aufzeichnungen auf fol. 309r–v, die alle zu 1412 datiert sind und welche Golz – wohl nicht vor dem Sommer 1416 – in einem Zuge kopierte. Die anderen Stücke betreffen das Marktrecht von <placeName>Sempach</placeName> sowie Prozesse zwischen Parteien der Landschaft (einem von ihnen entnahm Cysat das Tagesdatum). Diese Abschriftengruppe schliesst auf fol. 309r an fünf weitere Einträge dieser Art an, deren jüngste vom 24. Juni und 4. Juli 1416 stammen. 2. Notiz Johannes Rechers, StALU RP 2, fol. 20v zu 1412, nach feria 6<hi rend="sup">a</hi> post Udalr. = Juli 8 (vgl. von Segesser a. a. O.): Wir haben ein sölch bot<hi rend="sup">a</hi>, der ie die Eitgnoß. versigelt habent, dz wir nieman sollen schiken in kein krieg än gemeiner Eitgnosser<hi rend="sup">b</hi> – . </p>
+      </div>
+      <div>
+        <p>a Wohl gekürzt für botschaft. b tgnossen von einer Hand der Frühneuzeit nachgezogen, es folgt von dieser Hand vorwüssen. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

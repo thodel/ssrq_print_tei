@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pfändung ohne Gericht im Aargau</title>
+        <editor>
+          <persName>
+            <forename>Konrad</forename>
+            <surname>Wanner</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>nach Vorarbeiten von Guy P.</forename>
+            <surname>Marchal</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1998-01-01" to-custom="1998-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-LU-I_1-29-1</idno>
+        <idno type="uuid">9786b38b-b4c1-4e95-8fb5-9a3daf6ebb07</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU COD 1055</idno>
+          </msIdentifier>
+          <head>Pfändung ohne Gericht im Aargau</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1360-08-29" calendar="julian">[wohl nach 1360 August 29, vor 1361 Ende Oktober]<precision precision="medium" match="@when-custom"/></origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU I/1 (Stadt und Territorialstaat Luzern. Satzungen und andere normative Quellen (bis
+    1425), S. 114–115), Nr. 29; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_I_1/LU_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="114" facs="0189"/>
+      <div>
+        <p><lb/>Die rete und d<hi rend="sup">i</hi> gemeinde sint uberein komen, daz einhein burger gen Ergö<hi rend="sup">l</hi> sol
+<lb/>gan und da ieman phenden an gericht an den meren teil der reten wüssend und
+<lb/>willen. Ubersehe daz deheiner, der wer dien burgern fünf phunden gevalen an
+<lb/>alle gnade. Wer aber, daz er als arm wer, daz er dū selben v lb. nūt haben mōchte,
+<lb/>so sol er ein iar mit wib und mit kinden an alle gnade von der stat sin.
+<pb n="115" facs="0190"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>StALU COD 1055 („Ältestes Ratsbüchlein“) fol. 13r: <hi rend="italic">Eintrag Johannes Frikers (Druck).</hi> – StALU COD 1245 von 1573, fol. 32r: <hi rend="italic">Abschrift / Paraphrase Renward Cysats mit der Überschrift Umb</hi> <hi rend="italic">pfenden usserthalb unseren gerichten.</hi> <hi rend="italic">Druck: P. X. Weber, Ratsbüchlein 39 f. Art. 217.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="font_change">BEMERKUNGEN</hi> 1. <hi rend="italic">Die Satzung wurde vor der Nr. 31 in das „Ältestes Ratsbüchlein“ eingetragen, welche auf</hi> <hi rend="italic">fol. 13r an sie anschliesst (andere Tinte). Wahrscheinlich geschah dies nach dem Tode von Werner</hi> <hi rend="italic">Hofmeier, Frikers Vorgänger im Stadtschreiberamt (vgl. Einleitung S. XLIV). Es besteht jedoch</hi> <hi rend="italic">keine Gewähr dafür, dass Friker den Text nicht aus einer älteren Vorlage kopierte.</hi> 2. <hi rend="italic">Zur Sache vgl. von Segesser, Rechtsgeschichte 2,494 f. und Nr. 9 Art. 66.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

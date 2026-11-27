@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment du châtelain d'Essertines</title>
+        <editor>
+          <persName>
+            <forename>Danielle</forename>
+            <surname>Anex-Cabanis</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Jean-François</forename>
+            <surname>Poudret</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1977-01-01" to-custom="1977-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-B_1-587-1</idno>
+        <idno type="uuid">412e9b9e-6d0b-407d-97bb-e1e29f3b2942</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ac 12</idno>
+          </msIdentifier>
+          <head>Serment du châtelain d'Essertines</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1370-01-01" to-custom="1370-12-31" calendar="julian">01 VII 1370</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD B 1 (Lausanne et les terre épiscopales), Nr. 587; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_B_1/VD_B_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="800" facs="0832"/>
+      <div>
+        <p><lb/>Anno Domini millesimo tercentesimo septuagesimo in capitulo Lau-
+<lb/>sanne in kalendis iulii..., Iohannes <persName>Maior</persName> domicellus Lausanne sicut pro-
+</p>
+        <p><pb facs="0833"/><lb/>positus per dominos capituli in castellanum de <placeName>Essertines</placeName>... acceptavit cas-
+<lb/>tellaniam dicti castrī et illico homagium fecit de manu et ore in personam
+<lb/>domini Guidonis prepositi prout verus castellanus, flexis genibus absque
+<lb/>capucio in capite prout est hactenus fieri consuetum. Promisit eciam dictus
+<lb/>Iohannodus castellanus dictum castrum de Essertines cum iuribus et homi-
+<lb/>nibus dicte castellanie fideliter custodire et tractare moramque continuam
+<lb/>in eodem castro facere. Ipse, uxor et familiares sui eciam volunt et iurant
+<lb/>item quod non intrabunt alique vero persone in castro predicto de quibus
+<lb/>suspicio sit, qui vel que malevolentiam contra dominos capituli habeant et
+<lb/>anno finito dictum castrum reddere et expedire prout legitime recepit cus-
+<lb/>todiendum a dicto domino preposito et capitulo.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ac 12 (Livre rouge du chapitre), f. 122 </p>
+      </div>
+      <div>
+        <p>800 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

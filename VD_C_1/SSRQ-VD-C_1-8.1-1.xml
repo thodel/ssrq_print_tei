@@ -1,0 +1,96 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Tarif des sceaux</title>
+        <editor>
+          <persName>
+            <forename>Regula</forename>
+            <surname>Matzinger-Pfister</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-VD-C_1-8.1-1</idno>
+        <idno type="uuid">e58dcc0f-58aa-4f9a-acb0-20f7bacd3585</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc007885" xml:lang="fr">Lausanne</settlement>
+            <repository xml:lang="fr">Archives cantonales vaudoises</repository>
+            <idno xml:lang="fr">ACV Ba 1, fol. 26vo</idno>
+          </msIdentifier>
+          <head>Tarif des sceaux</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1539-01-03" calendar="julian">1539 janvier 3</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 50), Nr. 8a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="50" facs="0096"/>
+      <div>
+        <p><lb/>L’ordonnance de la sigillation
+<lb/>⟦m:fol. 26vo,
+<lb/>al. 10⟧
+<lb/>Touchant les seellements avons ordonné que nous <persName>ballifs</persName> et chastellains et
+<lb/>aussi ceulx auxquels au contenuz du mandement sus-escrict<hi rend="sup">2</hi> avons ottroié de
+<lb/>pouvoir avoir seaulx, quand l’entier loudz sera plus grand que l’argent du seel,
+<lb/>assavoir plus de six groz, que adoncq le seelleur soy doibge contenter du loud et
+<lb/>rien demander pour le sceaulx.
+<lb/>Ains quand l’entier lod est moindre que l’argent du seel, adoncq l’on doit
+<lb/>ballier pour le seel six groz et non plus. Pour le seel des memoriaulx et autres
+<lb/>escritures de cour, aussi pour lettres de debtes, appellés obligés ou polices, trois
+<lb/>groz; pour le seel, aussi louyer des notaires de lettres de censes à reachept, aussi
+<lb/>des instrumentz d’achept perpetuelz, testament, lettres de mariage, pronuncia-
+<lb/>tions et autres perpetuel contrat don[t] l’on ne doit rien de lodz, nous resterons
+<lb/>entierement à l’ordonnance par cy-devant faicte comprinse au dict mandement,
+<lb/>daté 5 de ce moys, l’an passé<hi rend="sup">3</hi>; adjoinct que les notaires entretiennent les gens
+<lb/>gracieusement et la taxe se fasse desdicts ballifz et chastellains, qui seeleront
+<lb/>lesdictz instrumens.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>ACV Ba 1, fol. 26vo. Autre référence: ACV Ba 1, fol. 65 et 65vo (copie pour le Pays de Gex). </p>
+      </div>
+      <div>
+        <p>REMARQUE Le 20.5.1545, en réponse à une lettre du bailli de Lausanne, le Conseil statue que la <placeName>ville</placeName> de Lau- sanne a le droit de sceller tout acte qui relève de sa juridiction et rien d’autre. En revanche, les actes concernant les fiefs et censesives de LL.EE., ainsi que tout acte qui auparavant tombait sous le pouvoir de sceau de <persName>l’évêque</persName>, doit être scellé par le bailli<hi rend="sup">4</hi>. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

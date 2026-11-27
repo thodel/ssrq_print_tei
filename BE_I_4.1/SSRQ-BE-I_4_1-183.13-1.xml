@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Thörigen (zum Teil)</title>
+        <editor>
+          <persName>
+            <forename>Hermann</forename>
+            <surname>Rennefahrt</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1955-01-01" to-custom="1955-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-I_4_1-183.13-1</idno>
+        <idno type="uuid">1f60de7a-cc31-4a6a-8853-466e607a8692</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Thörigen (zum Teil)</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>Edelknecht Jacob vom Stein verkauft an Bern verschiedene Renten und Zinse, sowie den vierden teyl des gerichts und twings zu Thörigen im dorf, mit aller rechtung und zugehörd, und verschiedene Wälder, alles um 500 ℔ der münz und wärshaft zu Bern löuffig.</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1509-01-01" to-custom="1509-12-31" calendar="julian">1509</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/4.1 (Das Stadtrecht von Bern IV, S. 642–643), Nr. 183m; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_4.1/BE_I_4.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="642" facs="0666"/>
+      <div>
+        <p>
+          <gap/>
+        </p>
+      </div>
+      <pb n="643" facs="0667"/>
+    </body>
+    <back>
+      <div>
+        <p>Ob. Spruchb. T 305. </p>
+      </div>
+      <div>
+        <p>Bemerkung: Bern verkaufte den Viertel des Gerichts und Twings, nebst Wäldern daselbst um 80 Gulden, je zwey pfund unser münz und wärshaft für ein gulden gerechnot, kurz nacher, freitag nach mitterfasten 1509 (März 23.) weiter an burgermeister, rät, burger und gantze gemeind zu Burgdorf, denen bereits die übrigen drei Viertel gehörten (Ob. Spruchb. T 309). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

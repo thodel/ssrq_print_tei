@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Titre de l'or</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1933-01-01" to-custom="1933-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-3-1187-1</idno>
+        <idno type="uuid">d09480e6-aed7-48ba-9f7f-efe4050541e0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Titre de l'or</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1577-06-11" calendar="julian">11. VI. 1577</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 3 (De 1551 à 1620, S. 350–351), Nr. 1187; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_3/GE_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="350" facs="0374"/>
+      <div>
+        <p><lb/>Au reste estant proposé que les principaulx maistres orfebvres
+<lb/>desireroient, afin que leur besoigne fust mieulx recue par tous pays,
+<lb/>mesmes en <placeName>France</placeName>, de mettre l'or comment il vault à <placeName>Paris</placeName>, asçavoir
+<lb/>à raison de 22 caratz, au lieu qu'il n'est qu'à 21. A quoy totesfois
+<lb/>les aultres moindres et surtout les artisans et ouvriers contredisent, re-
+<lb/>monstrant qu'il n'y pourront gagner leur vie, joint qu'en <placeName>Italie</placeName> et Alle-
+</p>
+        <p><pb n="351" facs="0375"/><lb/>magne il est encore à plus bas tiltre. — A esté arresté qu'on le mette
+<lb/>selon le tiltre des escus pistoletz, comme en <placeName>Italie</placeName>; ascavoir à 21
+<lb/>caratz et demy.
+<lb/>R. C., vol. 72, fol. 81.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Ces imprimés ne se retrouvent pas.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

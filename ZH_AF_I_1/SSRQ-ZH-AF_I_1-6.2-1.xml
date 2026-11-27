@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Spruch um die Allmende</title>
+        <editor>
+          <persName>
+            <forename>Robert</forename>
+            <surname>Hoppeler</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-ZH-AF_I_1-6.2-1</idno>
+        <idno type="uuid">28c1e8fd-412f-4a59-88c9-6696f0256314</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH A. 128. 3</idno>
+          </msIdentifier>
+          <head>Spruch um die Allmende</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>B. M. u. R. der Stadt Zürich erkennen als Appellationsinstanz2 in einem Span der Gemeindegenoffen wegen des Einschlags von Allmend- gut, nachdem ein gültlicher Vergleich von zwei Ratöverordneten sich zer- schlagen:</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1562-04-20" calendar="julian">1562 April 20</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon), Nr. 6; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="65" facs="0085"/>
+      <div>
+        <p><lb/>Diewyl obgemelte spennige güter,<note>Dieselben sind in der Klage nicht näher bezeichnet.</note> dero ungefarlich fünff und
+<lb/>dryßig jucharten und dryg vierling ist, vor den vierzig jaren von
+<lb/>der gemeinen allmend zogen, zu den höfen getheylt und bishar also
+<lb/>ingehept und besassen, ouch underzwüschent verkoufft, vertuschet,
+<lb/>versetzt, geerpt und in ander weg verendert worden, so lassen wir
+<lb/>es diser zyt nochmalm by dem selben belyben;
+<lb/>doch das hinfüro von inen, denen uff <placeName>Oügst</placeName>, von den gemeinen
+<lb/>allmenden und gemeinwerchen gar nützit mer ingeschlagen werden,
+<lb/>sonder was noch allmend sig, das sölle also unverändert blyben und
+<lb/>von inen in gemein genutzet werden,
+<lb/>und das fürhin weder Jos Wyl<note>Einer der Beklagten.</note> noch andere zu Oügst dheine
+<lb/>roß ald ander vech, so sy uff pfragen<note>Detailhandel; hier im Sinne von „Viehhandel treiben“. Vgl. Idiot. V, 1279.</note> kouffen und wider verkouffen,
+</p>
+        <p><pb facs="0086"/><lb/>uff die gemein allmend schlachen, sonder die selben roß und vech uff
+<lb/>iren eigenen gütern erhalten,
+<lb/>und sonst jeder theyl sin erlittnen costen und schaden an im selbs
+<lb/>haben solle.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Konzept, St. A. Z., A. 128. 3. Das Original ist verloren.</hi> </p>
+      </div>
+      <div>
+        <p>a Ende von fol. 225a. 1 Ein Verzeichniß der fallpflichtigen Güter zu Augst aus dem J. 1569 enthält dasselbe Urbar F IIa 38, fol. 366 ff. 2 Der erstanzliche Spruch des Untervogles von Knonau, dat. 1562 Februar 23., liegt im Original bei den Akten A. 128. 3.</p>
+      </div>
+      <div>
+        <p>Rechtsquellen des K. Zürich. I. 5 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

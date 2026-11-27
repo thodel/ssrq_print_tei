@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Unterseen huldigt Bern</title>
+        <editor>
+          <persName>
+            <forename>Margret</forename>
+            <surname>Graf-Fuchs</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1957-01-01" to-custom="1957-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-BE-II_6-72-1</idno>
+        <idno type="uuid">adcdfb70-5b38-4913-baa7-1fbd5764561f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Unterseen huldigt Bern</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1386-01-01" to-custom="1386-12-31" calendar="julian">1386</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/6 (Das Recht der Ämter Interlaken und Unterseen, S. 83), Nr. 72; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_6/BE_II_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="82" facs="0154"/>
+      <div>
+        <p><lb/>Unterseen huldigt der Stadt Bern und verspricht, allez dz ze
+<lb/>tune und ze vollbringenne und gehorsam ze sinde, als wir ie da har
+<lb/>unsern herrschaften, ez si von Osterreich oder andern, getan haben
+<lb/>von recht oder von gewonheit.
+<pb n="83" facs="0155"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>O. (mit dem gr. S. der Stadt Unterseen): im St, Fach Interlaken. Abschrift: Unt. Dokb. p. 44. Druck: RQ Bern III 241 Nr. 98 b. F. X 387 Nr. 840; Stettlers Reg. Nr. 420. </p>
+      </div>
+      <div>
+        <p>Bemerkung: Am 18. Juli 1386 hatte Bern den Thunern vom bevorstehenden Auszug ins Oberland Kenntnis gegeben und sie gebeten, die swilre uffziehen, damit die Schiffe durchkommen. (F. X 384 Nr. 831). Am 24. Juli 1386 mahnten <placeName>Uri</placeName>, <placeName>Schwyz</placeName> und Unterwalden die Berner zum Krieg gegen Öster- reich. (F. X 384 Nr. 832). Am 11. August 1386 erklärte Bern der damals öster- reichischen Stadt <placeName>Fryburg</placeName> den Krieg. (F. X 386 Nr. 838). </p>
+      </div>
+    </back>
+  </text>
+</TEI>

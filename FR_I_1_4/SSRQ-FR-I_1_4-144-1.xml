@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment des guets</title>
+        <editor>
+          <persName>
+            <forename>Bernard</forename>
+            <surname>de Vevey</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1939-01-01" to-custom="1939-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_1_4-144-1</idno>
+        <idno type="uuid">9dfaa567-6fd8-4892-aab5-397e1cf0ae43</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment des guets</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1637-01-01" to-custom="1637-12-31" calendar="unknown">1637 XII 4</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 179), Nr. 144; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="179" facs="0205"/>
+      <div>
+        <p><lb/>En Conseil général, le 4 de Xbre 1637, jour Ste Barbe.
+<lb/>. . . . .
+<lb/>Les gués doibvront prester serment de crier les heures accos-
+<lb/>tumées et aux lieux accostumés scelon leur possible, comme l'esté
+<lb/>commencer à crier les onze heures et les deux après la minuict, l'hyver
+<lb/>les dix heures et les trois heures; aller dernier le chasteau sur le <placeName>pont</placeName>
+<lb/>de la Chavonaz et vers l'église. N'entendant touttesfois que s'il n'en-
+<lb/>tendoient frapper les heures et ne les crient, qu'il facent contre leur
+<lb/>serment ou qu'ils heussent quelques autres excuses légitimes. Oultre
+<lb/>plus presteront le serment de tenir bon train en leur maison et de
+<lb/>relever<hi rend="sup">1</hi> au Conseil les fautes répréhensibles qui se commettront par
+<lb/>la ville, des forfaits et larrecins, enfin d'estre léal et fidel en tel ser-
+<lb/>vice de gué. Davantage, tous ceux qu'ont des offices de commune
+<lb/>presteront serment, s'entend ceux qui ne l'ont presté.
+<lb/>Arch. de Gruyères, M. C. vol. F.
+</p>
+      </div>
+    </body>
+  </text>
+</TEI>

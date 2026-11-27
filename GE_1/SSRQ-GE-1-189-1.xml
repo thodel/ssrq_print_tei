@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Serment des nouveaux bourgeois</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Victor</forename>
+            <surname>van Berchem</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-1-189-1</idno>
+        <idno type="uuid">de6947c5-2e2c-4f63-92c3-1442fad37cc7</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Serment des nouveaux bourgeois</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" from-custom="1445-01-01" to-custom="1445-12-31" calendar="julian">1445 ?</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 1 (Des origines à 1460, S. 358–359), Nr. 189; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_1/GE_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="358" facs="0380"/>
+      <div>
+        <p><lb/>Forma juramenti bourgensium in vulgali.
+<lb/>Premirement d'estre bom et loyal à la cité de Genesve, de estre
+<lb/>obayssant à mess<hi rend="sup">r</hi> les syndique que sont de present et que seront
+<lb/>port l'advenir, de observer et gardé les liberté, us et costume et
+<lb/>franchise de la cité etc.; de observer etc. et contribuer aux ordonnance
+<lb/>et heditz fayt et affayre à l'utilité et ayde de la cité; de venir en
+<lb/>consotel quant serés demandé; de bien et loyallement consellier; de
+</p>
+        <p><pb n="359" facs="0381"/><lb/>tenir segret tout ce que serai dit en consotel; de reueller à mess^re
+<lb/>les syndique tout ce que pourroyt estre contrayere à la cité; de
+<lb/>poerchasser le bien, honneur et profi de la cité; de estre furni d'armes
+<lb/>port la deffence de la cité selom vostre possibilitié; de acheté mayson,
+<lb/>possession, prez et vigne dedans les franchise de la cité; de nom
+<lb/>poen mener marchandise des estrangeir à som nom pour defrandé
+<lb/>la cité; de nom poen absenter la cité em temps de necessité etc.
+<lb/>Et ainsi le promectés et jurés etc.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> <persName>Barthélemy Vitelleschi, évêque de Corneto</persName>, chargé par le pape Félix V de la réforme des léproseries de Carouge et de Chêne près Genève, édicta pour celles-ci un règlement qui fut promulgué le 9 septembre 1446 et qui a été publié intégralement par le Dr Léon Gautier à la suite de son ouvrage <hi rend="italic">la Médecine à Genève</hi>, dans M. D. G., t. XXX, 85 p. 559–591. — Voir aussi J.-J. <persName>Chaponnière</persName>, dans M. D. G., t. I, p. 108 et 109. — Ce règlement fut encore confirmé par une bulle du pape Jules II en date du 31 mars 1506 (P. H., n° 844). </p>
+      </div>
+      <div>
+        <p>Original: perdu. Copie: B, XVI^e siècle, en tête d'un registre latin contenant la liste des réceptions annuelles à la bourgeoisie, de 1445 à 1518; Arch. de Genève, Bourgeoisie A 1. </p>
+      </div>
+    </back>
+  </text>
+</TEI>

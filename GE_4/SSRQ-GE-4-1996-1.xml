@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Monnaie</title>
+        <editor>
+          <persName>
+            <forename>Émile</forename>
+            <surname>Rivoire</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="print" from-custom="1935-01-01" to-custom="1935-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-GE-4-1996-1</idno>
+        <idno type="uuid">ed8bee70-1988-43a0-9d8f-2f07ff62bbbb</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Monnaie</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="fr"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" when-custom="1653-01-21" calendar="unknown">21. I. 1653</origDate>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GE 4 (De 1621 à 1700, S. 220–221), Nr. 1996; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GE_4/GE_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="220" facs="0260"/>
+      <div>
+        <p><lb/>S'ensuivent les articles nouveaux qui doivent estre ajoutez au
+<lb/>livre de la monnoye.
+</p>
+        <p><pb n="221" facs="0261"/><lb/>Que l'essayeur ayant fait l'essay de quelle breve que ce soit,
+<lb/>ou soit fonte, de poinssonner toutes les plaques avant que le maitre
+<lb/>les livre au prevost ou aux ouvriers.
+<lb/>Que le prevost aura un livre sur lequel le maitre de monnoye
+<lb/>escribe toutes les breves que l'on baillera pour ouvrer.
+<lb/>Que le maitre mette le receu de l'ouvrage que le prevost rendra,
+<lb/>sur le livre du dit prevost.
+<lb/>Que quand le garde de la monnoye voudra le livre, que le prevost
+<lb/>le luy baille, ou les ouvriers en l'absence du dit prevost.
+<lb/>Qu'il ne se fasse aucune pla[que] qu'elle n'ait été poinssonnée
+<lb/>par l'essayeur.
+<lb/>R. C., vol. 152, p. 22.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Les Édits de la République de Genève, 1707, p. 60 n. D, portent: qu'aucun majeur ne sera admissible à demander restitution en entier d'aucun acte et contract... <hi rend="sup">2</hi> Le R. C de 1653, vol. 152, porte à la page 322 et dernière la mention suivante: «Le present registre a esté mis au net gratuitement par nob. <persName>Jean Denormandie</persName> seigr ancien syndic et présenté au Conseil en juin 1693.» Cela explique pourquoi l'écriture et l'orthographe diffèrent de celles en usage lors de la rédaction du texte primitif, qui n'a pas été conservé. </p>
+      </div>
+    </back>
+  </text>
+</TEI>
