@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-29"/>
+        <date type="electronic" when-custom="2026-11-30"/>
         <date type="print" from-custom="1898-01-01" to-custom="1898-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -40,6 +40,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" from-custom="1292-01-01" to-custom="1292-12-31" calendar="julian">1292-10-31</origDate>
@@ -50,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/1 (Das Stadtrecht von Aarau, S. 8), Nr. 3; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_1/AG_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/1 (Das Stadtrecht von Aarau, S. 8), Nr. 3; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_1/AG_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -58,11 +67,30 @@
     <body>
       <pb n="7" facs="0035"/>
       <div>
-        <p>
-          <gap/>
-        </p>
+        <p><lb/>Albertus dei gratia dux Auftrie et Stirie dominus Carniole
+<lb/>Marchie ac Portufnaonis | vnierfis prefentes literas confpecturis
+<lb/>noticiam fubfcriptorum. Benigna gratie noftre prouifio, quam | sub
+<lb/>quodam humane dilectionis affectu clementer ampleximur, fubieftorum
+<lb/>noftorum commoditatibus con|defcendit, tanto libencius ad fideles
+<lb/>noftros fe naturali quadam neceffitate debet protendere, quanto |
+<lb/>magis eos obfequiorum exhibitione precipuos inuenimus et tam deuotione
+<lb/>quam opere clariores. Ad | vnierforum igitur et fingulorum
+<lb/>noticiam tenore prefencium cupimus peruenire, quod nos gratiam |
+<lb/>factam feu priuilegia collata dilectis et fidelibus ciuibus noftris in
+<lb/>Arowe a fereniffimo domino | et genitore noftro kariffimo R. quondam
+<lb/>Romanorum rege, prout in ipfius literis plenius | continetur, ratam
+<lb/>et gratam habemus et eandem gratiam feu priuilegia eidem ciuibus
+<lb/>con|cedimus et auctoritate prefencium confirmamus. In cuius rei
+<lb/>teftimonium has litteras confcribi | et figillo noftro iuffimus com-
+<lb/>muni. Datum apud <placeName>Wintertür</placeName> in vigilia omnium | fanctorum anno
+<lb/>domini millefimo ducentefimo nonagefimo fecundo.
+<pb n="8" facs="0036"/></p>
       </div>
-      <pb n="8" facs="0036"/>
     </body>
+    <back>
+      <div>
+        <p>Original: Perg. 23,2 : 18,4 cm (incl. 3,4 cm Falz) im Stadtarchiv Aarau: Urkunde 16. Siegel: am Pergamentstreifen hängt in gelbem Wachs das Reitersiegel stark beschädigt. † ALBERTVS · DEI · GRA · DV … </p>
+      </div>
+    </back>
   </text>
 </TEI>

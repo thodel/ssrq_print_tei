@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-30"/>
         <date type="print" from-custom="2010-01-01" to-custom="2010-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -53,7 +53,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 2 (Les Coutumiers du Pays de Vaud à l'époque bernoise 1536-1798, S. 3–99), Nr. A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_2/VD_C_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 2 (Les Coutumiers du Pays de Vaud à l'époque bernoise 1536-1798, S. 3–99), Nr. A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_2/VD_C_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -256,7 +256,7 @@
 <lb/>représentées pour en déclairer nostre volonté et décret. Sur ce sont dereschef
 <lb/>comparuz par devant nous les commis et députez desdictes villes susnommées,
 <lb/>à scavoir honorables et égrégés <persName>Humbert Demyerre</persName> et <persName>Jacques Burchet</persName> de
-<lb/><placeName>Mouldon</placeName>, <persName>Jerosme Masset</persName>, chastellain, et <persName>Louys Dun</persName> pour la ville <placeName>d'Yverdon</placeName>,
+<lb/><placeName ref="loc007607">Mouldon</placeName>, <persName>Jerosme Masset</persName>, chastellain, et <persName>Louys Dun</persName> pour la ville <placeName>d'Yverdon</placeName>,
 </p>
         <p><pb facs="0031"/><lb/>Saincte-Croix et Les Clées, noble <persName>Jehan d’Aulbonne</persName>, chastellain, et <persName>Jehan Risset</persName>,
 <lb/>bourgeoys de Morges, pour ladictte ville et Cossonay, noble <persName>Urbain Quisard</persName>, sei-
@@ -773,7 +773,7 @@
 <lb/>stellains du pays et à six bourgeoys qu'ilz choyiront avecq eulx sellon que d'an-
 <lb/>cienneté et accoustume, à condition toutesfoys qu'estantz présentez à nos ballifz
 <lb/>et, ne les trouvantz capables, les puissent casser et eslire d'aultres en leur lieu.
-<lb/>Art. 67. Confirmation de l'octroy des joux noyres à noz subjectz de <placeName>Mouldon</placeName> et
+<lb/>Art. 67. Confirmation de l'octroy des joux noyres à noz subjectz de <placeName ref="loc007607">Mouldon</placeName> et
 <lb/>aultres de leur condition
 <lb/>Nous permettons aussy à nosdictz chers et féaulx de nostre <placeName>ville</placeName> de Mouldon,
 <lb/>semblablement aux autres noz subjectz du pays de Vaud ayantz mesme droict
@@ -781,7 +781,7 @@
 <lb/>de bail et permission à eulx aultrefoys concédées par les jadis princes et
 </p>
         <p><pb n="22" facs="0044"/><lb/>seigneurs de Vaud en l'an 1349<hi rend="sup">48</hi> qu'ils nous ont exibez, d'en pouvoit jouyr, sans
-<lb/>que lesdictz de <placeName>Mouldon</placeName> ny aultres noz subjectz y ayantz leur usage en doibvent
+<lb/>que lesdictz de <placeName ref="loc007607">Mouldon</placeName> ny aultres noz subjectz y ayantz leur usage en doibvent
 <lb/>mésuser.
 <lb/>Art. 68. Personne ne doibt estre distract de devant son juge ordinaÿre, sinon
 <lb/>d'authorité souveraine
@@ -3900,7 +3900,7 @@
         <p>Dans la concession du 12 mai 1577, Berne rappelle avoir autorisé „noz très chers et féaulx subjectz du pays de Vauld … de pouvoir choyzir et establir entre eulx aulcungs ayant experience de leurs coustumes et usances au faict de justice et police, afin d'estre reduictes par escript en forme de loy et statuz …"<hi rend="sup">14</hi>. POUDRET affirme que malgré cette expression équivoque, il s'agit „d'une rédaction de droit coutumier antérieur et non d'une nouvelle loi tirant sa force de la volonté du prince"<hi rend="sup">15</hi>. Cette idée est exprimée d'une manière très claire dans la Préface du Coutumier: „(LL.EE.) ont mieux aymé recueillir les coustumes louables de leurs subjectz et avecq eux dresser </p>
       </div>
       <div>
-        <p>Le Coutumier de <placeName>Moudon</placeName> est conservé sous forme de plusieurs manuscrits<hi rend="sup">19</hi>. En 1924, il est publié avec un commentaire historique dans le cadre de la thèse de doctorat en droit par Jean-Ge- orges FAVEY<hi rend="sup">20</hi>. Cette édition n'a rien perdu de son intérêt, puisque, par un système de renvois figurant en bas de chaque article, elle permet de faire la comparaison avec les dispositions des Franchises de Moudon de 1285<hi rend="sup">21</hi>, le Coutumier de <persName>Quisard</persName> de 1562<hi rend="sup">22</hi> et les Loix et Statuts de 1616<hi rend="sup">23</hi>. Dans les divers manuscrits du Coutumier de Moudon, les subdivisions et les articles ne sont pas numérotés. Nous avons gardé la numérotation utilisée par Jean-Georges FAVEY que celui-ci avait reprise selon la numérotation faite par Ludwig-Rudolf von SALIS<hi rend="sup">24</hi>. Le texte est présenté en deux parties, subdivisées en titres et articles. La première partie comporte deux titres. Le premier, se composant des art. 1–69, est un amalgame de franchises écrites, se composant de la Charte de Moudon de 1285 (art. 1–65), suivi de résumés de quelques privilèges spéciaux (art. 66–69) émanés d'autres chartes savoyardes<hi rend="sup">25</hi>. Le deuxième titre comporte une subdivision intitulée „Articles de franchises auparavant non escrites“ (art. 70–86). Dans la seconde partie (art. 87–456), les titres III à XXI correspondent aux subdivisions choisies par les rédacteurs du Coutumier<hi rend="sup">26</hi>. </p>
+        <p>Le Coutumier de <placeName ref="loc007607">Moudon</placeName> est conservé sous forme de plusieurs manuscrits<hi rend="sup">19</hi>. En 1924, il est publié avec un commentaire historique dans le cadre de la thèse de doctorat en droit par Jean-Ge- orges FAVEY<hi rend="sup">20</hi>. Cette édition n'a rien perdu de son intérêt, puisque, par un système de renvois figurant en bas de chaque article, elle permet de faire la comparaison avec les dispositions des Franchises de Moudon de 1285<hi rend="sup">21</hi>, le Coutumier de <persName>Quisard</persName> de 1562<hi rend="sup">22</hi> et les Loix et Statuts de 1616<hi rend="sup">23</hi>. Dans les divers manuscrits du Coutumier de Moudon, les subdivisions et les articles ne sont pas numérotés. Nous avons gardé la numérotation utilisée par Jean-Georges FAVEY que celui-ci avait reprise selon la numérotation faite par Ludwig-Rudolf von SALIS<hi rend="sup">24</hi>. Le texte est présenté en deux parties, subdivisées en titres et articles. La première partie comporte deux titres. Le premier, se composant des art. 1–69, est un amalgame de franchises écrites, se composant de la Charte de Moudon de 1285 (art. 1–65), suivi de résumés de quelques privilèges spéciaux (art. 66–69) émanés d'autres chartes savoyardes<hi rend="sup">25</hi>. Le deuxième titre comporte une subdivision intitulée „Articles de franchises auparavant non escrites“ (art. 70–86). Dans la seconde partie (art. 87–456), les titres III à XXI correspondent aux subdivisions choisies par les rédacteurs du Coutumier<hi rend="sup">26</hi>. </p>
       </div>
       <div>
         <p>ung Plaist général que d'ordonner par auctorité de ce qui debvra estre faict, comme doncq ilz declairent icy leur intention, aussy le tout ayant esté dressé par le consentement et à la postulation des subjectz, c'est ung reglement lequel, ne pouuant estre regecté ny des ungz ny des autres, sera moyen bien propre pour entretenir les subjectz entre eux et eux avecq les princes<hi rend="sup">16</hi>. Néanmoins, comme le fait remarquer POUDRET, „le pouvoir de contrôle et de correction du prince est nettement affirmé<hi rend="sup">17</hi>. Attribuant ce droit souverain d'intervenir au Conseil des deux cents, la concession du 12.5.1577 le rappelle immédiatement après la formule de la ratification: „,confirmons, approovons et émologons (leursdictes usances et coustumes) avecq promesse de jouxte icelles les maintenir, nous réservantz toutesfoys auctorité et puissance que sy à l'advenir entre noz ballifz, officiers et nozdictz subgectz soustrait difficulté ou différent sur l'interprétation, intelligence, altération ou mézu d'aulcungz desdictz statut, lors et telz cas advenantz, ilz auront recours à nostre assemblée en conseil, pour entendre sur les passages contentieux nostre souver- ayne declaration et changement en mieulx, sy à nostre advis la nécessité et utilité publique le re- quiert ...<hi rend="sup">18</hi>. </p>
