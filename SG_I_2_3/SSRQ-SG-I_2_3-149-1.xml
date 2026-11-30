@@ -29,7 +29,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -76,7 +76,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/3 (Die Rechtsquellen der Stadt Wil, S. 415–418), Nr. 149; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_3/SG_I_2_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/3 (Die Rechtsquellen der Stadt Wil, S. 415–418), Nr. 149; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_3/SG_I_2_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -84,14 +84,14 @@
     <body>
       <pb n="415" facs="0464"/>
       <div>
-        <p><lb/>Wjr nachbenembtn Ballthassar Tschudi von <placeName>Glarus</placeName>, landtvogt der grafschafft
-<lb/><placeName>Toggenburg</placeName>, <persName>Hanns Lienharth</persName> Mundtbrath von Spiegelberg ze <placeName>Zuckerieth</placeName>, hof-
+        <p><lb/>Wjr nachbenembtn <persName>Ballthassar Tschudi</persName> von <placeName>Glarus</placeName>, landtvogt der grafschafft
+<lb/>Toggenburg, <persName>Hanns Lienharth</persName> Mundtbrath von Spiegelberg ze <placeName>Zuckerieth</placeName>, hof-
 <lb/>maister, <persName>Yetelhans Blarer von Wartensee</persName>, vogt zů <placeName>Roschach</placeName>, Caspar Ludwig von
-<lb/>Haidenham zů <placeName>Klingenberg</placeName> und <persName>Jörg Spitzlj, vogt zů Schwartzenbach</persName>, als ver-
+<lb/>Haidenham zů <placeName>Klingenberg</placeName> und Jörg Spitzlj, vogt zů Schwartzenbach, als ver-
 <lb/>ordnete schidmänner dess hochwürdigen fürsten und herren, herrn Othmars, abb-
-<lb/>te dess würdigen gotzhuss Sanntt Gallen etc., unsers gnedigen herren, sodann <persName>Jörg</persName>
-<lb/>Müller der jung, schulthaiß, und <persName ref="per025191">Jacob Zimmerman</persName>, alt schulthaiß, <persName>Jochim Kä</persName>-
-<lb/>fer, dess klenen raths, und <persName>Jörg</persName> Müller der alt, ouch <persName>Michel Lädergerb</persName>, baid dess
+<lb/>te dess würdigen gotzhuss Sanntt Gallen etc., unsers gnedigen herren, sodann Jörg
+<lb/><persName>Müller</persName> der jung, schulthaiß, und <persName>Jacob</persName> Zimmerman, alt schulthaiß, <persName>Jochim</persName> Kä-
+<lb/>fer, dess klenen raths, und <persName>Jörg Müller</persName> der alt, ouch <persName>Michel</persName> Lädergerb, baid dess
 <lb/>grossen raths, alle burgere zů Wyl, von wegen gmainer statt verordnete schid-
 <lb/>männer, bekennend und thünd kundt menigklichem mitt disem brief: Als dann
 <lb/>sich entzwüschen hochgedachtem unsserm gnedigen fürsten und herren abtte,
@@ -107,7 +107,7 @@
 <lb/>der zyth houbtman dess gotzhuss Sanntt Gallen, von den strënnngen und vesten,
 <lb/>fürsichtigen, ersammen und wysen unsern herren und öbern der vier orthen,
 </p>
-        <p><pb n="416" facs="0465"/><lb/>namlich <placeName>Zürich</placeName>, <placeName>Lucern</placeName>, <placeName>Schwytz</placeName> und <placeName>Glarus</placeName>, verordneth rätthe und bottenn jnn
+        <p><pb n="416" facs="0465"/><lb/>namlich <placeName ref="loc000066">Zürich</placeName>, <placeName>Lucern</placeName>, <placeName>Schwytz</placeName> und <placeName>Glarus</placeName>, verordneth rätthe und bottenn jnn
 <lb/>diser nachgeschribnen sach, bekennen offenlich und thun kundt menigklichem
 <lb/>mitt disem brief etc.; und am datum: geben zů Wyl jnn der statt am donnstag
 <lb/>nechst vor samtt Valenthyns tag, als man zalt von der geburt Christj unsers her-
@@ -148,7 +148,7 @@
 <lb/>zefüren schuldig sin, wie das vornacher und von alltemhar ouch gebrucht wor-
 <lb/>den.
 <lb/>[3] Zūm dritten: Sidmaln die burger zů Wyl jn dess gotzhus dry aigen müli-
-<lb/>nen, als <placeName>Rickenbach</placeName>, Brommschofen und Braitenlo, mitt jrem korn und haber
+<lb/>nen, als Rickenbach, Brommschofen und Braitenlo, mitt jrem korn und haber
 <lb/>ze rellen und malen gefaren und dieselbigen gebrucht, oder aber die müller
 <lb/>sömlliches geholet und widerumb zů hus gefürt, so solle dasselbig jnen nochmaln
 </p>
@@ -187,7 +187,7 @@
 <lb/>genainandern willig unnd früntlich uff unnd angenomnen, ouch darby zügsagt
 <lb/>unnd versprochen, darby zebelyben, denen zegeläben unnd nachzekommen by
 <lb/>güten triuwen unnd eeren on alle geverd. Und dess zü warem und vestem urkund
-<lb/>so haben wir obgenanten Ballthassar Tschudj von <placeName>Glarus</placeName> unnd <persName>Jörg</persName> Müller der
+<lb/>so haben wir obgenanten <persName>Ballthassar Tschudj</persName> von <placeName>Glarus</placeName> unnd <persName>Jörg Müller</persName> der
 <lb/>jung unnsr jetwederer sin aigen jnsigel für unns unnd uff unnsr zebaidersydzts
 <lb/>mittsätzen pitte wägen, doch unns unnd unnsr aller erben one schaden, offent-
 <lb/>lich gehennckth an disen brief, unnd zü noch merer sicherhait unnd bestendtnus
@@ -204,7 +204,7 @@
     </body>
     <back>
       <div>
-        <p>Original: StiASG, HHH 2 Nr. 87; Pergament, 66,5 x 24,5 cm, Falz 6,5 cm; vier Siegel in Wachsschalen an Pergamentstreifen eingehängt, nämlich 1. Abt Otmar's, 2. der Stadt Wil, 3. Balthasar Tschudis und 4. <persName>Jörg</persName> Müllers. Unter Falz verdeckt Schreibervermerk: Melch Tschudj, i[rer] g[na- den] cantzlyschryber ipsa manu subs[cripsit]. Dorsualnotizen: zeitgenössisches Regest, stark ver- blasst. Von späterer Hand: 1570 Cist. I Wilens[is], No 87. – Abschrift: StiASG, Rubr. 82, Fasz. 5; Papier, 9 Seiten beschrieben. </p>
+        <p>Original: StiASG, HHH 2 Nr. 87; Pergament, 66,5 x 24,5 cm, Falz 6,5 cm; vier Siegel in Wachsschalen an Pergamentstreifen eingehängt, nämlich 1. Abt Otmar's, 2. der Stadt Wil, 3. Balthasar <persName>Tschudis</persName> und 4. <persName>Jörg Müllers</persName>. Unter Falz verdeckt Schreibervermerk: Melch Tschudj, i[rer] g[na- den] cantzlyschryber ipsa manu subs[cripsit]. Dorsualnotizen: zeitgenössisches Regest, stark ver- blasst. Von späterer Hand: 1570 Cist. I Wilens[is], No 87. – Abschrift: StiASG, Rubr. 82, Fasz. 5; Papier, 9 Seiten beschrieben. </p>
       </div>
       <div>
         <p>BEMERKUNGEN 1. Zeitgenössische Zusammenfassung des obigen Vertrags: StadtAWil, Bd. 320, S. 127–129. 2. 1576 Anfang Januar [ohne Tag]. Verordnete des Kleinen und Grossen Rats unterbreiten dem Abt von St. Gallen verschiedene Klagen, darunter die im ersten Punkt, dass der vor sechs Jahren für zwanzig Jahre ausgestellte Vertrag wegen der Mühlen von den Müllerern schlecht eingehalten werde. Daneben Randnotiz, wohl Ratschlag des Pfalzrats an den Abt: Er solle den Vertrag wieder auf zwanzig Jahre erneuern, die Mühlen sollen neu geschätzt und die Bestallungen neu aufgestellt werden. – Instruktion: StiASG, HHH 2 Nr. 88; Papier, nicht besiegelt,</p>

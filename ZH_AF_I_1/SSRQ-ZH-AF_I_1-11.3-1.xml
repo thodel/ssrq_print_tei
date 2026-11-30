@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -64,7 +64,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 212–222), Nr. 11; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 212–222), Nr. 11; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -76,7 +76,7 @@
 <lb/>heiligen pfinffttag, hab ich Göbhart von Hünwyl als ein
 <lb/>vogther des schloß und herrligkeit Altlicken mit hilff und in
 <lb/>bywëfen der frommen, fürnemmen und wysen jungkher Dominicus
-<lb/><persName>Frouwenfeld</persName>, burger und des raths <placeName>Zürich</placeName>, und <persName>Hansen Wasers</persName>,
+<lb/><persName>Frouwenfeld</persName>, burger und des raths <placeName ref="loc000066">Zürich</placeName>, und <persName>Hansen Wasers</persName>,
 <lb/>denntzmal myner gnedigen herren vogt ze Kyburg, und der gantzen
 <lb/>gemëind ze Altlicken an einem offnen egricht ze Altlicken ein
 <lb/>gantze lürung und eroffnung gethan umb alle artickel und stuck,
@@ -104,7 +104,7 @@
 </p>
         <p><pb n="212" facs="0232"/><lb/>Ob aber fach were, das einer vermeinte befchwert sin mit der
 <lb/>urteil, die mag er zühen für gemein graffchaft Kyburg oder
-<lb/>appellieren für unser gnedigen herren von <placeName>Zürich</placeName> als die oberhand
+<lb/>appellieren für unser gnedigen herren von <placeName ref="loc000066">Zürich</placeName> als die oberhand
 <lb/>und nit wyter.
 <lb/>Item föllichen eyd föllent dientstknëcht auch thün und bindt sy
 <lb/>nit lenger, dann diewyl fy hie in difen gerichten find, und umb
@@ -441,7 +441,7 @@
 <lb/>merern mer gefolgt werde on widerred, es wer dann fach, das
 <lb/>einer in follicher unbilligkeit beschwert were, mag er züchen oder
 <lb/>appellieren für die graffchaft Kyburg oder für unser gnedigen herren
-<lb/>von <placeName>Zürich</placeName> nach inhalt des eyds.
+<lb/>von <placeName ref="loc000066">Zürich</placeName> nach inhalt des eyds.
 <lb/>Item zwüschendt disen nachgeschribnen articklen find etliche
 <lb/>spänn und irrungen, das zů einer lüterung kommen wirt.
 <lb/>[87.] Item alle die, so lybeigen find und an das huß Altlicken
@@ -537,7 +537,7 @@
         <p><hi rend="sup">1</hi> Vgl. oben n<hi rend="sup">o</hi> 1. <hi rend="sup">2</hi> Wo dieses gestanden, ist aus den Urbarien nicht ersichtlich. Bildhüsli heißt gegen- wärtig noch eine Lokalität an der Straße von <placeName>Altikon</placeName> nach Tulheim. Topogr. Atl. Bl. 55. <hi rend="sup">3</hi> Hennenbühl, südöstlich vom Dorfe, an der Straße nach Rickenbach. <hi rend="sup">4</hi> Jetzt Flurname südlich von Veldi. <hi rend="sup">5</hi> In Holderen. </p>
       </div>
       <div>
-        <p>Diese obgeschriebne offnung eines vogtherrn zu Altlicken ist gegen fynem rächten original gelesen, collationiert und an worten glychlutend funden, gezüg 10 ich <persName>Ülich</persName> Äscher, der zyt geschwornen substitut und burger Zürich, mit eigner hand geschrieben und unterschrieben 1554. </p>
+        <p>Diese obgeschriebne offnung eines vogtherrn zu Altlicken ist gegen fynem rächten original gelesen, collationiert und an worten glychlutend funden, gezüg 10 <persName>ich Ülich</persName> Äscher, der zyt geschwornen substitut und burger Zürich, mit eigner hand geschrieben und unterschrieben 1554. </p>
       </div>
     </back>
   </text>

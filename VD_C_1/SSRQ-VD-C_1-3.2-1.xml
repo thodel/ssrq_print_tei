@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -53,7 +53,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 23–32), Nr. 3b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 23–32), Nr. 3b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -84,7 +84,7 @@
 <lb/>fiées.
 <lb/>S'ensuit l'ordre de ladicté limitation faicte par noz ambassadeurs et commis,
 <lb/>asçavoir sages et prudens <persName>Anthoyne Tilyer</persName>, banderet, Michel Ougspurgen,
-<lb/>bourcier, et <persName>Hans Huber</persName>, tous noz conseillers.
+<lb/>bourcier, et <persName ref="per003839">Hans Huber</persName>, tous noz conseillers.
 <lb/>Premierement, commençant à la rive du lac, auquel lieu la riviere de la
 <lb/><placeName>Venoge</placeName> entre et se vide dedans ledict lac, là où doibt estre mise une boyne,
 <lb/>et d'icelle tendant droict par le milieu de ladicté riviere de la Venoge jusques
@@ -98,18 +98,18 @@
 <lb/>de <persName>Guydo Rossely</persName>, de là montant par ledict riaux Ropre par le prelz appelé <placeName>Au</placeName>-
 <lb/>verney auquel lieu doibt estre plantée une boyne, jusques au lieu nommé
 <lb/><placeName>Ponthusel</placeName>, auquel lieu a esté advisé de mettre une grande boyne, auquel lieu
-<lb/>aultresfoys estoit ung pault de fer, separant ladicté boyne la jurisdiction de <placeName ref="loc006086">Lau</placeName>-
-<lb/>sanne d'avec la jurisdiction <placeName ref="loc008040">d'Eschallens</placeName> ou de <placeName>Mex</placeName>, et les jurisdictions de Cos-
+<lb/>aultresfoys estoit ung pault de fer, separant ladicté boyne la jurisdiction de Lau-
+<lb/>sanne d'avec la jurisdiction <placeName ref="loc008040">d'Eschallens</placeName> ou de <placeName>Mex</placeName>, et les jurisdictions de <placeName>Cos</placeName>-
 <lb/>sonay et Rommanmostier, laquelle boyne du Ponthusel faict pour lesdictes
 <lb/>troyz seigneuries et jurisdictions, asçavoir pour nous seulement à cause de Cos-
 <lb/>sonay et <placeName>Rommanmostier</placeName>, et pour nous et noz combourgeois de <placeName>Frybourg</placeName> à cause
-<lb/>de Mex en haute jurisdiction d'Eschallens d'une part, et d'aultre part pour la ju-
+<lb/>de Mex en haute jurisdiction <placeName ref="loc008040">d'Eschallens</placeName> d'une part, et d'aultre part pour la ju-
 <lb/>risdiction de Lausanne et de <placeName>Villard-Saincte-Croix</placeName> de ladicté jurisdiction de Lau-
 <lb/>sanne, separant lesdictes trois seigneuries.
 <lb/>Or veuillant nosdictz ambassadeurs plus outre proceder à ladicté limitation,
-<lb/>ont considéré puisque icelle touche la seigneurie d'Eschallens à cause de Mex
+<lb/>ont considéré puisque icelle touche la seigneurie <placeName ref="loc008040">d'Eschallens</placeName> à cause de Mex
 <lb/>affrontant à ladicté seigneurie de Lausanne et ayans mandé le bailliff dudict
-<lb/>Eschallens de se trouver sur le lieu, lequel n'est comparu, ains seulement le
+<lb/><placeName>Eschallens</placeName> de se trouver sur le lieu, lequel n'est comparu, ains seulement le
 <lb/>seigneur dudict <placeName>Mex</placeName> et ses subgectz, pareillement le lieutenant et aucuns du-
 </p>
         <p><pb n="25" facs="0071"/><lb/>dict <placeName ref="loc008040">Eschallens</placeName>, ne se sont toutesfoys voulsu mesler dudict affaire sans le com-
@@ -125,13 +125,13 @@
 <lb/>à limiter comme s'ensuit:
 <lb/>Premierement advisarent de planter et dresser une boyne audict <placeName>Ponthusel</placeName>,
 <lb/>auquel lieu le temps passé a esté ung paulz de fer separant les trois jurisdictions,
-<lb/>asçavoir de <placeName ref="loc006086">Lausanne</placeName>, Cossonay et Eschallens, de ladictte boyne tendant tout
+<lb/>asçavoir de Lausanne, <placeName>Cossonay</placeName> et <placeName ref="loc008040">Eschallens</placeName>, de ladictte boyne tendant tout
 <lb/>droict à une aultre nouvelle boyne estant au champ de Jehan Ballis au lieu dict
 <lb/>au <placeName>Tombet</placeName>, auquel lieu doibt estre mise une nouvelle boyne. De celle nouvelle
 <lb/>pierre et boyne tirant tout droict contre le soleil levant jusques à une grosse pier-
 <lb/>re qu'est au champ de <persName>Jehan Morys</persName> appellée <placeName>Filliolla Jolie</placeName>. Et d'icelle grosse pier-
 <lb/>re tirant tout droict contre le soleil levant jusques au riaux dict <placeName>Sergey</placeName>. Et ainsi
-<lb/>par lesdictes boyennes les deux seigneuries de Lausanne et Eschallens estre li-
+<lb/>par lesdictes boyennes les deux seigneuries de Lausanne et <placeName ref="loc008040">Eschallens</placeName> estre li-
 <lb/>mitées et separées, ainsy que ce qu'est situé et gist de là lesdictes boyennes devers
 <lb/>la bise, à Eschallens, et ce qu'est situé et gist de ça, devers le vent, à Lausanne
 <lb/>doibge appartenir.
@@ -144,14 +144,14 @@
 <lb/>nully prejudicquer ne porter doumage à ses apparentes vrayes et evidentes
 <lb/>droictures etc.
 <lb/>En après suivant les trois susnommez noz ambassadeurs, asçavoir Anthoyne
-<lb/>Tillyer, Michel Ougspurgen et <persName>Hanns Huber</persName>, leur charge et commission se sont
-<lb/>transportés au lieu où la seigneurie de <placeName>Chesaulx</placeName>, ressortissante à <placeName>Mouldon</placeName>, af-
+<lb/>Tillyer, Michel Ougspurgen et <persName ref="per003839">Hanns Huber</persName>, leur charge et commission se sont
+<lb/>transportés au lieu où la seigneurie de <placeName>Chesaulx</placeName>, ressortissante à Mouldon, af-
 <lb/>fronte à la jurisdiction de Lausanne, laquelle s'estent jusques au commencement
 <lb/>des nouvelles limites et boyennes posées par les seigneurs arbitres des deux villes
 <lb/>Soleure et <placeName>Bienne</placeName> desoubz Morrens entre Eschallens et Lausanne. Et ont deman-
 <lb/>dé au seigneur de <placeName>Chesaulx</placeName>, aussi aux commis de Lausanne, de monstre les li-
 <lb/>mites entre Chesaulx et Lausanne pour entendre à la declaration d'icelles sce-
-<lb/>lon le contenu de leur charge. Ont lesdictz seigneur de Chesaulx et les commis
+<lb/>lon le contenu de leur charge. Ont lesdictz seigneur de <placeName>Chesaulx</placeName> et les commis
 <lb/>de Lausanne respondu non estre de besoing de liquider lesdictes limites, car
 <lb/>touchant icelles n'avoyt jamais eheu different, ains par ensemble vescu amyable-
 <lb/>ment. Sur ce ont nozdictz ambassadeurs entrelassé icelle limitation, remonstrant
@@ -161,22 +161,22 @@
 <lb/>leurs propres et non à nos coustes.
 <lb/>De là se sont nozdictz ambassadeurs transporté vers la premiere boyne des-
 <lb/>signée à planter par les arbitres susdictz, où les limites des villages de <placeName>Morrens</placeName>,
-<lb/><placeName>Estagnieres</placeName> et <placeName>Chesaux</placeName> s'affrontent et visité certains aultres lieux contenuz aux
+<lb/>Estagnieres et <placeName>Chesaux</placeName> s'affrontent et visité certains aultres lieux contenuz aux
 <lb/>lettres desdictz arbitres, et là trouvé que l'on avoit tiré aucuns passeis<note>passeis, nom patois pour échalas, cf. MDR VII, p. 777, n. 2.</note> plantez
 <lb/>par lesdictz arbitres, et sur ce advisé de nous en advertir et toutesfoys de laisser
 <lb/>lesdictes limites en leur estre, asçavoir que icelles doibgent estre observées
 <lb/>comme ledictes lettres desdictz arbitres le contiennent et speciffient comme
 <lb/>s'ensuit.
 <lb/>Asçavoir, entre le ballivage de Lausanne et le village de Morrens d'une, et la
-<lb/>seigneurie d'Eschallens et les villages <placeName>d'Estagnieres</placeName> et <placeName>Assens</placeName> d'aultre partie,
+<lb/>seigneurie <placeName ref="loc008040">d'Eschallens</placeName> et les villages d'Estagnieres et <placeName>Assens</placeName> d'aultre partie,
 <lb/>commenceant entre les trois confins et territoires, nommément <placeName>Morrens</placeName>, Esta-
-<lb/>gnieres et <placeName>Chesaulx</placeName> au lieu auquel lesdictz trois <placeName>villages</placeName> et territoires s'affron-
+<lb/>gnieres et <placeName>Chesaulx</placeName> au lieu auquel lesdictz trois villages et territoires s'affron-
 <lb/>tent, près d'ung carré auprès de la haye est ordonné de mettre une boyne, nom-
 <lb/><persName>mément</persName> dans le prelz des Bauds de Estagnieres, jouste la possession de Jehan
 <lb/>Mermet appelé des <placeName>Verdeys</placeName>, de là tendant contre la bise jusques à ung chaisne,
 <lb/>existant à la couste de Montmammon, auquel lieu a esté designée une boyne. Et
 <lb/>depuis ledict chaisne tendant au carré dessoubz le champ de <placeName>Montmammon</placeName> de
-<lb/><persName>Jehan Mermet</persName> du territoire du <placeName>village</placeName> de Morrens, auprez du chemin de Morges,
+<lb/>Jehan Mermet du territoire du village de Morrens, auprez du chemin de <placeName>Morges</placeName>,
 <lb/>auquel lieu a esté dessignée une boyne. Et depuis ledict carré, tendant droict,
 <lb/>par le <placeName>Mollart</placeName> ou haute raye dessoubz dudict champ dudict Jehan Mermet, jus-
 <lb/>ques au carré dessoubz le champ de Montmammon des Baulds de Morrens au-
@@ -184,7 +184,7 @@
 <lb/>d'Estagnieres.
 <lb/>Et depuis là, tendant contre orient, par le haut ou rive dudict champ desdictz
 <lb/>Baulds, jusques à une boyne mis au pasquier des <placeName>Eschelettes</placeName>, entre lesdictz pas-
-<lb/>quier et commun <placeName>d'Estagnieres</placeName> et les prelz dudict <placeName>Morrens</placeName>. Et de là encore ten-
+<lb/>quier et commun d'Estagnieres et les prelz dudict <placeName>Morrens</placeName>. Et de là encore ten-
 <lb/>dant contre orient à une aultre boyne, mis au champ de <placeName>Perrevuyt</placeName> de Jaques
 <lb/><persName>Boulat</persName> du territoire de <placeName>Morrens</placeName>. Et depuis là tendant à une aultre pierre, mise au
 <lb/>carré du champ de <placeName>Charpyt</placeName>, tendant droict entre la possession des Sonneys
@@ -198,15 +198,15 @@
 <lb/>designation tendant contre orient droict par ladicté haye, jusques à la fin d'icelle,
 <lb/>asçavoir jusques au prelz où ès terres de <persName>Claude Aguet</persName> de Morrens où aussi a
 <lb/>esté designée une boyne. Et depuis ledict lieu tirant contre la bise au long des
-<lb/>hayes de ladicté possession de Cretould dudict <persName>Andrey Polliens</persName> jusques en fin, et
+<lb/>hayes de ladicté possession de <placeName>Cretould</placeName> dudict <persName>Andrey Polliens</persName> jusques en fin, et
 <lb/>au carré d'icelles hayes touchant le boys appelé <placeName>Haultamon</placeName>, ou des Allemands de
 <lb/>ceulx d'Ascens deviers bise. Et depuis ledict carré tirant contre orient jusques à
 </p>
         <p><pb n="27" facs="0073"/><lb/>une boyne mise au pied et jouxte le prelz de la <placeName>Sissardy</placeName> que fust de noble Pierre
 <lb/><persName>Banderet</persName> auprès du grand chemin, tirant de Lausanne à <placeName ref="loc008040">Eschallens</placeName>, et depuis la-
 <lb/>dicte boyne, tirant droict encore contre orient jusques à la fontaine du <placeName>Pissieux</placeName>.
-<lb/>Et ainsi sont limitées les hautes jurisdictions de Lausanne et Eschallens, nom-
-<lb/>meement Eschallens devrs occident et bise et la jurisdiction de <placeName ref="loc006086">Lausanne</placeName> devrs
+<lb/>Et ainsi sont limitées les hautes jurisdictions de Lausanne et <placeName ref="loc008040">Eschallens</placeName>, nom-
+<lb/>meement Eschallens devrs occident et bise et la jurisdiction de Lausanne devrs
 <lb/>orient et vent.
 <lb/>Par telle declaration, à cause que l'une et l'aultre parthie dans lesdictes limites
 <lb/>ont des tegnemens ou grangeages, fiedz nobles et aultres fiedz et biens, que ces-
@@ -223,8 +223,8 @@
 <lb/>depuis le <placeName>Boys des Entes</placeName> lequel souloit tenir <persName>François Costert</persName> et de present
 <lb/>tient <persName>Claude Haduart</persName> de <placeName>Bottens</placeName> jusques à la seconde eau de la <placeName>Mentue</placeName>. Et
 <lb/>soubsesquement lesdictes limites ont esté refreschées par plantation de nouvel-
-<lb/>les boyennes par <persName>Hanns Frisching</persName>, bailliff de Lausanne, de nostre part, et Hanns
-<lb/><persName>Cunchis</persName>, bailliff de Eschallens, de la part de noz combourgeois de Frybourg à
+<lb/>les boyennes par Hanns <persName>Frisching</persName>, bailliff de Lausanne, de nostre part, et Hanns
+<lb/><persName>Cunchis</persName>, bailliff de <placeName ref="loc008040">Eschallens</placeName>, de la part de noz combourgeois de Frybourg à
 <lb/>ce commis par expresse charge en la separation de la seigneurie et jurisdic-
 <lb/>tion d'Eschallens d'une et la seigneurie et jurisdiction de Montheron d'aultre
 <lb/>part, comme le tout s'appert par le boyennement et specification à quoy l'on se
@@ -289,7 +289,7 @@
 <lb/>laissant la seigneurie de Lausanne tousiours devers occident et vent. Et audict
 <lb/>lieu de la Saulzaz est venu le seigneur de <placeName>Corsier</placeName> lequel a asseré sa jurisdiction
 <lb/>estre depuis ladite boyne, asçavoir du cousté devers orient en bas sus les prelz
-<lb/>de la Saulzaz, lesdicts seigneurs de Lausanne, disans ledict seigneur de Corsier
+<lb/>de la Saulzaz, lesdicts seigneurs de Lausanne, disans ledict seigneur de <placeName>Corsier</placeName>
 <lb/>n’avoir audict lieu aucune jurisdiction, mais à eulx appartenir, se ouffrans cela
 </p>
         <p><pb n="29" facs="0075"/><lb/>justiffier. Sur quoy ledict seigneur bailliff depuis ladicté boyne a laissé lesdicts
@@ -323,7 +323,7 @@
 <lb/>La tierce que le chasteau d'Ochie et ses appartenances ne doibgent estre com-
 <lb/>prises dans lesdictes limites, ains à nous reservées et appartenir.
 <lb/>La quatriesme, nous avons aussi par expressés et claires parolles reservé sus
-<lb/>la <placeName>ville</placeName>, Cité et ballivage de Lausanne la souveraineté et tout ce que despent d'icel-
+<lb/>la ville, <placeName>Cité et ballivage</placeName> de Lausanne la souveraineté et tout ce que despent d'icel-
 <lb/>le, asçavoir la monnoye, la grâce, les dernieres appellations, suyte de guerre,
 <lb/>c'est à dire que lesdictz de Lausanne et les habitants dans lesdictes limites soient
 <lb/>entenus de nous obeer et servir, comme les aultres noz subiectz ès affaires de la
@@ -347,7 +347,7 @@
 <lb/>declaration et determination touchant les soubjectz, par cy-devant faicte. La-
 <lb/>quelle de mot à mot en icestes est inserée<hi rend="sup">21</hi>.
 <lb/>Davantage donnons, laissons et abandonnons auxdictz de Lausanne les deux
-<lb/>couvents dans ladicté <placeName>ville</placeName>, asçavoir de <placeName>Sainct-François</placeName> et de la Magdeleine.
+<lb/>couvents dans ladicté ville, asçavoir de <placeName>Sainct-François</placeName> et de la Magdeleine.
 <lb/>Item les cinq parroiches, <placeName>Sainct-Pierre</placeName>, <placeName>Sainct</placeName>-Paul, <placeName>Sainct</placeName>-Estienne, <placeName>Sainct</placeName>-
 <lb/>Laurent et Saincte-Croix en l'église cathedrale.
 <lb/>Item le prioré de <placeName>Sainct-Sulpy</placeName> après du lac.
@@ -356,7 +356,7 @@
 <lb/>dependances desdictes cures, abbayes, couvents, priorés, que icelles soient
 <lb/>dedans ou dehors desdictes limites.
 <lb/>Item le <placeName>challet</placeName>, aussi le moulin de Gobet.
-<lb/>Item la maison après de la grand-eglise appellé le <placeName>Vieux-Eveschié</placeName>.
+<lb/>Item la maison après de la grand-eglise appellé le Vieux-Eveschié.
 <lb/>Et ce par condition qu'ilz pourvoyent et entretiennent les predicans, leurs
 <lb/>donnans pensions competentes pour vivre selon leurs estas et necessité, pareille-
 <lb/>ment ès moyennes et nonnains qui voudront vivre selon l'evangille et se faire
@@ -375,7 +375,7 @@
 <lb/>dependans d'aultre seigneurie comme de <placeName>Rommanmostier</placeName>, de <placeName>Cossonay</placeName> et
 <lb/>d'aultres, disoient iceulx n'estre dedans comprins, pour autant que c'estoit le
 <lb/>droict et faict d'aultroy, lequel estoit expressément reservé dedans ledict octroy,
-<lb/>ensemble <placeName>l'Eveschie</placeName>, le Chapitre et la Clergie, avec toutes leurs appartenances et
+<lb/>ensemble l'Eveschie, le Chapitre et la Clergie, avec toutes leurs appartenances et
 <lb/>dependances etc.
 <lb/>Après que messieurs à ce deputé ont bien au long entendu le contenu dudict
 <lb/>octroy et les reserves en icelluy contenues, mesmement aussi ce que par le com-
@@ -386,7 +386,7 @@
 <lb/>quasi rien ou à bien peu auxdicts de Lausanne donné. Et au contraire n'estre licite
 <lb/>ne convenable les soubjects ressortissans à aultre seigneurie, ny les fiedz reco-
 <lb/>gneuez ailleurs de toute et omnimode jurisdiction, debvoir reduyre soubz la juris-
-<lb/>diction desdictz de <placeName ref="loc006086">Lausanne</placeName>, combien que iceulx soient situés et enclavés
+<lb/>diction desdictz de Lausanne, combien que iceulx soient situés et enclavés
 <lb/>dedans leurs precedentes limites, car ce seroit deroguer aux droictures et preemi-
 <lb/>nences des aultres seigneurs, et mesmement aux recognissances tant anciennes
 <lb/>que nouvelles.
@@ -422,7 +422,7 @@
 <lb/>sentes, lesquelles, en verification, corroboration, tesmognage et observation de
 <lb/>tout leur contenu, avons seellées de nostre seel pendant. Donné l'an et jour que
 <lb/>dessus.
-<lb/>[Sceau pendant en cire brune:] sigillum minus communitatis <placeName>ville</placeName> Bernensis.
+<lb/>[Sceau pendant en cire brune:] sigillum minus communitatis ville Bernensis.
 <pb n="32" facs="0078"/><pb facs="0079"/></p>
       </div>
     </body>

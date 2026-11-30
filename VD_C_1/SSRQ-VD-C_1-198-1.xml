@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -58,7 +58,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 564–571), Nr. 198; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 564–571), Nr. 198; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -66,8 +66,7 @@
     <body>
       <pb n="564" facs="0611"/>
       <div>
-        <p><pb n="565" facs="0612"/><lb/>p. 366, al. 6
-<lb/>Nouveau reglement sur le châtiment de la paillardise et [de] l’adultere
+        <p><pb n="565" facs="0612"/><lb/><note>p. 366, al. 6</note>Nouveau reglement sur le châtiment de la paillardise et [de] l’adultere
 <lb/>Nous, l’advoyer, petit et grand conseil de la ville et republique de Berne, à
 <lb/>tous nos bourgeois, habitans, officiers, chers et feaux vassaux et sujets residens
 <lb/>riere les villes, seigneuries, jurisdictions et provinces de notre obeissance, salut,
@@ -80,16 +79,15 @@
 <lb/>que ces pechés fussent punis suivant leur merite, en changeant, diminuant ou
 <lb/>augmentant leur châtiment afin qu’on puisse purger nos etats, surtout des filles
 <lb/>debauchées et prostituées et arrêter le cours de leur pernicieux et infâme com-
-<lb/>merce. Et pour cet effet nous avons procédé comme s’ensuit aux changemens
+<lb/>merce. Et pour cet effet nous avons procedé comme s’ensuit aux changemens
 <lb/>faits à la precedente ordonnance, contenant la pugition desdits pechés de pail-
 <lb/>lardise et d’adultere contenue dans les loix consistoriales et à quelques articles
 <lb/>en dependans, le tout par nous reglé suivant qu’il sera disposé en la presente or-
 <lb/>donnance, afin que chacun soit detourné du vice d’impureté et que le païs ne soit
 <lb/>souillé à l’avenir de cette abomination.
 <lb/>A ce sujet nous insinuons fortement à vous, nosdits chers et feaux officiers,
-<lb/>hauts et subalternes, bourgeois, habitans, vassaux et sujets, mais plus particulie-
-<lb/>rement à nos consistoires des villes et <placeName>villages</placeName>, d’observer desormais avec tout le
-<lb/>p. 367, al. 1
+<lb/>hauts et subalternes, bourgeois, habitans, vassaux et sujets, mais plus particu-
+<lb/><note>p. 367, al. 1</note>rement à nos <orgName>consistoires</orgName> des villes et villages, d’observer desormais avec tout le
 <lb/>zele, la diligence et la severité possible selon votre devoir, les loix / et ordonnan-
 <lb/>ces suivant la presente revision, sans exception ni egard pour qui que ce soit et
 <lb/>de tenir la main à leur execution, de punir les coupables selon leur contenu et
@@ -236,7 +234,7 @@
 <lb/>moyennant quoi elles devront satisfaire aux frais de leur detention. Nous enten-
 <lb/>dons qu’en cas qu’elles n’en eussent pas le moyen elles devront servir aux
 <lb/>sonnettes ou autres ouvrages publics autant de jours qu’elles auront été detenues
-<lb/>dans les prisons des consistoires.
+<lb/>dans les prisons des <orgName>consistoires</orgName>.
 <lb/>Concernant l’entretien de l’enfant, il sera arbitraire aux juges d’en charger la
 <lb/>mere pour la moitié ou le tiers, suivant l’état des choses et des facultés jusques
 <lb/>à ce que l’enfant puisse gagner sa vie et mettre le surplus à la charge du pere, à
@@ -323,9 +321,6 @@
       </div>
     </body>
     <back>
-      <div>
-        <p>1. Doit être puni de vingt jours de prison, 2. Doit être comme scandaleux privé et dechu de tout emploi honorable et de toutes charges tant ecclesiastiques que politiques dans l’etendue de nos villes et païs de notre obeissance, 3. Il devra faire reparation de sa faute devant le consistoire suivant qu’il etoit usité par le passé. Châtiment de l’homme marié pour la deuxieme faute. 1. Il sera banni pour trois ans de nos païs. 2. Lorsqu’il aura obtenu permission de rentrer dans nos etats il devra faire reparation publique à la face de l’eglise, à laquelle il aura été en scandale. </p>
-      </div>
       <div>
         <p>p. 368, al.</p>
       </div>

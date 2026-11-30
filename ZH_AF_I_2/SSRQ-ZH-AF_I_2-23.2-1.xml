@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -34,12 +34,26 @@
       </seriesStmt>
       <sourceDesc>
         <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH C. V. 3, 9*. [früher G. A</idno>
+          </msIdentifier>
           <head>Spruch wegen der Weidgerechtigkeit im Heidenmoos und Eschenried</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1597-05-10" calendar="unknown">1597 Mai 10</origDate>
@@ -50,7 +64,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 472), Nr. 23; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 472), Nr. 23; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -58,7 +72,21 @@
     <body>
       <pb n="471" facs="0489"/>
       <div>
-        <p><lb/>Von einer jeden reiffstangen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+        <p><lb/>Wir nachbenämnten <persName>Hans</persName> Escher, feckelmeister, sodäne Felix
+<lb/>Käller, <persName>Hans Ülinger, obervogt zů Dübendorff</persName> und Hans
+<lb/>Heidegger, all vier dess raths, <persName>Hans Heinrich von Schönouw</persName>, ||
+<lb/>vogt zů <placeName>Gryffensee</placeName>, und Hans Meiss, statthalter zů Bübicken
+<lb/>und gerichtsherr zů Wangen, beid burgere der statt Zürich, be-
+<lb/>kännend öffentlich und thůnd kundt mängklichem mit disserm brief:
+<lb/>nach || dem die ersammen beide gmeinden Dübendorff und Wangen
+<lb/>jüngster tagen ir bisshar gehebté grechtigkeit an dem Heidenrieth
+<lb/>oder -maas genant gegen einer gmeind <placeName>Hermicken</placeName>, wellche
+<lb/>dryg gmeinden || — mitsampt den besitzteren dess hofs im <placeName>Gfänn</placeName>,
+<lb/>dieselben aber sy mit einem vszilleten und yngeschlagenn stuck
+<lb/>uff gedachtem riethe vskoufft und dannen gericht — daselbshin weid-
+<lb/>gnöstig gwasen, umb drühundert guldin verkoufft und aber ein
+<lb/>gmeind Hegnouw söllichen kouff ze sperren understanden und ver-
+<lb/>meint: diewyl sy zů drygen jaren umb mit irem veech ouch uff ob-
 </p>
         <p><pb n="472" facs="0490"/><lb/>genant Heidenriet glych wie uff das groß Eschenriet one
 <lb/>underscheid ze faren grächtigkeit gehebt und fölliches über mänt-
@@ -108,7 +136,7 @@
 <lb/>zung, so sy uff vilgesagtem Heidenriet gehebt, fünzig pfund ge-
 <lb/>volgen, dergstalt das ein gmeind Dübendorff von iren vierhundert
 <lb/>pfunden drysig und fünf pfund und ein gmeind Wangen von iren
-<lb/>zůständigen zweyhundert pfunden fünzähen pfund bezalen<note>Vgl. S. 454 Anm. 5 und unten Nachträge.</note> und
+<lb/>zůständigen zweyhundert pfunden fünzähen pfund bezalen<note>Über das Heidenried oder Heidenmoos vgl. oben S. 454 Anm.</note> und
 <lb/>hiemit ein gmeind Hagnouw, wie ouch ein besitzer des Gfänner
 <lb/>hofs mit vorbestimbtem ufzileten ynschlag vom Heidenriet fryg,
 <lb/>allerdings uskoufft und abgevertiget heissen, syn und blyben und
@@ -118,7 +146,7 @@
 <lb/>micken gäntzlichen bestan und blyben, mit dem fernern anhang,
 <lb/>das oberzelte beid gmeinden Dübendorff und Wangen obgeschribnen
 <lb/>kouffschilling der drůhundert guldinen uf den zinssen, so innen jerlich
-<lb/>von hernach bestimbten thiergärten<note>Art. 58 der Offnung.</note> gefallend anstatt vorstender uf-
+<lb/>von hernach bestimbten thiergärten<note>und 3. 35 2 Vgl. oben S. 453 Anm. 4.</note> gefallend anstatt vorstender uf-
 <lb/>gab vollkomnenlich widerumb zů ersetzen und one schweinerung zů
 <lb/>der gmeind handen anzeleggen und zů behalten und jerlich darumb,
 <lb/>wie ouch umb ander ir gmein güte, iren obervögten, rähenschafft und
@@ -129,7 +157,7 @@
 <lb/>träftend: diewyl dieselben zů erhaltung und abführung des kranken
 <lb/>von dem gefunden, ouch das abgangen veech der orthen zů vergraben,
 <lb/>mit verwilligung und uf bevelch unserer gnedigen herren vor ett-
-<lb/>lichen jaren innhalt eines usgerichteten briefs<note>und diesen Art. 2. 3 Dat. 1624 Mai 20. Vgl. Gfenn.</note> verordnet worden find,
+<lb/>lichen jaren innhalt eines usgerichteten briefs<note>Vgl. Art. 56 und 57 der Offnung.</note> verordnet worden find,
 <lb/>föllend sy — sambt allen anderen ynschlegen, so diser zyt gemacht
 <lb/>find — fürer also belyben dergstalt, das disere beide thiergärten sambt
 <lb/>der nutzung, so darvon gefallen mag, der ein der gmeind Düben-
@@ -181,7 +209,13 @@
     </body>
     <back>
       <div>
-        <p>1 2 fl. = 1 fl. 2 Vgl. oben S. 465 Anm.</p>
+        <p>Original: Perg. 38/58 cm. St. A. Z., C. V. 3, 9*. [früher G. A. Dübendorf]. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Vgl. S. 454 Anm. 5 und unten Nachträge. <hi rend="sup">2</hi> Art. 58 der Offnung. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> 2 fl. = 1 fl. <hi rend="sup">2</hi> Vgl. oben S. 465 Anm. 3 und diesen Art. 2. <hi rend="sup">3</hi> Dat. 1624 Mai 20. Vgl. <placeName>Gfenn</placeName>. </p>
       </div>
     </back>
   </text>

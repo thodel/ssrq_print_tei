@@ -29,7 +29,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -79,7 +79,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/3 (Die Rechtsquellen der Stadt Wil, S. 270–274), Nr. 109a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_3/SG_I_2_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/3 (Die Rechtsquellen der Stadt Wil, S. 270–274), Nr. 109a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_3/SG_I_2_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -88,13 +88,13 @@
       <pb n="270" facs="0319"/>
       <div>
         <p><pb n="271" facs="0320"/><lb/>4. 1528 Dezember 6. (uff sonntag nach Nicolai unnd darnach). Verhandlungen der Gesandten
-<lb/>von <placeName>Zürich</placeName> und <placeName>Bern</placeName> im Thurgau: Die Boten haben den Abt von St. Gallen ersucht, denen von Wil
-<lb/>und Rorschach christliche Prädikanten zu gestatten. Der <placeName>Abt</placeName> hat sich Bedenkzeit erbeten, um die
+<lb/>von <placeName ref="loc000066">Zürich</placeName> und <placeName ref="loc005582">Bern</placeName> im Thurgau: Die Boten haben den Abt von St. Gallen ersucht, denen von Wil
+<lb/>und <placeName>Rorschach</placeName> christliche Prädikanten zu gestatten. Der Abt hat sich Bedenkzeit erbeten, um die
 <lb/>Sachen vor seine Räte zu bringen. – Original: StABE A IV 26, S. 349. – Regest: EA 4/1a, Nr. 605c,
 <lb/>S. 1458.
 </p>
         <p><lb/>7. 1529 Juni 6. (vi tag brachmanots). Beschluss der vereinigten Räte von Zürich, am Mittwoch,
-<lb/>9. Juni mit 3-400 Leuten aus der Grafschaft <placeName>Kyburg</placeName> im Namen Gottes auszuziehen und den Thur-
+<lb/>9. Juni mit 3-400 Leuten aus der Grafschaft Kyburg im Namen Gottes auszuziehen und den Thur-
 <lb/>gau, das <placeName>Rheintal</placeName> und die Landschaft St. Gallen einzunehmen, soweit die Fünf Orte daran teilha-
 <lb/>ben. Die Gemeinden in diesen Herrschaften sollen Stadt und Land Zürich den Huldigungseid
 <lb/>schwören. Der Abt von St. Gallen soll in Wil verhaftet und bis auf weiteren Bescheid nicht freige-
@@ -163,7 +163,7 @@
 <lb/>setzent, schlache ein abt jnenn vier man fur, under denen si einen schulthessen
 <lb/>mussint erwellen, deßlichen lxx man, darus mussint si nemen und erkiesenn
 <lb/>die dryßig mitsampt den richtern, das jnen gar unlidentlich sige und vermeinnt,
-<lb/>si sollint jr frige wal habenn, einen schulthesen, ratt und gericht zubesetzen und
+<lb/>si sollint jr frige wal habenn, einen <persName>schulthesen</persName>, ratt und gericht zubesetzen und
 <lb/>zuentsetzen nach jrem gefallenn. Es sige ouch jez vil zits und jaren har <hi rend="sup">i</hi> ein hoff-
 <lb/>amann under jnen jn jren ruten gesaßen und zugeleßet und dann glich als si ge-
 <lb/>dencken mussent uff die pfallenz gangen und das darthan und angezugt, so sy
@@ -183,19 +183,19 @@
     </body>
     <back>
       <div>
-        <p>VORBEMERKUNGEN 1. 1528 September 28. (mentag vigilia Michaelis). <placeName>Zürich</placeName> hat mit Missfallen davon Kenntnis ge- nommen, dass auf Wunsch vieler in Wil unter der Herrschaft des Abtes von St. Gallen gepredigt, dies aber abgestellt worden sei. Deshalb habe Zürich Magister [Johann] Bleuler (Pluwlernn) nach Wil geschickt, um bei den Neugläubigen („Gutwilligen“) Erkundigungen einzuholen und ihn wei- ter beauftragt, Schultheiss und die Dreissig des Grossen Rates zu ersuchen, wieder durch einen ge- eigneten Prädikanten auf Kosten der Neugläubigen predigen zu lassen. Zürich wolle nicht, dass diese von ihrem Glauben gedrängt würden und werde sie nicht im Stiche lassen. In weltlichen Din- gen sollten sie das leisten, was sie als gehorsame Untertanen schuldig seien. – Protokoll: StAZH B VI 250, fol. 219r–220r. – Regest: EA 4/1a, Nr. 580a, Absatz 8, S. 1411. 2. Undatiert [1528 November 21.] Instruktion der Zürcher an <persName>Rudolf Thumisen</persName>, den Boten nach Wil und St. Gallen: In Wil soll er zur Sprache bringen, dass verschiedene Bürger begierig seien, das Evangelium von einem Prädikanten zu hören. Zürich wünsche dringend, dass die ganze Gemeinde versammelt und dem Boten gestattet werde, ihr sein Anliegen vorzubringen. – Instruk- tion: StAZH A 244.1; Papierbl.; o. D. – Regest: EA 4/1a, Nr. 603e, Absatz 1, S. 1455 (hier weitere Hinweise für Akten). </p>
+        <p>VORBEMERKUNGEN 1. 1528 September 28. (mentag vigilia Michaelis). <placeName ref="loc000066">Zürich</placeName> hat mit Missfallen davon Kenntnis ge- nommen, dass auf Wunsch vieler in Wil unter der Herrschaft des Abtes von St. Gallen gepredigt, dies aber abgestellt worden sei. Deshalb habe Zürich Magister [<persName ref="per006136">Johann] Bleuler (Pluwlernn</persName>) nach Wil geschickt, um bei den Neugläubigen („Gutwilligen“) Erkundigungen einzuholen und ihn wei- ter beauftragt, Schultheiss und die Dreissig des Grossen Rates zu ersuchen, wieder durch einen ge- eigneten Prädikanten auf Kosten der Neugläubigen predigen zu lassen. Zürich wolle nicht, dass diese von ihrem Glauben gedrängt würden und werde sie nicht im Stiche lassen. In weltlichen Din- gen sollten sie das leisten, was sie als gehorsame Untertanen schuldig seien. – Protokoll: StAZH B VI 250, fol. 219r–220r. – Regest: EA 4/1a, Nr. 580a, Absatz 8, S. 1411. 2. Undatiert [1528 November 21.] Instruktion der Zürcher an <persName>Rudolf Thumisen</persName>, den Boten nach Wil und St. Gallen: In Wil soll er zur Sprache bringen, dass verschiedene Bürger begierig seien, das Evangelium von einem Prädikanten zu hören. Zürich wünsche dringend, dass die ganze Gemeinde versammelt und dem Boten gestattet werde, ihr sein Anliegen vorzubringen. – Instruk- tion: StAZH A 244.1; Papierbl.; o. D. – Regest: EA 4/1a, Nr. 603e, Absatz 1, S. 1455 (hier weitere Hinweise für Akten). </p>
       </div>
       <div>
         <p><hi rend="italic">Entwurf: StAZH A 244.2; Papier; o. D.</hi> <hi rend="italic">Druck: Strickler II, Nr. 817, S. 311 f. – Regest: EA 4/1b, Nr. 340, zu a Art. 2, S. 683.</hi> </p>
       </div>
       <div>
-        <p>BEMERKUNGEN 1. Die Klagen der Wiler gegen die Abtei sind nicht neu; bereits in fruheren Jahren wird daruber berichtet (vgl. Nr. 105, Bemerkung 3). – Bei dem hier abgedruckten Entwurf handelt es sich um eine Zusammenstellung von moglicherweise zuerst nur mundlich vorgebrachten Beschwerden der Wiler, wohl bestimmt fur Burgermeister und Rat von <placeName>Zurich</placeName>. Zahlreiche einfachere Verschreibungen und Korrekturen (in bedeutungslosen Fallen wurde auf Anmerkungen verzichtet) weisen darauf hin. – Die zeitliche Einordnung dieses Aktenstuckes ist nicht gesichert. Einige wenige Artikel daraus werden im ebenfalls undatierten Aktenstuck aufgegriffen (s. Nr. 109b). Eine Kommission in Zurich spricht am 3. November 1529 von den 9 Artikeln, welche die Wiler eingereicht hatten. Erst auf einer Tagsatzung am 27. Juni 1530 in Zurich wurden die Beschwerden der Wiler ausfuhrlich behandelt. 2. 1529 September 28. (actum zinstags vor Michahelis). Rudolf Stoll und <persName>Peter Meyer</persName> an Bur- germeister und Rat zu Zurich: Sie hatten erneut mit den Wilern uber die beiliegenden Artikel ver- </p>
+        <p>BEMERKUNGEN 1. Die Klagen der Wiler gegen die Abtei sind nicht neu; bereits in fruheren Jahren wird daruber berichtet (vgl. Nr. 105, Bemerkung 3). – Bei dem hier abgedruckten Entwurf handelt es sich um eine Zusammenstellung von moglicherweise zuerst nur mundlich vorgebrachten Beschwerden der Wiler, wohl bestimmt fur Burgermeister und Rat von <placeName ref="loc000066">Zurich</placeName>. Zahlreiche einfachere Verschreibungen und Korrekturen (in bedeutungslosen Fallen wurde auf Anmerkungen verzichtet) weisen darauf hin. – Die zeitliche Einordnung dieses Aktenstuckes ist nicht gesichert. Einige wenige Artikel daraus werden im ebenfalls undatierten Aktenstuck aufgegriffen (s. Nr. 109b). Eine Kommission in Zurich spricht am 3. November 1529 von den 9 Artikeln, welche die Wiler eingereicht hatten. Erst auf einer Tagsatzung am 27. Juni 1530 in Zurich wurden die Beschwerden der Wiler ausfuhrlich behandelt. 2. 1529 September 28. (actum zinstags vor Michahelis). <persName ref="per006154">Rudolf Stoll</persName> und <persName>Peter Meyer</persName> an Bur- germeister und Rat zu Zurich: Sie hatten erneut mit den Wilern uber die beiliegenden Artikel ver- </p>
       </div>
       <div>
         <p>handelt. Man finde es ratsam, <placeName>Luzern</placeName> und <placeName>Schwyz</placeName> in Eile zur Teilnahme an den Verhandlungen einzuladen, um die Leute zur Ruhe zu bringen, zumal ihnen der herpst [...] och uff dem halls liege. – Original: StAZH A 244.2; Papier; ehemals aufgedrücktes Siegel, ab. – Regest: EA 4/1b, Nr. 187c, S. 365. </p>
       </div>
       <div>
-        <p>3. 1529 Oktober 7. (donstags vor Dionisi). Da unter den Wiler Bürgern Zwiespalt herrscht zwischen denen auf der <placeName>Herrenstube</placeName> und denen uff dem Hartz betreffend die Wahl des Schultheissen und der Räte, raten die Boten der Vier Orte den Parteien, sie sollen zuerst den Schultheissen nach altem Brauch in der Gemeinde wählen, dann von jeder Partei in den Kleinen Rat 8, in den Grossen Rat 20 Mann setzen, die miteinander regieren würden, bis sich die Vier Orte besser vereinbaren könnten. – StALU AKT A1 F1 SCH 225, Abtei St. Gallen; Papier, 2 Bll. mit alter Paginierung, Ein- trag auf S. 705. – Regest: EA 4/1b, Nr. 200d, S. 398. </p>
+        <p>3. 1529 Oktober 7. (donstags vor Dionisi). Da unter den Wiler Bürgern Zwiespalt herrscht zwischen denen auf der Herrenstube und denen uff dem <placeName>Hartz</placeName> betreffend die Wahl des Schultheissen und der <orgName>Räte</orgName>, raten die Boten der Vier Orte den Parteien, sie sollen zuerst den <orgName>Schultheissen</orgName> nach altem Brauch in der Gemeinde wählen, dann von jeder Partei in den Kleinen Rat 8, in den Grossen Rat 20 Mann setzen, die miteinander regieren würden, bis sich die Vier Orte besser vereinbaren könnten. – StALU AKT A1 F1 SCH 225, Abtei St. Gallen; Papier, 2 Bll. mit alter Paginierung, Ein- trag auf S. 705. – Regest: EA 4/1b, Nr. 200d, S. 398. </p>
       </div>
     </back>
   </text>

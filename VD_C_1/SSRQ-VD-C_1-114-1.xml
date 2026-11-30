@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="2003-01-01" to-custom="2003-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -50,7 +50,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 371–374), Nr. 114; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VD C 1 (Les mandats généraux bernois pour le Pays de Vaud 1536-1798, S. 371–374), Nr. 114; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VD_C_1/VD_C_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -59,7 +59,7 @@
       <pb n="371" facs="0417"/>
       <div>
         <p><lb/>La tariffe de l'executeur de la haute justice demeurant à Moudon
-<lb/>Nous, <persName>Vincent Wagner</persName>, bourgeois de Berne, balliff de <placeName>Mouldon</placeName>, au nom et
+<lb/>Nous, <persName>Vincent Wagner</persName>, bourgeois de Berne, balliff de Mouldon, au nom et
 <lb/>pour la part de nos souverains seigneurs et superieurs dudit Berne, certifions à
 <lb/>qui appartiendra comme l'est qu'il est survenu doleance par devant L.E., instans
 <lb/>les officiers et executeur dudit Mouldon concernant le petit salaire à eux cy-de-
@@ -142,7 +142,7 @@
 <lb/>Yverdon
 <lb/>trois journées
 <lb/>vassaulx
-<lb/>Esclées
+<lb/><placeName>Esclées</placeName>
 <lb/>trois journées
 <lb/>“
 <lb/>Champvent
@@ -187,13 +187,13 @@
 <lb/>Genoly
 <lb/>cinq journées
 <lb/>vassal
-<lb/>Prangin
+<lb/><placeName>Prangin</placeName>
 <lb/>cinq journées
 <lb/>vassal
 <lb/>Coppet
 <lb/>cinq journées
 </p>
-        <p><pb n="373" facs="0419"/><lb/>Aigle
+        <p><pb n="373" facs="0419"/><lb/><placeName>Aigle</placeName>
 <lb/>Aigle
 <lb/>cinq journées
 <lb/><placeName>Bex</placeName>
@@ -300,7 +300,7 @@
 </p>
         <p><pb n="374" facs="0420"/><lb/><placeName>Villeneuve</placeName>
 <lb/>trois journées
-<lb/>La Tour
+<lb/>La <placeName>Tour</placeName>
 <lb/>trois journées
 <lb/>vassal
 <lb/><placeName>Blonay</placeName>
@@ -326,7 +326,7 @@
     </body>
     <back>
       <div>
-        <p>REMARQUE PRÉLIMINAIRE En 1559, le Conseil prend acte du fait que la ville de Lausanne souhaite que son executeur de haute justice (en all. scharfrichter) réside dans son enceinte. Approuvant la requête, le Conseil décide cependant de ne pas accepter ce domicile pour le bourreau de LL.EE., estimant qu'il est préférable de confier cette charge à une autre personne qui sera obligée de résider à Moudon<hi rend="sup">1</hi>. Mandat du bailli de Moudon, au nom et sur ordre de LL.EE. de Berne, en réponse aux doléan- ces du bourreau de Moudon concernant l'insuffisance de ses rémunérations. Nouveau tarif du sa- laire et des compensations des frais de déplacement du bourreau et de l'officier devant l'accompagner, dans les bailliages romands et au gouvernement d'Aigle. Salaires et frais sont à la charge des communes et des vassaux qui demandent les services du bourreau de Moudon. </p>
+        <p>REMARQUE PRÉLIMINAIRE En 1559, le Conseil prend acte du fait que la ville de Lausanne souhaite que son executeur de haute justice (en all. scharfrichter) réside dans son enceinte. Approuvant la requête, le Conseil décide cependant de ne pas accepter ce domicile pour le bourreau de LL.EE., estimant qu'il est préférable de confier cette charge à une autre personne qui sera obligée de résider à Moudon<hi rend="sup">1</hi>. Mandat du bailli de Moudon, au nom et sur ordre de LL.EE. de Berne, en réponse aux doléan- ces du bourreau de Moudon concernant l'insuffisance de ses rémunérations. Nouveau tarif du sa- laire et des compensations des frais de déplacement du bourreau et de l'officier devant l'accompagner, dans les bailliages romands et au gouvernement <placeName>d'Aigle</placeName>. Salaires et frais sont à la charge des communes et des vassaux qui demandent les services du bourreau de Moudon. </p>
       </div>
       <div>
         <p>p. 149, at. 6 </p>

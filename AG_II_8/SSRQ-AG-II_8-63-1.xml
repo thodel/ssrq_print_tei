@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="1976-01-01" to-custom="1976-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -59,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/8 (Die Freien Ämter I: die Landvogteiverwaltung bis 1712, S. 63–180), Nr. 63; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_8/AG_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/8 (Die Freien Ämter I: die Landvogteiverwaltung bis 1712, S. 63–180), Nr. 63; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_8/AG_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -68,16 +68,16 @@
       <pb n="63" facs="0185"/>
       <div>
         <p><lb/>1547 April 14. Hitzkirch
-<lb/>Die Ratsherren <persName>Rudolf Hünenberg</persName>, <persName>Niclaus Klos</persName>, <persName>Hans Hug</persName>, <persName>Wendel</persName>
-<lb/>Sonnemberg und <persName>Jost von Meggen</persName> und Stadtschreiber <persName>Melchior Krepsinger</persName>
+<lb/>Die Ratsherren <persName ref="per028299">Rudolf Hünenberg</persName>, <persName>Niclaus Klos</persName>, <persName>Hans Hug</persName>, Wendel
+<lb/><persName>Sonnemberg</persName> und <persName>Jost von Meggen</persName> und Stadtschreiber <persName>Melchior Krepsinger</persName>
 <lb/>von Luzern, ferner Niclaus Imfeld von Unterwalden, Landvogt zu Baden,
-<lb/>Simon Imgrund von Unterwalden, alter, und <persName>Wolfgang Kolin</persName> von Zug, der-
+<lb/>Simon Imgrund von Unterwalden, alter, und Wolfgang Kolin von Zug, der-
 <lb/>zeitiger Landvogt in Freien Ämtern, tun kund: Zwischen Luzern einerseits
-<lb/>und den sechs Orten <placeName>Zürich</placeName>, <placeName>Uri</placeName>, <placeName>Schwyz</placeName>, <placeName>Unterwalden</placeName>, <placeName>Zug</placeName> und <placeName>Glarus</placeName>
+<lb/>und den sechs Orten <placeName ref="loc000066">Zürich</placeName>, <placeName>Uri</placeName>, Schwyz, <placeName>Unterwalden</placeName>, <placeName>Zug</placeName> und <placeName>Glarus</placeName>
 <lb/>anderseits war Streit entstanden wegen eines Abschnitts der Landmarck zwi-
 <lb/>schen dem luzernischen, zum St. Michelsamt<note>St. Michelsamt oder Kelamt: Der mit der Vogtei über das Chorherrenstift St. Michael zu Münster im Aargau (modernisiert: Beromünster) zusammenhängende Hochgerichts- bezirk, der 1415/20 an Luzern überging. Zum geschlossenen Vogteiterritorium zwischen dem Ruswilerberg und den Höhen östlich von Beromünster gehörten als Exklaven der Zwing Schongau und der Dorfetzer Ermensee (siehe Nr 74). Vgl. SEGESSER, Rechts- gesch. Lucern I 703–741.</note> gehörenden Gebiet von Schon-
 <lb/>gau<note>Schongau (LU Amt Hochdorf), bestehend aus den Gemeindeteilen Ober-, Mettmen- und Niederschongau und Rüedikon, seit 1415 als Exklave des St. Michelsamtes luzerni- sches Untertanengebiet, zu drei Vierteln von den Freien Ämtern, zu einem Viertel von der bernisch-hallwilschen Grafschaft Fahrwangen (Landvogtei Lenzburg) umschlossen.</note> und dem siebenörtigen, der Landvogtei in Freien Ämtern zugehörenden
-<lb/>Amt <placeName>Richensee</placeName>/Hitzkirch. Strittig war die Grenzmarkierung am Äscherberg
+<lb/>Amt Richensee/Hitzkirch. Strittig war die Grenzmarkierung am Äscherberg
 <lb/>by dem roten boum. Da dieser rote Baum vor einigen Jahren umgefallen
 <lb/>war, sollte eine Landmarck gesetzt werden. Bei der Ermittlung des Grenzver-
 <lb/>laufs behauptete Luzern, gestützt auf einen alten pergamentenen Marchbrief<note>Anscheinend verschwundene Urkunde. 40</note>,
@@ -86,7 +86,7 @@
 <lb/>gen der Leute von Aesch<note>Aesch (LU Amt Hochdorf), Aescherberg: Berghang östlich von Aesch gegen Schongau.</note> den Standort des verschwundenen Baums weiter
 </p>
         <p><pb n="178" facs="0186"/><lb/>oben am Hang vermuten. Unparteiische Kundschaften ergaben schließlich,
-<lb/>daß der rote Baum an der von <placeName>Luzern</placeName> bezeichneten Stelle gestanden hatte. Die
+<lb/>daß der rote Baum an der von Luzern bezeichneten Stelle gestanden hatte. Die
 <lb/>Vertreter der sechs Orte<note>Die Landvögte zu Baden und in Freien Ämtern und Simon Imgrund von Unterwalden.</note> – abgeordnet einen Augenschein zu nehmen, die
 <lb/>Marchen zu besichtigen und, falls sich nichts neues ergebe, zusammen mit den
 <lb/>Delegierten Luzerns einen Marchstein zu setzen – hatten sich mit den Boten
@@ -95,26 +95,26 @@
 <lb/>lichen und grundlichen besächen<note>Sämtliche Namen der Grenzmarkierungspunkte waren in der vorliegenden Form noch gegen Ende des 18. Jahrhunderts gebräuchlich (siehe Bemerkung zu dieser Nr.), sind jedoch seither zum Teil verschwunden.</note>.
 <lb/>So habent demnach wir nach erkundung alles handels einen marchstein
 <lb/>anstatt des roten abgangnen boums gesetzt und ufericht am <placeName>Äscherberg</placeName>
-<lb/>am fußwäg nider so gan Schangöw gat, daselbs gesagten unser herren und
-<lb/>güten fründen von Lutzern hoche und nidere gericht sant <placeName>Michelsampt</placeName> zů
+<lb/>am fußwäg nider so gan Schangöw gat, daselbs gesagten <placeName>unser</placeName> herren und
+<lb/>güten fründen von Lutzern hoche und nidere gericht sant Michelsampt zů
 <lb/>Schangöw anfachen söllent by demselben nüw gesetzten marchstein zwü-
-<lb/>schent dem ampt <placeName>Rychensee</placeName>; und von dannen bis unden an <persName>Glasers</persName> Rüty
+<lb/>schent dem ampt Rychensee; und von dannen bis unden an <persName>Glasers</persName> Rüty
 <lb/>zwüschent der grafschaft von Farwangen; und von Glasers Rüty an
 <lb/><placeName>Eychehalten</placeName> by dem türlin; und da dannen am Huntzenbrunnen<note>Hunzibrunnen: FN an der Südwestgrenze Fahrwangens. TA 1:25000 Bl. 170.</note> hinden
-<lb/>an das Ord; und von dem an den <persName>Güdeler</persName> untz an die hindern anwand
+<lb/>an das Ord; und von dem an den Güdeler untz an die hindern anwand
 <lb/>wider Varwank<note>Farwangen/Varwank: Fahrwangen (AG Bez. Lenzburg). Grafschaft Fahrwangen: Siehe Nr 3 Anm. 1.</note> hin; und denne da dannen bis an den <placeName>Kräyenbül</placeName>; item
 <lb/>und von Kräyenbül zwüschent dem zwing ze Betwy<note>Bettwil (AG Bez. Muri).</note> untz an das ober
-<lb/>Altholtz<note>Altholzmatten (TA 1:25000 Bl. 170), Altholz (LK 1:25000 Bl. 1110): FN beim Zusammentreffen der Gden Fahrwangen, Bettwil und Schongau.</note> im <placeName>Wyle</placeName>; und von dem an den grawenstein, den man nempt der
+<lb/>Altholtz<note>Altholzmatten (TA 1:25000 Bl. 170), Altholz (LK 1:25000 Bl. 1110): FN beim Zusammentreffen der Gden Fahrwangen, Bettwil und Schongau.</note> im Wyle; und von dem an den grawenstein, den man nempt der
 <lb/>Tägerstein<note>Tägerstein: Erratischer Block südlich von Bettwil an der Straße nach Schongau (TA Bl. 170; fehlt auf LK).</note>; von demselben stein biß an <placeName>Klotersmatten</placeName>, die der herren
-<lb/>von Münster<note>Chorherrenstift St. Michael zu Münster im Aargau (= Beromünster).</note> ist und man nempt das <placeName>Fullihüßli</placeName>; da dannen an das Trim-
+<lb/>von Münster<note>Chorherrenstift St. Michael zu Münster im Aargau (= Beromünster).</note> ist und man nempt das Fullihüßli; da dannen an das Trim-
 <lb/>bächli im Talacher; und von dem an deß Meygers acker ze Tägerstein in
-<lb/>holtz; dannenthin an das Rotloub bis an den nidern hag; item und von
-<lb/>dem hag untz an die Lun<note>Lun: Lumatten (TA Bl. 171), Luwatten (LK Bl. 1110).</note>, da der märktwäg heruf gat zwüschent dem
+<lb/>holtz; dannenthin an das <placeName>Rotloub</placeName> bis an den nidern hag; item und von
+<lb/>dem hag untz an die Lun<note>Lun: Lumatten (TA Bl. 171), Luwatten (LK Bl. 1110).</note>, da der <placeName>märktwäg</placeName> heruf gat zwüschent dem
 </p>
-        <p><pb n="63" facs="0187"/><lb/>ampt von Mury; und da hinfür ob dem brunnen der einliftusent Mägten<note>11000 Mägde Brunnen: Heute Guggibad (AG Gde Bettwil, Bez. Muri). Moderne Schreibweisen: Guggibad (TA Bl. 171), Guuggi (LK Bl. 1110).</note>
-<lb/>hin bis an die Strythalden an das ordt, als man gen Mury<note>Muri (AG Bez. Muri).</note> gat; und denne
+        <p><pb n="63" facs="0187"/><lb/>ampt von <placeName>Mury</placeName>; und da hinfür ob dem brunnen der einliftusent Mägten<note>11000 Mägde Brunnen: Heute Guggibad (AG Gde Bettwil, Bez. Muri). Moderne Schreibweisen: Guggibad (TA Bl. 171), Guuggi (LK Bl. 1110).</note>
+<lb/>hin bis an die <placeName>Strythalden</placeName> an das ordt, als man gen Mury<note>Muri (AG Bez. Muri).</note> gat; und denne
 <lb/>von dem hin an den Wyssenbach<note>Weissenbach: Der auf der Lindenberg Höhe entspringende Dorfbach von Boswil.</note>; den Wyssenbach uf untz gen Tänni-
-<lb/>brugg; item und da dannen aber zwüschent dem <placeName>Rychensee</placeName> ampt untz vor
+<lb/>brugg; item und da dannen aber zwüschent dem Rychensee ampt untz vor
 <lb/>an Lugkwyl<note>Lugkwyl: Luckelhof (LU Gde Schongau, Amt Hochdorf). Moderne Schreibweisen: Luckelhof (TA Bl. 173), Luckel (LK Bl. 1110).</note>, das da lyt zwüschent Rüdikon<note>Rüedikon (LU Gde Schongau).</note> und Müßwangen<note>Müßwangen (LU Amt Hochdorf).</note>; da
 <lb/>dannen biß in Tägelsbach<note>Tägelsbach/Tägerbach: Heute Tröleitenbach, im Unterlauf: Aescher Vorderbach.</note>; und den nider und vom Tägelsbach untzitt zů
 <lb/>der <placeName>Ramisflü</placeName> by dem wäg, der von der miüly gen Rüdlikon gat, daselbshin
@@ -124,7 +124,7 @@
 <lb/>chen und zügen sin zwüschent den kreyse, den hohen und kleinen gerich-
 <lb/>ten sant Michaels ampt zů Schangöw und den gemeynen Fryen Ämptern.
 <lb/>Und was also in sölichen marchen gelegen, das stöle den obgenannten unsern
-<lb/>herren und güten fründen schulthes, räthen und burgern der statt <placeName>Lutzern</placeName>
+<lb/>herren und güten fründen schulthes, räthen und burgern der statt Lutzern
 <lb/>von wegen ires sant Michaels ampt zů Schangöw nun und hinfüro zů ewi-
 <lb/>gen zytten mit hohen und nideren gerichten zůgehörig sin und belyben,
 <lb/>alles getrüwlich, eerberlich und ungevarlich.
@@ -133,13 +133,13 @@
     </body>
     <back>
       <div>
-        <p>Vorbemerkungen 1546 Dezember 7. Baden. Tagsatzung gemeiner Eidgenossen. Aus dem Abschied: Zur Beilegung des Grenzstreites zwischen <placeName>Luzern</placeName> und der Herrschaft in Freien Ämtern sollen im näch- sten Frühling als Vertreter der sechs Orte die Landvögte der Freien Ämter und der <placeName>Grafschaft</placeName> Baden, ferner Vogt <persName>Imgrund</persName> und der Landschreiber zu Baden zu Augenschein und Marchen- setzung abgeordnet werden (StLU Allg. Absch. N|1. 179 v. – Regest: Eidg. Absch. IV Abt. 1 d 726 Nr 331 u). – 1547 März 28. Baden. Tagsatzung gemeiner Eidgenossen. Aus dem Abschied: Die bereits bestimmten Vertreter der sechs Orte werden auf den 13. April nach <placeName>Hitzkirch</placeName> auf- geboten (StLU Allg. Absch. N|1. 298. – Regest: Eidg. Absch. IV Abt. 1 d 801 Nr 360 u). </p>
+        <p>Vorbemerkungen 1546 Dezember 7. <placeName>Baden</placeName>. Tagsatzung gemeiner Eidgenossen. Aus dem Abschied: Zur Bei- legung des Grenzstreites zwischen Luzern und der Herrschaft in Freien Ämtern sollen im näch- sten Frühling als Vertreter der sechs Orte die Landvögte der Freien Ämter und der <placeName>Grafschaft</placeName> Baden, ferner Vogt <persName>Imgrund</persName> und der Landschreiber zu Baden zu Augenschein und Marchen- setzung abgeordnet werden (StLU Allg. Absch. N|1. 179 v. – Regest: Eidg. Absch. IV Abt. 1 d 726 Nr 331 u). – 1547 März 28. Baden. Tagsatzung gemeiner Eidgenossen. Aus dem Abschied: Die bereits bestimmten Vertreter der sechs Orte werden auf den 13. April nach Hitzkirch auf- geboten (StLU Allg. Absch. N|1. 298. – Regest: Eidg. Absch. IV Abt. 1 d 801 Nr 360 u). </p>
       </div>
       <div>
         <p>Die zwei gleichlautenden Briefe werden von SchuR der Stadt Luzern und für die sechs Orte von AmuR von Stadt und Amt Zug besiegelt. --- die geben sind uf Dornstag nach dem heylen Ostertag 1547. Originale: 1. StAG Urk. Freie Ämter 10. Pergament 24,5(33,5) × 64,5 cm. Beide Siegel hängen zerdrückt. Vorlage des Drucks. - 2. StLU 218/3098. Abschrift: StLU Cod. 1645. 151v ff (Hand 1578). </p>
       </div>
       <div>
-        <p>Bemerkungen Der Grenzverlauf von 1547 entspricht noch demjenigen der Karte des Kantons Luzern 1:25 000 von 1865 Blatt 3 und der älteren Blätter 170-173 des TA 1:25 000 (ausgenommen eine unbedeutende Grenzkorrektur bei Luumatten gegen Ende des 18. Jahrhunderts). Zur Identifizierung der Grenzpunkte: In StLU Akten 12/26 (Unterfasz. ee zu 1785 Juli 21.) finden sich: a) eine sämtliche Grenzpunkte enthaltende undatierte Planskizze der Marchen Schongaus (18. Jahrhundert), b) maßstobgetreue Pläne der Grenze zwischen Schongau und <placeName>Bettwil</placeName> von 1771/85. </p>
+        <p>Bemerkungen Der Grenzverlauf von 1547 entspricht noch demjenigen der Karte des Kantons Luzern 1:25 000 von 1865 Blatt 3 und der älteren Blätter 170-173 des TA 1:25 000 (ausgenommen eine unbedeutende Grenzkorrektur bei Luumatten gegen Ende des 18. Jahrhunderts). Zur Identifizierung der Grenzpunkte: In StLU Akten 12/26 (Unterfasz. ee zu 1785 Juli 21.) finden sich: a) eine sämtliche Grenzpunkte enthaltende undatierte Planskizze der Marchen Schongaus (18. Jahrhundert), b) maßstobgetreue Pläne der Grenze zwischen Schongau und Bettwil von 1771/85. </p>
       </div>
     </back>
   </text>

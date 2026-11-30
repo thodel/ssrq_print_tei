@@ -23,7 +23,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="2017-01-01" to-custom="2017-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -70,7 +70,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ TG I/3–5 (Landeshoheit, Bände 3 bis 5), Nr. 534; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/TG_I_3-5/TG_I_3-5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ TG I/3–5 (Landeshoheit, Bände 3 bis 5), Nr. 534; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/TG_I_3-5/TG_I_3-5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -306,7 +306,7 @@
 <lb/>welche ohrt in herr prelaten von St. Gallen jurisdiction gelegen (wegen ihme
 <lb/>manglender instruction) in handlung zutreten, so wurde dis geschäftt bis auf
 <lb/>anderwertige disposition eingestellt, in zwüschen aber unter ihr hochwürden herr
-<lb/>commendeur Duding und beyder hoch loblichen ständen <placeName>Zürich</placeName> und <placeName>Bern</placeName> herren
+<lb/>commendeur Duding und beyder hoch loblichen ständen <placeName ref="loc000066">Zürich</placeName> und <placeName ref="loc005582">Bern</placeName> herren
 <lb/>ehren gesandten verglichen, daß denen evangelischen die besuchung deß sonn-
 <lb/>täglichenn gottes-diensts vormittag um zehn uhren in der kirchen zu Wupenauw
 <lb/>bewilliget, gleichwohl in der meynung, daß solches ohne hinterung des ca-
@@ -604,13 +604,13 @@
 </p>
         <p><lb/>Kundt und zu wißen seye hiemit, demenach die hochgeachte, wohledle, ge-
 <lb/>strenge, fürsichtige und weise herren, herr Johann Ludwig Hirzel, des rahts von
-<lb/>der freyen wahl hochloblichen <placeName>standts Zürich</placeName>, herr Abrahamb Tscharner, deß
+<lb/>der freyen wahl hochloblichen <placeName ref="loc000066">standts Zürich</placeName>, herr Abrahamb Tscharner, deß
 <lb/>rahts hochloblichen standts Bern, und herr Joseph Ignatius Rüeppli, geweßner
 <lb/>landtammann der landtgraffschafft Thurgeiüw, alle drey von gesambten lob-
 <lb/>lichen des Thurgeiüw regierenden ohrten beyder religionen ehren gesandte, sich
 <lb/>endgesetzten tags zu Frauwenfeld einbefunden, habend sie daselbst mit dem
 <lb/>wohledlen herren, herren Christoff Locher, deß mehreren rahts und dermahlen
-<lb/>obervogt der herrschafft Wynfelden, nahmens hochloblichen <placeName>standts Zürich</placeName>, we-
+<lb/>obervogt der herrschafft Wynfelden, nahmens hochloblichen <placeName ref="loc000066">standts Zürich</placeName>, we-
 <lb/>gen gedachter herrschafft Wynfelden in krafft des neüwerrichteten landtfridens
 <lb/>deß mehreren verhandlet, verglichen und beschloßen, was von einem articul zum
 <lb/>anderen folget.
@@ -1388,7 +1388,7 @@
 <lb/>machen zulassen.
 </p>
         <p><pb facs="1157"/><lb/><placeName>Romishorn</placeName>.
-<lb/>1. Weilen schon in einem vertragsbrieff zwischen loblichen <placeName>standt Zürich</placeName>
+<lb/>1. Weilen schon in einem vertragsbrieff zwischen loblichen <placeName ref="loc000066">standt Zürich</placeName>
 <lb/>und dem herren prelaten zu St. Gallen anno 1588 errichtet, den evangelischen zu
 <lb/>Romishorn die neunte stund des morgens durch das ganze jahr an den sonnta-
 <lb/>gen des gottsdiensts in zu haben gesezt, so werden sie bey solcher stund an sonnta-
@@ -1602,7 +1602,7 @@
     </body>
     <back>
       <div>
-        <p>Die Einführung des vierten Landfriedens in der Landgrafschaft Thurgau liegt in den Händen der beiden im Toggenburger Krieg siegreichen Stände Zürich und <placeName>Bern</placeName>. Als Vertreter der evange- lischen Orte vollziehen Johann Ludwig Hirzel und Abraham Tscharner die Einführung. Die katho- lischen <placeName>Orte</placeName> ernennen als ihren Vertreter den früheren thurgauischen Landammann Joseph Ignaz <persName>Rüepplin</persName> von Kefikon. Bei den Verhandlungen mit dem Bischof und dem Domkapitel von Konstanz, der Stadt Konstanz und den niederen Gerichten der Abtei St. Gallen sowie kleineren Gerichtsherr- schaften wie Eppishausen, Gündelhart u.a. fehlt der katholische Vertreter (vgl. Nr. 534 k und l). Immer wiederkehrende Regelungen der landesfriedlichen Vereinbarungen von 1713 sind die Vergitterung des Chorbereichs, Einbau und Position der Kanzel und des Taufsteins, die Platz- verhältnisse, die Mesmerdienste und deren Entlöhnung in den paritätischen Kirchen mit evange- lischer Mehrheit, die Teilung des Pfrundkapitals und der paritätischen Friedhöfe. Diese Punkte waren vor 1713 häufig Gegenstand von Querelen, so u. a. in <placeName>Berg</placeName>, Neukirch an der Thur und <placeName>Sulgen</placeName>. Besonders lang und hartnäckig wurde versucht, den evangelischen Kirchgängern aus Asperntü, Heiligkreuz, Schönholzerswilen usw. den Besuch der <placeName>Kirche Neukirch an der Thur</placeName> zu verweigern und sie auf den langen Weg nach Bussnang zu zwingen. Eine weitere wichtige Bestim- mung des Landfriedens ist, dass gegen das Mehr der Gemeinde keine Neubürger angenommen werden dürfen, folglich die Gerichtsherrn die Gemeinden nicht mehr majorisieren dürfen, um die Mehrheitsverhältnisse durch die Aufnahme katholischer Neubürger, wie zum Beispiel im St. Pela- gi <placeName>Gottshaus</placeName> geschehen, zu kippen (vgl. StATG 7 30 ff.). </p>
+        <p>Die Einführung des vierten Landfriedens in der Landgrafschaft Thurgau liegt in den Händen der beiden im Toggenburger Krieg siegreichen Stände Zürich und <placeName ref="loc005582">Bern</placeName>. Als Vertreter der evange- lischen Orte vollziehen Johann Ludwig Hirzel und Abraham Tscharner die Einführung. Die katho- lischen <placeName>Orte</placeName> ernennen als ihren Vertreter den früheren thurgauischen Landammann Joseph Ignaz <persName>Rüepplin</persName> von Kefikon. Bei den Verhandlungen mit dem Bischof und dem Domkapitel von Konstanz, der Stadt Konstanz und den niederen Gerichten der Abtei St. Gallen sowie kleineren Gerichtsherr- schaften wie Eppishausen, Gündelhart u.a. fehlt der katholische Vertreter (vgl. Nr. 534 k und l). Immer wiederkehrende Regelungen der landesfriedlichen Vereinbarungen von 1713 sind die Vergitterung des Chorbereichs, Einbau und Position der Kanzel und des Taufsteins, die Platz- verhältnisse, die Mesmerdienste und deren Entlöhnung in den paritätischen Kirchen mit evange- lischer Mehrheit, die Teilung des Pfrundkapitals und der paritätischen Friedhöfe. Diese Punkte waren vor 1713 häufig Gegenstand von Querelen, so u. a. in <placeName>Berg</placeName>, Neukirch an der Thur und <placeName>Sulgen</placeName>. Besonders lang und hartnäckig wurde versucht, den evangelischen Kirchgängern aus Asperntü, Heiligkreuz, Schönholzerswilen usw. den Besuch der <placeName>Kirche Neukirch an der Thur</placeName> zu verweigern und sie auf den langen Weg nach Bussnang zu zwingen. Eine weitere wichtige Bestim- mung des Landfriedens ist, dass gegen das Mehr der Gemeinde keine Neubürger angenommen werden dürfen, folglich die Gerichtsherrn die Gemeinden nicht mehr majorisieren dürfen, um die Mehrheitsverhältnisse durch die Aufnahme katholischer Neubürger, wie zum Beispiel im St. Pela- gi <placeName>Gottshaus</placeName> geschehen, zu kippen (vgl. StATG 7 30 ff.). </p>
       </div>
       <div>
         <p>Original: StAZH C I Nr. 949 a (Editionsvorlage); Papier 22 x 33 cm; Lacksiegel von <persName>Johann</persName> Ludwig Hirzel (rot), Abraham Tscharner (schwarz) und Abt Franziskus von Fischingen (rot); Dorsualnotiz: <orgName>Fischingen</orgName>. – Kopien: StATG 0'08'54, 41–89. StATG 0'08'55, 1263–1316. StATG 0'08'56, 21–46. StATG C 0'2, 2/2, 26–55. </p>

@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="1910-01-01" to-custom="1910-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -59,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 254), Nr. 33; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/1 (Offnungen und Hofrechte. Adlikon bis Bertschikon, S. 254), Nr. 33; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_1/ZH_AF_I_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -67,13 +67,13 @@
     <body>
       <pb n="254" facs="0274"/>
       <div>
-        <p><lb/><persName>Ich Heinrich</persName> Elcher, der zeit burgermeister der <placeName>statt Zürich</placeName>,
+        <p><lb/>Ich <persName>Heinrich</persName> Elcher, der zeit burgermeister der <placeName ref="loc000066">statt Zürich</placeName>,
 <lb/>thun || kundt öffentlich mit disem brieff, daß für mich als einen
 <lb/>burgermeister kommen ist der ehrenvest und weis herr Leonhard
 <lb/><persName>Zimmermann</persName>, || burger zu Zürich und dißmahliger gerichtsherr zu
 <lb/>Altickon,¹ und eröffnet, wie daß von der statt Zürich, als ihrer
 <lb/>grasschafft Kyburg wegen, zu lehen harrührten die von || mein herren
-<lb/>zu Zürich dem herrn hauptman <persName>Russinger</persName> von <placeName ref="loc008438">Basel</placeName> aberkauffte
+<lb/>zu Zürich dem herrn hauptman <persName>Russinger</persName> von <placeName>Basel</placeName> aberkauffte
 <lb/>vesti Altickon sambt dem burghoff und baumgarten, mit aller
 <lb/>richtung und zugehörd, deßgleichen die gericht darzu dienende,
 <lb/>item der theil einer fischentzen, stielle oben an den fridhag an des
@@ -100,7 +100,7 @@
 <lb/>statt Zürich, ihren grasschafften oder herrschafften lehen und nicht
 </p>
         <p><pb facs="0275"/><lb/>empfangen wern, die mir oder dem, so je zu zeiten burgermeister
-<lb/>zu <placeName>Zürich</placeName> ist, fürzubringen und zu offen, alles nach lehensrecht
+<lb/>zu <placeName ref="loc000066">Zürich</placeName> ist, fürzubringen und zu offen, alles nach lehensrecht
 <lb/>getreüwlich und ohngefährlich. Und dessen zu wahrem urkundt hab
 <lb/>ich mein einsiegel öffentlich lassen hencken an disen brieff, der geben
 <lb/>ist den fünfften tag januarii von der gnadenreichen geburt

@@ -29,7 +29,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -79,7 +79,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/3 (Die Rechtsquellen der Stadt Wil, S. 22–24), Nr. 11; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_3/SG_I_2_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/3 (Die Rechtsquellen der Stadt Wil, S. 22–24), Nr. 11; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_3/SG_I_2_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -97,7 +97,7 @@
 </p>
         <p><pb n="23" facs="0072"/><lb/>dyocesis, apud Thuregum<note>In Zürich hielt König Heinrich einen Hofstag.</note> ad nostre maiestatis presentiam accedente ipsoque
 <lb/>suo ac conventus necnon monasterii sui nomine in nostri presentia proponente,
-<lb/>quod licet opidum Wile situm in Thurgoya, dicte dyocesis, pertineret sibi et suo
+<lb/>quod licet opidum Wile situm in <placeName>Thurgoya</placeName>, dicte dyocesis, pertineret sibi et suo
 <lb/>monasterio pleno iure, dive tamen recordacionis Alb[ertus], Romanorum rex, an-
 <lb/>tecessor noster, per aliquos annos ante mortem suam huiusmodi opidum sibi
 <lb/>attractit, advocaciam ipsius opidi sibi nomine imperii improvide usurpando, hu-
@@ -121,17 +121,17 @@
 <lb/>Act[um] et dat[um] Thuregi in domo fratrum Minorum, presentibus venerabi-
 <lb/>libus Gerhardo Constanciensis, Syfr[ido] Curiensis, Gerh[ardo] Basiliensis et
 <lb/>Phyl[lippo] Eystetensis ecclesiarum episcopis, Diethelmo abbate Augie Maioris
-<lb/>nostris principibus, nobilibus viris Walramo de Lutzelemburg germano nostro,
-<lb/>Guidone de Flandria consanguineo nostro, Rud[olfo] de Habsburg tunc advocato
+<lb/>nostris principibus, nobilibus viris <persName>Walramo</persName> de Lutzelemburg germano nostro,
+<lb/>Guidone de Flandria consanguineo nostro, Rud[olfo] de <persName>Habsburg</persName> tunc advocato
 <lb/>provinciali, <persName>Wernhero de Homberg</persName>, Hug[one] de <persName>Monteforti, Hug</persName>[one] de
-<lb/>Pragancia, Hug[one] de <persName>Werdemberg</persName>, <persName>Ottone de Strazberg</persName> comitibus, Eberh[ar-
+<lb/>Pragancia, Hug[one] de <persName>Werdemberg</persName>, Ottone de <persName>Strazberg</persName> comitibus, Eberh[ar-
 <lb/>do] de <persName>Burgelon</persName>, Cunr[ado] de Buzzenang, honorabilibus viris fratre Heinr[ico]
 <lb/>abbate Villariensi aule nostre cancellario, Cunr[ado] preposito Constanciensi,
 <lb/>Rud[olfo] preposito Curiensi, Rumone preposito Augiensi, Alb[erto] de Castello
-<lb/>canonico Constanciensi, necnon strennuis viris Hartm[anno] de <persName>Baldeke</persName>, <persName>Johan</persName>-
+<lb/>canonico Constanciensi, necnon strennuis viris Hartm[anno] de <persName>Baldeke</persName>, Johan-
 <lb/>ne dapifero de Diezzenhoven, Johanne de Bodemen, Dieth. de Kastel, Heinr[ico]
 <lb/>de <persName>Nortemberg</persName> coquinario nostro, Heinr[ico] de <persName>Randeke</persName>, Heinr[ico] de <persName>Wel</persName>-
-<lb/>lemberg, Rud[olfo] de Roschach et Lutoldo pincerna de Landeke pluribusque
+<lb/>lemberg, Rud[olfo] de <persName>Roschach</persName> et Lutoldo pincerna de <persName>Landeke</persName> pluribusque
 <lb/>aliis fidedignis, k[a]ll[e]. maii, anno domini millesimo trecentesimo decimo,
 <lb/>regni vero nostri anno secundo.
 <pb n="24" facs="0073"/></p>
@@ -139,7 +139,7 @@
     </body>
     <back>
       <div>
-        <p>Original: StiASG, JJJ1 Nr. 7; Pergament, 38,5 x 27,5 cm, Falz 5 cm; Majestätsiegel König <persName>Hein</persName>- richs an rot/gelben Seidenfäden, beschädigt. Dorsualnotizen aus 14./15. Jh.: De oppido Wil; aus 15. Jh.: Renovacio regis <persName>Heinrici</persName> super opido in Wyle, quod idem pleno iure ad abbatem spectat. – Abschrift: StiASG, Bd. 110, fol. 176v (15. Jh.); Bd. 114, fol. 112v (um 1500); Bd. 1356, S. 91 f., mit deutscher Übersetzung S. 93 ff. (16. Jh.). </p>
+        <p>Original: StiASG, JJJ1 Nr. 7; Pergament, 38,5 x 27,5 cm, Falz 5 cm; Majestätsiegel <persName>König Hein</persName>- richs an rot/gelben Seidenfäden, beschädigt. Dorsualnotizen aus 14./15. Jh.: De oppido Wil; aus 15. Jh.: Renovacio regis <persName>Heinrici</persName> super opido in Wyle, quod idem pleno iure ad abbatem spectat. – Abschrift: StiASG, Bd. 110, fol. 176v (15. Jh.); Bd. 114, fol. 112v (um 1500); Bd. 1356, S. 91 f., mit deutscher Übersetzung S. 93 ff. (16. Jh.). </p>
       </div>
       <div>
         <p>Klosterdruck: StAASG, Rubr. 82, Fasz. 2; ebd. Bd. 2, S. 11, und Bd. E 1221, S. 2. – Druck: UBSG Bd. 3, Nr. 1190, S. 368; MGH Constitutiones Bd. 4/1, Nr. 356, S. 304; QSG Neue Folge I. Abt. Chroniken, Bd. 7/1a, S. 483; Chart. Sang. Bd. 5, Nr. 2748, S. 182 f. – Regesten: REC Bd. 2, Nr. 3526, S. 70; TUB Bd. 4, Nachtrag Nr. 69, S. 865, und Bd. 7, Nachtrag Nr. 46, S. 844; UBZH Bd. 13, Nr. 3041a, S. 137 f.; QW Bd. 1/2, Nr. 542; UB südl. SG, Bd. 2, Nr. 1041, S. 206. </p>

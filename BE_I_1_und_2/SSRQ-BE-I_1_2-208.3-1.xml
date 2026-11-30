@@ -23,7 +23,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -42,6 +42,9 @@
         <msDesc>
           <head>Vmb das fleisch zuͦ schetzent</head>
           <msContents>
+            <summary xml:lang="de">
+              <p>Die vom Rate zusammen mit den Meistern der obern und der untern ss Fleischschal festgesetzten Verkaufspreise des Fleisches sind für die Jahre</p>
+            </summary>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
@@ -56,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/1–2 (Das Stadtrecht von Bern I und II, S. 569), Nr. 208; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_1_und_2/BE_I_1_und_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/1–2 (Das Stadtrecht von Bern I und II, S. 569), Nr. 208; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_1_und_2/BE_I_1_und_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -102,9 +105,6 @@
         <p><lb/>Bl. 274–282a 208. Vmb das fleisch zů schetzent
 <lb/>1436–1474
 </p>
-        <p><lb/>Die vom Rate zusammen mit den Meistern der obern und der untern ss
-<lb/>Fleischschal festgesetzten Verkaufspreise des Fleisches sind für die Jahre
-</p>
         <p><pb n="569" facs="0617"/><lb/>1436–1457 und 1459–1474 eingetragen. Danach ist die Taxation in den Jahren
 <lb/>1436–38, 1440–43, 1448, 1452–54, 1459–60, 1462–63, 1465, 1467, 1469, 1470
 <lb/>bis 1471 zweimal jährlich vorgenommen worden, in den übrigen Jahren einmal.
@@ -112,7 +112,36 @@
 <lb/>einige Beispiele.
 <lb/>Anno domini etc. xxxvI° an sant Ulrich abent wart das fleisch ge-
 <lb/>schetzt als hienach stat:
-<lb/>vrfuris . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+<lb/>vrfuris . . . . . . . vmb VII d
+<lb/>schåfins . . . . . . . » VI d
+<lb/>rintfleisch . . . . . . » V d
+<lb/>geissis . . . . . . . » V d
+<lb/>bugkis . . . . . . . » V d
+<lb/>swinis . . . . . . . » VI d
+<lb/>Meister in der obren schal: <persName>Hentzman</persName> Tschatlan, Bernhart <persName>Symon</persName>,
+<lb/><persName>Gylían Brösemlí</persName> vnd <persName>Peter Wilading</persName>.
+<lb/>Meister in der nidren schal: Hans von Fifers, <persName>Hans Gisenstein</persName>. |
+<lb/>Anno xxxvI an sant Michels tag wart das fleisch geschetzet zú den 11 139
+<lb/>Barfüßen:
+<lb/>vrfuris . . . . . . . vmb VII
+<lb/>schefis . . . . . . . » VI
+<lb/>rintfleisch . . . . . . » V
+<lb/>geissins. . . . . . . » V
+<lb/>buckis . . . . . . . » V
+<lb/>swinis . . . . . . . » VI
+<lb/>Anno domini M° CCC° XLII° die Mercury que fuerat xviiiª dies Julii
+<lb/>von des schiessens wegen, vmb daz man dz fleisch dester besser hett, ward
+<lb/>das fleisch also spatt im jar geschetzet, vnd warend meister desselben jars in
+<lb/>der obren schal; Heintzman Tschachtlan, <persName>Cünrat Horwer</persName>, Peter Wilading,
+<lb/><persName>Ülli</persName> Hofman; in der nidren schal: Peter Héchler vnd Peter Eberscher.
+<lb/>vrforins . . . . . . . ze VII
+<lb/>schåffins . . . . . . . ze VI
+<lb/>rintfleisch . . . . . . . ze VI
+<lb/>geissins . . . . . . . ze V
+<lb/>bügkins . . . . . . . ze V
+<lb/>swinins. . . . . . . ze VI
+<lb/>Item eodem supra dicto anno die vero xxxiiii Septembris ward das
+<lb/>fleisch geschetzet als hie nach statt:
 </p>
         <p><pb facs="0618"/><lb/>vrforins … ze VII
 <lb/>schäffins … ze VI

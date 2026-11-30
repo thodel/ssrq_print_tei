@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="1945-01-01" to-custom="1945-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -59,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 505–507), Nr. 135m; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 505–507), Nr. 135m; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -89,7 +89,7 @@
 <lb/>gelicher wise, als wir des gewalt haben und wir dz tün mugen nach
 <lb/>ünser pfandbriefs sag, und als ob si in dem selben pfandbrief mit
 <lb/>irem namen verschriben stünden.
-<lb/>So dann, als wir von <persName ref="per026001">Ulrich Klingelfüs von Baden</persName> die vogtye ze
+<lb/>So dann, als wir von <persName ref="per026001">Ulrich Klingelfüs</persName> von <placeName>Baden</placeName> die vogtye ze
 <lb/>Baden, als si an den Stein ze Baden gehört, zu ünsern handen auch
 <lb/>gelöset haben“ um 600 Gulden, „die selben vogtye mit aller zugehört
 <lb/>haben wir ünsern eidgnoszen von Bern auch gunnen und erloupt, mit
@@ -98,7 +98,7 @@
 <lb/>erlouben haben, das si an der selben vogty die reichtung und nütz
 <lb/>haben sullen, die ouch wir da haben ungefarlich“, alles „umb ir anzal
 <lb/>des geltes, so inen da von gebürt ze geben“ wofür die Berner die
-<lb/><placeName>Stadt Zürich</placeName> „mit irem brief versorget“ haben. Dabei wurde vereinbart:
+<lb/><placeName ref="loc000066">Stadt Zürich</placeName> „mit irem brief versorget“ haben. Dabei wurde vereinbart:
 <lb/>[1.] „was nu oder hie nach umb dis verpfandung und in diser
 <lb/>sach, umb welich stuk je dann dz ist, die selben unser eidgnoszen
 <lb/>von Bern, ander iro und unser eidgnoszen, dien wir ouch dis ver-
@@ -143,10 +143,10 @@
         <p><hi rend="sup">1)</hi> Sic! <hi rend="sup">2)</hi> Pfandbrief vom 22. Juli 1415 (St. Zürich, Stadt und Landschaft Nr. 596; gedruckt in „Urk. des Stadtarchivs Baden im Aargau“ hsg. Fr. E. Welti 1896 I 296 Nr. 340). </p>
       </div>
       <div>
-        <p>Original: St. Fach Argau. Pergament 57 × 31,5 und Falz 5 cm. Das grose Siegel der <placeName>Stadt Zürich</placeName> hängt, wenig beschädigt. Druck: Eidg. Absch. I 352, Beilage Nr. 49 B. Als Beilage Nr. 49 A ist aaO. 351 die 5 Urkunde vom gleichen Tag über den Eintritt der Orte <placeName>Luzern</placeName>, <placeName>Schwyz</placeName>, <placeName>Unterwalden</placeName>, <placeName>Zug</placeName> und <placeName>Glarus</placeName> abgedruckt; diese Orte wurden in die Mitberechtigung auch der Pfandschaften um die Städte <placeName>Bremgarten</placeName>, <placeName>Mellingen</placeName> und <placeName>Sursee</placeName> aufgenommen. Vgl. auch aaO. 156 Nr. 347. </p>
+        <p>Original: St. Fach Argau. Pergament 57 × 31,5 und Falz 5 cm. Das grose Siegel der <placeName ref="loc000066">Stadt Zürich</placeName> hängt, wenig beschädigt. Druck: Eidg. Absch. I 352, Beilage Nr. 49 B. Als Beilage Nr. 49 A ist aaO. 351 die 5 Urkunde vom gleichen Tag über den Eintritt der Orte <placeName>Luzern</placeName>, <placeName>Schwyz</placeName>, <placeName>Unterwalden</placeName>, <placeName>Zug</placeName> und <placeName>Glarus</placeName> abgedruckt; diese Orte wurden in die Mitberechtigung auch der Pfandschaften um die <placeName>Städte Bremgarten</placeName>, <placeName>Mellingen</placeName> und <placeName>Sursee</placeName> aufgenommen. Vgl. auch aaO. 156 Nr. 347. </p>
       </div>
       <div>
-        <p>Bemerkung: Unter dem 5. Februar 1416 quittieren Burgermeister und Räte der Stadt Zürich dem Schultheissen, den Räten und Burgern zu Bern für 500 „güter Rinescher 10 guldin von der verpfandung wegen als umb die vesti, die statt ze <placeName>Baden</placeName> und auch von wegen der vogty, so wir von <persName ref="per026001">Ulrich Klingelfüß von Baden</persName> gelöstet hand“ (Original St. Fach Argau, Pergament 26,2 × 14,7 und Falz 3,6 cm; das kleine Siegel der Stadt Zürich hängt, wenig beschädigt). Die übrigen Orte bezahlten (nach Eidg. Absch. I 157 Bem. A zu Nr. 347) je 767 Gulden an Zürich wegen des größern Umfangs der ihnen eingeräumten Rechte. </p>
+        <p>Bemerkung: Unter dem 5. Februar 1416 quittieren Burgermeister und Räte der Stadt Zürich dem Schultheissen, den Räten und Burgern zu Bern für 500 „güter Rinescher 10 guldin von der verpfandung wegen als umb die vesti, die statt ze <placeName>Baden</placeName> und auch von wegen der vogty, so wir von <persName ref="per026001">Ulrich Klingelfüß</persName> von Baden gelöstet hand“ (Original St. Fach Argau, Pergament 26,2 × 14,7 und Falz 3,6 cm; das kleine Siegel der Stadt Zürich hängt, wenig beschädigt). Die übrigen Orte bezahlten (nach Eidg. Absch. I 157 Bem. A zu Nr. 347) je 767 Gulden an Zürich wegen des größern Umfangs der ihnen eingeräumten Rechte. </p>
       </div>
     </back>
   </text>

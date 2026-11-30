@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="1899-01-01" to-custom="1899-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -40,6 +40,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" from-custom="1481-01-01" to-custom="1481-12-31" calendar="julian">1481-08-01</origDate>
@@ -50,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/2.1 (Das Stadtrecht von Baden, S. 117), Nr. 66; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_2.1/AG_I_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/2.1 (Das Stadtrecht von Baden, S. 117–118), Nr. 66; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_2.1/AG_I_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -78,11 +87,29 @@
 <lb/>opido Baden propter aliquod crimen per dictamen iustitie | decollatos
 <lb/>aqua suffocatos^1 vel quovis alio mortis genere condemnatos^1 eorumque
 </p>
+        <p><pb n="118" facs="0142"/><lb/>corpora in terra confecrata | vel in cimiterio aliquo, dum faltem
+<lb/>peccata fua fideliter et deoute corde contriti et ore confeffi fuerint, |
+<lb/>humari et fepeliri poffint et valeant, alio canonico non obftante,
+<lb/>auctoritate noftra plenam et liberam damus et concedimus | in domino
+<lb/>facultatem et licentiam per prefentes, prefentibus ipfis vsque ad
+<lb/>reuocationem noftram fpetialem duraturis. In quorum | omnium tefti-
+<lb/>monium et robur prefentis conceffionis, litteras prefentes inde fieri
+<lb/>et figilli noftri epifcopalis iuffimus et fecimus | appenfione communiri.
+<lb/>Datum in aula noftra Conftantienfi anno domini millefimo qua-
+<lb/>dringentefimo octuagefimo | primo, die prima augusti, indictione
+<lb/>decima quarta.
+<lb/>Rt. xsi dn.
+<lb/>Auf dem Falz rechts: ad mandatum domini | <persName>Cunradus Refch</persName>
+<lb/>notarius | foripfit.
+</p>
       </div>
     </body>
     <back>
       <div>
         <p>^1 sic! </p>
+      </div>
+      <div>
+        <p>Original: Perg., 34 : 20,4 cm (incl. 6,8 cm Falz), im StABaden: Urk. 850. Siegel: am Pergamentftrifen hängt, sehr beschädigt, das bifchöfliche Siegel, das Siegelbild ist zerftört, von der Umfchrift ist noch vorhanden: . . . Otto . dei . et . aplice . . . . . . fed . . . grā . epus . etce conftam . In dorfo: Conr gāb vidit. Abschrift: Kopialbuch II 233. Druck: UBaden S. 871 f. Regest: Arch. f. Schw. Gesch. II 143. Vgl. Argovia I 85. Fricker, l. c. S. 557. Mit dieser Urkunde übereinftimmende Briefe stellen aus 1) Bischof Thomas von Konstanz, d. d. 1493, 9. II. StABaden Urk. 955; 2) Bischof Hugo von Konstanz, d. d. 1498, 25 4. IV. StABaden Urk. 1020. </p>
       </div>
     </back>
   </text>

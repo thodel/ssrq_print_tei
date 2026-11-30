@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="1976-01-01" to-custom="1976-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -50,7 +50,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/8 (Die Freien Ämter I: die Landvogteiverwaltung bis 1712, S. 146–54), Nr. 53; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_8/AG_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/8 (Die Freien Ämter I: die Landvogteiverwaltung bis 1712, S. 146–54), Nr. 53; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_8/AG_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -59,8 +59,8 @@
       <pb n="146" facs="0154"/>
       <div>
         <p><pb n="53" facs="0155"/><lb/>endt ze bringen, deßhalben ein andern tag verrüumpt und angesähen, namlichen uf Sun-
-<lb/>tag nach Allerheiligen [= 3. November] zu Mury an der herberg zu sinde, und söllend unser
-<lb/>Eydtnossen von Zürich und <placeName>Lucern</placeName> ir botschaft in unserm namen dahin abfertigen und
+<lb/>tag nach Allerheiligen [= 3. November] zu <placeName>Mury</placeName> an der herberg zu sinde, und söllend unser
+<lb/>Eydtnossen von Zürich und Lucern ir botschaft in unserm namen dahin abfertigen und
 <lb/>mit hylf deß landtvogts zu endt bringen (StAG 4274. 8. – Regest: Eidg. Absch. IV Abt. 1 b
 <lb/>1408 Nr 753 a und d).
 </p>
@@ -70,8 +70,8 @@
 <lb/>faltigkeyt, gott des vaters, des suns und des heyligen geystes. Amen<note>b 1383 Nr 739 p). Die Badener Tagssatzung vom 4. Septem- ber 1532 beauftragte den gleichen Landvogt, einen Tag zu organisieren (StLU Allg. Absch. I/2. 504 v. – Regest: Eidg. Absch. IV Abt. 1 b 1400 Nr 749 z). – Dem Originalabschied des Mannlehentags der sechs Orte zu Muri vom 30. September 1532 entnehmen wir noch folgende Tatsachen: Erstlich weißt jeder bott sine herren und obern zù berichten, wie dann etlich lächenlüt ire lächenhöf beschwert und versetzt mit jàrlicher gült und selgräten, des aber wir, die botten, vermeint, sy nit gewalt gehebt, sondern sy die lächenhöf billichen widerum ledigen söllend. Und so aber sy sich deß erklagend, das inen sölchs nit vermöglich sye, sondern was not sy anstiesse, so sy niitt darauf entlechen söltend, deß wärend sy gròßlich beschwärtd. Da die Boten ohne Instruktionen sind, sollen sie es ihren Obrigkeiten unterbreiten. – – – Und diewyl dann die lächenlüt mit all erschinen, darum dann von nöten, die sach zà</note>.
 <lb/>Da es der menschlichen Vergeslichkeit wegen notwendig ist, für die Nach-
 <lb/>kommen Dinge, die im Gedächtnis behalten werden sollen, schriftlich festzu-
-<lb/>halten, wird mit vorliegendem Buch wie folgt geoffnet: Die Orte <placeName>Zürich</placeName>, Lu-
-<lb/>zern, <placeName>Uri</placeName>, <placeName>Schwyz</placeName>, <placeName>Unterwalden</placeName>, <placeName>Zug</placeName> und <placeName>Glarus</placeName> besitzen als rechte Ober-
+<lb/>halten, wird mit vorliegendem Buch wie folgt geoffnet: Die Orte <placeName ref="loc000066">Zürich</placeName>, Lu-
+<lb/>zern, <placeName>Uri</placeName>, Schwyz, <placeName>Unterwalden</placeName>, <placeName>Zug</placeName> und <placeName>Glarus</placeName> besitzen als rechte Ober-
 <lb/>herren der gemeinen Fryen Ämtern der herschaft und vogtye in <placeName>Ergôw</placeName>
 <lb/>mit ihren Zugehörden etliche Freiheiten, Nutzungen, Rechte und jährliche
 <lb/>Einkünfte, darzu etliche manlechenhöf, wie dan sölches alles von der
@@ -89,7 +89,7 @@
 <lb/>ertzengelß tag sancte Michaelis, was der 29 tag des manotz Septembris<note>29. September ist nähere Bezeichnung des Michelstags und nicht Tagesdatierung.</note>
 <lb/>1532.
 <lb/>Dem Tag wohnen bei: Je ein Vertreter der sechs Orte Zürich, Luzern,
-<lb/>Schwyz, Unterwalden, Zug und Glarus<note>Uri gehörte zwar zu den sieben regierenden Orten in Freien Ämtern (siehe Nr 50), wurde jedoch zu diesem Geschäft offenbar noch nicht beigezogen.</note>, ferner <persName>Konrad Nußbaumer von Zug</persName>,
+<lb/>Schwyz, Unterwalden, Zug und Glarus<note>Uri gehörte zwar zu den sieben regierenden Orten in Freien Ämtern (siehe Nr 50), wurde jedoch zu diesem Geschäft offenbar noch nicht beigezogen.</note>, ferner <persName>Konrad Nußbaumer</persName> von Zug,
 </p>
         <p><pb n="148" facs="0156"/><lb/><hi rend="italic">Landvogt in Freien Ämtern, und <persName>Jacob Kolin</persName>, Stadtschreiber von Zug, beide</hi>
 <lb/><hi rend="italic">von den Standesboten beigezogen.</hi>
@@ -115,7 +115,7 @@
 <lb/>herren der Eydtgnoszen oder ires landtvogts gunst, wüssen und verwilli-
 <lb/>gung.
 <lb/>5. Wo ouch geschwisterig ein lechenhof oder güter miteinandern zů lechen
-<lb/>enpfachen wellend, oder ein gemeind, ein gotzhuß, ein statt oder ein dorf,
+<lb/>enpfachen wellend, oder ein gemeind, ein gotzhuß, ein statt oder ein <placeName ref="loc013133">dorf</placeName>,
 <lb/>diesselbigen söllend ein thrager gāben, der darum gelüpt und gehorsame
 <lb/>thūge, wie ein anderer lechenman, und sol ouch dasselb lechen bestan, die-
 <lb/>wyl derselbig thrager lebt oder diewyl er trager sin wyl.
@@ -157,13 +157,13 @@
 <lb/>Matten, 18 Jucharten Acker; Althäusern (5 Höfe): 5 Häuser etc., 88 Mannwerk Matten,
 <lb/>225 Jucharten Acker, 24 Mannwerk Weide, zwei Waldanteile; Aristau (3 Höfe): 3 Häuser
 <lb/>etc., 54 Mannwerk Matten, 148 Jucharten Acker, 13 Mannwerk Weide, zwei Waldanteile<note>Bemerkung des Urbars: Nur die Vogtzinse sind Lehen der Eidgenossen; das Eigentum an den Höfen gehört dem Kloster Muri.</note>. –
-<lb/>f) zu Althäusern allein: 8 Mütt Roggen und 5 Hühner vom Hof der Meyer (Haus etc., 20
+<lb/>f) zu <placeName>Althäusern</placeName> allein: 8 Mütt Roggen und 5 Hühner vom Hof der Meyer (Haus etc., 20
 <lb/>Mannwerk Matten, 54 Jucharten Acker).
 <lb/>3. Mannlehen im Amt Meienberg<note>Amt Meienberg: Südlichstes Amt der Freien Ämter.</note>: zu Wallenschwil<note>Wallenschwil (AG Gde Beinwil, Bez. Muri).</note> (Twing Muri): 13 Mütt Roggen,
 <lb/>13 ß und von jeder Feuerstätte 1 Huhn Vogtzins von 14 Hofgütern.
 <lb/>4. Mannlehen im Amt Bettwil<note>Bettwil, Amt und Dorf (AG Bez. Muri).</note>: zu Bettwil: der halbe Zehnt.
 <lb/>5. Mannlehen im Amt Hitzkirch<note>Amt Hitzkirch: Westlichstes Amt der Freien Ämter.</note>: a) die halbe Burg Heidegg<note>Heidegg, Burg (LU Gde Gelfingen, Amt Hochdorf).</note> mit Zugehörden: 3 Juchar-
-<lb/>ten Reben an der Burghalde, der halbe Teil des Richensees<note>Der Richensee: Baldeggersee im Luzerner Seetal.</note>, der Hof zu Ober-Klotisberg,
+<lb/>ten Reben an der Burghalde, der halbe Teil des Richensees<note>Der Richensee: Baldeggersee im Luzerner Seetal.</note>, der <placeName>Hof</placeName> zu Ober-Klotisberg,
 <lb/>ein Teil des Hofs zu Unter-Klotisberg<note>Ober-Klotisberg (LU Gde Sulz), Unter-Klotisberg (LU Gde Gelfingen, beide Amt Hochdorf).</note>, Twing und Bann zu Gelfingen<note>Gelfingen (LU Amt Hochdorf).</note> und Altwis<note>Altwis (LU Amt Hochdorf).</note>. –
 <lb/>b) der obere Turm zu Richensee<note>Burg «Grünenberg» (LU Gde Hitzkirch).</note> mit dem Bifang (Zins: 3 Mütt Kernen), einem Viertel des
 <lb/>Zehnten zu Ermensee<note>Ermensee (LU Amt Hochdorf).</note> und allen weiteren Zugehörden. – c) zu Gelfingen: Haus, Hofstätte
@@ -174,7 +174,7 @@
 <lb/>Matten (das Römergüetli). – i) zu Aesch<note>Aesch (LU Amt Hochdorf).</note>: 1½ Jucharten Acker; zwei Äcker; des Zimmer-
 <lb/>manns Hof (Haus etc., 22 Mannwerk Matten, 54 Jucharten Acker, ca. 15 Jucharten Wald,
 </p>
-        <p><pb n="53" facs="0159"/><lb/>ein Bühl). – k) zu Altwis: 1 Schuppose. – l) zu Müswangen<note>Müswangen (LU Amt Hochdorf).</note> und <placeName>Hämikon</placeName>: 5 Viertel
+        <p><pb n="53" facs="0159"/><lb/>ein Bühl). – k) zu <placeName>Altwis</placeName>: 1 Schuppose. – l) zu Müswangen<note>Müswangen (LU Amt Hochdorf).</note> und <placeName>Hämikon</placeName>: 5 Viertel
 <lb/>2 Vierling 2 Mägli Kernen Vogtzins von 5 Gütern. – m) zu Müswangen allein: des Römers
 <lb/>Hof: Haus etc., 12 Mannwerk Matten, 6 Jucharten Acker; Teile eines zerfallenen Hofes:
 <lb/>4 Mannwerk Matten, 4½ Jucharten Acker; einige Einzelparzellen: 1 Maulbletzli, 1 Bünten,
@@ -197,8 +197,8 @@
 <lb/>Jucharten Acker; 1 Müll Kernen von des Geimlers Hof oberhalb Niederwil (Steckhof mit Zu-
 <lb/>gehören); 5½ Müll Kernen vom Tavernengut: Haus etc., ca. 3 Mannwerk Matten, 19 Juchar-
 <lb/>ten Acker. – b) zu Tägerig<note>Tägerig (AG Bez. Bremgarten). 47 Amt Wohlenschwil/Büblikon: Nördlichstes Amt der Freien Ämter, Teil des Niederamts.</note>: des Cunen Gut: Haus etc., 6 Mannwerk Matten, 47 Jucharten
-<lb/>Acker (Zins: 6 Müll Kernen); das Dorf Tägerig mit Gericht, Twing und Bann; eine Matte
-<lb/>bei <placeName>Mellingen</placeName>; ein kleiner Hof: Haus etc., 2½ Mannwerk Matten, 18 Jucharten Acker.
+<lb/>Acker (Zins: 6 Müll Kernen); das <placeName ref="loc013133">Dorf</placeName> Tägerig mit Gericht, Twing und Bann; eine Matte
+<lb/>bei Mellingen; ein kleiner Hof: Haus etc., 2½ Mannwerk Matten, 18 Jucharten Acker.
 <lb/>11. Mannlehen im Amt Wohlenschwil/Büblikon<note>[1641: Zusammenzug in Regestenform]), sondern auch eine Reihe von Mannlehen, die in der Folge beim Wechsel der Leheninhaber von den jeweils regie- renden Landvögten als Vertretern der Obrigkeiten neu zu Lehen genommen werden mußten. Die bei Neubelehungen anfallenden Ehrenschatze gehörten ursprünglich zum Einkommen der Landvögte, seit dem Ende des 16./Anfang des 17. Jahrhunderts zu den Einkünften der Land- vögte und der Landschreiber, waren somit nicht in den jährlichen Amtsrechnungen auszuwei- sen. 2. Vorgeschichte der Entstehung des Mannlehenurbars und der schriftlichen Fixierung des Lehenrechts: Das Lehenwesen in Freien Ämtern beschäftigte die regierenden Orte schon gegen Ende des 15. Jahrhunderts: Anlässlich der Badener Jahrechnungs-Tagssatzung vom 7. Juni 1495 wurde beschlossen, das ein vogt zù Baden alle lechen in der grafschaft Baden lichen und ein vogt im Waggental alle lechen, so im Waggental ligent, lichen solle; und sol dhei- ner dem ander in seiner vogty dheim lechen lichen. – – – (StAG 4116, 150). – Die Situation nach dem Kappelerkrieg mit der im Landfrieden von 1531 festgelegten teilweisen Vorherrschaft der katholischen fünf Orte in den Freien Ämtern (siehe Nr 48) rief nach einer rudimentären Neuregelung der Verwaltung dieser Landschaft. In erster Linie kümmerte man sich dabei um die bisher vernachlässigten Mannlehen. Schon anlässlich der Badener Tagssatzung vom 23. Juli 1532 beantragte der Landvogt in Freien Ämtern, einen Lehentag abzuhalten, sämt- liche Lehen zu erneuern und in ein Buch einschreiben zu lassen (StLU Allg. Absch. I/2. 471 v. – Regest: Eidg. Absch. IV Abt.</note>: a) zu Büblikon<note>Büblikon (AG Gde Wohlenschwil, Bez. Baden).</note>: die drei Höfe der
 <lb/>Hüpscher, entstanden aus dem Hüpscherhof und einem Teil des Hofguts: 3 Häuser etc., 25
 <lb/>Mannwerk Matten, 195½ Jucharten Acker; der andere Teil des Hofguts: Haus etc., ca. 4½
@@ -224,7 +224,7 @@
         <p><hi rend="sup">51</hi> Direkte Übernahme aus Nr 155 b Ziffer 3 (Verwaltungsreform 1637). <hi rend="sup">52</hi> Im Lehenrecht von 1532 unter Ziffer 3 eingestellt (siehe vorn). </p>
       </div>
       <div>
-        <p>1. Spätere Mannlehenbücher wurden am 17. Juni 1595 (StAG 4298. Ziffer 9 des Lehenrechts durchgestrichen) und am 17. Juni 1630 (StAG 4299. Ziffer 9 des Lehenrechts fehlt; die Bestimmungen der Verwaltungsreform von 1637 über das Mannlehenrecht [siehe Nr 155 b Ziffer 3] sind nachgetragen) errichtet. 2. 1651 März 1. Neues Mannlehen-Urbar der Freien Ämter (StAG 4301). Gleiche Schrift, gleiches Papier, gleiches Format und gleicher Einband wie das zweite Verwaltungsurbar der Freien Ämter vom 8. Februar 1651 (StAG 4981, siehe Nr 173 a). Der Band enthält, neben der von Landschreiber <persName>Beat Jakob Zurlauben</persName> unterzeichneten Einleitung, das zum Teil neu formulierte Lehenrecht (siehe unten), die Bestimmungen über die Mannlehengüter der Ver- waltungsreform von 1637 (siehe Nr 155 b Ziffer 3) und die Aufzählung der Mannlehengüter. Die Beschreibung des Bandes findet sich in Nr 173 b. – Das Lehenrecht von 1651: Zu vorderste aber sollen einem jedern lechenman, so ein lechen empfachern will, dißere nachfolgende artickhel, so er zue halten schuldig, vorgeöffnet werden: 1. Deß ersten, wo einer ein hof, güeter, kernengült oder welcherey stuckh die lechen sind, deren syent vill oder wenig, zue einem manlechen empfachern wölte, derselbig soll deß ersten schweren einen eidt leiblich zue gott undt den heiligen mit aufgehabten fingern undt gelehrten worten einem landtvogt innamen meiner herren der Eydtgnoßen, treiw undt wahrheit zue leisten, auch gehorsamb undt gewärtig zue sin, so dickh undt vill man ihn darumb erfordert. – 2. Deß- gleichen, wo einer vernäm, daß den genannten meinen herren den Eydtgnoßen an ihrer freyheit, gerechtigkeitt undt manlechenschaft wölte abhahn, solches bey diser glüpt undt eydtspflicht anzuzeygen undt alda nützit zue verscheinen laßen, sofehr undt ihm daß zue wißen ist. – 3. Welcher auch ein manlechen empfachet oder inhat, derselbig soll auch bey seiner glüpt daß lechen in keinen weg beschwären oder nützit darauf entlehnen, auch die in keinen weg von einandere zertheilen ohne meiner herren der Eydtgnoßen oder ihres landtvogts gunst, wißen undt verwiligung. – 4. Wo auch geschwistergit ein lechenhof oder güeter miteinandere empfachern wöllent, oder ein gmeindt, ein gottshauß, ein statt oder ein dorf, dieselben sollent ein trager geben, der darumb glüpt undt gehorsambe thue, wie ein ander lechenmann, undt soll auch dasselb lechen bsthahn, dißweil derselbig trager lebt oder dißwyl er trager sein will. – 5. Wo auch ein lechenmann oder trager abgeht oder sonst nit mehr trager sein welte, soll man dieselbigen lechengüeter widerumb von einem landtvogt empfachern noch manlechens recht, sich undt gewohnheit undt alda einem vogt hulde thuen, wie vorschriben ist, undt daß lechen von dem landtvogt lösen umb ein bescheidtnen ehrschatz, alß er dann solches an ihme finden mag, wie hernach zue se- chen ist, undt verbleibt solcher ehrschatz einem landtvogt undt landtschreiber, wie von altem hero. – 6. Dan ob solich lëchen dheinst nit empfangen wurd in jähfrist von dem vogte, under dem sy gefallen werent, alßdann weren dieselbigen manlechen, stuckh undt güeter zue handen meiner herren der Eydtgnoßen von siben ohren frey ledig eigen heim- gefallen. – 7. Es soll auch jeder trager, so genambset wirdt, darzue gnuegsamb ein ehrlicher unverlümbter mann, der bim landt sye, der den eydt thuen, halten undt dem lechenherren gewärtig sein könne<hi rend="sup">51</hi>. – 8. Insonderheit alleß daß zue halten undt zue thuen, so ein lechen- mann seinem herren undt dem lechen von rechts wegen ze thuen schuldig undt pflichtig ist, ungeforlich<hi rend="sup">52</hi> (StAG 4301. – Gleichzeitige Abschrift: StAG 4300). </p>
+        <p>1. Spätere Mannlehenbücher wurden am 17. Juni 1595 (StAG 4298. Ziffer 9 des Lehenrechts durchgestrichen) und am 17. Juni 1630 (StAG 4299. Ziffer 9 des Lehenrechts fehlt; die Bestimmungen der Verwaltungsreform von 1637 über das Mannlehenrecht [siehe Nr 155 b Ziffer 3] sind nachgetragen) errichtet. 2. 1651 März 1. Neues Mannlehen-Urbar der Freien Ämter (StAG 4301). Gleiche Schrift, gleiches Papier, gleiches Format und gleicher Einband wie das zweite Verwaltungsurbar der Freien Ämter vom 8. Februar 1651 (StAG 4981, siehe Nr 173 a). Der Band enthält, neben der von <persName>Landschreiber Beat Jakob Zurlauben</persName> unterzeichneten Einleitung, das zum Teil neu formulierte Lehenrecht (siehe unten), die Bestimmungen über die Mannlehengüter der Ver- waltungsreform von 1637 (siehe Nr 155 b Ziffer 3) und die Aufzählung der Mannlehengüter. Die Beschreibung des Bandes findet sich in Nr 173 b. – Das Lehenrecht von 1651: Zu vorderste aber sollen einem jedern lechenman, so ein lechen empfachern will, dißere nachfolgende artickhel, so er zue halten schuldig, vorgeöffnet werden: 1. Deß ersten, wo einer ein hof, güeter, kernengült oder welcherey stuckh die lechen sind, deren syent vill oder wenig, zue einem manlechen empfachern wölte, derselbig soll deß ersten schweren einen eidt leiblich zue gott undt den heiligen mit aufgehabten fingern undt gelehrten worten einem landtvogt innamen meiner herren der Eydtgnoßen, treiw undt wahrheit zue leisten, auch gehorsamb undt gewärtig zue sin, so dickh undt vill man ihn darumb erfordert. – 2. Deß- gleichen, wo einer vernäm, daß den genannten meinen herren den Eydtgnoßen an ihrer freyheit, gerechtigkeitt undt manlechenschaft wölte abhahn, solches bey diser glüpt undt eydtspflicht anzuzeygen undt alda nützit zue verscheinen laßen, sofehr undt ihm daß zue wißen ist. – 3. Welcher auch ein manlechen empfachet oder inhat, derselbig soll auch bey seiner glüpt daß lechen in keinen weg beschwären oder nützit darauf entlehnen, auch die in keinen weg von einandere zertheilen ohne meiner herren der Eydtgnoßen oder ihres landtvogts gunst, wißen undt verwiligung. – 4. Wo auch geschwistergit ein lechenhof oder güeter miteinandere empfachern wöllent, oder ein gmeindt, ein gottshauß, ein statt oder ein <placeName ref="loc013133">dorf</placeName>, dieselben sollent ein trager geben, der darumb glüpt undt gehorsambe thue, wie ein ander lechenmann, undt soll auch dasselb lechen bsthahn, dißweil derselbig trager lebt oder dißwyl er trager sein will. – 5. Wo auch ein lechenmann oder trager abgeht oder sonst nit mehr trager sein welte, soll man dieselbigen lechengüeter widerumb von einem landtvogt empfachern noch manlechens recht, sich undt gewohnheit undt alda einem vogt hulde thuen, wie vorschriben ist, undt daß lechen von dem landtvogt lösen umb ein bescheidtnen ehrschatz, alß er dann solches an ihme finden mag, wie hernach zue se- chen ist, undt verbleibt solcher ehrschatz einem landtvogt undt landtschreiber, wie von altem hero. – 6. Dan ob solich lëchen dheinst nit empfangen wurd in jähfrist von dem vogte, under dem sy gefallen werent, alßdann weren dieselbigen manlechen, stuckh undt güeter zue handen meiner herren der Eydtgnoßen von siben ohren frey ledig eigen heim- gefallen. – 7. Es soll auch jeder trager, so genambset wirdt, darzue gnuegsamb ein ehrlicher unverlümbter mann, der bim landt sye, der den eydt thuen, halten undt dem lechenherren gewärtig sein könne<hi rend="sup">51</hi>. – 8. Insonderheit alleß daß zue halten undt zue thuen, so ein lechen- mann seinem herren undt dem lechen von rechts wegen ze thuen schuldig undt pflichtig ist, ungeforlich<hi rend="sup">52</hi> (StAG 4301. – Gleichzeitige Abschrift: StAG 4300). </p>
       </div>
     </back>
   </text>

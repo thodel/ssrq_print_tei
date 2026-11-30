@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -64,7 +64,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten), Nr. 2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten), Nr. 2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -73,15 +73,15 @@
       <pb n="217" facs="0235"/>
       <div>
         <p><lb/>Wir diser nächbenèmpften liben ortten der Eydtgnossen von
-<lb/>stetten und lèndern ràtt mit namen von <placeName>Bern</placeName> Ursch <persName ref="per013424">Werder</persName> und
+<lb/>stetten und lèndern ràtt mit namen von <placeName ref="loc005582">Bern</placeName> Ursch <persName ref="per013424">Werder</persName> und
 <lb/><persName ref="per013425">Anthoni Schön</persName>, || von <placeName>Lutzern</placeName> <persName ref="per001107">Ludwig Seiler</persName>, schultheis, und
 <lb/><persName>Wernher von Meggen</persName>, seckelmeister, von Ure Walther In der
 <lb/>Gassen, alt amman und Heinrich Im || Hof, von Swytz Rudolff
 <lb/><persName>Reding, alt amman</persName> und <persName>Diettrich In der Halten</persName> der jung, von
-<lb/><placeName ref="loc000566">Underwalden</placeName> <persName>Claus von Zuben</persName>, amman ob dem Wald || und
+<lb/><persName ref="per000688">Underwalden Claus von Zuben</persName>, amman ob dem Wald || und
 <lb/><persName>Heinrich zum Bül, amman nid</persName> dem Wald, von <placeName>Zug</placeName> Hans
 <lb/><persName>Schell</persName>, alt amman, und Heinrich <persName>Hasler</persName> und von <placeName>Glarus</placeName> Jos
-<lb/><persName>Küchly</persName>, amman und <persName>Wernher Rietler</persName>, lanndtschreiber, bekennen
+<lb/><persName ref="per001568">Küchly</persName>, amman und <persName>Wernher Rietler</persName>, lanndtschreiber, bekennen
 <lb/>und tund kund mæungklichem mit disem brieff: nåchdem wir dann in
 <lb/>dem handel zwüschen den strènnigen, fürlichtigen, ersamen und wysen
 <lb/>hoptmann, råten und gantzer gemeind der statt <placeName>Zürich</placeName> an einem
@@ -101,7 +101,7 @@
 <lb/>fôlten ir gut zu wârden und von hundert pfund fünf schilling zu
 <lb/>gêben befchwärt figen, haben wir aber güttlich erfunden, das fi hinfür
 <lb/>ouch wie die von <placeName>Uwysen</placeName> und all ander in der grauffchafft Kyburg
-<lb/>gehalten wêrden fôllen, wênn unser Eydtgnossen von <placeName>Zúrich</placeName> uff
+<lb/>gehalten wêrden fôllen, wênn unser Eydtgnossen von <placeName ref="loc000066">Zúrich</placeName> uff
 <lb/>sich fêlbs in der statt ein ftúr näch lib und näch gut legen, dz fy
 <lb/>dann gwalt habint uff die benêmbten von Tachsen öch ein ftúr
 <lb/>näch lib und näch gut zu legen.
@@ -131,13 +131,13 @@
 <lb/>bruch, mindrung noch verletzung gebêren noch bringen in keinen
 </p>
         <p><pb facs="0237"/><lb/>wég, wie dann sölich in allen obvermèlten artickeln mitsampt dem
-<lb/>widerrechten in unser Eydtgnossen von <placeName>Zúrich</placeName> und der gràffschaft
+<lb/>widerrechten in unser Eydtgnossen von <placeName ref="loc000066">Zúrich</placeName> und der gràffschaft
 <lb/>Kyburg vertràgen von uns usgangen<note>Auch der Vogtherr hatte Anspruch auf ein Fastnachthuhn: Item ein jeder im dorff Tachsen, fo fin eignen rouch hat, foll jerlich zwen tagwen thûn und ein vasnacht- hûn geben. St. A. Z., Urk. St. und L. n° 2082. Vgl. Art. 12 der Offnung.</note> von einem an das ander ge-
 <lb/>merckt, usgedruckt und underscheiden ist, gevàrd und arglist harinn
 <lb/>gantz vermiten und usgeschlozzen.
 <lb/>Und des zu waurem, offem urkund, so habent wir obgenanten
 <lb/>botten alle und unser jeder insonder sin eigen insigel, doch uns
-<lb/>allen und unsern erben ôn schaden offentlich <placeName>lauffen</placeName> hêncken an
+<lb/>allen und unsern erben ôn schaden offentlich <placeName ref="loc009839">lauffen</placeName> hêncken an
 <lb/>difen brieff, der gèben ist zu Zúrich in der statt an dem nùnden
 <lb/>tag des manods meyen nàch <persName>Christi</persName> gepurt thusent vierhundert
 <lb/>und in dem nùn und achtzigsten jaurn.

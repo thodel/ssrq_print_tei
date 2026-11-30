@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="1976-01-01" to-custom="1976-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -50,7 +50,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/8 (Die Freien Ämter I: die Landvogteiverwaltung bis 1712, S. 222–222), Nr. 222b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_8/AG_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/8 (Die Freien Ämter I: die Landvogteiverwaltung bis 1712, S. 222–222), Nr. 222b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_8/AG_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -73,12 +73,12 @@
 </p>
         <p><pb n="686" facs="0694"/><lb/>reformation in allen puncten bestätiget, worin dem landtvogt nichts be-
 <lb/>nommen werde; undt wan eine abenderung gemacht werden wolte, solle
-<lb/>es beim vororth <placeName>Zürich</placeName> anfangen.
+<lb/>es beim vororth <placeName ref="loc000066">Zürich</placeName> anfangen.
 <lb/>1<hi rend="sup">mo</hi> Solle die absezung des landschribercy-stathalters, wan einer sich nit
 <lb/>ehrlich undt recht verhielte, denen lobl. reg. orthen allein zuestehen; der
 <lb/>herr amman Zur Lauben aber an sein statt ein anderen stathalter vorzue-
 <lb/>stellen haben<note>Siehe unter a Ziffer 4.</note>.
-<lb/>2. Der besezung der kriegs-officieren halber lassen es die lobl. orth Zürich,
+<lb/>2. Der besezung der kriegs-officieren halber lassen es die lobl. orth <placeName ref="loc000066">Zürich</placeName>,
 <lb/>Underwalden ob dem Waldt und <placeName>Zug</placeName> bey des h amman und landshauptman
 <lb/>Zur Lauben patentia und orthsstimmen bewenden. Übrige lobl. orth aber
 <lb/>erkhendt, das die kriegs-officier mit und neben dem landtvogt besetzt wer-
@@ -87,7 +87,7 @@
 <lb/>von dem landtvogt allein besetzt werden. Die hh ehrengesandte lobl. orthen
 <lb/>Zürich und Zug wolten es bey dem harkommen bewenden lassen<note>Siehe unter a Ziffer 9 (1698 Oktober) und 8/9 (1698 December).</note>.
 <lb/>4. Wegen der wohnung eines landtvogts in Freyen Ämhteren last mans
-<lb/>ingemein beim harkommen verbleiben. Die lobl. orth <placeName>Ury</placeName>, <placeName>Schweitz</placeName> und
+<lb/>ingemein beim harkommen verbleiben. Die lobl. orth <placeName>Ury</placeName>, Schweitz und
 <lb/><placeName>Glarus</placeName> aber wollen es einem landvogt freystellen, wan er auf sein kosten
 <lb/>in den Freyen Amhtern wohnen will<note>Siehe unter a Ziffer 10. Zum Problem der Residenz der Landvögte in Freyen Ämtern in ihrem Verwaltungsbereich vgl. die Nrn 16 c, 64 und 136.</note>.
 <lb/>5. Sovil ehr undt gwehr betrifft, lassen es Zürich, Lucern, Ury, Schweitz

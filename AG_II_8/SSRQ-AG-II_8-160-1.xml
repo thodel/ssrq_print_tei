@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="1976-01-01" to-custom="1976-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -50,7 +50,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/8 (Die Freien Ämter I: die Landvogteiverwaltung bis 1712, S. 469–503), Nr. 160; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_8/AG_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/8 (Die Freien Ämter I: die Landvogteiverwaltung bis 1712, S. 469–503), Nr. 160; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_8/AG_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -59,7 +59,7 @@
       <pb n="469" facs="0477"/>
       <div>
         <p><pb facs="0478"/><lb/>Satzungen, mandaten, gebott und verbott von den siben orthen lobl.
-<lb/>Eidgnossschaft <placeName>Zürich</placeName>, Lucern, <placeName>Uri</placeName>, <placeName>Schweitz</placeName>, <placeName>Underwalden</placeName>, <placeName>Zug</placeName> und <placeName>Gla</placeName>-
+<lb/>Eidgnossschaft <placeName ref="loc000066">Zürich</placeName>, Lucern, <placeName>Uri</placeName>, Schweitz, <placeName>Underwalden</placeName>, <placeName>Zug</placeName> und <placeName>Gla</placeName>-
 <lb/>rus gemeinen ihren underthonen in Freyen Ämpteren zů gütem und wol-
 <lb/>fahrt zů halten geordnet, einem jeden landtvogt und beampteten selbiger
 </p>
@@ -77,7 +77,7 @@
 <lb/>die abschied mit Ab.
 <lb/>Ist beynebens auch in acht zů nemen, was in dem urbar uf papeyr geschrieben, selbe blätter
 <lb/>mit zal 1, 2, 3 etc. was aber uf pergament mit alter röm. zal I, II, III zeichnet.
-<lb/>1. Ordnung der <persName>würten</persName>, <persName>weinschencken und weinschetzeren</persName>
+<lb/>1. Ordnung der würten, weinschencken und weinschetzeren
 <lb/>Erstlichen zů meidung und abhütung verderblichen, uppigens, mütwilligens verspil-
 <lb/>lens, vermerckstens und verzehrens in würtsheußern soll kein würt oder weinschenck kei-
 <lb/>nem über ein pfund heller zehrgelt nit warten noch borgen, ußgenomen den wolvermög-
@@ -648,7 +648,7 @@
 <lb/>Und mag ein landtvogt den undervögten und weiblen bey eyden und 10 fl büss ge-
 <lb/>bieten, die steüeren, gült und büssen in den Ämptren ynziehen, die dan den schuldneren
 <lb/>auch zu gleicher büss die zahlung zu erlegen auch gebieten mögen. Ur fol. LVIII, A° 1427<note>Ziffer 2. 1573 Juni 6: Ur = Nr 87 Ziffer 5. 23 1639 Mai 10: Ab = Nr 158 b Ziffer 3. 24 1637 Juli 18: Re = Nr 155 b Ziffer 19.</note>.
-<lb/>46. <orgName>Landtgerichts</orgName> ordnung
+<lb/>46. Landtgerichts ordnung
 <lb/>Daß landtgericht füröhin vor dem imbis und nit darnoch angahn soll, und sommers-
 <lb/>zeit die landtrichter umb 9 uhren und winterzeit umb 10 uhren am landtgrichtplatz er-
 <lb/>scheinen bey 25 fl büss. Und soll an dem landtgricht der übeltheter, ehe es zu der urtheil
@@ -681,7 +681,7 @@
 <lb/>güteren zů Geltwil<note>Geltwil (AG Bez. Muri).</note> in dem ampt Muri, Ur fol. XLIX, müt 6. – Item ab den güteren zů
 <lb/>Kalc hern im Boßwyler ampt<note>Amt Boswil. Weiteres Amt im Zentrum der Freien Ämter.</note>, so der Eydgnoßen lehen sind, müt 2½; vide fol. 90<note>Kallern (AG Bez. Muri). Siehe unter Ziffer 87.</note>. –
 <lb/>Item stürkernen und erzbüß ab den güteren zů Besenbüren<note>Besenbüren (AG Bez. Muri).</note> im Boßwyler ampt müt
-<lb/>1½. – Item ab dem Krollen gütlín zů Boßwyl im Dorf<note>Boswil (AG Bez. Muri)</note> stürkernen müt ¼ 1/16 – Item ab
+<lb/>1½. – Item ab dem Krollen gütlín zů <placeName>Boßwyl</placeName> im Dorf<note>Boswil (AG Bez. Muri)</note> stürkernen müt ¼ 1/16 – Item ab
 <lb/>Werin Rinderlins gütlín im Dorf zů Boßwylen steürkernen müt ¼ Ur fol. LII. – Bringt
 <lb/>alles in summa müt 42½ 1/8.
 <lb/>Item von dem gütlín zů Waltischwyl<note>Waltenschwil (AG Bez. Muri), gehörte zum Amt Hermetschwil, nicht zum Amt Boswil.</note> im Boßwyler ampt, genant Weinmans gütlín,
@@ -691,15 +691,15 @@
 <lb/>ufstahit. Urb fol. LIII.
 </p>
         <p><pb facs="0496"/><lb/>An roggen
-<lb/>Von den gütern zu Altheüßern<hi rend="sup">100</hi> in dem ampt Muri würdt den Eydtgnoßen jährlich
+<lb/>Von den gütern zu Altheüßern<hi rend="sup">100</hi> in dem ampt <placeName>Muri</placeName> würdt den Eydtgnoßen jährlich
 <lb/>müt 30. Ur fol. XLIX.
 <lb/>An habern
 <lb/>Die von Büblichen<hi rend="sup">101</hi> geben jährlich reitihaber ein malter. Ur fol. L. – Item in Nideren
-<lb/>Ämpteren<hi rend="sup">102</hi> gibt jede behaußung 1 viertel füterhaber. Vide fol. – Item jeder <persName>weinschenck</persName>
+<lb/>Ämpteren<hi rend="sup">102</hi> gibt jede behaußung 1 viertel füterhaber. Vide fol. – Item jeder weinschenck
 <lb/>zu Heggling<hi rend="sup">103</hi> jährlich 1 malter. Ur fol. L. – Daß bleibt einem vogt. NB <placeName>Uetzwil</placeName> fol. <hi rend="sup">104</hi>
 <lb/>An zehnden
 <lb/>Der zehnd zu Allicken gehört den Eydtgnoßen gantz. Ur fol. XLVIII. – Item der
-<lb/>zehnd zu Moßheim<hi rend="sup">105</hi> in dem <placeName>Richseer</placeName> ampt<hi rend="sup">106</hi>, so er in nützen ligt, gilt er ein müt korns.
+<lb/>zehnd zu Moßheim<hi rend="sup">105</hi> in dem Richseer ampt<hi rend="sup">106</hi>, so er in nützen ligt, gilt er ein müt korns.
 <lb/>Ur fol. XLIX.
 <lb/>An hünern
 <lb/>Die von Wigwyi<hi rend="sup">106</hi> im <placeName>Meyenberger</placeName> ampt geben jährlich 32 hünern zinß, und jede
@@ -710,14 +710,14 @@
 <lb/>Meyenberg<hi rend="sup">109</hi> steürt jährlichen ℔ 26, nämlich die statt ℔ 10 und das ampt 16 ℔,
 <lb/>darvon soll gahn Walterten und Sengen 7½ ℔, gen <placeName>Agri</placeName> 6 ℔, rest den Eydtgnoßen
 <lb/>℔ 12 ß 10. – Item Allicken in dem ampt Meyenberg ℔ 4. – Item Wiggwil (1) ℔ 4 ß 10.
-<lb/>Ur fol. XLVIII. – Item Altheüßern im ampt Muri ℔ 3. – Item die von Rychensee<hi rend="sup">110</hi>
+<lb/>Ur fol. XLVIII. – Item <placeName>Altheüßern</placeName> im ampt Muri ℔ 3. – Item die von Rychensee<hi rend="sup">110</hi>
 <lb/>℔ 3 ß 4. Ur fol. XLIX. – Die von Uezwyi<hi rend="sup">111</hi> ℔ 3. Ur fol. L. – Item das ampt <placeName>Hermat</placeName>-
 <lb/>schwyi<hi rend="sup">112</hi> ℔ 4½, darvon einem undervogt, ders anzühen soll, ß 10; item hat vogt Hein-
-<lb/><persName>rich</persName> <persName>Weiß</persName> von Zürich von Hans Heinrich von Reinach erkauft ℔ 5½; rest ℔ 9 ß 10. Ur
+<lb/><persName>rich Weiß von Zürich</persName> von Hans Hein<persName>rich</persName> von Reinach erkauft ℔ 5½; rest ℔ 9 ß 10. Ur
 <lb/>fol. LII. – Item des gotthauß Schänis<hi rend="sup">113</hi> meyerhof zu Niderwyi<hi rend="sup">114</hi> im ampt Wollischwyi<hi rend="sup">114</hi>
 <lb/>℔ 3. Ur. fol. LI. – Item die von Büblichen vom haag ℔ 8. Ur fol. LI. – Summa ℔ 50 ß 14.
 </p>
-        <p><pb n="160" facs="0497"/><pb facs="0498"/><lb/>fiengend, dieselben sollend die fuchsbelg in das schloß gen Baden tragen, würt man ihnen
+        <p><pb n="160" facs="0497"/><pb facs="0498"/><lb/>fiengend, dieselben sollend die fuchsbelg in das schloß gen <placeName>Baden</placeName> tragen, würt man ihnen
 <lb/>darfür geben, wie das von alter har gebraucht worden. Und so auch etlich zů eich kom-
 <lb/>mend, die rebhüner und wachtlen ze fangen begertend, und aber von dem landtvogt kein
 <lb/>schein und erlaubtnus nit hetend, dieselbe gefängklich anzemenen und sie gen Baden in das
@@ -733,7 +733,7 @@
 <lb/>ihm umb ein gebührlichen jährlichen zinß verleihen und gilt gewöhnlich 4 ℔. Re Ab
 <lb/>A° 1639<hi rend="sup">127</hi>.
 </p>
-        <p><lb/>55. Zehenden zů Boßweil und Büntzen<hi rend="sup">128</hi>
+        <p><lb/>55. Zehenden zů <placeName>Boßweil</placeName> und Büntzen<hi rend="sup">128</hi>
 </p>
         <p><lb/>Der zehnden zů Boßwyl und Büntzen, den man nembt der von Sengen<hi rend="sup">129</hi>, ist mann-
 <lb/>lehen von den Eydtgnoßen, die herren sind im Waggenthal<hi rend="sup">130</hi> und <placeName>Meyenberg</placeName>, und leicht
@@ -871,7 +871,7 @@
 <lb/>Actum im gottshauß Muri, Mittwoch noch sct Geörgen tag A° 1559. Urb fol.
 <lb/>LXVII<hi rend="sup">138</hi>.
 </p>
-        <p><lb/>62. <placeName>Armensee</placeName> und Rychensee<hi rend="sup">139</hi> vertragen
+        <p><lb/>62. Armensee und Rychensee<hi rend="sup">139</hi> vertragen
 </p>
         <p><lb/>Actum zů Hitzkirch, Zinstag nach sct Geörgen tag A° 1559. Ur fol. LXIII<hi rend="sup">140</hi>.
 </p>
@@ -883,7 +883,7 @@
 <lb/>zeit vermeint würd, beschehe ihnen dardurch eingriff, in ansehen ihres urbars inhalt, der
 <lb/>zůgebe, daß Egenwyl lige in den hohen gerichten der graafschaft Baden und diene mit
 </p>
-        <p><pb facs="0502"/><lb/>64. Boßwyl
+        <p><pb facs="0502"/><lb/>64. <placeName>Boßwyl</placeName>
 </p>
         <p><lb/>Obwohlen in ihrem amptsrecht der abzug zü nemen ihnen zügelassen, sie aber selbst
 <lb/>bekend, niemahlen darzü kommen zä mögen; ist abgewißen und erkent, das der abzug
@@ -891,7 +891,7 @@
 <lb/>obrigkeit bezogen und in ihren amptrechtbüecheren durchgestrichen werden soll. Re fol. 3
 <lb/>A° 1637<hi rend="sup">144</hi>.
 </p>
-        <p><lb/>65. <orgName>Muri</orgName>
+        <p><lb/>65. Muri
 </p>
         <p><lb/>Mit ihro gden herren praelaten deß würdigen gottshauß Muri ist zä verhütung künf-
 <lb/>tiger streitigkeiten und ufhebung etlicher mißverstand frd. underred gehalten worden.
@@ -913,7 +913,7 @@
 <lb/>werde. Im übrigen das gottshauß Muri bey alten breüchen und harkommen vermög und
 <lb/>inhalt der von gemeinen orten erteilten schirmbrieffen verbleiben. Auß dem Re abschid
 <lb/>A° 1637<hi rend="sup">145</hi>.
-<lb/>Andenkli, was rechtsame zä Wert im ampt Muri die obrigkeiten daß gottshauß und
+<lb/>Andenkli, was rechtsame zä Wert im ampt <placeName>Muri</placeName> die obrigkeiten daß gottshauß und
 <lb/>Bremgarten haben in verzeichnis zä fassen.
 </p>
         <p><lb/>66. Pflicht und schuldigkeit der knecht und diensten in dem gottshauß Muri
@@ -931,7 +931,7 @@
 <lb/>haushäblich weren, sollen hierin unbekümert bleyben. Uf dem tag zu Lucern im herbst
 <lb/>A° 1429. Urb fol. LVIII<hi rend="sup">146</hi>.
 </p>
-        <p><lb/>67. Eyde des gotthauß <orgName>Muri</orgName> gerichtszwing, welcher denselbigen in ufreibung eines jeden
+        <p><lb/>67. Eyde des gotthauß Muri gerichtszwing, welcher denselbigen in ufreibung eines jeden
 <lb/>landtvogts vorderst vorgelaßen wird
 </p>
         <p><lb/>Alle diejenige, so in den dreyen zwingen Muri, Boßwyl und Büntzen gesessen und
@@ -1032,7 +1032,7 @@
 <lb/>teren schwert mutatis mutandis
 <lb/>Er soll schwören meinen gden herren der zehen orthen der Eydtgnoßen und einem
 <lb/>jeden landtvogt im Turgeiw, wer der zù zeiten ist, treüw und wahrheit, ihren nuten zù
-<lb/>fürderen und schaden zù wenden, ihnen und dem <orgName>landtgericht</orgName> ghoram und gewertig sein,
+<lb/>fürderen und schaden zù wenden, ihnen und dem landtgericht ghoram und gewertig sein,
 <lb/>auch alle bemelts landgerichts breich, alte harkommen, güte gewohnheiten, verschribne sat-
 <lb/>zungen und vorab meiner gden herren der zehen und sieben orthen der Eydtgnoßen und
 <lb/>ihrer landtschaft Taurgow recht, gerechtigkeitt und eroberte herligkeiten seinem vermögen
@@ -1288,7 +1288,7 @@
         <p>NB Als die gemeind von Reiti<hi rend="sup">50</hi> von büßer landtstraß wegen umb 30 gl strahf ange- legt worden, und die herren von Zug als zwingherren daselbsten vermeint, solche strahf ihnen zugehörig seyge, ist erkent, weylen die reichs- undt freye landtstraßen der h. obrig- keit zuständig, sülle die büß auch zü selber handen gezogen werden, es were dann, das die herren von Zug andre quarsame hetten, die anders mitbrechtend. Ur fol. 33, A° 1605<hi rend="sup">51</hi>. Gleyches rechts in andren zwingen auch sein würdt. 28. Reuß in der mitte ein driter theyl offen sein soll Denen, so überschlag über die Reuß haben, soll bey 20 fl büß gebotten sein, daß waßer in der miten einen dritten theil offen und unbekümberet zü laßen, daß es jederman ein freye straß seyge, umb daß menigklichs zü fahren leibs und güts desto sicherer seyge. Ur fol. LVII<hi rend="sup">52</hi>. 29. Von außsteür und erbtheylungen Erstlich, obglych ein vatter seinen söhnen oder töchtern in heüraths oder heimsteürs wyß seines güts wenig oder vil züstelt, sollen sie darumen gäntzlich nit hingericht oder außgesteürt sein, sondern nach deßen absterben sein verlaßen güt in beysein unpartheyi- schen biderleüthen zü glychen theylen, züvor aber was eins oder das andere in heüraths wyß empfangen hatte, widerumen in gemeine theylungen zü werfen, und den söhnen einen zimlichen fortheil nach meßigung des güts voruß geschöpft werden. So aber unpartheyi- sche leüth sich des vorteils nit verglychen könnend, soll die sach für ein recht herren und landtvogt und seine amptsleüth kommen, welche daß güt erdauren, darvon den söhnen nach gestaltsame zu vortheil schöpfen und die töchteren von hauß, hof und gütren ußkaufen und ußsteüren söllend. LO fol. 41; Ur fol. 15<hi rend="sup">53</hi>. Zum andren, so ein vatter seine söhn oder töchteren bey lebzeiten ußsteüren wolte, als einer zü thün wol gewalt hat, und aber die söhn oder töchter nit manbar oder verehe- licht, sollend die mit unpartheyischen biderleüthen bevogtet werden, in beysein deren der vatter seine underhabende güter in güten troiwen angeben, die man eigentlich erdauren, schetzen und wärden soll, darüber aüchen, sich gütlisch zü betragen; faß aber dan nit er- heblich, für einen landtvogt, underamptsleüth oder das recht gewißen werden; und so die nach fleißiger erdaurung der güter sich auch nit vergleichen möchtend, die sach bey eyden, so vil sy recht und billich bedunckt, ussprechen, doch also, daß den söhnen ein zimlicher fortheil geschöpft, bey heußren und gütren bleiben mogen. LO fol. 42; Ur fol. 16; A° 1571<hi rend="sup">53</hi>. Drittens, ob ein vatter mit todt abgieng und bey seinen lebzeiten kein ußkauf seiner gütren nit beschehen, als dan aller gestalt, wie hiervor verstanden, gebraucht und gehalten werden soll. LO fol. 42; Ur fol. 17; A° 1571<hi rend="sup">53</hi>. Viertens, wan derglychen ußkaüf oder ußsteürung beschehen, sollen die zü vermei- dung spän und zweitracht fürterlich einem gericht vorgeöffnet und die partheyen zum drittenmahl mit recht erfordert werden, ob die nit mit gütem willen und ohgetrungen angenommen worden. Und so die niemands widerspricht, sollendts mit urtheil bestetiget </p>
       </div>
       <div>
-        <p><hi rend="sup">100</hi> Althüsern (AG Gde Aristau, Bez. Muri). <hi rend="sup">101</hi> Büblikon (AG Gde <placeName>Wohlenschwil</placeName>, Bez. Baden). <hi rend="sup">102</hi> Niederamt: Zusammenfassung der 7 nördlichsten Ämter der Freien Ämter. <hi rend="sup">103</hi> Häggligen (AG Bez. Bremgarten). <hi rend="sup">104</hi> Siehe unten Anmerkung 111 und Ziffer 49. <hi rend="sup">105</hi> Mosen (LU Amt Hochdorf). – Amt Richensee oder Hitzkirch: westlichstes Amt der Freien Ämter. <hi rend="sup">106</hi> Wiggwil (AG Gde Beinwil/Freiamt, Bez. Muri). <hi rend="sup">107</hi> Villmergen (AG Bez. Bremgarten). <hi rend="sup">108</hi> Sarmenstorf (AG Bez. Bremgarten). <hi rend="sup">109</hi> Meienberg, ehemaliges Zwergstädtchen (AG Gde Sins, Bez. Muri). <hi rend="sup">110</hi> Richensee, ehemaliges Zwergstädtchen (LU Gde Hitzkirch, Amt Hochdorf). <hi rend="sup">111</hi> Üzwil (AG Bez. Bremgarten). <hi rend="sup">112</hi> Amt Hermetschwil, im Bereich der Stadt Bremgarten. <hi rend="sup">113</hi> Kloster Schänis im Gasterland (SG). <hi rend="sup">114</hi> Niederwil (AG Bez. Bremgarten): gehörte nicht zum Amt Wohlenschwil, bildete vielmehr ein eigenes Amt. </p>
+        <p><hi rend="sup">100</hi> Althüsern (AG Gde Aristau, Bez. Muri). <hi rend="sup">101</hi> Büblikon (AG Gde Wohlenschwil, Bez. Baden). <hi rend="sup">102</hi> Niederamt: Zusammenfassung der 7 nördlichsten Ämter der Freien Ämter. <hi rend="sup">103</hi> Häggligen (AG Bez. Bremgarten). <hi rend="sup">104</hi> Siehe unten Anmerkung 111 und Ziffer 49. <hi rend="sup">105</hi> Mosen (LU Amt Hochdorf). – Amt Richensee oder Hitzkirch: westlichstes Amt der Freien Ämter. <hi rend="sup">106</hi> Wiggwil (AG Gde Beinwil/Freiamt, Bez. Muri). <hi rend="sup">107</hi> Villmergen (AG Bez. Bremgarten). <hi rend="sup">108</hi> Sarmenstorf (AG Bez. Bremgarten). <hi rend="sup">109</hi> Meienberg, ehemaliges Zwergstädtchen (AG Gde Sins, Bez. Muri). <hi rend="sup">110</hi> Richensee, ehemaliges Zwergstädtchen (LU Gde Hitzkirch, Amt Hochdorf). <hi rend="sup">111</hi> Üzwil (AG Bez. Bremgarten). <hi rend="sup">112</hi> Amt Hermetschwil, im Bereich der Stadt Bremgarten. <hi rend="sup">113</hi> Kloster Schänis im Gasterland (SG). <hi rend="sup">114</hi> Niederwil (AG Bez. Bremgarten): gehörte nicht zum Amt Wohlenschwil, bildete vielmehr ein eigenes Amt. </p>
       </div>
       <div>
         <p>124 Angliken (AG Gde Wohlen, Bez. Bremgarten). 125 1637 Juli 18: Re = Nr 155 b Ziffer 18. Fehlt in Version A. 126 Büntz: der zentrale kleine Fluß der mittleren und nördlichen Freien Ämter. 127 1639 Mai 10; Ab = Nr 158 b Ziffer 8. Fehlt in Version A. 128 Boswil und Büntzen (beide AG Bez. Muri). 129 Die Herren von Sengen zu Bremgarten. 130 Waggenthal; Alte Bezeichnung des Gebiets der Freien Ämter. 131 Ganzer Abschnitt über das Lehenrecht: 1495 Juni 7: Ur = Nr 53 Vorbemerkungen Ziffer 2. 1532 September 30: Ur = Nr 53. 1637 Juli 18: Re = Nr 155 b Ziffer 3. </p>

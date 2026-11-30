@@ -29,7 +29,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -62,7 +62,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/3 (Die Rechtsquellen der Stadt Wil, S. 829–840), Nr. 267; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_3/SG_I_2_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/3 (Die Rechtsquellen der Stadt Wil, S. 829–840), Nr. 267; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_3/SG_I_2_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -74,13 +74,13 @@
 <lb/>Rorschacher rechtspruch entzwischen dem fürstl[ichen] stüft St. Gallen und
 <lb/>gmeiner statt Wyl anno 1733
 </p>
-        <p><pb n="830" facs="0880"/><lb/>Wir nachbenante <persName>Johann Conrad von Muralth</persName>, stathalter und deß raths, und Jo-
-<lb/><persName>hann Rudolph Lavatter</persName>, des raths von freyer wahl und gewester examinator
-<lb/>lobl[ichen] standtß <placeName>Zürrich</placeName>, <persName>Franz Placidus Schuemacher</persName>, schultheis, und Johann
-<lb/><persName>Carl Christoph Pfeifer</persName>, herr zu <placeName>Altßhofen</placeName>, des rathß und oberzeugherr
+        <p><pb n="830" facs="0880"/><lb/>Wir nachbenante <persName>Johann Conrad</persName> von Muralth, stathalter und deß raths, und Jo-
+<lb/><persName ref="per026151">hann Rudolph Lavatter</persName>, des raths von freyer wahl und gewester examinator
+<lb/>lobl[ichen] standtß <placeName ref="loc000066">Zürrich</placeName>, <persName>Franz Placidus</persName> Schuemacher, schultheis, und Johann
+<lb/><persName>Carl Christoph Pfeifer, herr zu Altßhofen</persName>, des rathß und oberzeugherr
 <lb/>lobl[ichen] standtß <placeName>Lucern</placeName>, <persName>Joseph Franz Reding</persName>, landtammann und zeigherr,
-<lb/>und <persName>Gilg Christoph von Schorno</persName>, alth landtammann lobl[ichen] standtß
-<lb/><placeName>Schweytz</placeName>, <persName>Johann Heinrich Martin</persName>, landtammann, und <persName>Joseph Ulrich</persName> Tschudy,
+<lb/>und <persName>Gilg Christoph</persName> von Schorno, alth landtammann lobl[ichen] standtß
+<lb/><placeName>Schweytz</placeName>, <persName>Johann Heinrich</persName> Martin, landtammann, und <persName>Joseph Ulrich Tschudy</persName>,
 <lb/>alth landtammann und landtß stathalter lobl[ichen] standeß <placeName>Glaruß</placeName>, bekennen
 <lb/>öffentlich und thuen kundt jeder männigklich mit disem brief:
 <lb/>Demnach sich zugeetragen, daß seith etwaß abgeloßener zeith einiger missver-
@@ -97,7 +97,7 @@
 <lb/>derliche beylegung diser missverständtnussen durch daß liebe, ohnparteyische
 <lb/>recht inständig angesuecht, auch solches vor hochgedacht unsere gnädige herren
 <lb/>und oberen bewogen zu disem endt hin mit behöriger vollmacht und gewalt uß
-<lb/>hiehar nacher Roschach zu verordnen. So haben wir nicht ermanget, beede theill
+<lb/>hiehar nacher <placeName>Roschach</placeName> zu verordnen. So haben wir nicht ermanget, beede theill
 <lb/>über alle ihre streithige puncten und articul in klag und andtworth, reed und wi-
 <lb/>derreed mit aller gedulth nach erheüschender nothdurft anzuhören, die uns vor-
 <lb/>gelegte documenta, sprüch und verträg genaw zu erdauren und nach tentiert,
@@ -245,7 +245,7 @@
 <lb/>Ad speciale 10<hi rend="sup">mum</hi>
 <lb/>Die hochheith, herrlichkeith, oberkeithliche gewalt, disposition und judica-
 <lb/>tur über den markht eigent der vertrag de anno 1650 art. 20<hi rend="sup">mo</hi> dem fürsten zu,
-<lb/>darbei eß sein verbleiben hat, denen von <placeName>Wyl</placeName> aber die in dem verglich de anno
+<lb/>darbei eß sein verbleiben hat, denen von Wyl aber die in dem verglich de anno
 <lb/>1472 zugestandene nutzungen ohne abbruch bei behalten werden sollen.
 <lb/>Ad speciale 11<hi rend="sup">mum</hi>
 <lb/>Betreffendt die buessen täg, sollen selbige ohngefährlich auf bestimbtte zeith
@@ -273,7 +273,7 @@
 <lb/>annemmung frömbder, die nit gebohrne Eydtgnoszen sind, verschonen werde.
 </p>
         <p><pb n="835" facs="0885"/><lb/>Ad speciale 5<hi rend="sup">tum</hi>
-<lb/>In ansehung der gefangen nemmung, examinierung und beurtheilung der cri-
+<lb/>In ansehung der gefangen nemmung, examinierung und beurtheilung der <persName>cri</persName>-
 <lb/>minal persohnen in der statt Wyl eschen solle es ledigklich bei dem vertrag de
 <lb/>anno 1502<note>beschrie- bene Seiten. 6. 1728 Oktober 26. Memorale der von einer Wiler Delegation dem Abt mündlich vorgetrage- nen Beschwerden. – Entwurf: St iASG, Rubr. 82, Fasz. 3a; Papier, 1 beschriebene Seite. 7. [1728 um Oktober 26.] Reflexiones und beantwortungen über die wylische punten [!] [...] von 1728. – Original: St iASG, Rubr. 82, Fasz. 3a; Papierheft, über 30 meist beschriebene Sei- ten. Durchgestrichene Signatur: Cista 2da fasciculi 160; neu 22. 8. 1729 Januar 8. Wil. „Final-Deklaration“ der hochfürstlich-st. gallischen Kanzlei über die am 10. April 1728 von Schultheiss und Rat der Stadt Wil eingereichten Beschwerdepunkte. – Kon- zept: St iASG, Rubr. 82, Fasz. 3a; Papier, 11 beschriebene Seiten mit Streichungen. Durchgestri- chene Signatur: Cist. 2, fasc. 160 no 27. 9. 1729 Mai 24. St. Gallen. Brief des Abtes Joseph an seinen Statthalter in Wil wegen des Streits mit der Stadt Wil. – Original: St iASG, Rubr. 82, Fasz. 3a; Papier,</note> art. 3<hi rend="sup">tio</hi> verbleiben.
 <lb/>Ad speciale 6<hi rend="sup">tum</hi>, 7<hi rend="sup">mum</hi> et 8<hi rend="sup">vum</hi>
@@ -303,7 +303,7 @@
 <lb/>zweyten haupt beschwärtdt berüerth, worbej eß bleibet.
 <lb/>Ad speciale 4<hi rend="sup">tum</hi>
 <lb/>Wan wegen aüfnung des markhtß oder abschafung und remedur der
-<lb/>missbräuchen denen von <placeName>Wyl</placeName> etwaß angelegen, können sie sich deßhalben bei<note>Unsichere Lesung wegen Tintenfleck.</note>
+<lb/>missbräuchen denen von Wyl etwaß angelegen, können sie sich deßhalben bei<note>Unsichere Lesung wegen Tintenfleck.</note>
 <lb/>dem stathalterey ambt gebührendt anmelden.
 <lb/>Ad speciale 5<hi rend="sup">tum</hi>
 <lb/>Daß recht, an sonn- und feyrtägen zu dispensieren, jtem.
@@ -379,8 +379,8 @@
 <lb/>wie andere burger dem stattwylischen gerichtß zwang umb die vertragmässige
 <lb/>buess underworfen sein.
 <lb/>Ad speciale 15<hi rend="sup">tum</hi>
-<lb/>Die abschriften deren in dem <placeName>Hof</placeName> Wyl gemeinsamb beschehenden abhand-
-<lb/>lungen sollen der statt Wyl nach dem selbst eigenen anerbiethen von St. Gallen
+<lb/>Die abschriften deren in dem Hof Wyl gemeinsamb beschehenden abhand-
+<lb/>lungen sollen der <placeName>statt Wyl</placeName> nach dem selbst eigenen anerbiethen von St. Gallen
 <lb/>mitgetheilt werden oder der stattschreiber bejwohnen mögen.
 <lb/>[7] Über die sibendte hauptbeschwärdt
 <lb/>In waß relation die von Wyl gegen dem fürst[lichen] stüft St. Gallen stehen
@@ -446,12 +446,12 @@
 <lb/>en lassen.
 <lb/>Und deßen zu warem uhrkundt haben wir oberandt der IV lobl[ich]en
 <lb/>schirmorthen zu diser handtlung verordneter abgesandte unsere anerbohrne secret
-<lb/>jnsigil an disen brief hengen lassen. So geschehen in Roschach sambstagß den
+<lb/>jnsigil an disen brief hengen lassen. So geschehen in <placeName>Roschach</placeName> sambstagß den
 <lb/>dreyzechenden junij im jahr nach Christi geburth unserß herren und heylands
 <lb/>gezelth im tausendt sibenunderth drey und dreyßigsten jahrß.
-<lb/>-Hanßconradt <persName>Muralt</persName>, <persName>Hanß Rudolf Lavater</persName>, Frantzplacj <persName>Schumacher</persName>, Jo-
-<lb/><persName>hann Carl Christoph Pfeyer</persName>, <persName>Joseph Frantz Reding</persName> u. t., Gilg Christoph v.
-<lb/><persName>Schorino</persName>, <persName>Johann Heinrich Martin</persName>, <persName>Joseph Ulrich</persName> Tschoudy.-<note>Eigenhändige Unterschriften der Siegler.</note>
+<lb/>-Hanßconradt Muralt, <persName ref="per026151">Hanß Rudolf Lavater</persName>, Frantzplacj Schumacher, <persName>Jo</persName>-
+<lb/><persName>hann Carl Christoph Pfeyer</persName>, <persName>Joseph Frantz Reding</persName> u. t., <persName>Gilg Christoph</persName> v.
+<lb/>Schorino, <persName>Johann Heinrich</persName> Martin, <persName>Joseph Ulrich Tschoudy</persName>.-<note>Eigenhändige Unterschriften der Siegler.</note>
 </p>
         <p><lb/>Formular der quitanz, so die von Wyl laut Roschacher verhandlung anno
 <lb/>1733 ad speciale 4<hi rend="sup">tum</hi> erster haupt beschwädt<hi rend="sup">c</hi> zu beziechenden 18000 fl. aus zu
@@ -488,7 +488,7 @@
         <p>Original: StAStG, Rubr. 82, Fasz. 3a; Papierheft, 16 Blätter, mit heller Seidenschnur gebunden, 1 gefalteter Bogen eingelegt; auf das Schnurende wurden auf der letzten Seite acht rote Lacksiegel der Unterzeichner aufgedrückt. Auf Titelblatt durchgestrichene Archivsignatur: Cista 1ma Wyl n° 158. Archivsignatur des 19. Jhs.: Gewölbe D, Kasten VI, Zelle 60. Rubrik LXXXII, Fasc. 3a. </p>
       </div>
       <div>
-        <p>BEMERKUNGEN 1. 1734 Januar 12. Eine äbtische Kommission übergibt Schultheiss und Rat von Wil anlässlich der Regimentsverleihung einen Rezzess, der ein Lob an die Wiler Behörden enthält, weil sie sich an den Rorschacher Rechtsspruch von 1733 und an die sonstigen Sprüche und Verträge gehalten hätten. – Abschrift: StadtAWil, Bd. 317, S. 93–96. 2. 1735 Januar 13. Der äbtische Statthalter in Wil, Remacius Rotruff, gibt in einem anlässlich der Regimentsverleihung in Wil übergebenen Rezzess seiner Genugtuung darüber Ausdruck, dass die Wiler Behörden sich untertänig gezeigt hätten. – Abschrift: StadtAWil, Bd. 317, S. 97–100. </p>
+        <p>BEMERKUNGEN 1. 1734 Januar 12. Eine äbtische Kommission übergibt Schultheiss und Rat von Wil anlässlich der Regimentsverleihung einen Rezzess, der ein Lob an die Wiler Behörden enthält, weil sie sich an den Rorschacher Rechtsspruch von 1733 und an die sonstigen Sprüche und Verträge gehalten hätten. – Abschrift: StadtAWil, Bd. 317, S. 93–96. 2. 1735 Januar 13. Der äbtische Statthalter in Wil, Remacius <persName>Rotruff</persName>, gibt in einem anlässlich der Regimentsverleihung in Wil übergebenen Rezzess seiner Genugtuung darüber Ausdruck, dass die Wiler Behörden sich untertänig gezeigt hätten. – Abschrift: StadtAWil, Bd. 317, S. 97–100. </p>
       </div>
       <div>
         <p>1 Vgl. Nr. 47. 2 Möglicherweise ist das Datum unrichtig anstelle von 1476; vgl. Nr. 80. 3 Vgl. Nr. 87. 4 Vgl. Nr. 258. 5 Vgl. Nr. 226b. 6 Vgl. Nr. 210.</p>

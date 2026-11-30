@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="1957-01-01" to-custom="1957-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -50,7 +50,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/6 (Das Recht der Ämter Interlaken und Unterseen, S. 319–325), Nr. 185; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_6/BE_II_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/6 (Das Recht der Ämter Interlaken und Unterseen, S. 319–325), Nr. 185; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_6/BE_II_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -139,16 +139,16 @@
 <lb/>an kessinen klein und groß VI
 <lb/>an pfannen II.
 <lb/>Hienach volgend die pfännig zins so dem g[otshus] iarlich zugand:
-<lb/>Des ersten uff sant Batten berg und uff
+<lb/>Des ersten uff sant <persName>Batten</persName> berg und uff
 <lb/><placeName>Waldegg</placeName> tūt an gält
-<lb/>LXXIX @ <orgName>III</orgName> β III d.
+<lb/>LXXIX @ <placeName>III</placeName> β III d.
 <lb/>Zu <placeName>Hapkeren</placeName> tūt an gelt
 <lb/>LXXXIII @ VIII β VIII d.
-<lb/>Zu Hinderlappen im dorff …
+<lb/>Zu Hinderlappen im <placeName>dorff</placeName> …
 <lb/>ii C. @ XVII β III d.
-<lb/>Ob dem holz zu <placeName>Goldswil</placeName> und <placeName>Ringenberg</placeName> …
+<lb/>Ob dem holz zu <placeName>Goldswil</placeName> und Ringenberg …
 <lb/>XXXVIII @ V β XI d.
-<lb/>Zu Brienz tūt summa an gelt
+<lb/>Zu <placeName>Brienz</placeName> tūt summa an gelt
 <lb/>XXXIX @
 <lb/>Aber von propst <persName>Sultzers</persName> wāgen tūt an gelt
 <lb/>VI @ X β
@@ -183,7 +183,7 @@
 <lb/>die allpen besetzt.
 <lb/>Obersibental tüt an gelt
 <lb/>VII @ X β
-<lb/>Zu Bern . . .
+<lb/>Zu <placeName ref="loc005582">Bern</placeName> . . .
 <lb/>CXXIII @ XIII β XI d.
 <lb/>Zu Thun . . .
 <lb/>CCLXXXIII @ XIII β
@@ -270,7 +270,7 @@
 <lb/>Und was korns zur Armhuly valt, mag man nitt wüssen, verbrucht man im
 <lb/>g[otshus].
 <lb/>Harnach volgend die korn zenden.
-<lb/>Des ersten zů Bern:
+<lb/>Des ersten zů <placeName ref="loc005582">Bern</placeName>:
 <lb/>an dinckel
 <lb/>iii C. XXI mütt
 <lb/>an roggen
@@ -347,7 +347,7 @@
 <lb/>zů Waldeg V½ schauff
 <lb/>zů Happkern XXXV½ und ein dritteil eins
 <lb/>schauffs
-<lb/>zů Goldswill und <placeName>Ringenberg</placeName> IIII schäff
+<lb/>zů Goldswill und Ringenberg IIII schäff
 <lb/>Isentwald und Lütsehtall XXXIX schäff
 <lb/>uff Wängen XXV½ schäff
 <lb/>in Grindelwald tütt summa iii C. II schauff
@@ -487,7 +487,7 @@
 <lb/>Summa summarum usstândiger schauffen ii C. XXV 1/2 schäff und I fuß.
 <lb/>Diß sind die stuck und iucharten der winrâben, wo sy glâgen sind und
 <lb/>das gotzhuß inhaben ist:
-<lb/>Des ersten zu Bern II iucharten râben samt dem trûll und dem
+<lb/>Des ersten zu <placeName ref="loc005582">Bern</placeName> II iucharten râben samt dem trûll und dem
 <lb/>winzenden daselbs.
 <lb/>Zu Stâvisburg die winrâben IV 1/2 iucharten.
 <lb/>Denne zu <placeName>Thun</placeName> die winrâben III iucharten mit samt dem ganzen winzenden
@@ -513,7 +513,7 @@
 <lb/>der Schmidzun
 <lb/>die Müly zellg (ist ohngeferd 18 k. wintr. und verkaufft) 
 <lb/>und die Oy zHag
-<lb/>das ober Bleichy und z Abne samt der <placeName>Wannen</placeName> und dem vorsâssly
+<lb/>das ober Bleichy und z Abne samt der Wannen und dem vorsâssly
 <lb/>die dryg bw <placeName>vor dem wald</placeName> (der eine und mindre ist zum schultheißenampt
 <lb/>gelegt worden) <note>Zusatz in Klammer von späterer Hand.</note>
 <lb/>Diß vorbemeldte gütter alle samt mogen ertragen ii C. XXXXV küh wintrung.

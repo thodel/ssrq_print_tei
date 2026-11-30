@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="1915-01-01" to-custom="1915-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -64,7 +64,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 444–456), Nr. 9; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 444–456), Nr. 9; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -74,7 +74,7 @@
       <div>
         <p><pb facs="0463"/><lb/>Dis ist eines herren und vogtes rechtung zů Dübendorff
 <lb/>mit namen herr Johannsen Waldman, ritters, burgermeister
-<lb/><placeName>Zürich</placeName>, als der jetz herr und vogt daselbs ist, und dawider
+<lb/><placeName ref="loc000066">Zürich</placeName>, als der jetz herr und vogt daselbs ist, und dawider
 <lb/>der von Dübendorff rechtung etc.*
 <lb/>[1.] Des ersten: so find zů Dübendorff, als wit das dorff ist
 <lb/>und des dorff gütere ligent und stoßend, fy fyen ussrant ettern oder
@@ -121,7 +121,7 @@
 <lb/>[9.] Es ist och die hôchste büß, so dem vogt gevalen, achtzehn
 <lb/>pfund pfening, usgenomen umb stallung geben und stallung brêchen
 <lb/>und messer zucken: die sol man halten und büssen, als fy die von
-<lb/><placeName>Zürich</placeName> gen einandern haltend und büssent.
+<lb/><placeName ref="loc000066">Zürich</placeName> gen einandern haltend und büssent.
 <lb/>Und wenn also einem herren die achtzehn pfund gevallend, so
 <lb/>sol darzu einer dem klegger sechs pfund pfening gevalen sin.
 <lb/>[10.] Wer och den andern heimfúchet by nacht oder by nebel
@@ -298,12 +298,12 @@
 <lb/>hof ze Kemnoton und von dannen vor Kemnoter holz uff untz
 <lb/>gen Goggenhusen.
 <lb/>[49.] So sprechent die von Tüßendorff, dz fy dz recht haben
-<lb/>zu den von <placeName>Stettbach</placeName>, zu inen mit ir <placeName>vich</placeName> ze || schlachen untz an
+<lb/>zu den von <placeName>Stettbach</placeName>, zu inen mit ir <placeName ref="loc000066">vich</placeName> ze || schlachen untz an
 <lb/>den Stetbach. 
 </p>
         <p><pb facs="0471"/><lb/>Desgelich hand fy widerumb gen inen dz felb recht untz an
 <lb/>Kemnoterbach.
-<lb/>[50.] Und föllent die von <placeName>Stettbach</placeName> zünen vor den von <placeName>Tüben</placeName>-
+<lb/>[50.] Und föllent die von <placeName>Stettbach</placeName> zünen vor den von <placeName ref="loc012456">Tüben</placeName>-
 <lb/>dorf, als lieb inen ir gütt ist, und mugent die von Tüßendorf vor
 <lb/>inen nit zünen, und föllent dennoch die von Stettbach fy be-
 <lb/>forgen, dz fy von inen nicht gefchädiget werden, als ver fy mugen.
@@ -343,7 +343,7 @@
 <lb/>dz wir steg und weg söllent haben mit unserm houw durch die wisen
 <lb/>Harstpilsy,<note>Harsplen, Flurname südlich vom Kriesbach. Topogr. Atl. Bl. 159.</note> die an Kriesbach<note>Vgl. oben S. 398 Anm. 2.</note> stosset.
 </p>
-        <p><pb facs="0473"/><lb/>[62.] So hand die von Tübendorf dz recht mit ir hōw, was in
+        <p><pb facs="0473"/><lb/>[62.] So hand die von <placeName ref="loc012456">Tübendorf</placeName> dz recht mit ir hōw, was in
 <lb/>dem Gieffen lit und an den Hübigraben stofft, dz fy damit
 <lb/>über denselben Hübigraben mugen heimfaren durch dz <placeName>Lang</placeName>-
 <lb/>wid.
@@ -377,7 +377,7 @@
 </p>
         <p><pb n="456" facs="0474"/><lb/>das ort und dannenhin die richte an die meyerhof und des <placeName>Schliningers</placeName>
 <lb/>anwand, die an den Ampfern lyt.
-<lb/>[70.] Och sprechend die von <placeName>Tübendorff</placeName>, das sy die rächtung
+<lb/>[70.] Och sprechend die von <placeName ref="loc012456">Tübendorff</placeName>, das sy die rächtung
 <lb/>habint mit brachweg die richte von der hürd untz an den <placeName>Kilchbach</placeName>
 <lb/>und von dannen untz an des <placeName>Bletschers</placeName> Ort, da der marchstein
 <lb/>stät; dann teilet sich jedermann, da er hin gehört.
@@ -436,7 +436,7 @@
 <lb/>[83.] Item es sol<note>dem.</note> in den kelnhof och ein hürd in die Len-
 <lb/>pūnten<note>schoub.</note> gon zu den Kelnhofakern, und dann sol jederman faren
 <lb/>oblich oder nidlich, wo man hin mag komen on schaden. ||<note>zů gott.</note>
-<lb/>[84.] Och hand die von <placeName>Tübendorff</placeName> das recht, das fy für den
+<lb/>[84.] Och hand die von <placeName ref="loc012456">Tübendorff</placeName> das recht, das fy für den
 <lb/>Brül<note>wellichem.</note> ze aker hinus faren söllent, jederman uff sin aker nidlich oder
 <lb/>oblich ungefarlich.
 <lb/>[85.] Item aber hand fy ein akerwēg an des Zāyen<note>Sic. ire bysässen.</note> aker vor

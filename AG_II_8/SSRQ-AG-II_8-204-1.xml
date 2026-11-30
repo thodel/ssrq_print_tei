@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-27"/>
+        <date type="electronic" when-custom="2026-11-29"/>
         <date type="print" from-custom="1976-01-01" to-custom="1976-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -50,7 +50,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/8 (Die Freien Ämter I: die Landvogteiverwaltung bis 1712, S. 629–634), Nr. 204; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-27; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_8/AG_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/8 (Die Freien Ämter I: die Landvogteiverwaltung bis 1712, S. 629–634), Nr. 204; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-29; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_8/AG_II_8.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -59,11 +59,11 @@
       <pb n="629" facs="0637"/>
       <div>
         <p><lb/>Vorbemerkung
-<lb/>1682 September 6: Wir burgermeister und rath der <placeName>statt Zürich</placeName> urkundend hiemit offent-
+<lb/>1682 September 6: Wir burgermeister und rath der <placeName ref="loc000066">statt Zürich</placeName> urkundend hiemit offent-
 <lb/>lich, nachdeme uns glaubwürdig vorkommen, ob soltend von etwelchen unsseren angehöri-
 <lb/>gen in den underen Freyen Emßtern allbereits etwelche zusammenkünfte gehalten worden
 <lb/>sein, und dieselben annach gewillt, fehnrere zu halten und sonderlichen eine angesehen
-<lb/>nach Bosweil¹ oder <placeName>Sarmstorff²</placeName> auf nechts kommenden Michelstag. Wann aber wir uns
+<lb/>nach <placeName>Bosweil¹</placeName> oder Sarmstorff² auf nechts kommenden Michelstag. Wann aber wir uns
 <lb/>erinnerend, dass dergleichen zusammenkünfte zuwider den von den lobl. der Freyen Emßte-
 <lb/>ren regierenden orthen außgangenen abscheiden, also gelangt hierauf unsser befehllich
 <lb/>gesinnten an unsseren landtschreiber der enden, dass er die undervögt derjenigen gemeinden,
@@ -87,13 +87,13 @@
 <lb/>deütet, dass von landtschreiber Zur Lauben dergleichen klegden moniert werden, die un-
 </p>
         <p><pb n="630" facs="0638"/><lb/>derthanen aber sich selbst zu verantworten begehret. Sind deswegen vor uns in der ses-
-<lb/>sion erschienen die zwen undervögt von Wohlen<note>Wohlen (AG Bez. Bremgarten). 5 3 über durchgestrichenem 4.</note> undt Boswyl, Peter undt Hans Khun,
+<lb/>sion erschienen die zwen undervögt von Wohlen<note>Wohlen (AG Bez. Bremgarten). 5 3 über durchgestrichenem 4.</note> undt <placeName>Boswyl</placeName>, <persName>Peter</persName> undt <persName>Hans</persName> Khun,
 <lb/>sich erklagende, das sie mit vilen nüuerungen von dem landtschreiber beschwärt undt
 <lb/>ihnen ungewohnte kösten zuogemuthet werdent, welches sie zum recours für die hohe
 <lb/>obrikheiten genöthiget. Darzue aber verfaßt zu syn, die 8 undervögt sich underrreden wollen,
 <lb/>umb die hohe obrikheit als gethreiwve underthanen umb schutz undt schirm anzurufen,
 <lb/>gar nit aber in dem gedanken, sich derselben zu widersetzen. Dahero sie sehr bedaurte,
-<lb/>das sie vom landtschreiber als rebellen taxiert undt verkleinert werdent, welche doch
+<lb/>das sie vom landtschreiber als <persName>rebellen</persName> taxiert undt verkleinert werdent, welche doch
 <lb/>alles dessen zu geleben begehrent, was die hohen obrikheiten in ein undt anderem, was nit
 <lb/>sein alten tax habe, für kösten undt belohnungen taxieren werdent. Über solche verhör
 <lb/>wir ihnen ein recess geben lassen, das der landtschreiber bey alten bräuchen undt tax ver-
