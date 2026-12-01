@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -34,12 +34,26 @@
       </seriesStmt>
       <sourceDesc>
         <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH C II 10 Nr. 331</idno>
+          </msIdentifier>
           <head>Vereinbarung zwischen dem Stifter und der Gemeinde</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1482-07-03" calendar="julian">1482 Juli 3</origDate>
@@ -50,7 +64,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt), Nr. 119b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt), Nr. 119b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -100,7 +114,33 @@
 <lb/>pfrūnd geben und sōllent daruff buwen jn jrem kosten ein priester huß zweyer
 <lb/>gemach hoch, jn ziegel gedeckt und nach noturfft gemacht. Sy sōlliint och uff jr
 </p>
+        <p><pb facs="0313"/><lb/>gemein dorf setzen fünf malter haber Zúricher mess und rechter jerlicher gült,
+<lb/>die jre dorffmeyer allweg uf sant Martins tag nach zinsrecht einem kaplon da
+<lb/>richtind und antwurtind. Welicher och zů Oberglat hushablich sàse, der wagen
+<lb/>oder karen hete, der sòlte jerlich zwúschent sant Martins und dem heiligen Wy-
+<lb/>nacht tag ein caplon zů sinem hus one sinen costen ein fart holtz führen und ant-
+<lb/>wurtten. So sòlte och ein kaplon nit verbunden sin, dhein gemeinwerch helfen
+<lb/>zewerchent an des dorffs werch. Und wenn sy mit jren bottten der schwin ald an-
+<lb/>ders fìchs hùttend, sòllint sy jm des sinen och hùtten; und doch, was sy einem ge-
+<lb/>dingten hirtten zelon gebürt, das er sòlichen lon wie sy och geben und nit schuldig
+<lb/>sin sòlle, deheinen eígenen potten zehabent, alles getrúlich und ungevarlich. Und
+<lb/>zů warem urkund aller vorgeschribner dingen, wann wir das gesehn, gehört und
+<lb/>von jr flìssigen pete wegen och unsern gunst, willen und erloben dartzů geben, so
+<lb/>hand wir unser stat secret ofenlich an disen brieff hencken lasen, der geben ist jn
+<lb/>sant Úlrichs abend 1482.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Original: StAZH C II 10 Nr. 331, Perg. 35 x 28 cm, Siegel angehängt. Dorsualnotiz: Will brieff miner herren von Zúrich, so jninhalt von haber und holz einem caplan zů Oberglatt zùgeseit. Druck: H. Diener, Geschichte Oberglatt, S. 78 ff. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG 1482 Juli 27. Der Generalvikar des <persName>Bischofs von Konstanz</persName> bestätigt die Stiftung einer Frühmess- pfrinde zu Oberglatt (Abschrift: StAZH B I 88 S. 133 f.). Druck: (in deutscher Übersetzung) Die- ner, Geschichte Oberglatt, S. 80 f. </p>
+      </div>
+      <div>
+        <p>a Versehentlich ein zweites Mal geschrieben. b Wort oberhalb der Zeile eingefügt. c Wort oberhalb der Zeile eingefügt. d Die Unterpfänder sind auf einem Pergament (34 x 9 cm) beschrieben, das der abgedruckten Urkunde angenäht worden ist. e Die ersten drei Buchstaben des Wortes sind oberhalb der Zeile eingefügt worden. 1 Otto IV. von Sonnenberg. </p>
+      </div>
+    </back>
   </text>
 </TEI>

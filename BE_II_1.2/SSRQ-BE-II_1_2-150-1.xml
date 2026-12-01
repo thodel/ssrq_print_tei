@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -50,7 +50,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/1.2 (Das Statuarrecht des Simmentales (bis 1798). Zweiter Halbband: Das Niedersimmental, S. 220–222), Nr. 150; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_1.2/BE_II_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/1.2 (Das Statuarrecht des Simmentales (bis 1798). Zweiter Halbband: Das Niedersimmental, S. 220–222), Nr. 150; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_1.2/BE_II_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -58,6 +58,10 @@
     <body>
       <pb n="220" facs="0288"/>
       <div>
+        <p><lb/>(7) Ebenmässig soll bemelte Commission die Gültbriefen in der
+<lb/>Kisten sonders und darüber ein nummeriertes Verzeichniss abfassen.
+<lb/>L. Abr b. I pag. 172.
+</p>
         <p><lb/>Auf die abseits dem hochgeehrten Herrn Oberamtmann <persName>Wursten</persName>-
 <lb/>berger <persName>auf Wimmis</persName> wiederholt gethane Vorstellungen, dem überhand
 <lb/>nehmenden Bettel und Herumstreifen frömder ohne vollgültig Pässe
@@ -86,16 +90,54 @@
 <lb/>Reglementen abzuschaffen haben wird. Jedoch bleibt den Statthaltern
 <lb/>freygestellt, solche lediglich auf die Grenzen des Amtbezirks führen
 <lb/>und daselbst laufen zu lassen.
-<pb n="221" facs="0289"/><pb n="222" facs="0290"/></p>
+</p>
+        <p><pb n="221" facs="0289"/><lb/>3. Diejenigen Landschaftseinwohner, welche ausserhalb ihrer
+<lb/>Gemeinde bettelnd angetroffen, sollen ohne Schonem dem Gerichts-
+<lb/>Stattthalter ihrer Gemeind, in deren der Bettler sonst haushäblich
+<lb/>sitzt, zugeführt werden.
+<lb/>Dahero folgende Taxen landschaftlich angenommen, welche die s
+<lb/>betreffenden Stattthaltere auf Rechnung der Gemeind oder Bettlers
+<lb/>ohne Weigerung den Provosen bezahlen sollen.
+<lb/>a. Von Wimmis auf <placeName>Erlenbach</placeName> … bz. 3. 3. —
+<lb/>" " " <placeName>Därstetten</placeName> … " 5. —
+<lb/>" " " <placeName>Oberwyl</placeName> … " 7. 2. —
+<lb/>" " " <placeName>Diemtigen</placeName> … " 3. 3. —
+<lb/>b. Von Diemtigen aus dem Dorf bis Erlenbach … " 3. —
+<lb/>Aus den Inneren Bärten <persName>Zwischenflüh</persName> und
+<lb/><placeName>Schwenden</placeName> bis Erlenbach … " 5. —
+<lb/>Aus dem Dorf auf Därstetten … " 5. —
+<lb/>Aus den Inneren Bärten eben dahin … " 7. 2. —
+<lb/>Von Gericht <placeName>Diemtigen</placeName> auf Oberwyl … " 7. 2. —
+<lb/>Aus dem Dorf auf Wimmis … " 3. 3. —
+<lb/>Aus den Inneren Bärten auf Wimmis … " 5. —
+<lb/>c. Von Erlenbach auf Wimmis … " 3. 3. —
+<lb/>" " " Diemtigen … " 3. —
+<lb/>" " " Därstetten … " 3. —
+<lb/>" " " Oberwyl … " 5. —
+<lb/>d. Von Därstetten auf Wimmis … " 5. —
+<lb/>" " " Diemtigen … " 5. —
+<lb/>" " " Erlenbach … " 3. —
+<lb/>" " " Oberwyl … " 3. —
+<lb/>e. Von Oberwyl auf <placeName>Wimmis</placeName> … " 7. 2. —
+<lb/>" " " Diemtigen … " 7. 2. —
+<lb/>" " " Erlenbach … " 5. —
+<lb/>" " " Därstetten … " 3. —
+<lb/>Alle Vorgesetzten und Hausväter hiesiger Landschaft, erstere bey
+<lb/>ihrer Pflicht, letztere bey ihrer Schuldigkeit, werden anmit aufgefordert,
+<lb/>ihr Mögliches beyzutragen, dass diese zum Besten der Landschaft
+<lb/>und Hintertriebung des Müssiggangs und daraus entstehen könnenden
+<lb/>Köstenfolgen abweichende Verordnung in allem ihrem Inhalt genau
+<lb/>und pünkt(t)lich befolget, auch in sich eräugnenden Fällen den Pro-
+<lb/>vosen die nöthige Handbietung geleistet werde.
+</p>
+        <p><pb n="222" facs="0290"/><lb/>Neben dem soll diese Verordnung zu Jedermanns Nachricht und
+<lb/>Verhalt ab den Kanzlen verlesen und sodann die verlesenen Doppel
+<lb/>mit Zeugniss den Gerichts-Stathalter zugestellt werde(n).
+<lb/>Datum an gehaltener Landkammer in <placeName>Erlenbach</placeName> den 25 Winter-
+<lb/>5 monat 1803.
+<lb/>L. Abr.b I pag. 175.
+</p>
       </div>
     </body>
-    <back>
-      <div>
-        <p>(7) Ebenmässig soll bemelte Commission die Gültbriefen in der Kisten sonders und darüber ein nummeriertes Verzeichniss abfassen. L. Abr b. I pag. 172. </p>
-      </div>
-      <div>
-        <p>Neben dem soll diese Verordnung zu Jedermanns Nachricht und Verhalt ab den Kanzlen verlesen und sodann die verlesenen Doppel mit Zeugniss den Gerichts-Stathalter zugestellt werde(n). Datum an gehaltener Landkammer in <placeName>Erlenbach</placeName> den 25 Winter- 5 monat 1803. L. Abr.b I pag. 175. </p>
-      </div>
-    </back>
   </text>
 </TEI>

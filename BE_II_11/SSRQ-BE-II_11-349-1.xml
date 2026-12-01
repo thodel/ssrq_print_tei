@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -34,6 +34,11 @@
       </seriesStmt>
       <sourceDesc>
         <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A I 419, 546–548</idno>
+          </msIdentifier>
           <head>Merligen. Konzession für ein Wirtshaus im Haus an der neuen Schifflände</head>
           <msContents>
             <msItem>
@@ -50,7 +55,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 651–653), Nr. 349; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 651–653), Nr. 349; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -61,7 +66,28 @@
         <p><lb/>Vor SchuR der Stadt Bern hat <persName>Stephan Buschi</persName> von Merligen in der Kirchhöre und
 <lb/>im Gericht Sigriswil vortragen lassen, welcher gestalten schon von altershar eine
 </p>
-        <p><pb n="652" facs="0755"/><pb n="653" facs="0756"/><lb/>er, Johannes Kern, und seine nachkömblichen unserem jehwei[li]gen amtsmann zů Thun zů
+        <p><pb facs="0755"/><lb/>wirthschafft zu gesagtem Merlingen gestanden, selbige aber nunmehr in abgang
+<lb/>gerathen seye, da gleichwohlen daselbsten als an einem am Thuner See und an
+<lb/>gemeiner landstraas gelegenen und von anderen wyrtshchaftten entlegenen orth
+<lb/>mann einer wyrtshafft für die ins Oberland so wohl zu land als zu waßer reißen-
+<lb/>de persohnen gar wohl bedürfftig wäre. <hi rend="italic">Buschi bittet um eine obrigkeitliche Be-</hi>
+<lb/><hi rend="italic">willigung, auff seiner zu Merligen unlängst neüw auffgebauwten und mit einer</hi>
+<lb/><hi rend="italic">ordenlich bedeckter <placeName>schifflänti</placeName> versehener behausung eine wyrtshafft aufzu-</hi>
+<lb/><hi rend="italic">richten [...] Da nach dem Bericht des Amtsmanns von Thun gegen eine solche</hi>
+<lb/><hi rend="italic">Konzession keine Opposition bestehe, im gegentheil aber solches von gesamhten</hi>
+<lb/><hi rend="italic">oberländischen schiffleüthen verlangt werde, und dann es sich erfunden, daß in</hi>
+<lb/><hi rend="italic">unserer reformation ordnung von a° 1628 eine wyrtshafft zu Merligen guet-</hi>
+<lb/><hi rend="italic">geheißen und bestättiget worden, erteilen SchuR die Bewilligung dahin, dass</hi>
+<lb/><hi rend="italic">Buschi auf seiner behausung eine wyrtshafft aufrichten und also den daselbst</hi>
+<lb/><hi rend="italic">ankommenden persohnen mit herberg, speiß und tranck gebührend aufwarten</hi>
+<lb/><hi rend="italic">mag, jedoch aber daselbsten keinen schilt auffhencken, wie auch deß frembden</hi>
+<lb/><hi rend="italic">weins daselbst zubrauchen sich mißigen und allein des oberländischen weinge-</hi>
+<lb/><hi rend="italic">wächses sich bedienen, im übrigen aber sich unseren der wyrthen halber gemach-</hi>
+<lb/><hi rend="italic">ten ordnungen gebührend underwerffen und dann von diser wyrtshafft wegen</hi>
+<lb/><hi rend="italic">jährlichen in unser schloß Thun zu unsern handen zwey pfund pf. rechtmäßigen</hi>
+<lb/><hi rend="italic">bodenzinses entrichten solle. Urkundsvermerk. Datum.</hi>
+</p>
+        <p><pb n="653" facs="0756"/><lb/>er, Johannes Kern, und seine nachkömblichen unserem jehwei[li]gen amtsmann zů Thun zů
 <lb/>oberkeitlichen handen jährlichen abzürchten haben solle. Urkundsvermerk. Datum (StABE, A I
 <lb/>420, 346 f.).
 <lb/>1706 Juni 29. Nach einer später aufgetauchten Opposition der Stadt Thun wird das obige Be-
@@ -74,5 +100,16 @@
 </p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>StABE, A I 419, 546–548. </p>
+      </div>
+      <div>
+        <p>BEMERKUNG </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Weitere Konzessionen am Weg ins Oberland:</hi> 1. <hi rend="italic"><placeName>Heimberg</placeName>: 1706 April 19. Vor SchuR der Stadt Bern läßt <persName>Johannes Kern</persName> im Heimberg,</hi> <hi rend="italic">Grafschaft Thun, vortragen, wie seith einichen zeithen daher gar viel und öffters sich begebe, daß</hi> <hi rend="italic">die nacher Thun und ins Oberland reisende heimbsch und frömbde persohnen, auch führ- und han-</hi> <hi rend="italic">delsleüth von der nacht überfallen und dan sonderlich wegen deß im Heimberg hinabfließenden</hi> <hi rend="italic">waßers, die Zuld genant, so füremblich zü denen zeithen, wan der schnee in den bergen schmelzt</hi> <hi rend="italic">und es ohnerwartet große regenwätter abgiebet, solcher gestalten anlaufft, daß man weder mit roß</hi> <hi rend="italic">noch wagen und wegen hinweg schwemmenden stägs auch zfuß nicht durchkommen kan, also nit</hi> <hi rend="italic">weitters fortreyßen können, sondern gezwungen, daselbsten die nacht über sich aufzuhalten. Und</hi> <hi rend="italic">weilen dorten kein offene herberg, auch gar wenig und sehr schlechte particular heüser vorhanden,</hi> <hi rend="italic">alßdan sehr schlechten, offt gar keinen underschlauff und nahrung, weder für menschen noch pferdt</hi> <hi rend="italic">oder veich antreffen können. Maßen eben deßwegen schon viel persohnen sich in solchen fählen</hi> <hi rend="italic">bey seiner, deß supplicanten alda im Heimberg nache bey dem waßer stehender behausung an-</hi> <hi rend="italic">geben und umb nachtherberg und etwas nahrung angelegenlich angehalten, so er ihnen auch auß</hi> <hi rend="italic">christlicher liebe und pflicht nicht wohl abschlagen können, ihme aber in die länge, sonderlich wei-</hi> <hi rend="italic">len er alßdan kein ürtne machen noch abforderen dörffen, zü schwär fallen wolle, mit der Bitte, an</hi> <hi rend="italic">diesem Ort eine Taverne errichten zu dürfen. Nachdem der Amtsmann von Thun die Nothwendigkeit</hi> <hi rend="italic">einer solchen Herberge bescheinigt hat, gewähren SchuR dem Johannes Kern, damit gleichwohl</hi> <hi rend="italic">heimbsch und frömbde reisende persohnen, es seye zü fuß, pferdt oder wägen, von deßwegen nit</hi> <hi rend="italic">herberglooß gelassen werden, dergleichen reisende nicht allein zü beherbergen und selbige mit</hi> <hi rend="italic">speiß und tranck zur nohthurfft zü versehen, sondern auch denselben die ürtne in bescheidenheit</hi> <hi rend="italic">darfür abzüforderen, jedoch einmahlen ohne außhenkung eines taverna schilts und alles nur so</hi> <hi rend="italic">lang, alß es uns gefallen wirt, auch mit uflaag eines pfundts pfennigen jährlichen bodenzinses, so</hi> </p>
+      </div>
+    </back>
   </text>
 </TEI>

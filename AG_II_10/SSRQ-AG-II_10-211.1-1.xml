@@ -23,7 +23,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="2009-01-01" to-custom="2009-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -42,9 +42,6 @@
         <msDesc>
           <head>Gütliche Regelung der gemeinsamen Schafweide der Gemeinden Beinwil, Wiggwil und Winterschwil durch das Amtsgericht</head>
           <msContents>
-            <summary xml:lang="de">
-              <p>Aus dem Protokoll des Maiengerichts in Meienberg: Im Streitfall der Gemeinde Beinwil, vertreten durch Untervogt Jakob Suter und Jakob Bucher, der Gemein-</p>
-            </summary>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
@@ -59,7 +56,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/10 (Die Freien Ämter III: Die Ämter Meienberg und Meerenschwand, S. 364–365), Nr. 211a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_10/AG_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/10 (Die Freien Ämter III: Die Ämter Meienberg und Meerenschwand, S. 364–365), Nr. 211a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_10/AG_II_10.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -67,11 +64,28 @@
     <body>
       <pb n="364" facs="0464"/>
       <div>
-        <p>
-          <gap/>
-        </p>
+        <p><pb n="365" facs="0465"/><lb/>de Wiggwil, vertreten durch Säkelmeister <persName>Johannes Eiholzer</persName>, und der Gemein-
+<lb/>de Winterschwil, vertreten durch <persName>Joseph Rosenberg</persName> und <persName>Hans Adam Sachs</persName>,
+<lb/>beide Dorfmeier, betreffend den auftrib der schaffen auff dero under ein ander
+<lb/>gemein weyedig habende brach[-] und halmen felder oder zelgen.
+<lb/>Ist auff güetlichen übergab verordnet und erkent: Das weylen die schaaß dem
+<lb/>gemeinen weydgang des zugviches — der pferdten, stieren und s. v. küöh —
+<lb/>höchst schädlich und nachtheilig und mehristen theils auff mehrschatz, gwün
+<lb/>und gwerb hin angeschafft werden, die selbe kein ander recht auff den gemeinen
+<lb/>weydgang haben sollen, dieselbe nicht anderst auff die weydgang gethann als auff die
+<lb/>brachfelder und auff die halmen felder, jedoch auff halmen felder erst alsdan,
+<lb/>nachdeme die selbe von dem zugvich vorhero werden ausgeweydet seyn, zum
+<lb/>ahlen keiner mehrere schaff auffzutreiben befüegt seyn solle, als so vil er bey sei-
+<lb/>nem selbst gewachsenen fueter überwinteret haben wird.
+<lb/>Nota: Gmeind Winterschwyl recess expedirt.
+<lb/>StAAG, AA/4313, fol. 46v.
+</p>
       </div>
-      <pb n="365" facs="0465"/>
     </body>
+    <back>
+      <div>
+        <p>Aus dem Protokoll des Maiengerichts in Meienberg: Im Streitfall der Gemeinde Beinwil, vertreten durch <persName>Untervogt Jakob</persName> Suter und <persName>Jakob Bucher</persName>, der Gemein- </p>
+      </div>
+    </back>
   </text>
 </TEI>

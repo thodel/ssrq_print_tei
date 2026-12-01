@@ -29,7 +29,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="2005-01-01" to-custom="2005-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -52,6 +52,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1553-01-23" calendar="julian">1553 Januar 23</origDate>
@@ -62,7 +71,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/3 (Die Rechtsquellen der Stadt Wil, S. 365), Nr. 136a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_3/SG_I_2_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/3 (Die Rechtsquellen der Stadt Wil, S. 365–366), Nr. 136a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_3/SG_I_2_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -90,7 +99,35 @@
 <lb/>morgen gewüschet und gefürbt syge. Er soll ouch die meßzüber, desglichen die
 <lb/>viertel unzergegnklich und jn eren, sovil jm möglich ist, behalten, und wo not ist,
 </p>
+        <p><pb n="366" facs="0415"/><lb/>diesselbigen mit raiffen und anderm versehen und binden lassen, und ob ain ald
+<lb/>mer züber gar zergangen oder sust zerfallen werint, und das mangel an zübren
+<lb/>were, als dann er ander an derselbigen statt jn des amptt costen machen lassen
+<lb/>soll. Er soll ouch die korn und kern viertel versorgen, damit und sy nit verlorn
+<lb/>werdint.
+<lb/>[3] Jtem er soll ouch minen gnedigen herren von Sant Gallen, ouch aim
+<lb/>schulthaiffen und räth jn allen zimlichen, billichen sachen gehorsam und gewer-
+<lb/>tig syn. Umb semlichs gebeat jm genannt min herren us demselbigen gemainen
+<lb/>ampt des jars zelon drüßig guldin, doch mit dem underschaid, ob er sych jm jar
+<lb/>also ungeschicklich hielte und vylgedacht min herren beduncken wölte, das er
+<lb/>jnen zü aim knecht nit mer füglich syn, als dann sy jm jn dem jar abkünden und
+<lb/>urlaub geben mögen und jm lonen nach jars anzal.
+<lb/>Als er dann sölichs angnommen hat, daruff ain gelernten aid mit uffgehepten
+<lb/>fingern zü got und den hailigen geschworn, dis alles zü halten und dem nach-
+<lb/>zekommen und versehen alles getrüwlich und ungevarlich, böß geverd und arg-
+<lb/>list harjnn allwegen zübermyden. Und des zü urkund synd dißer zedel zwen jn
+<lb/>glicher lut gmacht, usainandern geschnitten und jedem tail ainen geben an men-
+<lb/>tag nach sant Sebastions tag der mindern zal Christj jm drü und fünffzigesten
+<lb/>jare.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Original: StIASG, HHH2 Nr. 84; Papier, Chirograph. Dorsualnotiz von späterer Hand: Bestal-</hi> <hi rend="italic">lung aines stattknechts zü Wyl von wegen jnziechung deß zolls jm kornhus; von anderer Hand:</hi> <hi rend="italic">1553, Cist. I Wilens[is] no 84.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">BEWERKUNG</hi> <hi rend="italic">1565 April 24. (zinnstag nach dem hailigen Ostertag). Nachträge zu den Bestimmungen des Korn-</hi> <hi rend="italic">zolls. – Abschrift: StadtAWil, Bd. 318, S. 215.</hi> </p>
+      </div>
+    </back>
   </text>
 </TEI>

@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -34,6 +34,11 @@
       </seriesStmt>
       <sourceDesc>
         <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A V 1331, 327–331</idno>
+          </msIdentifier>
           <head>Gutisberg. Die «zwanzig Herdstätten» im Gericht Heimiswil sind nach Wangen und Aarwangen fuhr- und steuerpflichtig</head>
           <msContents>
             <summary xml:lang="de">
@@ -54,7 +59,7 @@
     <encodingDesc>
       <editorialDecl>
         <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
-		Burgdorf, S. 789), Nr. 586; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+		Burgdorf, S. 789–790), Nr. 586; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -62,10 +67,31 @@
     <body>
       <pb n="789" facs="0898"/>
       <div>
-        <p>
-          <gap/>
-        </p>
+        <p><pb n="790" facs="0899"/><lb/>ohnverdencklichen zeiten her mit [ihnen] in bezahlung der kösten wegen den
+<lb/>landtwehrinen zu Wangen und Arwangen eingetreten und jhnen solche zu ertra-
+<lb/>gen geholffen. Da nun dermahlen die 20 härdtstätt sich eigenmächtig von jhnen
+<lb/>sõneren und sothane kösten nicht mehr leisten wollen, so daß nunmehro bereits
+<lb/>drey anlaagen außstehend seyen, *bitten die zwey Gerichte um Aufrechterhaltung
+<lb/>der früheren Rechtsverhältnisse. Die Gutachter befinden darauf: Weilen die 20
+<lb/>härtdstätt im gricht Heymißweyl in die proportionierte anlaag an die [...] cösten
+<lb/>und fuhhrungen biß dato eingetreten und solche auch bezahlt haben, die zwey
+<lb/>gricht Coppigen und Ersingen dann das possessorium erbitten, also die 20 härtd-
+<lb/>stätt so wol die außstehenden drey anlagen als auch künfftighin die cösten und
+<lb/>fuhhrungen nach Wangen und Arwangen mit und neben den zwey grichten abzu-
+<lb/>führen und zu entrichten schuldig seyn sollen [...]
+<lb/>*1750 Juni 11. SchuR von Bern übernehmen den Entscheid der Gutachter, be-
+<lb/>stätigen die Urteile von 1749 und 1750 und weisen den Rekurs der „zwanzig
+<lb/>Herdstätten“ ab.*
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>StABE, A V 1331, 327–331; A II 792, 390 f. (Ratsmanual). </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">Bei diesen „zwanzig Herdstätten“ handelt es sich um den „Gutisberg-“ oder „Bergviertel“,</hi> <hi rend="italic">der zum Kirchspiel Kirchberg gehört hat und 1703 der Kirchgemeinde Heimiswil zugeteilt</hi> <hi rend="italic">wurde.</hi> </p>
+      </div>
+    </back>
   </text>
 </TEI>

@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -34,6 +34,11 @@
       </seriesStmt>
       <sourceDesc>
         <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A I 412, fol. 317r/v</idno>
+          </msIdentifier>
           <head>Alp Langenegg im Gericht Blumenstein. Alpbesitzer zahlen an die Blumensteiner Reissteuer und zäunen ohne Hilfe Blumensteins</head>
           <msContents>
             <summary xml:lang="de">
@@ -43,6 +48,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1662-08-07" calendar="unknown">1662 August 7</origDate>
@@ -53,7 +67,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 862), Nr. 499; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 862–863), Nr. 499; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -67,7 +81,19 @@
 <lb/>theil gehandlet und nit überfahren werde, angelegt und verstüret werden solle.
 <lb/>Denne die einfrist- und zuhnserhaltung der Alp Langenegg laßend wir es bey
 </p>
+        <p><pb n="863" facs="0966"/><lb/>hievorigen vergleichen und erkantnuß dahin verbleiben, daß dieselbe den
+<lb/>besitzeren deß bergs, wie anderstwo gegen den allmendten und ehafftinenn
+<lb/>breüchlich, obligen und zůstahn, die von Blūmenstein aber deren ledig und un-
+<lb/>verpflichtet sein söllend, denen wir die ersatzung zim- und billichen costens, so
+<lb/>sy deßwegen dißmals erlitten, zůgesprochen und obgedachten waldtamman
+<lb/>Streitt, als der solchen verursachet, darumb verfelt. <hi rend="italic">Urkundsvermerk. Datum.</hi>
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>StABE, A I 412, fol. 317r/v (Druckvorlage). <hi rend="font_change">Original:</hi> GdeA Blumenstein, Perg. 44 x 23 cm, ange- hängtes Siegel abgeschnitten. </p>
+      </div>
+    </back>
   </text>
 </TEI>

@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -34,6 +34,11 @@
       </seriesStmt>
       <sourceDesc>
         <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU RP 91, fol. 44r</idno>
+          </msIdentifier>
           <head>Aufhebung der Befreiung vom Viehzoll</head>
           <msContents>
             <msItem>
@@ -50,17 +55,29 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis), Nr. 118; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/1 (Vogtei und Amt Weggis, S. 300), Nr. 118; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_1/LU_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
+      <pb n="300" facs="0369"/>
       <div>
-        <p>
-          <gap/>
-        </p>
+        <p><lb/>Wan jn den anzug gebracht worden, das uggh. unterthane von Wäggis lange zeit
+<lb/>keinen zohl als den s[alva] v[enia] vy ch zohl bezalt habind, jst die frag auf den pla an kom-
+<lb/>men, ob sie nit auch gleich anderen uggh. g. l. unterthanen zum zohlen gehalten wer-
+<lb/>den solten etc.
+<lb/>Auf welches hochermant uggh. erkent, das jhre unterthane von Weggis eben auch
+<lb/>jhnen den zohl wie andere empter zu entrichten schuldig, und solle der amman old ein
+<lb/>ander ehrlicher geschwohner den zohl einziehen und einem jeweiligen herrn landtvogt
+<lb/>überbringen.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>StA LU RP 91, fol. 44r </p>
+      </div>
+    </back>
   </text>
 </TEI>

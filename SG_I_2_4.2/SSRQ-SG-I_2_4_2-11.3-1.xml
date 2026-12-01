@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="1906-01-01" to-custom="1906-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -40,6 +40,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" from-custom="1564-01-01" to-custom="1564-12-31" calendar="julian">1564</origDate>
@@ -50,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/4.2 (Dorfrechte der Alten Landschaft. Toggenburg, S. 287–289), Nr. 11; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_4.2/SG_I_2_4.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/4.2 (Dorfrechte der Alten Landschaft. Toggenburg, S. 287–289), Nr. 11; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_4.2/SG_I_2_4.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -60,12 +69,48 @@
       <div>
         <p><lb/>Ich Hainni ab der Egg, amman in Hoffjungern und gotzhus-
 <lb/>lüten, bekenn und tund kund öffentlich mit disem brief, das ich uf
-<pb n="288" facs="0336"/><pb n="289" facs="0337"/></p>
+</p>
+        <p><pb n="288" facs="0336"/><lb/>hüt siner date, in namen und mit vollem gewalt des hochwürdigen
+<lb/>fürsten und herren, herrn <persName ref="per006223">Diethelmen</persName>, apte des gotzhus Santt Gallen,
+<lb/>mins gnädigen herren, zu Wattwyl im dorf ain offen gericht ge-
+<lb/>halten hab, für recht komen ist und sind die fromen, fürnämnen, er-
+<lb/>samen und wysen <persName>Uli Büller von Bützenschwyl</persName>, aman im Underampt,
+<lb/>und mit vollem gwalt, Sebastians Staiger und <persName>Wolfgang German</persName>
+<lb/>von Kennelbach, all drig geordnet baiden raden Bützenschwyl und
+<lb/>Kennelbach, in gegenwärtikait Hanns Brandders, den man nempt
+<lb/>Wyss Hanns; und eroffnend und prachend für durch iren erlopten
+<lb/>fürsprechen: Wie sy und ander in denen baiden roden Bützenschwyl
+<lb/>und Kennelbach' unserem gnädigen herren von Santt Gallen und
+<lb/>iren gnaden gotzhus drü pfund, zechen schilling und zwen pfening
+<lb/>järlich zestrür lut dem libell zegeben schuldig gewesen, weliche stür
+<lb/>sich bishar von den waiblen lut des stürradels ingezogen, und daran
+<lb/>etwas fäls und mangels und abgangs befunden, dardurch sy dann
+<lb/>bewegt warden, das sy zusamen kern und mit ainanderen rätig
+<lb/>warden, das sy alle gmainlich dz hoptgut zusamen glait und die ge-
+<lb/>dacht stür also der gstalt uß- und abgelöst, doch nit der mainung,
+<lb/>dz hoch- und obgedachter unser gnädiger herr und iro gnaden gotz-
+<lb/>hus von iro herrlikait, recht und grechtikait hiedurch verklainert
+<lb/>nach von den underpfanden, lut dem libell, sin sölle, sunder allein
+<lb/>umb des großen costen willen, so inen järlich darauf ergangen und
+<lb/>fürhin nach darauf gan möchti, habend sy söllich hoptgut dem obge-
+<lb/>nannten Wyß Hansen ingeben und zu handen überantwurt, derselbig
+<lb/>und sin erben und nachkomen die gerürten baid raden, järlich und
+<lb/>jegklichs jars, in sunders uf sant Michels tag, vor allem costen und
+<lb/>schaden vertreten und verstan, von, uff, usser und ab sinem hus,
+<lb/>hof, hofraite sampt der hofwisen, by fünf manmad höwwachs daselbs
+<lb/>zu Kennelbach ufem Bülfhof gelegen, stost nitzych . . . . . .
+<pb n="289" facs="0337"/></p>
       </div>
     </body>
     <back>
       <div>
         <p><hi rend="sup">1</hi> Schluß weggelassen. <hi rend="sup">2</hi> Siehe oben Nr. 2 und 9. <hi rend="sup">3</hi> Schon 1510, vergl. S. 264, Reg. 47. <hi rend="sup">4</hi> Dorf in der Gemeinde Bütschwil, zum Gericht Neckertal gebörend. </p>
+      </div>
+      <div>
+        <p>Original: St. A. CC 4, F 3, Perg., Siegel eingenäht. </p>
+      </div>
+      <div>
+        <p>1 Vergl. unten Wattwil Nr. 5 und oben Nr. 7. 2 Es folgt eine Beschreibung des Unterpfandes. </p>
       </div>
     </back>
   </text>

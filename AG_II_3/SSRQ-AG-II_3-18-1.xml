@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="1927-01-01" to-custom="1927-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -34,6 +34,11 @@
       </seriesStmt>
       <sourceDesc>
         <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Schenkenberg Y 118, gleichzeitige Auf- zeichnung</idno>
+          </msIdentifier>
           <head>Marchstreitigkeiten zwischen dem Amt Schenkenberg und den Herrschaften Laufenburg und Rheinfelden</head>
           <msContents>
             <msItem>
@@ -50,7 +55,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/3 (Das Oberamt Schenkenberg, S. 23–28), Nr. 18; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_3/AG_II_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG II/3 (Das Oberamt Schenkenberg, S. 23–29), Nr. 18; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_II_3/AG_II_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -258,6 +263,28 @@
 <lb/>hofnung, das sölte zů güten frid vnd rüwen dienen vnd nit abge-
 <lb/>schlagen werden etc.
 </p>
+        <p><pb n="29" facs="0039"/><lb/>Daruf min her venner antwurt, das er noch die, so jetz by im
+<lb/>werend, nit gwalt heten, zů einchem vndergang ze uerwilligen noch
+<lb/>ze thun, sonder allein den vfgworfnen marckstein wider an sin alt
+<lb/>orth ze setzen, das aber nit sin moͤchte; aber inen nuzit abgeschlagen,
+<lb/>heten sy vf hinderlich bringen gehandlet, das welten sy auch vnd
+<lb/>das an vnser g. h. bringen, guͤter hofnung, sy wurdent nuͤt abschla-
+<lb/>chen, aber hiemit welte man inen nuͤt zůgleit noch verwillget haben.
+<lb/>Vnd was willens vnd meinung sy syen oder werden, sollen sy fuͤrder-
+<lb/>lich vnd vnuerzoͤglich minen g. h. zuͤschriben; ob aber sy semlichs
+<lb/>wie bishar verziechen wurden, wurde man by den marchen, wie die
+<lb/>jetz erluͤtert, beliben vnd da nuͤtzit abryssen lassen. Sy sollen auch
+<lb/>mit den irn verschafen, das wellend sy mit den iren auch thun, das
+<lb/>semliche marchen nit verendert noch kein theil dem andern darin
+<lb/>grife, sonder darby belibe, doch vnaͤgeschlagen die, so guͤter in
+<lb/>semlichen zilt vnd marchen heten, das sy die wol nutzen efern vnd
+<lb/>wie von altem har buwen moͤgen etc.
+<lb/>Daruf der vogt von Lousenberg den vogt zuͤ <placeName>Schenkenberg</placeName> ver-
+<lb/>mant, ob die sinen semlichs vbersehen oder etwas enderung thun
+<lb/>welten, das er in dessin berichte, so welle er daruor sin vnd nach-
+<lb/>purchlich mit vns lassen. Harwider hat der vogt zuͤ Schenkenberg auch
+<lb/>gthan etc.
+</p>
       </div>
     </body>
     <back>
@@ -272,6 +299,9 @@
       </div>
       <div>
         <p><hi rend="sup">a</hi> <hi rend="italic">sic:</hi> statt Tuggbalden. <hi rend="sup">1</hi> 1. X. 1540. </p>
+      </div>
+      <div>
+        <p>Papierrötel schmalfolio im StAArgau: Schenkenberg Y 118, gleichzeitige Aufzeichnung. </p>
       </div>
     </back>
   </text>

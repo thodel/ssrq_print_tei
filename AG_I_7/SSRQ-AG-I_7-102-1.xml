@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="1917-01-01" to-custom="1917-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -36,6 +36,9 @@
         <msDesc>
           <head>Bündnis zwischen Basel und Rheinfelden</head>
           <msContents>
+            <summary xml:lang="de">
+              <p>Von beiden Teilen wird ausgenommen das heilige römische Reich, von Basel überdies der Bischof von Basel, sowie Bern und Soloturn. — 1445 VI. 9.</p>
+            </summary>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
@@ -50,7 +53,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/7 (Das Stadtrecht von Rheinfelden, S. 70), Nr. 102; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_7/AG_I_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/7 (Das Stadtrecht von Rheinfelden, S. 70–71), Nr. 102; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_7/AG_I_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -58,14 +61,31 @@
     <body>
       <pb n="70" facs="0086"/>
       <div>
-        <p>
-          <gap/>
-        </p>
+        <p><pb n="71" facs="0087"/><lb/>folent und wöllent wir eynander och nit lassen, sunder darinn eyn-
+<lb/>ander getrůwelich beholffen und beraten sin one verziehen und one
+<lb/>alles vermanen, zu gleicher wile als ob solichs dem ungeschedigiten
+<lb/>teil under uns zutreffe und selber bescheen were. In was sachen
+<lb/>wir och zu bedensten mit yemanden, wer der were, zu kriege
+<lb/>oder zu vyentschafft kement oder werent umb alte oder nüwe sachen,
+<lb/>wie sich das fügte, do sol dhein teile under uns bedenteilen mit denen
+<lb/>wir also zu kriege kommen werent dhein richtunge, füne noch friden
+<lb/>uffnemmen noch verhegen zettunde denn mit des andern teils willen
+<lb/>und wissen, one geuerde. Ouch söllent wir zu bedenteilen eynander
+<lb/>bliben lassen by vnsern friheiten, rechten, güten gewonheiten und har-
+<lb/>kommenheit, als wir von alter bliben sint, und eynander davon nit
+<lb/>trengen in dhein wile, one geuerde. Were och dz dhein teile under
+<lb/>uns sich zu yemanden anderem verbünde oder verbinden wölte, zu
+<lb/>dem er yecz nit verbunden were, der sol den andern teil under uns
+<lb/>uffnemmen, als gewonlich und billich ist.
+</p>
       </div>
     </body>
     <back>
       <div>
         <p><hi rend="sup">1</hi> Burkart S. 108 datiert irrtümlich 1444 X. 7. </p>
+      </div>
+      <div>
+        <p>Druck: UB Basel VII 56 n° 45. </p>
       </div>
     </back>
   </text>

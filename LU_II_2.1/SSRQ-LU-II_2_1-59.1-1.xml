@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="2002-01-01" to-custom="2002-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -34,12 +34,26 @@
       </seriesStmt>
       <sourceDesc>
         <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU AKT A1 F1, Landvogtei Willisau, F6, Diebstahl usw., Sch. 630</idno>
+          </msIdentifier>
           <head>Vogt, Schultheiss und Rat zu Willisau berichten nach Luzern über einen gehaltenen Landtag – a)</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="paper"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1474-02-17" calendar="julian">1474 Februar 17</origDate>
@@ -51,7 +65,7 @@
     <encodingDesc>
       <editorialDecl>
         <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.1 (Vogtei Willisau 1407-1798. Erster Halbband: Freiamt, Grafschaft, Landvogtei
-    Willisau, S. 235), Nr. 59a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.1/LU_II_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+    Willisau, S. 235–236), Nr. 59a; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.1/LU_II_2.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -78,7 +92,28 @@
 <lb/>schlagen habe, er sölte dar umb von leben tan werden; und ich nach red und wider
 <lb/>red urteil gefelt han, so ist ein urteil, nach dem und manwol ver staut, das er den
 </p>
+        <p><pb n="236" facs="0255"/><lb/>eid nit gehalten hett mitt den wortten, so er brucht haut, da by dem ouch nit nach
+<lb/>gangen ist, das er sich in jar und tag des lundes entschlachen solt, noch dann ist
+<lb/>nit kuntschaft gnüg nach unsers lantgrichtz und fryen amptz recht, das man jnn
+<lb/>von leben könn tün, aber noch dann hab er ein strauf verschult. Hier umb gab
+<lb/>urteil, man sôlt jnn verbrieffen nach aller notturfft und jnn heißen sweren von
+<lb/>üweren bieten. Die ander urteil ist die mer und die grösser, wisett also, wenn
+<lb/>man ein für ein lantgericht stelt, so rürt es gewonlich an lib und leben; nun ist das
+<lb/>ye dahar der gräfschaft recht, wer ein von leben well tün, der sôlle das mit siben
+<lb/>unversprochenen mannen, den eid und er zetrüwen sie, kuntlich machen; habin die
+<lb/>von Sursew die siben man, dz si die dar stellin, haben si die nit, das dann der arm
+<lb/>gesell lidig dann gang unverbrüft. Wisen, gnädigen heren, da han ich den knecht
+<lb/>noch by hand und tün ich das jm aller lesten kunt, ob ich es da by sôlle lauffen
+<lb/>beliben ald ob üwer wißheit ützig anders beduncken well; das land mich wissent,
+<lb/>dem will ich nach gan nach üwerm bieten. Geben uff tunstag vor der pfaffen
+<lb/>Faßnacht ann[o] lxxiiij.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Original: StALU, AKT A1 F1, Landvogtei Willisau, F6, Diebstahl usw., Sch. 630, Pap. S. zum Verschluss egh. (grüne Wachsspuren vorh.) Handschrift des Willisauer Stadtschreibers Heinrich Röber. </p>
+      </div>
+    </back>
   </text>
 </TEI>

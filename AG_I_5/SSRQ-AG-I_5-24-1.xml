@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="1914-01-01" to-custom="1914-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -34,12 +34,26 @@
       </seriesStmt>
       <sourceDesc>
         <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000121" xml:lang="de">Aarau</settlement>
+            <repository xml:lang="de">Staatsarchiv Aargau</repository>
+            <idno xml:lang="de">StAAG Zofingen Stift 50. An Pergament- streifen sind eingehängt: 1)</idno>
+          </msIdentifier>
           <head>Stiftsstatuten: Karenzjahre, feuda claustralia</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" from-custom="1324-01-01" to-custom="1324-12-31" calendar="julian">1324</origDate>
@@ -50,7 +64,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 47–48), Nr. 24; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 47–49), Nr. 24; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -101,7 +115,35 @@
 <lb/>feudi claustralis prebende canonici decedentis, quos annis eisdem
 <lb/>* sic! Vorlage arm.
 </p>
+        <p><pb n="49" facs="0069"/><lb/>summ percipere | volumus successorem, prout in ecclesia nostra preli-
+<lb/>bata obseruatum est omnibus temporibus retroactis. Volumus eciam
+<lb/>statuisse et ordinamns, | quod si quis canonicorum nostrorum pre-
+<lb/>bende sue viuus cesserit uel renunciauerit uel eam permutauerit,
+<lb/>vniuersi fructus eiusdem prebende et | prouentus per annum integrum
+<lb/>a die cessionis renunciationis uel permutationis huiusmodi numer-
+<lb/>andum ad nostram ecclesiam deuoluantur, | quorum medietas per
+<lb/>collectores ipsorum nostro et ecclesie nostre nomine in empcionem
+<lb/>reddituum nostre ecclesie faciendam et media | pars residua ad edi-
+<lb/>ficium chori nostri noui et fabrica nostre ecclesie sepedicta dari debent
+<lb/>pariter et expendi. Et quia nihil esset condere | statuta, nisi hii,
+<lb/>quorum interest aut intererit in futurum, ad eorundem obseruanciam
+<lb/>artarentur, statuisse et tenore presencium ordinamus, i quod nullus
+<lb/>de canonicis receptis aut in posterum recipiendis in dicta ecclesia
+<lb/>nostra Zouingensi per nos prepositum et capitulum nostrosque suc- |
+<lb/>cessores, qui pro tempore fuerint, vniersol, instituatur ad prebendam
+<lb/>sibi debitam, cum vacauerit quouis modo, nisi ad obseruacionem statu- | ti
+<lb/>et ordinacionis nostrorum huiusmodi laudabilium se oblig[auerit] cor-
+<lb/>porali super eo prestito sacramento. Et in premissorum omnium
+<lb/>testimonium eidem | et cautelam hanc scribi paginam et sigillorum
+<lb/>nostrorum munimine fecimus roborari. Datum et actum in Zouingen
+<lb/>in capitulo | nostro anno et die suprascriptis.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Original: Perg. 30/25,5 cm im Staatsarchiv Argau: Zofingen Stift 50. An Pergamentstreifen sind eingehängt: 1) () .. IOh · DЄ · BV̄TIKO · P̄PŌTI · ЄCCЄ · ZOV̄INGЄ .. (Urk. Zofg. 25 Siegelstaf. II n° 9). 2) () .. S' CAPLI · ЄCL .. · ZOVINGЄ .. (das. n° 6). </p>
+      </div>
+    </back>
   </text>
 </TEI>

@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -50,7 +50,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GR B I/4 (Indices zu den Statuten der Gerichtsgemeinden sowie zu den Dorfordnungen des Engadins, des Münstertals und des Kreises Bravuogn (Bergün), S. 17–267), Nr. 1; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GR_B_I_4/GR_B_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GR B I/4 (Indices zu den Statuten der Gerichtsgemeinden sowie zu den Dorfordnungen des Engadins, des Münstertals und des Kreises Bravuogn (Bergün), S. 17–267), Nr. 1; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GR_B_I_4/GR_B_I_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -64,11 +64,571 @@
 </p>
         <p><pb facs="0093"/><pb facs="0094"/><pb facs="0095"/><pb facs="0096"/><pb facs="0097"/><pb facs="0098"/><pb facs="0099"/><pb facs="0100"/><pb facs="0101"/><pb facs="0102"/><pb facs="0103"/><pb facs="0104"/><pb facs="0105"/><pb facs="0106"/><pb facs="0107"/><pb facs="0108"/><pb facs="0109"/><pb facs="0110"/><pb facs="0111"/><pb facs="0112"/><pb facs="0113"/><pb facs="0114"/><pb facs="0115"/><lb/>F
 </p>
-        <p><pb facs="0116"/><pb facs="0117"/><pb facs="0118"/><pb facs="0119"/><pb facs="0120"/><pb facs="0121"/><pb facs="0122"/><pb facs="0123"/><pb facs="0124"/><pb facs="0125"/><pb facs="0126"/><pb facs="0127"/><pb facs="0128"/><pb facs="0129"/><pb facs="0130"/><pb facs="0131"/><pb facs="0132"/><pb facs="0133"/><pb facs="0134"/><pb facs="0135"/><pb facs="0136"/><pb facs="0137"/><pb facs="0138"/><pb facs="0139"/><pb facs="0140"/><pb facs="0141"/><pb facs="0142"/><pb facs="0143"/><pb facs="0144"/><pb facs="0145"/><pb facs="0146"/><pb facs="0147"/><pb facs="0148"/><pb facs="0149"/><pb facs="0150"/><pb facs="0151"/><pb facs="0152"/><pb facs="0153"/><pb facs="0154"/><pb facs="0155"/><pb facs="0156"/><pb facs="0157"/><pb facs="0158"/><pb facs="0159"/><pb facs="0160"/><pb facs="0161"/><pb facs="0162"/><pb facs="0163"/><pb facs="0164"/><pb facs="0165"/><pb facs="0166"/><pb facs="0167"/><pb facs="0168"/><pb facs="0169"/><pb facs="0170"/><pb facs="0171"/><pb facs="0172"/><pb facs="0173"/><pb facs="0174"/><pb facs="0175"/><pb facs="0176"/><pb facs="0177"/><pb facs="0178"/><pb facs="0179"/><pb facs="0180"/><lb/>N
+        <p><pb facs="0116"/><pb facs="0117"/><pb facs="0118"/><pb facs="0119"/><pb facs="0120"/><pb facs="0121"/><pb facs="0122"/><pb facs="0123"/><pb facs="0124"/><pb facs="0125"/><pb facs="0126"/><pb facs="0127"/><pb facs="0128"/><pb facs="0129"/><pb facs="0130"/><pb facs="0131"/><pb facs="0132"/><pb facs="0133"/><pb facs="0134"/><pb facs="0135"/><pb facs="0136"/><pb facs="0137"/><pb facs="0138"/><pb facs="0139"/><pb facs="0140"/><pb facs="0141"/><pb facs="0142"/><pb facs="0143"/><pb facs="0144"/><pb facs="0145"/><pb facs="0146"/><pb facs="0147"/><pb facs="0148"/><pb facs="0149"/><pb facs="0150"/><pb facs="0151"/><pb facs="0152"/><pb facs="0153"/><pb facs="0154"/><pb facs="0155"/><pb facs="0156"/><pb facs="0157"/><pb facs="0158"/><pb facs="0159"/><pb facs="0160"/><pb facs="0161"/><pb facs="0162"/><pb facs="0163"/><pb facs="0164"/><pb facs="0165"/><pb facs="0166"/><pb facs="0167"/><pb facs="0168"/><pb facs="0169"/><lb/>mantida - mentida.
+<lb/>mantignida - mantgnair (Part.).
+<lb/><hi rend="font_change">mantin</hi> <hi rend="italic">m.</hi> Serviette, Handtuch; mantign
+<lb/>B 2, 724.
+<lb/><hi rend="font_change">mantinadas</hi> <hi rend="italic">f. pl.</hi> Lärmumzüge, Lärmkon-
+<lb/>zerte; mantinedas A 1, 564; mantinadas
+<lb/>B 1, 56; mattinadas A 2, 217, 286; B 1,
+<lb/>629.
+<lb/>mantir - mentir.
+<lb/><hi rend="font_change">mantun</hi> <hi rend="italic">m.</hi> Haufe, Anhäufung, Menge;
+<lb/>mantum grascha, Misthaufe B 2, 566;
+<lb/>mantuong B 2, 817 (Fil.). - Fig. far gnir a
+<lb/>mantung, besammeln A 2, 390. - In Vm.:
+<lb/>mantun, Nachbarschaft des Terzal Daint.
+<lb/>A 3, 197, 333, 341.
+<lb/><hi rend="font_change">mantunar</hi> <hi rend="italic">v.</hi> anhäufen, aufstapeln, zu Hau-
+<lb/>fen legen; mantuner B 2, 61.
+<lb/><hi rend="font_change">mantunera</hi> <hi rend="italic">f.</hi> Schafherde; nach lat. lana
+<lb/>teutonica et gregariae, hoc est da mantu-
+<lb/>nera A 1, 228, 409.
+<lb/><hi rend="font_change">manü</hi> <hi rend="italic">adj.</hi> dünn, fein, klein bes. v. Vieh,
+<lb/>Kleinvieh (d. h. Ziegen, Schafe); muaglia
+<lb/>manüda B 1, 8; muaglia mnüda, nach lat.
+<lb/>'armenta parva' A 1, 397; armaint mnügd
+<lb/>B 2, 150; bieschia anblidna, imblidna B 1,
+<lb/>95, 97 (Stugl).
+<lb/><hi rend="font_change">manüda</hi>¹ <hi rend="italic">in adv.</hi> Verbdg. a la manüda, im
+<lb/>Kleinen, im Detail; dar our vinars a la
+<lb/>manü, Branntwein ausschenken A 2, 327;
+<lb/>alla manüda B 1, 35, 180, 213; alla mnü-
+<lb/>da B 2, 420.
+<lb/><hi rend="font_change">manüda</hi>² <hi rend="italic">f.</hi> - magnüda.
+<lb/><hi rend="font_change">manuocho</hi> <hi rend="italic">f.</hi> Käslaib; <hi rend="italic">pl.</hi> magnuoichas A 1,
+<lb/>395; B 2, 683.
+<lb/><hi rend="font_change">manutenziun</hi> <hi rend="italic">f.</hi> Haltung, Unterhalt; manu-
+<lb/>tenziun B 2, 157; manutentiun B 1, 254.
+<lb/><hi rend="font_change">manvagl</hi> <hi rend="italic">in adv.</hi> Verbdg. da ~, a ~ frühmor-
+<lb/>gens; la damaun (Morgen) bainvagl B 1,
+<lb/>619; manvail B 1, 689.
+<lb/><hi rend="font_change">manvais-ch</hi> <hi rend="italic">m.</hi> Lehen, Kirchenlehen (DRG.
+<lb/>2, 71); manvaisch B 1, 468, 470.
+<lb/><hi rend="font_change">manzögna</hi> <hi rend="italic">f.</hi> Lüge; A 2, 523.
+<lb/><hi rend="font_change">manzun</hi> <hi rend="italic">f.</hi> Erwähnung, Hinweis; mentiun,
+<lb/>menziun B 1, 104; mensiun B 1, 125; man-
+<lb/>tiun A 2, 601.
+<lb/><hi rend="font_change">manzunar</hi> <hi rend="italic">v.</hi> erwähnen, anführen; manzu-
+<lb/>nar A 2, 272; manzuner B 2, 323; <hi rend="italic">Part.</hi>
+<lb/><hi rend="italic">pl.</hi> amanzunos nach lat. 'notati' A 1, 322;
+<lb/>manzunads A 2, 595; menzonats B 1, 7;
+<lb/>manzunos B 2, 758; <hi rend="italic">f.</hi> manzunedas B 2,
+<lb/>745.
+<lb/><hi rend="font_change">marangun</hi> <hi rend="italic">m.</hi> Alphütte auf der obersten
+<lb/>Weidestufe (DRG. 2, 196 s. v. bargun) B 1,
+<lb/>136, 140.
+<lb/>marceda - merceda.
+<lb/><hi rend="font_change">marcha</hi>¹ <hi rend="italic">f.</hi> Mark (Geldsorte); A 2, 375, 609;
+<lb/>A 3, 151; B 1, 600.
+<lb/><hi rend="font_change">marcha</hi>² <hi rend="italic">f.</hi> Grenzbaum, Schranke; marca A 1,
+<lb/>168; marcha A 1, 344.
+<lb/><hi rend="font_change">marchà</hi> <hi rend="italic">m.</hi> Markt, Handel, Geschäft, Kauf-
+<lb/>handel; marcho da fuons, nach lat. 'in ali-
+<lb/>quod mercatu fundi' A 1, 381; marcho
+<lb/>A 1, 550; <hi rend="italic">pl.</hi> marchets dt. 'Markht' A 2,
+<lb/>181; marchets da prüvi, dt. 'Markht der
+<lb/>Güter' A 2, 196; marchà A 2, 199, 205;
+<lb/>al plü bun marchà, am vorteilhaftesten
+<lb/>B 1, 540.
+<lb/><hi rend="font_change">marchadant</hi> <hi rend="italic">m.</hi> Händler; <hi rend="italic">pl.</hi> marchadauns,
+<lb/>nach lat. 'mercator' A 1, 322; mercadant
+<lb/>B 1, 392; merchadaunt B 2, 69.
+<lb/><hi rend="font_change">marchantader</hi> <hi rend="italic">m.</hi> Händler; A 2, 358; mer-
+<lb/>cantader A 2, 440.
+<lb/><hi rend="font_change">marchantar</hi> <hi rend="italic">v.</hi> markten, Geschäfte machen;
+<lb/>marchanter nach lat. 'mercari' A 1, 326;
+<lb/>mel marchanter, nach lat. 'male mercan-
+<lb/>do' A 1, 339; marchantar A 2, 181; 6. <hi rend="italic">Pers.</hi>
+<lb/>marchaintan A 2, 208.
+<lb/>marchantel - marschantel.
+<lb/><hi rend="font_change">marchanzia</hi> <hi rend="italic">f.</hi> Ware, Kaufgut, Krämerware,
+<lb/>Handelsware; nuras da marchantia,
+<lb/>nach lat. 'oves mercantiae' A 1, 362; far
 </p>
-        <p><pb facs="0181"/><pb facs="0182"/><pb facs="0183"/><pb facs="0184"/><pb facs="0185"/><lb/>O
+        <p><pb facs="0170"/><pb facs="0171"/><pb facs="0172"/><lb/>masürader m., pl. -aduors, Messbeamter,
+<lb/>Messer; insüraduors, nach lat. 'mensura-
+<lb/>tores' A 1, 411; masüradur B 1, 38; imsüra-
+<lb/>dur B 2, 249.
+<lb/>masüradüra f. Messgebühr; insüradüra A 1,
+<lb/>636; masüradüra B 1, 128; imsüradüra
+<lb/>B 2, 57; linsüradüra B 2, 717.
+<lb/>masürar, Eo. imsürer v messen; imsürer u
+<lb/>pser il lat, die Milch messen oder wägen
+<lb/>A 1, 396; masürar fuond, Grundstücke
+<lb/>messen A 2, 283; imbsürer B 2, 683; im-
+<lb/>zürer B 2, 695; imsirer B 2, 794. - Part.
+<lb/>masüradt A 2, 218; imsiro B 1, 111.
+<lb/>mat m. Knabe, Bursche; mats e mattauns
+<lb/>A 2, 217; B 1, 629.
+<lb/>máta → molta.
+<lb/>materia f. Schutt, Material, Unrat; B 2,
+<lb/>21, 41.
+<lb/>material m. Material, Baumaterial B 2, 141.
+<lb/>matinadas → mantinadas.
+<lb/>matrimoni, Eo. -muni m. Ehe, Ehestand,
+<lb/>Heirat; matrimuni A 1, 324, 484.
+<lb/>matta (= máta) → molta.
+<lb/>mattand → metter (Ger.).
+<lb/>mattans pl. Mädchen; mats et mattans, Bur-
+<lb/>schen und Mädchen A 2, 217.
+<lb/>mattar → metter.
+<lb/>mattess → metter (Kond.).
+<lb/>mattuns pl. von mat, Knabe; mattuns e mat-
+<lb/>tans B 1, 199.
+<lb/>maun → man.
+<lb/>maungel → manguel.
+<lb/>maungla → manglar (3. Pers.).
+<lb/>mauter m. Bed. unklar; mauters dils laveus
+<lb/>B 1, 443.
+<lb/>matzchiser → mezchar.
+<lb/>mazan, -aun → mezdan.
+<lb/>maza f. Vorschlaghammer, Schlegel; matza
+<lb/>B 2, 359.
+<lb/>mazar v schlachten, metzgen, töten, er-
+<lb/>schlagen; mazer B 2, 161; 3. Pers. maza
+<lb/>B 1, 202; amazza B 2, 441; 6. Pers. amatzon
+<lb/>A 1, 450; Kond. mazzess A 2, 219; matzass
+<lb/>A 2, 605; amatzass A 2, 607; Ger. mazzand
+<lb/>A 1, 464; matziand B 2, 509; Part. amazzo
+<lb/>A 1, 630; f. mazzada B 1, 54.
+<lb/>mazzöl m. Holzhammer, Schlegel für Mazza-
+<lb/>spiel; giuvand (spielend) a mazzöl B 2,
+<lb/>434.
+<lb/>mazzoula f. Holzschlegel (so Peer); <persName>plauntas</persName>
+<lb/>della mazzola A 3, 377. Sachlich unklar,
+<lb/>in Tscherv bedeutet sunar la mazzola, 'vor
+<lb/>den Häusern sich streitender Frauen
+<lb/>Lärmkonzerte geben'.
+<lb/>me → mai.
+<lb/>medem pron. adj. derselbe; der gleiche; mc-
+<lb/>dem A 2, 190; madem B 1, 461; madema
+<lb/>B 1, 122; adv. mademamaing B 1, 53.
+<lb/>medesim pron., adj. derselbe, der gleiche;
+<lb/>madescham A 2, 249; medischem B 2,
+<lb/>640; f. medischma B 2, 695.
+<lb/>medgiar v heilen, doktern; madger A 1, 656;
+<lb/>A 2, 214; Part. medgià B 1, 409.
+<lb/>medicina → masdina.
+<lb/>medischem → medesim.
+<lb/>meg → mai.
+<lb/>meger → majer.
+<lb/>megia → mai.
+<lb/>megl, meglder, f. meglra, adv. besser; megl
+<lb/>B 1, 518, 540; gl'migl B 2, 669; miglier
+<lb/>A 1, 350; B 2, 627.
+<lb/>megldramaint m. Besserung, Verbesserung;
+<lb/>megliuramaint A 1, 47; pl. imgiuramains
+<lb/>A 1, 385; imgüramaint A 1, 590; megl dra-
+<lb/>maint A 2, 211; meldramaint A 2, 280.
+<lb/>megldrar v bessern, ausbessern; melderar
+<lb/>A 2, 370; s'amegldrer, sich bessern B 2,
+<lb/>195; Kond. meldressen B 1, 507.
 </p>
-        <p><pb facs="0186"/><pb facs="0187"/><pb facs="0188"/><pb facs="0189"/><pb facs="0190"/><pb facs="0191"/><pb facs="0192"/><pb facs="0193"/><pb facs="0194"/><pb facs="0195"/><pb facs="0196"/><pb facs="0197"/><pb facs="0198"/><pb facs="0199"/><pb facs="0200"/><pb facs="0201"/><pb facs="0202"/><pb facs="0203"/><pb facs="0204"/><pb facs="0205"/><pb facs="0206"/><pb facs="0207"/><pb facs="0208"/><pb facs="0209"/><pb facs="0210"/><pb facs="0211"/><pb facs="0212"/><pb facs="0213"/><pb facs="0214"/><lb/>Q
+        <p><pb facs="0173"/><pb facs="0174"/><pb facs="0175"/><pb facs="0176"/><pb facs="0177"/><lb/><hi rend="font_change">morder</hi> <hi rend="italic">m.</hi> Mörder; moarder A 1, 318; mor-
+<lb/>der B 2, 517.
+<lb/><hi rend="font_change">mordraetsch</hi> <hi rend="italic">m.</hi> Mord, Mordtat; moar-
+<lb/>draetsch A 1, 446; mordaretsch A 2, 452.
+<lb/>morir → murir.
+<lb/><hi rend="font_change">mort</hi> <hi rend="italic">adj. sm.</hi> tot, Tod, Toter; moart A 1,
+<lb/>369; ils morts A 2, 267; B 2, 184; miert
+<lb/>B 1, 296.
+<lb/><hi rend="font_change">mortalitá</hi> <hi rend="italic">f.</hi> Sterblichkeit, Tötung; in cas chi
+<lb/>nun seguiss mortalitet A 1, 446.
+<lb/><hi rend="font_change">morticini</hi> <hi rend="italic">m.</hi> Tierkadaver (Niermeyer 706);
+<lb/>B 2, 492.
+<lb/>mosket → mus-chet.
+<lb/><hi rend="font_change">mot</hi> <hi rend="italic">m.</hi> Glockenzeichen; B 1, 367.
+<lb/>móta → molta.
+<lb/>motatiun → mutaziun.
+<lb/><hi rend="font_change">motivá</hi> <hi rend="italic">adj.</hi> für mentová, erwähnt, aufge-
+<lb/>führt B 1, 352.
+<lb/>moudts → möd.
+<lb/>muighia → muoja.
+<lb/><hi rend="font_change">mouver</hi> <hi rend="italic">v.</hi> (sich) bewegen, sich wegbegeben;
+<lb/>cura chi s'mova cun las baras, wenn sich
+<lb/>der Leichenzug in Bewegung setzt B 1, 34;
+<lb/>mover cun manadiras our d'chasa, sich
+<lb/>mit Zugtieren von daheim wegbewegen
+<lb/>A 2, 379.
+<lb/>movaglia → muaglia.
+<lb/><hi rend="font_change">movaint</hi> <hi rend="italic">adj.</hi> beweglich; muuunt, nach lat.
+<lb/>'mobilia' A 1, 330; roba muuunta et nun
+<lb/>muuunta, nach lat. 'bona mobilia et im-
+<lb/>mobilia' A 1, 346; bains muuunts A 1,
+<lb/>387; roba muunta A 2, 202; movaunta A 2,
+<lb/>247; <hi rend="italic">sm.</hi> muvond d'chiassa, Hausrat A 2,
+<lb/>315.
+<lb/>movantar → muantar.
+<lb/>mover → mouver.
+<lb/><hi rend="font_change">möz</hi> <hi rend="italic">m. coll.</hi> mozza Scheffel, Mutt (Getrei-
+<lb/>demass); mötz da cutschina, Scheffel für
+<lb/>Kalk A 2, 218, 236, 287; ün möz sejel,
+<lb/>ein Scheffel Roggen B 1, 11; cient mozza
+<lb/>A 3, 406.
+<lb/>möz² (moetz) → möd (<hi rend="italic">pl.</hi>).
+<lb/><hi rend="font_change">mozel</hi> <hi rend="italic">m.</hi> Musik, Lärminstrument; <hi rend="italic">sachl. un-</hi>
+<lb/><hi rend="italic">klar</hi> sunar motzals … etc. sün nozzas,
+<lb/>an Hochzeiten … spielen A 2, 334.
+<lb/>mu → ma.
+<lb/><hi rend="font_change">muaglia</hi> <hi rend="italic">coll.</hi> Vieh, Viehhaber; muaglia, nach
+<lb/>lat. 'pecora' A 1, 395; lat. 'pecora' auch A 1,
+<lb/>199, 214; muelgia B 2, 746 (Brav); muaglia
+<lb/>groassa Rindvieh, nach lat. 'armenta' A 1,
+<lb/>427; muvaglia A 2, 422; A 3, 293; muaglia
+<lb/>manüda, Schmalvieh B 1, 8; muaglia da
+<lb/>saif (Talg) B 2, 26.
+<lb/>muai → muai.
+<lb/>muaihuain → mulhain.
+<lb/>muantar → movantar.
+<lb/>muuunt → movaint.
+<lb/>much → muoi.
+<lb/><hi rend="font_change">müda</hi> <hi rend="italic">f.</hi> Wechsel, Ablösung im Kriegsdienst;
+<lb/>B 2, 476.
+<lb/><hi rend="font_change">müdada</hi> <hi rend="italic">f.</hi> Änderung; A 2, 526.
+<lb/><hi rend="font_change">müdaunza</hi> <hi rend="italic">f.</hi> Abänderung; B 2, 826 (Fil.).
+<lb/><hi rend="font_change">müdar</hi> <hi rend="italic">v.</hi> ändern, verändern, wechseln, um-
+<lb/>ziehen; müdar criminal, das Kriminalsta-
+<lb/>tut ändern? A 2, 530; müdar oura, in die
+<lb/>äussere (tiefer gelegene) Alpstufe ziehen
+<lb/>B 1, 313; müdar sù, in die obere Alpstufe
+<lb/>ziehen B 1, 428.
+<lb/>müedt → möd.
+<lb/>muelgia → muaglia.
+<lb/>muoi → muoi.
+<lb/>müers → mür (<hi rend="italic">pl.</hi>).
+<lb/><hi rend="font_change">müerv</hi> <hi rend="italic">m.</hi> Krankheit, Seuche; müerf da mua-
+<lb/>glia, Viehseuche B 1, 612, 613.
+<lb/>müglia → mögl(ia).
+<lb/><hi rend="font_change">müglir</hi> <hi rend="italic">f.</hi> Ehefrau, Gattin; mugliegr A 1,
+<lb/>606; muglieir A 2, 209; moglier A 3, 134;
+<lb/>mulglaers B 2, 629.
+<lb/><hi rend="font_change">müglir</hi> <hi rend="italic">m.</hi> Tramen, Balken; B 1, 84, 684,
+<lb/>690.
+</p>
+        <p><pb facs="0178"/><pb facs="0179"/><lb/>muntognas Bergweiden B 1, 649; munto-
+<lb/>gna Ofenpass A 3, 392; ~ d'Flöella B 1,
+<lb/>214; montagna d'Bernina B 2, 571; co-
+<lb/>müns et muntognas, Dörfer und Weiler
+<lb/>A 2, 466; A 3, 342; quels dellas munto-
+<lb/>gnas, die Hofleute, Höfler A 3, 289; la
+<lb/>muntogna da Charsun, der Weiler Giar-
+<lb/>sun B 1, 116; in den Montoanges A 2, 164.
+<lb/>muntanella f. Murmeltier; A 2, 289; B 1, 169.
+<lb/>munteder → muntader.
+<lb/>muntogna → muntagna.
+<lb/>munz → mundscher (Part.).
+<lb/>muoa → ma.
+<lb/>muoch → muoi.
+<lb/>muogn adj. u. sm. gebannt, geschützt, Bann-
+<lb/>wald; esser muogn B 2, 749, 767 (Brav.);
+<lb/>fer ~ B 2, 754 (Brav).
+<lb/>muogna → magnair (3. Pers.).
+<lb/>muoi, f. muoja, zweijähriges Rind, junger
+<lb/>Stier; muoichs et muojas, nach lat. 'bimi,
+<lb/>et bimae' A 1, 362; muel A 3, 273; muoja
+<lb/>B 1, 72; muoi taur (unverschnitten) B 1,
+<lb/>129; muoig B 1, 237; muogia B 1, 248;
+<lb/>muoigia B 1, 649; muja B 2, 28; pl. muchs
+<lb/>B 2, 101; mui B 2, 150; moigja B 2, 295;
+<lb/>moi B 2, 505; muoich B 2, 695; muoch
+<lb/>B 2, 721; muitor (= mui tor) B 2, 824.
+<lb/>muojamainta coll. Rinderherde, Galtvieh-
+<lb/>herde; muogiamainta B 1, 412.
+<lb/>muoich, -g → muoi.
+<lb/>muojer m. Rinderhirt (← muoi), Galtvieh-
+<lb/>hirt; muojer B 1, 204; muoger B 1, 231;
+<lb/>muger B 1, 231.
+<lb/>muolbain → mulbain.
+<lb/>muond m. Welt; B 1, 284.
+<lb/>muorra → murra.
+<lb/>müors → mür (pl.).
+<lb/>muossamaint m. Beweis, Nachweis, Zeug-
+<lb/>nis; amussamaint A 2, 418, mussamaint
+<lb/>B 1, 50.
+<lb/>muossar v. zeigen, lehren, darlegen, bewei-
+<lb/>sen; mossar la juventüt, die Jugend unter-
+<lb/>weisen B 1, 371; mussar las armas, die Waf-
+<lb/>fen vorweisen B 2, 255; mussar, 3. Pers.
+<lb/>muossa, beweisen A 2, 418; Kond. mus-
+<lb/>sass A 2, 603.
+<lb/>muostra f. Musterung; B 1, 167.
+<lb/>muotta f. Milchgebe, Satte; muotta da chü-
+<lb/>tschina, Satte um Kalk auszuteilen,
+<lb/>-messen A 1, 634; B 2, 621.
+<lb/>muotvill m. Mutwillen; A 2, 521.
+<lb/>mür, pl. mürs, älter mürers m. Mauer; pl.
+<lb/>mürers A 2, 179, 224; mürs A 2, 262; mürs
+<lb/>A 2, 365; mür seck B 2, 475; mürs süts
+<lb/>Trockenmauern B 2, 797 (Fil.); moers B 2,
+<lb/>693.
+<lb/>mur (per ~) → amur.
+<lb/>mürader, Eo. -eder pl. müraduers m. Mau-
+<lb/>rer; müradar, müradur, müraduers A 1,
+<lb/>415.
+<lb/>müraglia f. Gemäuer; B 2, 332.
+<lb/>mürar v. mauern; B 1, 202; mürer aint, ein-
+<lb/>mauern B 2, 395.
+<lb/>murdieu m. Bettler; ir per la murdoia, bet-
+<lb/>teln gehen B 1, 356.
+<lb/>murinella f. Krause, Halskrause; B 1, 296.
+<lb/>murir v. sterben; 3. Pers. mora A 3, 132;
+<lb/>6. Pers. mouran B 2, 576; Ger. morind,
+<lb/>murind A 3, 308; muriond B 1, 296; Part. f.
+<lb/>moarta B 2, 446.
+<lb/>murra f. Murraspiel; giuver la muorra, nach
+<lb/>lat. 'digitorum dimicatio' A 1, 340.
+<lb/>murütsch m. Keller; murütz B 2, 394.
+<lb/>müschant, -aun m. Mündung eines Baches,
+<lb/>Flusses; müschaing dalla resgia, Mündung
+<lb/>des Sägebaches B 2, 338.
+<lb/>müs-chel m. Moos; müschiol B 2, 570.
+<lb/>muscher → mundscher.
+</p>
+        <p><pb facs="0180"/><lb/>N
+</p>
+        <p><pb facs="0181"/><pb facs="0182"/><pb facs="0183"/><lb/>nona f. Grossmutter; A 3, 308.
+<lb/>norma f. Norm, Regel; a norma da, gemäss
+<lb/>B 1, 219.
+<lb/>nos (-sa) adj. poss., pron. poss. unser; noas
+<lb/>B 1, 94; subst. sül nöss, auf dem Unsrigen
+<lb/>B 1, 124; sugl nüs B 2, 666.
+<lb/>nosch adj. schlecht, böse; nosch B 1, 604;
+<lb/>nausch A 3, 242; f. nascha A 3, 229; nau-
+<lb/>scha A 2, 609.
+<lb/>nossaduonna f. Muttergottes; Nossa Donna
+<lb/>d'februre B 1, 3; 225; Nossa Duonna B 1,
+<lb/>307.
+<lb/>not f. Nacht; noat B 2, 135; nuot B 2, 641.
+<lb/>nota f. Nota, Notiz, Aufzeichnung; tegner
+<lb/>noata, aufschreiben, aufzeichnen B 2,
+<lb/>786; tegner noat B 2, 37; dar nota, Rechen-
+<lb/>schaft ablegen B 1, 30.
+<lb/>nötager v. nötigen, drängen, veranlassen;
+<lb/>nötager, nach lat. 'compellere' A 1, 293;
+<lb/>Part. gnir nötagio nach lat. 'urgeri' A 1, 339.
+<lb/>notagius adj. drängend, drückend; in nota-
+<lb/>gius bsüing, in drückendster Not B 2, 645;
+<lb/>natagius B 2, 409.
+<lb/>notanda f. Aufzeichnung, Anmerkung; A 3,
+<lb/>323; B 2, 170.
+<lb/>notar v. notieren, aufzeichnen, vermerken;
+<lb/>B 1, 240; nuter B 2, 760; Part. nutä B 1, 63;
+<lb/>Kond. nutess B 1, 334.
+<lb/>notbasögn m. Not, Notstand, Notlage; noat
+<lb/>bsögn, nach lat. 'necessitas' A 1, 292; not-
+<lb/>bsögn B 1, 341; noth bsögn B 1, 350.
+<lb/>notificchant m. Angeber, Anzeiger, Denun-
+<lb/>ziant; B 1, 312.
+<lb/>notifichar v. mitteilen, anzeigen, kundtun;
+<lb/>notificher B 2, 114; natifichar A 3, 266;
+<lb/>3. Pers. notificcha B 2, 201; Part. notificcho
+<lb/>B 2, 423; notificcheda A 1, 622.
+<lb/>notizzi adv. offenkundig, bekannt; B 2, 722.
+<lb/>nouda¹ Zeichen, Hauszeichen, Grenze;
+<lb/>noudas dals paurs Hauszeichen B 1, 314;
+<lb/>nouda dalla chesa B 2, 515; der aint sia
+<lb/>nouda, seine Erklärung einreichen B 2,
+<lb/>93; surpasser las noudas, nach lat. 'metas
+<lb/>praeterire', die Grenzen (der Schicklich-
+<lb/>keit) überschreiten A 1, 339.
+<lb/>nouda² f. Pfund; üna noda d'painch, ein
+<lb/>Pfund Butter B 1, 13; üna noda d'lat
+<lb/>(Milch) B 1, 230.
+<lb/>nouscher v. schaden, Schaden zufügen,
+<lb/>schädigen; nouscher A 2, 529; noscher
+<lb/>A 2, 551; Kond. muschess A 2, 516; Perf.
+<lb/>nuschiü A 2, 611.
+<lb/>nou¹ adj. neu; on nouf, Neujahr B 1, 68;
+<lb/>instrumaints nouvs, neue Geräte B 2, 18;
+<lb/>il nof ellet capo, der neu gewählte Dorf-
+<lb/>meister B 1, 255; alla nova, nach neuer
+<lb/>Zeitrechnung B 1, 10; f. noua B 1, 560; adz.
+<lb/>da növ von Neuem; far da nöff la punt,
+<lb/>die Brücke wieder aufbauen B 1, 437;
+<lb/>de novo B 1, 525.
+<lb/>nou² num. neun; ils nouf, das Neunerkol-
+<lb/>legium, Gerichtsgemeinderat A 3, 294;
+<lb/>B 1, 381.
+<lb/>nouvavel, Eo. novevel num. der neunte;
+<lb/>la nuefla hura d'noat, nach lat. 'hora nona
+<lb/>noctis' A 1, 337.
+<lb/>nov(a) → nouv.
+<lb/>novamainch adv. von Neuem; novamaindt
+<lb/>B 2, 821 (Fil.).
+<lb/>novantavel, Eo. nonauntevel, num. der
+<lb/>neunzigste; nonauntevel B 2, 75.
+<lb/>novità, Eo. novited f. Neuerung; A 1, 506.
+<lb/>nozaïnt adj. schuldig; persuna nozainta A 2,
+<lb/>378, 452, 498.
+<lb/>nozzas f. pl. Hochzeit; noazzas A 1, 337;
+<lb/>nozzas B 2, 103.
+<lb/>nu → nus.
+<lb/>nu → nun.
+<lb/>nua → ingio.
+<lb/>nudar → nodar.
+</p>
+        <p><pb facs="0184"/><pb facs="0185"/><lb/>O
+</p>
+        <p><lb/>nüzziar <hi rend="italic">u</hi> nützen; nüzgiar B 1, 10; 6. Pers.
+<lb/>nützagian B 2, 66.
+</p>
+        <p><lb/>o, Eo. <hi rend="italic">u</hi> <hi rend="italic">conj.</hi> oder; graneza <hi rend="italic">u</hi> pulmaint <hi rend="italic">ut</hi>
+<lb/>auter, Korn oder Milchprodukte oder an-
+<lb/>deres A 2, 315; luf <hi rend="italic">ud</hi> uors, Wolf oder Bär
+<lb/>A 2, 329; od nun, oder nicht B 1, 227; B 1,
+<lb/>234, cf. → oder.
+<lb/>oa-, -oa- = o.
+<lb/>oacch → ot; oaccheval → ottavel.
+<lb/>oackg → ot.
+<lb/>oafan → orfen.
+<lb/>oarts → tiert (pl.).
+<lb/>oast → ost.
+<lb/>oat, oaz → ot (8).
+<lb/>oaz → hoz.
+<lb/>obadir → obedir.
+<lb/>obedi <hi rend="italic">adj.</hi> gehorsam, folgsam; iffaunt (Kind)
+<lb/>ubeidi A 1, 392; ubedis A 2, 323; obeidi
+<lb/>A 2, 599; obédi B 1, 381.
+<lb/>obedienza <hi rend="italic">f.</hi> Gehorsam, Folgsamkeit; far
+<lb/>obedienza, folgsam sein, sich fügen, sich
+<lb/>unterwerfen, Folge leisten; fer ubediy-
+<lb/>zcha A 1, 298; fer obedienzia, <hi rend="italic">nach lat.</hi>
+<lb/>'opsequium praestare' A 1, 292; obedientia
+<lb/>A 2, 521; obadienzia B 1, 51; ubedintscha
+<lb/>B 2, 518; ubedinscha B 2, 519.
+<lb/>obedir <hi rend="italic">u</hi> gehorchen, folgen, Folge leisten,
+<lb/>befolgen; obedigr a dret, der Gerichtsbar-
+<lb/>keit unterstehen A 1, 45; ubadir B 1, 51;
+<lb/>obadir B 1, 57; obedir B 1, 294; 6. Pers.
+<lb/>obadeschen B 2, 562; Kond. ubadiss, B 1,
+<lb/>607; ubidiss B 2, 510; Ger. obediant B 2,
+<lb/>639.
+<lb/>obcidi → obedi.
+<lb/>obli → oblig.
+<lb/>obliar <hi rend="italic">u</hi> verpflichten, zwingen, nötigen; s'fer
+<lb/>ublier fain, <hi rend="italic">nach lat.</hi> 'obligare facere' A 1,
+<lb/>357; oblier flüjas, Feldfrucht pfänden A 1,
+<lb/>578; 3. Pers. oblia A 1, 578; obliagia B 1,
+<lb/>392; Kond. ubliess A 1, 424; Part. ublio
+<lb/>A 1, 359; obligià B 1, 9; pl. obligiats A 2,
+<lb/>599; obliats B 1, 257; obligets A 2, 207;
+<lb/>f. obligeda A 2, 532.
+<lb/>obiaschun → obligaziun.
+<lb/>oblig <hi rend="italic">m.</hi> Verpflichtung, Pflicht; oblig B 1, 6;
+<lb/>obligo B 1, 443; esser oblig, verpflichtet
+<lb/>sein A 2, 200; sajan oblis, seien verpflich-
+<lb/>tet A 2, 248; obligas B 1, 471; obli B 1, 690.
+<lb/>obligar → obliar.
+<lb/>obligaziun <hi rend="italic">f.</hi> Pflicht, Verpflichtung, Ver-
+<lb/>bindlichkeit, Schuldverschreibung, Ver-
+<lb/>pfändung, Obligation; oblischiun B 2,
+<lb/>651; obligatiun B 2, 761; ubliiaschuns da
+<lb/>flüjas, <hi rend="italic">nach lat.</hi> 'obligationes frugum' A 1,
+<lb/>334, la prima obligatiun, die erste Schuld-
+<lb/>verschreibung A 1, 578; obligatiuns da
+<lb/>pulmants, Verpfändungen von Milchpro-
+<lb/>dukten A 1, 582; obligatiuns <hi rend="italic">u</hi> scrittiaras,
+<lb/>'Obligationen oder Schriften' A 2, 428;
+<lb/>obliiaschuns A 2, 316.
+<lb/>obligiets → oblier (Part.).
+<lb/>oblischiun → obligaziun.
+<lb/>Obrigkeit <hi rend="italic">f.</hi>; obrikeit A 2, 605.
+<lb/>obsack <hi rend="italic">m.</hi> Habesack; per obsacks, <hi rend="italic">nach lat.</hi>
+<lb/>'de obsaccis' A 1, 416.
+<lb/>observanza <hi rend="italic">f.</hi> Beachtung, Befolgung, Ein-
+<lb/>haltung; observantia A 1, 634; osservanza
+<lb/>B 2, 91; lohser vantia B 2, 708.
+<lb/>observar <hi rend="italic">u</hi> beobachten, bemerken, befol-
+<lb/>gen; observar B 1, 152; opservar B 1, 687;
+<lb/>Part. observà B 1, 423; f. observeda B 2,
+<lb/>769.
+<lb/>observatur <hi rend="italic">m.</hi> Beobachter, Aufseher; B 2,
+<lb/>272; pl. observatuors B 2, 397; observatore
+<lb/>B 2, 818 (Fil.).
+<lb/>obstinaziun → ostinaziun.
+<lb/>obstinada → ostinà (f.).
+<lb/>obtgnair <hi rend="italic">u</hi> erlangen, erhalten, erzielen; Part.
+<lb/>obtgnü B 1, 254.
+</p>
+        <p><pb facs="0186"/><lb/>obviar v. begegnen, entgegentreten, verbin-
+<lb/>den; par obvier al disuordan, nach lat.
+<lb/>'ad obviandum confusioni' A 1, 296; A 1,
+<lb/>504; B 1, 280.
+<lb/>occasion f. Gelegenheit, Anlass, Veranlas-
+<lb/>sung; zainza gronda ocasion et chiaschun,
+<lb/>ohne Grund A 2, 518.
+<lb/>occurrenza f. Bedarf, Bedarfsfall, Notfall;
+<lb/>occurrenza A 1, 331; occurrenza B 1,
+<lb/>466; occurrenza B 2, 564.
+<lb/>occurrenza → occurren.
+<lb/>occurren v. verfallen, sich zutragen, eintre-
+<lb/>ten, geschehen; Kond. occurren A 2, 263.
+<lb/>oconomia → economia.
+<lb/>october m. Oktober; uchuver A 1, 406; octo-
+<lb/>ber B 2, 159.
+<lb/>od → o, oder.
+<lb/>oda → udir (3. Pers.).
+<lb/>oder conj. oder, überaus häufig statt o,
+<lb/>od A 3, 133; schi oder na, ja oder nein
+<lb/>B 1, 461.
+<lb/>offais → offender (Part.).
+<lb/>offender v. (tätlich) angreifen, verletzen,
+<lb/>verwunden, an der Ehre verletzen; offen-
+<lb/>der per legitima defensium, aus Notwehr
+<lb/>angreifen A 2, 562; 3. Pers. offenda A 2,
+<lb/>549; Kond. 6. Pers. offendessen con pleds
+<lb/>(Worten) A 2, 530; offais sün l'honor,
+<lb/>an der Ehre verletzt A 2, 233; uffais A 1,
+<lb/>429; offaisa A 1, 566.
+<lb/>offensiv adj. offensiv; armas offensivas,
+<lb/>Offensivwaffen A 2, 529.
+<lb/>offici(al) → uffizi(al).
+<lb/>ofniar v. mitteilen, kundgeben, darlegen, er-
+<lb/>öffnen; ofniar A 2, 355; A 3, 348; ofnizer
+<lb/>B 2, 790; ofniser B 2, 819.
+<lb/>oglet m. Gegenstand; a tal oglet, diesbezüg-
+<lb/>lich B 1, 44.
+<lb/>ogia → avair (Part.).
+<lb/>ögl m. Auge; trar in ögls, vor Augen halten,
+<lb/>vorwerfen A 1, 468; A 3, 177.
+<lb/>ogn → agn.
+<lb/>ogni adj. indef. it. jeder; ogni masser, jeder
+<lb/>Alpgenosse B 2, 530; ogni ün, jedermann
+<lb/>B 1, 122; ognün B 1, 414.
+<lb/>ognimöd → inamöd.
+<lb/>ognisonch → amisonch.
+<lb/>ognünche pron. jeder, it. 'ognunque = qual-
+<lb/>unque'; ognünche ann B 1, 430.
+<lb/>ogouaröl → auaröl.
+<lb/>öli m. Öl; B 2, 479.
+<lb/>oller m. ein- bis zweijähriger Ochse oder
+<lb/>Stier, wie sie auf den Haller Markt ge-
+<lb/>trieben wurden; oller B 1, 13, 42; olar
+<lb/>B 1, 340.
+<lb/>ombra → umbra.
+<lb/>omicider m. Totschläger; homicider A 2,
+<lb/>206; homicider A 2, 553.
+<lb/>omicidi m. Totschlag; homicidi riel, redli-
+<lb/>cher Zweikampf A 1, 446; 448.
+<lb/>omnipotaint adj. allmächtig, sm. der All-
+<lb/>mächtige; B 1, 2.
+<lb/>on → an.
+<lb/>onde adv. it. daher, wodurch, weshalb; ondi
+<lb/>B 2, 783.
+<lb/>onest adj. redlich, ehrlich, bescheiden; peja
+<lb/>huneista, bescheidener Lohn A 1, 411; B 2,
+<lb/>334.
+<lb/>onestà f. Ehrbarkeit, Redlichkeit; honestà
+<lb/>B 1, 370.
+<lb/>onitamaing → unidamaing.
+<lb/>onscha, ontzia → uondscha.
+<lb/>onur f. Ehre, Ansehen; hunur A 1, 294; honor
+<lb/>A 2, 213.
+<lb/>onurà, Eo. onuro adj. geehrt, angesehen,
+<lb/>ehrbar, ehrsam; undro dret, angesehenes
+</p>
+        <p><pb facs="0187"/><pb facs="0188"/><pb facs="0189"/><pb facs="0190"/><pb facs="0191"/><pb facs="0192"/><pb facs="0193"/><pb facs="0194"/><pb facs="0195"/><pb facs="0196"/><pb facs="0197"/><pb facs="0198"/><pb facs="0199"/><pb facs="0200"/><pb facs="0201"/><pb facs="0202"/><pb facs="0203"/><pb facs="0204"/><pb facs="0205"/><pb facs="0206"/><pb facs="0207"/><pb facs="0208"/><pb facs="0209"/><pb facs="0210"/><pb facs="0211"/><pb facs="0212"/><pb facs="0213"/><pb facs="0214"/><lb/>Q
 <pb facs="0215"/><pb facs="0216"/><pb facs="0217"/><pb facs="0218"/><pb facs="0219"/><pb facs="0220"/><pb facs="0221"/><pb facs="0222"/><pb facs="0223"/><pb facs="0224"/><pb facs="0225"/><pb facs="0226"/><pb facs="0227"/><pb facs="0228"/><pb facs="0229"/><pb facs="0230"/><pb facs="0231"/><pb facs="0232"/><pb facs="0233"/><pb facs="0234"/><pb facs="0235"/><pb facs="0236"/><pb facs="0237"/><pb facs="0238"/><pb facs="0239"/><pb facs="0240"/><pb facs="0241"/><pb facs="0242"/><pb facs="0243"/><pb facs="0244"/><pb facs="0245"/><pb facs="0246"/><pb n="247" facs="0247"/><pb facs="0248"/><pb facs="0249"/><pb facs="0250"/><pb facs="0251"/><pb facs="0252"/><pb facs="0253"/><pb facs="0254"/><pb facs="0255"/><pb facs="0256"/><pb facs="0257"/><pb facs="0258"/><pb facs="0259"/><pb facs="0260"/><pb facs="0261"/><pb facs="0262"/><pb facs="0263"/><pb facs="0264"/><pb facs="0265"/><pb facs="0266"/><pb n="267" facs="0267"/><pb facs="0268"/><pb facs="0269"/><pb facs="0270"/><pb facs="0271"/><pb facs="0272"/><pb facs="0273"/><pb facs="0274"/><pb facs="0275"/><pb facs="0276"/><pb facs="0277"/><pb facs="0278"/><pb facs="0279"/><pb facs="0280"/><pb facs="0281"/><pb facs="0282"/><pb facs="0283"/><pb facs="0284"/><pb facs="0285"/><pb facs="0286"/><pb facs="0287"/><pb facs="0288"/><pb facs="0289"/><pb facs="0290"/><pb facs="0291"/><pb facs="0292"/><pb facs="0293"/><pb facs="0294"/><pb facs="0295"/><pb facs="0296"/><pb facs="0297"/><pb facs="0298"/><pb facs="0299"/><pb facs="0300"/><pb facs="0301"/><pb facs="0302"/><pb facs="0303"/><pb facs="0304"/><pb facs="0305"/><pb facs="0306"/><pb facs="0307"/><pb facs="0308"/></p>
       </div>
     </body>
@@ -338,6 +898,12 @@
         <p>da prep. von, aus, durch, an, zu (DRG. 5, 1; ibid. zahlr. Formvarianten und ausführl. Darstellung der Syntax); mastral da criminal, Kriminalrichter B 1, 4; da di, am Tag B 1, 164; da nöf, von neuem B 1, 461; da vöglia, aus freien Stücken, freiwillig B 2, 7; plü da quels 8 dits, mehr als jene 8 Tage B 1, 39; lat d'üs da chesa, Milch für den Hausgebrauch A 1, 348. - Vor Vökal dad: suni obligs (verpflichtet) dat ir svess ün dat els B 1, 655; da diün (= dad ün) inter cumün B 1, 285; obligs ad ir B 1, 648. - Mit agglut. Artikel dal, älter dagl: dagl don B 1, 63. - de: comün de Ardez A 1, 643; de ins (= da'ns) dar molestia B 1, 685. - di: guauts di comün, Gemeindevälder B 1, 87; fin (Ende) di seis offici B 1, 343; possessuors di la prada B 1, 504. - dil: member dil magistrat B 1, 5. dabaiver → baiver. dabat m. Hader, Streit, Wortwechsel (DRG. 5, 19); ünqual laign, rixa u dabat, nach lat. 'aliquid iurgium, rixa seu concertatio' A 1, 421. dabit → debit. dachat m. Finderlohn (DRG. 5, 21); dichat Dec. Chrest. II, 317. dacho → daco. daci → dazi. dacipar v. verderben, beschädigen, zerstören, vergeuden (DRG. 5, 21); dazipar saifs, Zähne beschädigen A 3, 347; dissipar les frües B 1, 399; dizipar B 1, 549; Kond. dissipass B 1, 377; Part. dasipà B 1, 550; dazipo B 1, 191; f. dissipada B 1, 362. </p>
       </div>
       <div>
+        <p>daclaransa → declaranza. daclarer → declarar. daco adv. wie, auf welche Weise (DRG. 4, 4, Abs. IV); dachoa ch'el fa doan A 2, 611; daco B 2, 747, 754. dadaint adv. innen, inwendig, prep. innerhalb (DRG. 5, 23); dadaint seis terms, innerhalb seiner Grenzen B 1, 16; aint da daint B 1, 337; dad aint sü, innerhalb hinauf B 1, 384; dadain l'alp B 2, 311; da dainz B 1, 108 (Stugl). dadaut → dadot. dadot adv. laut; tschantschar (sprechen) dadaut A 3, 391; cridar (weinen) da daut B 1, 675. dadour adv., prep. aussen, draussen, auswendig, ausserhalb (DRG. 5, 26); dadour Bösek St. Flurin B 1, 131; dad oura giü, aussen herab B 1, 368; da dour B 1, 665; da dora oder dadaint A 3, 293. dadourvart adv. ausserhalb (DRG. 5, 27); da dorvart igl Bigl B 1, 107 (Stugl). dafat(ta) adv. gar, sogar, selbst, ganz und gar (DRG. 5, 28); chi stess our da la predgia dafatta A 2, 480; sean da fat scumandats B 1, 545; defate exclus B 1, 175. dafender → defender. dafetto, -da → defetto. dagià → già. dagia → daja. dagl → da. daja¹ f. Degen (DRG. 5, 30); deja u speda cun üna buna taja, nach lat. 'gladium aut spatam cum una bona vagina' A 1, 418; dagia A 2, 541. daja², s'daje → devoir (Konj.). daint¹ m. Zahn (DRG. 5, 30); ls daints A 1, 362. daint² m., coll. dainta, Finger (DRG. 5, 35); 3 daints, drei Finger B 1, 2; daints B 1, 3; </p>
+      </div>
+      <div>
+        <p>cun dainta standida, nach lat. 'erectis digitis' A 1, 302; detta A 3, 157. daint³ (B 1, 339) → dar (da aint). dais (chi dais) → esser (3. Pers.). dait → daint². dalandar adv. daher, von da an, ab; dalandar invia, von diesem Tag an B 1, 638. dalet m. Freude, Vergnügen (DRG. 5, 40); a lur dalet, nach dt. 'ihrem guotbedünckhen nach' A 2, 593. dalla → da. dalp → alp. dalungia¹ adv. sofort, sogleich, sobald als (DRG. 5, 43); dalungia, nach lat. 'subito' A 1, 388; dalunga davo arar, unmittelbar nach dem Pflügen B 1, 23; da lungua B 1, 76. dalungia² adv. lang, hintereinander (DRG. 5, 43, Abs. 3); duos ons dalungia, nach lat. 'per duos annos continuos' A 1, 300; ün an dalunga, ein Jahr lang A 2, 209. damà → dimena. daman adv. sf. morgen, der Morgen (DRG. 5, 44); la domang, am Morgen B 1, 5; la damaun, da dumaun vart, morgenthalb A 3, 410. damanamaint → demanamaint. damanar → demanar. damangiar → mangiar. damisonch → amisonch. dan m. Schaden, Nachteil, Verlust, Beschädigung, Verwundung (DRG. 5, 48); far doan A 2, 611; gnond causà don, wenn Schaden verursacht wird B 1, 264; esser sotapost a tuot dans, für alle Schäden haften B 1, 292; sina dano (für lat. 'sine damno') B 1, 438; ir in don, u Vieh, in den Wiesen Schaden anrichten B 1, 615. dandettamaing adv. plötzlich (DRG. 5, 53); dandettamaingk A 2, 609. </p>
+      </div>
+      <div>
         <p><hi rend="font_change">daner</hi> m. Geld, Geldstück (DRG. 5, 55); daners, nach lat. 'denarios' A 1, 294; da- ners cursaivels, zum laufenden Kurs B 2, 471; daner(s) B 1, 370. <hi rend="font_change">dannader</hi> m. Schädiger, Schadender, Schädling (DRG. 5, 51f.); dannedar B 2, 536; dannador B 2, 433; dannatur B 2, 193; pl. dannaduors B 2, 93. <hi rend="font_change">dannadiva</hi> f. Schaden, Schädigung (DRG. 5, 51). Tres il pled dannadivas vain in- clet qualunque contraventiurn a schanta- mants, conventiums, decrets da vschins e dal govern, unter dannadivas versteht man jegliche Zuwiderhandlung gegen die Satzungen … B 2, 119; ibid. 536, 703, 705. <hi rend="font_change">dannavel</hi> adj. schädlich (DRG. 5, 52); utschlamainta (Vögel) dannaivla B 1, 681. <hi rend="font_change">dannar</hi> v. schaden, schädigen (DRG. 5, 51); Kond. dannessan B 2, 82. <hi rend="font_change">dannegiar</hi> v. beschädigen, schädigen (DRG. 5, 51); 3. Pers. donizescha A 3, 411; Part. f. donnizada B 1, 131. dano → dan. <hi rend="font_change">danöv</hi> adv. neu, von neuem; huossa danöv dritzà sù, nach dt. 'jetzo von neuem ge- macht' A 2, 601; danöv scormendà, wieder verboten B 1, 233; denovo B 1, 230. dapartuot → dapertuot. dapenner → depenner. dapersè → dimpersai. <hi rend="font_change">dapertuot</hi> adv. überall (DRG. 5, 61); daper- tuot B 1, 308; da pertot B 1, 433; pertuot B 1, 470; partuot B 1, 631. dapo, dapö → daspö. dapo → davo. dapü → daspö. dapurtamaint → deportamaint. dapurtar → deportar. daputo → deputà. <hi rend="font_change">dar</hi> v. geben (DRG. 5, 62); s'daar, sich schla- gen A 2, 609; dar da mangiar, zu essen geben B 1, 648; dar bratsch, helfen A 2, 529; dar don, schaden B 1, 237; der fò, anzünden, in Brand stecken A 1, 341; der lö, weichen, nachgeben A 1, 291; dar il saramaint, vereidigen B 1, 255; dar vusch, stimmen B 2, 362; s'dar per mez, die Ehe scheidenden A 2, 545. – Vrbdg. mit adu (vgl. DRG. 5, 76ff.); dar aint, angeben, erklä- ren A 2, 178; dar oura laina, Holz ausge- ben, austeilen B 1, 84; dar pro, zugeben, zulassen, gestatten B 1, 655; dar sù las ustarias, die Wirtserlaubnis erteilen B 1, 209; dar tiers, zugeben, zulassen B 1, 606. – 3. Pers. dà A 2, 221; sco s'adà, wie es sich ergibt A 2, 456; a chi daint (= da aint, an- zeigt) B 1, 339; 6. Pers. daun A 1, 384; dan B 1, 291; Imperf. 3. Pers. deiva B 1, 635; Imperf. Konj. 3. Pers. detta B 1, 185; 6. Pers. dettan B 2, 677; Kond. dess; 6. Pers. dessen B 2, 565; Fut. darà B 1, 2; Ger. diant, nach lat. 'dando' A 1, 353; dond A 2, 308; Part. dat a mort, nach dt. 'zu Tod geschlagen' A 2, 611; do tiers, zugelassen, erlaubt B 2, 20; fallas dattas oura, ausgeteilt B 1, 288; in la tortüra deda aint, unter der Folter denun- ziert A 1, 460. daraser → derasar. darasper → raspar. <hi rend="font_change">darativ</hi> adv. stracks, geradewegs; a quels chi nun vaun dalungia et darativ sainza la- scher maglier, jenen, die nicht sofort und auf dem kürzesten Weg gehen … B 2, 428; et da ratif trer in out (cun las chevrus) B 2, 204. <hi rend="font_change">darcheu</hi> adv. wiederum, von neuem, erneut, trotzdem (DRG. 5, 87); schi poassel dar- cho der sia vusch, nach lat. 'nihilominus possit suffragari' A 1, 297; darchiau A 3, 150; darcheau A 3, 210; darcheu B 1, 31; darcheug B 1, 117; darchè B 1, 505; d'cho B 1, 612. daruot → ruot (rumper). darvissen → avrir (Kond.). </p>
       </div>
       <div>
@@ -581,16 +1147,10 @@
         <p>mangativa → mangiativa. mangetta f. Handhabe? Teil des Sägewerkes; B 2, 342. mangia f. Ärmel; mangia A 1, 324; mongia B 1, 296. mangiar, Eo. manger v. essen; manger A 1, 336; damangier A 2, 180; mangiar B 1, 206. mangiativ adj. essbar; roba mangiativa, Essware, Lebensmittel A 1, 632; rabas mangantivas B 1, 663; mangitiva B 2, 444. manglamaint m. Mangel; B 1, 472. manglar v. brauchen, benötigen, bedürfen; 3. Pers. maungla A 2, 185; mangla A 2, 375; 6. Pers. manglan B 1, 16; maunglen B 1, 615. – Kond. 3. Pers. manglass A 2, 593; mangless B 2, 37; – Ger. manglond A 2, 203; mangland B 2, 281. manguel, Eo. maungel m. Mangel, Bedürfnis, Not, Fehler; maungiel A 1, 293 nach lat. 'indigentia'; sün ün maunguel, nötigenfalls A 2, 278; cura cha mangel fa, wenn es Not tut B 1, 3. maniamaint m. Meinung, Sinn; manegiamaint B 2, 500; maniamaint A 3, 206. maniar v. meinen; Kond. 6. Pers. manegessan A 1, 352; Part. manigià A 2, 249. maniera → manera. manifestar v. bekanntmachen, mitteilen, bekunden; manifestar A 1, 295; manifestar B 1, 648; manifestar B 2, 425. – Ger. manifestand A 1, 596. – Part. manifestà B 1, 343; manifesto A 1, 596; manifestada A 2, 189. manifestaziun f. Kundgebung, Manifest; manifestation A 1, 369. manin m. Armband (goldenes), Handkrause; in manins, nach lat. 'unciniibus' A 1, 390; (also Hükchen, als Schmuck wohl Kleiderhükchen oder Knöpfe). manipul m. Bed. ?; divers manipols et contraventions, verschiedene Machenschaften (?) und Übertretungen B 2, 572. manizar → manaschar. mansfortel m. Manns-Vorteil, Vorrecht der Söhne gegenüber den Töchtern beim Erben; A 2, 272. mannan,-en → magnair (6. Pers.). manquar → mancar. manster m. Handwerk; A 2, 420; manstir, mastir A 1, 348. mansteran m. Handwerker; pl. mansteraunts A 1, 574; mansteraun A 2, 219; menstaran B 1, 243; masteraun B 1, 667; mastiraun B 2, 826 (Fil.). mansteranza f. Handwerkerstand; mastraunza A 1, 638; B 2, 171, 249. mantagnir → mantgnair. muntain, mantegner → mantgnair. mantegnimaint m. Erhaltung, Unterhalt; B 1, 16; mantegnamaint B 1, 272. mantel m. Mantel; pl. mantèls B 2, 469; fig. Haarkleid, Behaarung b. Vieh, muois da bel mantel, Stiere mit schönem Haar A 3, 397. mantgnair v. bewahren, erhalten, aufrecht halten, behalten, unterhalten; mantigner, nach lat. 'conservare' A 1, 300; chosas cha els nun paun mantgnar, nach lat. 'aliaque (doctrina) obscura et non probanda' A 1, 323; im gleichen Sinn 3. Pers. mantegnà A 1, 458; 3. Pers. maintain, besitzt A 1, 634; mantgnair A 2, 201, 550; mantagnir A 3, 378; magnair B 1, 136, 257; Kond. 6. Pers. mantagnissen A 3, 370. – Ger. mantgnondt B 1, 178. – Part. pl. mantgnütds B 1, 199; f. mantgnüda A 1, 622. mantgnüda f. Unterhalt, Lebensunterhalt, Versorgung, Erhaltung; u füss in mantgnüda, lat. 'sive habet pro victo' A 1, 345; in mantgnüda, dt. 'in Erhaltung' A 2, 200; B 1, 322. </p>
       </div>
       <div>
-        <p>mantida - mentida. mantignida - mantgnair (Part.). <hi rend="font_change">mantin</hi> <hi rend="italic">m.</hi> Serviette, Handtuch; mantign B 2, 724. <hi rend="font_change">mantinadas</hi> <hi rend="italic">f. pl.</hi> Lärmumzüge, Lärmkon- zerte; mantinedas A 1, 564; mantinadas B 1, 56; mattinadas A 2, 217, 286; B 1, 629. mantir - mentir. <hi rend="font_change">mantun</hi> <hi rend="italic">m.</hi> Haufe, Anhäufung, Menge; mantum grascha, Misthaufe B 2, 566; mantuong B 2, 817 (Fil.). - Fig. far gnir a mantung, besammeln A 2, 390. - In Vm.: mantun, Nachbarschaft des Terzal Daint. A 3, 197, 333, 341. <hi rend="font_change">mantunar</hi> <hi rend="italic">v.</hi> anhäufen, aufstapeln, zu Hau- fen legen; mantuner B 2, 61. <hi rend="font_change">mantunera</hi> <hi rend="italic">f.</hi> Schafherde; nach lat. lana teutonica et gregariae, hoc est da mantu- nera A 1, 228, 409. <hi rend="font_change">manü</hi> <hi rend="italic">adj.</hi> dünn, fein, klein bes. v. Vieh, Kleinvieh (d. h. Ziegen, Schafe); muaglia manüda B 1, 8; muaglia mnüda, nach lat. 'armenta parva' A 1, 397; armaint mnügd B 2, 150; bieschia anblidna, imblidna B 1, 95, 97 (Stugl). <hi rend="font_change">manüda</hi>¹ <hi rend="italic">in adv.</hi> Verbdg. a la manüda, im Kleinen, im Detail; dar our vinars a la manü, Branntwein ausschenken A 2, 327; alla manüda B 1, 35, 180, 213; alla mnü- da B 2, 420. <hi rend="font_change">manüda</hi>² <hi rend="italic">f.</hi> - magnüda. <hi rend="font_change">manuocho</hi> <hi rend="italic">f.</hi> Käslaib; <hi rend="italic">pl.</hi> magnuoichas A 1, 395; B 2, 683. <hi rend="font_change">manutenziun</hi> <hi rend="italic">f.</hi> Haltung, Unterhalt; manu- tenziun B 2, 157; manutentiun B 1, 254. <hi rend="font_change">manvagl</hi> <hi rend="italic">in adv.</hi> Verbdg. da ~, a ~ frühmor- gens; la damaun (Morgen) bainvagl B 1, 619; manvail B 1, 689. <hi rend="font_change">manvais-ch</hi> <hi rend="italic">m.</hi> Lehen, Kirchenlehen (DRG. 2, 71); manvaisch B 1, 468, 470. <hi rend="font_change">manzögna</hi> <hi rend="italic">f.</hi> Lüge; A 2, 523. <hi rend="font_change">manzun</hi> <hi rend="italic">f.</hi> Erwähnung, Hinweis; mentiun, menziun B 1, 104; mensiun B 1, 125; man- tiun A 2, 601. <hi rend="font_change">manzunar</hi> <hi rend="italic">v.</hi> erwähnen, anführen; manzu- nar A 2, 272; manzuner B 2, 323; <hi rend="italic">Part.</hi> <hi rend="italic">pl.</hi> amanzunos nach lat. 'notati' A 1, 322; manzunads A 2, 595; menzonats B 1, 7; manzunos B 2, 758; <hi rend="italic">f.</hi> manzunedas B 2, 745. <hi rend="font_change">marangun</hi> <hi rend="italic">m.</hi> Alphütte auf der obersten Weidestufe (DRG. 2, 196 s. v. bargun) B 1, 136, 140. marceda - merceda. <hi rend="font_change">marcha</hi>¹ <hi rend="italic">f.</hi> Mark (Geldsorte); A 2, 375, 609; A 3, 151; B 1, 600. <hi rend="font_change">marcha</hi>² <hi rend="italic">f.</hi> Grenzbaum, Schranke; marca A 1, 168; marcha A 1, 344. <hi rend="font_change">marchà</hi> <hi rend="italic">m.</hi> Markt, Handel, Geschäft, Kauf- handel; marcho da fuons, nach lat. 'in ali- quod mercatu fundi' A 1, 381; marcho A 1, 550; <hi rend="italic">pl.</hi> marchets dt. 'Markht' A 2, 181; marchets da prüvi, dt. 'Markht der Güter' A 2, 196; marchà A 2, 199, 205; al plü bun marchà, am vorteilhaftesten B 1, 540. <hi rend="font_change">marchadant</hi> <hi rend="italic">m.</hi> Händler; <hi rend="italic">pl.</hi> marchadauns, nach lat. 'mercator' A 1, 322; mercadant B 1, 392; merchadaunt B 2, 69. <hi rend="font_change">marchantader</hi> <hi rend="italic">m.</hi> Händler; A 2, 358; mer- cantader A 2, 440. <hi rend="font_change">marchantar</hi> <hi rend="italic">v.</hi> markten, Geschäfte machen; marchanter nach lat. 'mercari' A 1, 326; mel marchanter, nach lat. 'male mercan- do' A 1, 339; marchantar A 2, 181; 6. <hi rend="italic">Pers.</hi> marchaintan A 2, 208. marchantel - marschantel. <hi rend="font_change">marchanzia</hi> <hi rend="italic">f.</hi> Ware, Kaufgut, Krämerware, Handelsware; nuras da marchantia, nach lat. 'oves mercantiae' A 1, 362; far </p>
-      </div>
-      <div>
         <p>marchantia, <hi rend="italic">Handel treiben</hi> A 2, 236; mar- chansia B 1, 86; merchantia B 1, 626; mercantia B 2, 168. marchanzia B 2, 235. marcurdi <hi rend="italic">m.</hi> Mittwoch; marculdi A 1, 322; marquardi A 2, 250; marcurdi A 2, 379; mercurdi B 1, 33; marcordi B 1, 256; mar- coldi B 2, 194. mardi <hi rend="italic">m.</hi> Dienstag; B 2, 653. mardioa → murdieua. marendra <hi rend="italic">f.</hi> Imbiss, Zwischenverpflegung, Wegzehrung; marendra A 2, 308; merenda B 2, 50. marendar <hi rend="italic">v.</hi> die Zwischenmahlzeit einneh- men, einen Imbiss nehmen; B 1, 332. marid <hi rend="italic">m.</hi> Gatte, Gemahl, Ehemann; mari B 1, 44; marit B 2, 126. maridaglia <hi rend="italic">f.</hi> Heirat, Eheschließung; B 2, 126, 550. maridar <hi rend="italic">v.</hi> tr. u. refl. heiraten, ehelichen; ma- rider infaunts d'oters, Kinder anderer miteinander verheiraten A 1, 484. – Ger. s'maridontt B 1, 205. – Übert. Da nun marider arobas cun der daners tiers, nach lat. 'de non maritandis rebus addendo denarios' A 1, 384; vermengen von Waren mit Zugabe von Geld A 1, 618/619. maridöz <hi rend="italic">m.</hi> Eheschließung, Verheiratung; A 2, 378, 494; B 1, 179. maritar → meritar. marner <hi rend="italic">m.</hi> Säumer; barner B 1, 434; marnir B 2, 689. marquardi → marcurdi. marsch <hi rend="italic">adj.</hi> faul; B 1, 347, B 2, 817. marschantel <hi rend="italic">m.</hi> Krämer, Kleinkrämer; <hi rend="italic">pl.</hi> marschantels, nach lat. 'institores, merca- tores' A 1, 437/38; <hi rend="italic">pl.</hi> marchantels A 3, 363; speachers (Spezereikrämer) et mar- schantels A 2, 238; marschantels et cro- mers B 1, 175; cramers u marschantels B 2, 468; cromers marschantels B 1, 652. marseda → merceda. martè <hi rend="italic">pl.</hi> martels <hi rend="italic">m.</hi> Hammer; <hi rend="italic">pl.</hi> martels A 1, 418; martè A 2, 609; suner campana a martel, Sturm läuten A 1, 460. martriar <hi rend="italic">v.</hi> martern, foltern; gnir martrià, gefoltert werden A 2, 605. martuoiri <hi rend="italic">m.</hi> Folterung; A 2, 563. marz <hi rend="italic">m.</hi> März; B 1, 94. marzedi → merceda. masalana <hi rend="italic">f.</hi> Tuch, Heutuch, Heublache; ma- salana, Heublache B 1, 147; mezalana Tuch (halbwoollenes) für Kleider B 1, 244. mas-chalch <hi rend="italic">m.</hi> Weibel, Gemeinde-, Ge- richts-, Gerichtsdienner; maschielg A 2, 173; maschialck dal lö, Dorfweibel A 2, 539; maschkialg da saramaint, Weibel des Geschworenengerichts(?) A 2, 611; ma- schialg da la drettüra, ~ des Gerichts B 1, 57; maschalig da civil, des Zivilgerichts B 1, 190; ~ da cumün, Dorfweibel B 1, 294; ~ da criminal, des Kriminalgerichts B 1, 298; ~ da trastüt, des Zivilgerichts B 1, 625. mas-chel <hi rend="italic">m.</hi> Mann, Erwachsener männli- chen Geschlechts, als <hi rend="italic">adj.</hi> männlich; bei Tieren Männchen; meschkiel A 1, 291; meschchal A 1, 416; maschkiel A 2, 317; mas-chal B 1, 3; mascul B 1, 423; maschal B 1, 55; meschiel B 2, 134; meschial B 2, 236; meschel B 2, 735 (Brav). – <hi rend="italic">Adj.</hi> des- cendentia meschla A 1, 301; 325; hierta mescla, männliche Nachkommenschaft A 1, 538. maschielg, maschkielg → mas-chalch. maschlöss <hi rend="italic">m.</hi> Schnappschloss, Vorhänge- schloss; maschlois B 1, 535; maschlöss B 2, 125. mascra <hi rend="italic">f.</hi> Maske; ir in maschera, Masken laufen A 2, 286; mascra A 3, 337. mascul → mas-chel. masd → maisd. </p>
       </div>
       <div>
         <p>masdar v mischen; da nun maschder gl vin. nach lat. 'de non miscendo vino' A 1, 336; masdarlat, die Milch (mehrerer Alpgenossen) zusammenschütten B 1, 227; masder B 2, 801. - refl. sich fleischlich verbinden; aquels chi s'maischden in cunter natura, nach lat. 'contra naturam coeuntes' A 1, 318; chi s'maschden charnelmaing cun las bestias, sich fleischlich mit den Tieren verbinden A 1, 448; schmasdar A 2, 331. masdina f. Arznei, Medizin; maschdina A 1, 456; A 2, 214; madicina A 2, 564; masdigna B 2, 818. masdüra f. Mischung, Mischfrucht; mastüra A 2, 204, A 3, 228. masdüirar v vermischen, pansen; Part. vin cun ouva maschdüirat A 2, 218. maslada f. Backenstreich; A 2, 552. maslós → maschlöss. mafi f. Mafi; üna mafi vin A 3, 712. massa¹ adv zu, allzu, zu sehr; massa pitschen zu klein A 2, 287; massa stret, zu eng B 1, 26. massa² f. Amboß; B 1, 15. massaria f. Haushaltung, Familie; qual massaria, nach lat. 'aliqua familia' A 1, 348, 354; par üs d'üna massaria, nach lat. 'pro usu unius massariae' A 1, 172, 347; pro una massaria tantum B 2, 612. masser m. Hauswirt, Hausvorsteher, Alpgenosse; massers, nach lat. 'massarii' A 1, 247, 385; passim. masterlia → mastralía. mastin m. Bluthund; chiauns da chatscha u cir mastins, nach lat. 'de canibus venaticis et molossis' A 1, 226, 408. mastir → manster. mastral, Eo. mastrel m. Landammann, Vorsteher des Gerichts, Gemeindeammann. (Vgl. vorläufig Pult, Ämter 397, 460; Liver in A 1, 24 ff., A 2, 40 ff., A 3, 36 ff. und dort zitierte Lit.); mastrel et redschadur da tuotta la val d'Engiadina Zura, Landammann und Herrscher des ganzen Oberengiadins A 1, 45; mastrel dagl cumoen, nach lat. 'index communis' d. h. der Tulgemeinde A 1, 290; pl. mastrós da Zuoz et Samedan, Amtmänner der Halbgerichte Z. und S. A 1, 290; mastrós da civil et da criminal, Amtmänner des Zivilund Kriminalgerichts A 2, 174; mastral da civil B 1, 372; ~ da Chadè, dasselbe wie ~ da civil (vgl. DRG, 3, 5) B 1, 371; ~ da la terra Land-ammann (d. h. des Zivilgerichts) A 2, 329, 388; B 1, 507; ~ da criminal Ammann des Kriminalgerichts B 1, 4, 288; ~ dalla vadesa da Müstair, Ammann der Äbtissin (d. h. Klosterleute) von Müstair A 2, 228, 252; ~ da comün Dorfammann A 2, 189; ~ da Remuosc, ~ da Tschlin, ~ da Samagnun A 2, 387, 501; mastrel dalla vschinauncha, d. h. des Dorfes, der Ortsgemeinde B 2, 189, 323, 388, 679, 756, 806. mastralia f. Landammannamt, Ammannschaft, -speriode; mastralia dagl cumün, der Ortsgemeinde A 2, 337; des Zivilgerichts A 2, 576; mastralia criminala, Ammannamt im Kriminalgericht B 1, 373; masterlia B 2, 805. mastraunza → mansteranza. matria → mustria. mastos → mastral. mastüra → masdüra. masūra f. Maß, Messgerät; imsüra A 1, 329, 410 u. passim; imsüra A 2, 218; masūra da vin A 2, 236; masūra da Maraun, Meraner Weinmaß A 2, 287; imziras da vin B 1, 95 (Stugl); mensüras B 1, 373; - 2. Milchmessung, Milchmesstag auf der Alp; imsüras dallas alps, nach lat. 'mensurae alpium' A 1, 396; masūra d'alp B 1, 10; insüras B 2, 530, imsiras B 2, 794 (Fil.); imziras B 2, 801 (Fil.). </p>
-      </div>
-      <div>
-        <p>masürader m., pl. -aduors, Messbeamter, Messer; insüraduors, nach lat. 'mensuratores' A 1, 411; masüradur B 1, 38; imsüradur B 2, 249. masüradüra f. Messgebühr; insüradüra A 1, 636; masüradüra B 1, 128; imsüradüra B 2, 57; linsüradüra B 2, 717. masürar, Eo. imsürer v messen; imsürer u pser il lat, die Milch messen oder wägen A 1, 396; masürar fuond, Grundstücke messen A 2, 283; imbsürer B 2, 683; imzürer B 2, 695; imsirer B 2, 794. - Part. masüradt A 2, 218; imsiro B 1, 111. mat m. Knabe, Bursche; mats e mattauns A 2, 217; B 1, 629. máta → molta. materia f. Schutt, Material, Unrat; B 2, 21, 41. material m. Material, Baumaterial B 2, 141. matinadas → mantinadas. matrimoni, Eo. -muni m. Ehe, Ehestand, Heirat; matrimuni A 1, 324, 484. matta (= máta) → molta. mattand → metter (Ger.). mattans pl. Mädchen; mats et mattans, Burschen und Mädchen A 2, 217. mattar → metter. mattess → metter (Kond.). mattuns pl. von mat, Knabe; mattuns e mattans B 1, 199. maun → man. maungel → manguel. maungla → manglar (3. Pers.). mauter m. Bed. unklar; mauters dils laveus B 1, 443. matzchiser → mezchar. mazan, -aun → mezdan. maza f. Vorschlaghammer, Schlegel; matza B 2, 359. mazar v schlachten, metzgen, töten, erschlagen; mazer B 2, 161; 3. Pers. maza B 1, 202; amazza B 2, 441; 6. Pers. amatzon A 1, 450; Kond. mazzess A 2, 219; matzass A 2, 605; amatzass A 2, 607; Ger. mazzand A 1, 464; matziand B 2, 509; Part. amazzo A 1, 630; f. mazzada B 1, 54. mazzöl m. Holzhammer, Schlegel für Mazzaspiel; giuvand (spielend) a mazzöl B 2, 434. mazzoula f. Holzschlegel (so Peer); <persName>plauntas</persName> della mazzola A 3, 377. Sachlich unklar, in Tscherv bedeutet sunar la mazzola, 'vor den Häusern sich streitender Frauen Lärmkonzerte geben'. me → mai. medem pron. adj. derselbe; der gleiche; mc- dem A 2, 190; madem B 1, 461; madema B 1, 122; adv. mademamaing B 1, 53. medesim pron., adj. derselbe, der gleiche; madescham A 2, 249; medischem B 2, 640; f. medischma B 2, 695. medgiar v heilen, doktern; madger A 1, 656; A 2, 214; Part. medgià B 1, 409. medicina → masdina. medischem → medesim. meg → mai. meger → majer. megia → mai. megl, meglder, f. meglra, adv. besser; megl B 1, 518, 540; gl'migl B 2, 669; miglier A 1, 350; B 2, 627. megldramaint m. Besserung, Verbesserung; megliuramaint A 1, 47; pl. imgiuramains A 1, 385; imgüramaint A 1, 590; megl dra- maint A 2, 211; meldramaint A 2, 280. megldrar v bessern, ausbessern; melderar A 2, 370; s'amegldrer, sich bessern B 2, 195; Kond. meldressen B 1, 507. </p>
       </div>
       <div>
         <p><hi rend="font_change">meglinavant</hi> <hi rend="italic">adu</hi> ferner; mezinavaunt, nach lat. 'ulterius' A 1, 337; meglinavaunt B 1, 601; miglsinavaunt B 2, 754, mögli- navaunt B 1, 98 (Stugl). megliuramaint → megldramaint. mehra → mer. <hi rend="font_change">Mehroberkeit</hi> <hi rend="italic">f.</hi> Obrigkeit; A 3, 299; <hi rend="italic">vgl.</hi> <hi rend="italic">auch</hi> major. meich, meig → mai. <hi rend="font_change">meidi</hi> <hi rend="italic">m.</hi> Arzt; A 1, 456, 656; A 2, 227. mel → mal. mel- → mal-. meldra, -amaint, -ar → megl-. melizia → milizia. melnet → malnet. <hi rend="font_change">memma</hi> <hi rend="italic">adu</hi> zu, allzu, zu sehr; masüras memma pitschnas, zu kleine Maße A 2, 236. <hi rend="font_change">memoria</hi> <hi rend="italic">f.</hi> Gedächtnis, Gedenken, Erin- nerung; trer in memörgia, in Erinnerung rufen A 1, 530; memoria A 2, 369; mimor- gia A 2, 601; memorgia B 1, 4; momorgia B 1, 4. menadüra → manadüra. menar → manar. <hi rend="font_change">menda</hi> <hi rend="italic">f.</hi> Gebrechen, Fehler, Mangel, hier <hi rend="italic">bes. am</hi> Vieh; menda A 1, 626; A 2, 289; B 1, 272. <hi rend="font_change">mendasch</hi> <hi rend="italic">adj.</hi> gebrechlich, kränklich, brest- haft <hi rend="italic">v.</hi> Vieh; vachas mendaschas B 1, 486. <hi rend="font_change">mender</hi> <hi rend="italic">adj.</hi> geringer, schlechter, minder; mendar A 1, 397; <hi rend="italic">f.</hi> mendra A 2, 321; sün il minder donn, bei geringsten Schaden B 1, 185. <hi rend="font_change">mendicant</hi> <hi rend="italic">m.</hi> Bettler; B 2, 133 f. mensiun → manzun. menstaran → masteran. mensürar → masürar. mensüres → masüra (<hi rend="italic">pl.</hi>). </p>
@@ -608,13 +1168,7 @@
         <p>liche Güter, im Gegensatz zu stabel; inqual mobel u stabel, nach lat. 'aliquod mobile aut immobile' A 1, 386. mobelbain → mulbain. mobiglia f. Hausrat; mobilia A 1, 608. môd m. Art u. Weise, Maß; chia salvan dret môd cun lur pejas, nach lat. 'ut teneant modum super salaris' A 1, 415; cun oters moudts, nach lat. 'aut alius modis' A 1, 364; inchemôd, auf welche Weise, wie A 2, 203; in che môd B 1, 85; muedt B 2, 660. moda f. Art, Weise; forma et moda B 1, 292; moda e forma B 1, 307. modarer → moderar. moderanza f. Einschränkung, Revision, Abschwächung, Änderung; moderanza da quaista ledscha, dieses Gesetzes A 2, 569; B 1, 634. moderar v. ändern, abändern, revidieren von Gesetzesartikeln; Part. modarà A 2, 250; pl. modarads A 2, 336; moderà B 1, 229; f. modareda B 2, 748. moderaziun f. Änderung, Revision; moderatiun A 2, 543. modern adj. gegenwärtig, derzeitig, neu; covichs (Dorfmeister) moderns B 2, 47. modza → môz. moeg → mai. mögl adj. nass, feucht, durchweicht, aufgeweicht schlammig (vom Boden); et cha sten möel fuoss, und daß der Boden aufgeweicht wäre B 1, 506; metter a möel (Wäsche) einweichen, einbeuchen B 1, 519; subst. m. schivir mögls dellas naivs, Schneematsch meiden A 3, 291; f. grandas müglias, aufgeweichter Boden B 2, 649. moglier → muglier. mogliner → mugliner. moi → muoi. moign → muogn. mois pl. Gebärden, Gesten, far mois, scherzen, schäkern; paugh beus mois, unschönes, unziemendes Benehmen A 2, 334. möl → mögl. molasser → malosser. molesta f. Belästigung, Störung, Bemühung, Mühewaltung; B 1, 41, 441. molestar v. stören, belästigen, behelligen; sainza molester plü inavaunt, nach lat. 'citra ulteriorem molestationem' A 1, 307; Part. molesto B 2, 475. molestia f. Mühe, Ungemach; B 2, 769. molimaint m. Grabmal; B 1, 296. moller v. mahlen; moallar A 1, 414; moller A 2, 480; mollar B 1, 66; 6. Pers. moallen A 1, 636. mölsinavaunt → meginavant. molta f. Mörtel, Straßenkot; manar ora mat- (t)as, Straßenkot (Kehrlicht) auf die Felder führen B 1, 21; môta B 1, 383, 384, 437, 520; mirs cun molta, Mörtelmauern B 2, 797 (Fil.). momaint m. Wichtigkeit, Bedeutung; A 1, 524. momorgia → memoria. mona, Eo. manna f. Garbe; mona B 1, 165; mana B 1, 77. monaida → munaida. monan → magnair (6. Pers.). monat(s)blind adj. Augenerkrankheit der Pferde; A 1, 626; A 2, 438. mondellas → mundellas. monetari m. Münzer; fos monetari, Falschmünzer A 1, 448. mong → manch. mongia → mangia. monition → munizion. montogna → muntagna. mora → murir (3. Pers.). mordaretsch → mordaretsch. </p>
       </div>
       <div>
-        <p><hi rend="font_change">morder</hi> <hi rend="italic">m.</hi> Mörder; moarder A 1, 318; mor- der B 2, 517. <hi rend="font_change">mordraetsch</hi> <hi rend="italic">m.</hi> Mord, Mordtat; moar- draetsch A 1, 446; mordaretsch A 2, 452. morir → murir. <hi rend="font_change">mort</hi> <hi rend="italic">adj. sm.</hi> tot, Tod, Toter; moart A 1, 369; ils morts A 2, 267; B 2, 184; miert B 1, 296. <hi rend="font_change">mortalitá</hi> <hi rend="italic">f.</hi> Sterblichkeit, Tötung; in cas chi nun seguiss mortalitet A 1, 446. <hi rend="font_change">morticini</hi> <hi rend="italic">m.</hi> Tierkadaver (Niermeyer 706); B 2, 492. mosket → mus-chet. <hi rend="font_change">mot</hi> <hi rend="italic">m.</hi> Glockenzeichen; B 1, 367. móta → molta. motatiun → mutaziun. <hi rend="font_change">motivá</hi> <hi rend="italic">adj.</hi> für mentová, erwähnt, aufge- führt B 1, 352. moudts → möd. muighia → muoja. <hi rend="font_change">mouver</hi> <hi rend="italic">v.</hi> (sich) bewegen, sich wegbegeben; cura chi s'mova cun las baras, wenn sich der Leichenzug in Bewegung setzt B 1, 34; mover cun manadiras our d'chasa, sich mit Zugtieren von daheim wegbewegen A 2, 379. movaglia → muaglia. <hi rend="font_change">movaint</hi> <hi rend="italic">adj.</hi> beweglich; muuunt, nach lat. 'mobilia' A 1, 330; roba muuunta et nun muuunta, nach lat. 'bona mobilia et im- mobilia' A 1, 346; bains muuunts A 1, 387; roba muunta A 2, 202; movaunta A 2, 247; <hi rend="italic">sm.</hi> muvond d'chiassa, Hausrat A 2, 315. movantar → muantar. mover → mouver. <hi rend="font_change">möz</hi> <hi rend="italic">m. coll.</hi> mozza Scheffel, Mutt (Getrei- demass); mötz da cutschina, Scheffel für Kalk A 2, 218, 236, 287; ün möz sejel, ein Scheffel Roggen B 1, 11; cient mozza A 3, 406. möz² (moetz) → möd (<hi rend="italic">pl.</hi>). <hi rend="font_change">mozel</hi> <hi rend="italic">m.</hi> Musik, Lärminstrument; <hi rend="italic">sachl. un-</hi> <hi rend="italic">klar</hi> sunar motzals … etc. sün nozzas, an Hochzeiten … spielen A 2, 334. mu → ma. <hi rend="font_change">muaglia</hi> <hi rend="italic">coll.</hi> Vieh, Viehhaber; muaglia, nach lat. 'pecora' A 1, 395; lat. 'pecora' auch A 1, 199, 214; muelgia B 2, 746 (Brav); muaglia groassa Rindvieh, nach lat. 'armenta' A 1, 427; muvaglia A 2, 422; A 3, 293; muaglia manüda, Schmalvieh B 1, 8; muaglia da saif (Talg) B 2, 26. muai → muai. muaihuain → mulhain. muantar → movantar. muuunt → movaint. much → muoi. <hi rend="font_change">müda</hi> <hi rend="italic">f.</hi> Wechsel, Ablösung im Kriegsdienst; B 2, 476. <hi rend="font_change">müdada</hi> <hi rend="italic">f.</hi> Änderung; A 2, 526. <hi rend="font_change">müdaunza</hi> <hi rend="italic">f.</hi> Abänderung; B 2, 826 (Fil.). <hi rend="font_change">müdar</hi> <hi rend="italic">v.</hi> ändern, verändern, wechseln, um- ziehen; müdar criminal, das Kriminalsta- tut ändern? A 2, 530; müdar oura, in die äussere (tiefer gelegene) Alpstufe ziehen B 1, 313; müdar sù, in die obere Alpstufe ziehen B 1, 428. müedt → möd. muelgia → muaglia. muoi → muoi. müers → mür (<hi rend="italic">pl.</hi>). <hi rend="font_change">müerv</hi> <hi rend="italic">m.</hi> Krankheit, Seuche; müerf da mua- glia, Viehseuche B 1, 612, 613. müglia → mögl(ia). <hi rend="font_change">müglir</hi> <hi rend="italic">f.</hi> Ehefrau, Gattin; mugliegr A 1, 606; muglieir A 2, 209; moglier A 3, 134; mulglaers B 2, 629. <hi rend="font_change">müglir</hi> <hi rend="italic">m.</hi> Tramen, Balken; B 1, 84, 684, 690. </p>
-      </div>
-      <div>
         <p><hi rend="font_change">muglin</hi>, Eo. <hi rend="italic">mulin m.</hi> Mühle; <hi rend="italic">mulin</hi> A 1, 414, <hi rend="italic">molin</hi> B 2, 202; <hi rend="italic">muglin</hi> B 1, 151. <hi rend="font_change">mugliner</hi>, Eo. <hi rend="italic">muliner m.</hi> Müller; <hi rend="italic">muliner</hi> A 1, 414; <hi rend="italic">mogliner</hi> A 3, 336; <hi rend="italic">mugliner</hi> B 1, 367; <hi rend="italic">adj. aua muglinera, Mühlbach</hi> B 1, 23. <hi rend="italic">mugschna</hi> → <hi rend="italic">muschna</hi>. <hi rend="italic">mugal</hi> → <hi rend="italic">muel</hi>. <hi rend="italic">muior</hi> → <hi rend="italic">muoi</hi>. <hi rend="italic">mulassaria</hi> → <hi rend="italic">malossaria</hi>. <hi rend="italic">mulasser</hi> → <hi rend="italic">malosser</hi>. <hi rend="font_change">mulbain m.</hi> bewegliche Habe; <hi rend="italic">mnalbain</hi>, <hi rend="italic">nach lat. 'mobilia'</hi> A 1, 328, 387, 576; <hi rend="italic">mo-</hi> <hi rend="italic">belbain</hi> A 2, 211; <hi rend="italic">mobalbain</hi> A 2, 318; <hi rend="italic">muolbain</hi> B 2, 190. <hi rend="italic">mulctes</hi> → <hi rend="italic">multa</hi>¹. <hi rend="italic">mulin(er)</hi> → <hi rend="italic">muglin(er)</hi>. <hi rend="italic">muls</hi> → <hi rend="italic">mundscher</hi> (<hi rend="italic">Part.</hi>). <hi rend="italic">mulscher</hi> → <hi rend="italic">mundscher</hi>. <hi rend="font_change">multa¹ f.</hi> Buße, vgl. auch <hi rend="italic">munta</hi>¹; <hi rend="italic">multa</hi> A 3, 290, 372; <hi rend="italic">mulcta</hi> B 1, 367, 378, 424; <hi rend="italic">muta</hi> B 1, 5, 376, 381, 418, 442. <hi rend="font_change">multa² f.</hi> Flurbezirk, Mähbezirk, Schutz- waldbezirk, Bannwald; <hi rend="italic">muta</hi> B 1, 439; <hi rend="italic">trais multas, drei Mähbezirke; comanza-</hi> <hi rend="italic">maint dellas multas, Beginn der Heuernte</hi> <hi rend="italic">nach Mähbezirken</hi> A 3, 409. – <hi rend="italic">multa da</hi> <hi rend="italic">ruina (Rüfe), ~ lavina (Lawine), ~ zim-</hi> <hi rend="italic">ber (Bauholz), ~ cornilgs (Teuchel)</hi> A 3, 301, 302. <hi rend="italic">multüra</hi> → <hi rend="italic">mutira</hi>. <hi rend="italic">muma</hi> → <hi rend="italic">mamma</hi>. <hi rend="font_change">munaida f.</hi> Geld; <hi rend="italic">munaida tudais-cha, deu-</hi> <hi rend="italic">tsches, wohl tirolisches Geld</hi> A 2, 382, 472; <hi rend="italic">monaida</hi> A 3, 345. <hi rend="font_change">mundar v.</hi> reinigen, putzen, räumen (<hi rend="italic">von</hi> <hi rend="italic">Baumzweigen usw. in den Wiesen</hi>); <hi rend="italic">mun-</hi> <hi rend="italic">dar</hi> B 1, 514; <hi rend="italic">munder</hi> B 2, 808; <hi rend="italic">Part. mun-</hi> <hi rend="italic">do</hi> B 2, 823. <hi rend="font_change">mundella f.</hi> kleine beim Räumen v. Wiesen zusammengerechte Kehrichthaufen B 1, 66; B 2, 514. <hi rend="font_change">mundscher v.</hi> melken; <hi rend="italic">mulschar</hi> A 3, 318; <hi rend="italic">muscher</hi> B 1, 671; <hi rend="italic">muschar</hi> B 1, 340; <hi rend="italic">mul-</hi> <hi rend="italic">scher</hi> B 1, 382; <hi rend="italic">mundscher</hi> B 1, 615; 6. <hi rend="italic">Pers. mundschan</hi> A 2, 220; <hi rend="italic">muschan</hi> A 2, 288; <hi rend="italic">Part. muls</hi> A 3, 318; <hi rend="italic">f. pl. munzas</hi> B 2, 530, 762. <hi rend="font_change">munger Eo. v.</hi> bannen (<hi rend="italic">Wald</hi>); <hi rend="italic">Part. mungio</hi> B 2, 162; <hi rend="italic">f. mungeda</hi> B 2, 543. <hi rend="font_change">municipel Eo. adj.</hi> behördlich, die Ge- meinde betreffend; <hi rend="italic">puonchs municipels,</hi> <hi rend="italic">Punkte der Gemeindeordnung</hi> B 2, 103. <hi rend="font_change">munir v.</hi> ausstellen, versehen; <hi rend="italic">Part. munien</hi> B 2, 129. <hi rend="font_change">muniva f.</hi> Grenzfurche; B 2, 600, 620. <hi rend="font_change">munizion f.</hi> Munition; <hi rend="italic">munition</hi> B 1, 535; <hi rend="italic">monition</hi> B 1, 299. <hi rend="italic">muns, munz</hi> → <hi rend="italic">mundscher</hi> (<hi rend="italic">Part.</hi>). <hi rend="font_change">munt</hi> Berg, Bergweide (<hi rend="italic">bes. für Schmal-</hi> <hi rend="italic">vieh, Galtvieh</hi>), Bergwiesen; <hi rend="italic">munts, alps</hi> <hi rend="italic">oder auter</hi> A 2, 442; <hi rend="italic">con la bescha (Scha-</hi> <hi rend="italic">fe) in il munt</hi> B 1, 12; <hi rend="italic">fuondt da munt</hi> <hi rend="italic">(Bergwiesen)</hi> B 1, 196; <hi rend="italic">munt dals chiavals</hi> <hi rend="italic">(Ross-Berg)</hi> B 1, 334. Vgl. auch <hi rend="italic">a munt</hi> → <hi rend="italic">amunt</hi>. <hi rend="font_change">munta¹ f.</hi> Buße, Geldbuße, vgl. auch <hi rend="italic">multa</hi>¹; <hi rend="italic">munta dubla doppelte Buße</hi> B 1, 9; <hi rend="italic">munta</hi> <hi rend="italic">bluotta (in bar)</hi> B 1, 86; <hi rend="italic">cudesch dallas</hi> <hi rend="italic">muntas, Bußenregister</hi> B 1, 466. <hi rend="font_change">munta² f.</hi> Flurbezirk, Mähbezirk; B 1, 19, 20; B 2, 145, 444; <hi rend="italic">muntas da godts, da</hi> <hi rend="italic">föglias, herbas, Wald-, Laub-, Wildheu-</hi> <hi rend="italic">bezirke</hi> B 1, 606. <hi rend="font_change">muntader</hi>, Eo. <hi rend="italic">muntedar, pl. muntaduors,</hi> <hi rend="italic">Flurhüter, Aufseher über Wiesen (und</hi> <hi rend="italic">Wälder</hi>); <hi rend="italic">muntedar, nach lat. 'muletator'</hi> A 1, 395; <hi rend="italic">pl. muntaders, muntaduors</hi> B 1, 49; <hi rend="italic">munteders da godt, Waldaufseher</hi> B 2, 186; <hi rend="italic">montaduors</hi> B 2, 281. <hi rend="font_change">muntagna f.</hi> Berg, Gebirge, Bergpass, Wei- ler, Dorffliale; <hi rend="italic">montagnas, Berggüter</hi> A 1, 562; <hi rend="italic">montagnas Bergweiden</hi> B 2, 148; </p>
-      </div>
-      <div>
-        <p>muntognas Bergweiden B 1, 649; muntogna Ofenpass A 3, 392; ~ d'Flöella B 1, 214; montagna d'Bernina B 2, 571; comüns et muntognas, Dörfer und Weiler A 2, 466; A 3, 342; quels dellas muntognas, die Hofleute, Höfler A 3, 289; la muntogna da Charsun, der Weiler Giarsun B 1, 116; in den Montoanges A 2, 164. muntanella f. Murmeltier; A 2, 289; B 1, 169. munteder → muntader. muntogna → muntagna. munz → mundscher (Part.). muoa → ma. muoch → muoi. muogn adj. u. sm. gebannt, geschützt, Bannwald; esser muogn B 2, 749, 767 (Brav.); fer ~ B 2, 754 (Brav). muogna → magnair (3. Pers.). muoi, f. muoja, zweijähriges Rind, junger Stier; muoichs et muojas, nach lat. 'bimi, et bimae' A 1, 362; muel A 3, 273; muoja B 1, 72; muoi taur (unverschnitten) B 1, 129; muoig B 1, 237; muogia B 1, 248; muoigia B 1, 649; muja B 2, 28; pl. muchs B 2, 101; mui B 2, 150; moigja B 2, 295; moi B 2, 505; muoich B 2, 695; muoch B 2, 721; muitor (= mui tor) B 2, 824. muojamainta coll. Rinderherde, Galtviehherde; muogiamainta B 1, 412. muoich, -g → muoi. muojer m. Rinderhirt (← muoi), Galtviehhirt; muojer B 1, 204; muoger B 1, 231; muger B 1, 231. muolbain → mulbain. muond m. Welt; B 1, 284. muorra → murra. müors → mür (pl.). muossamaint m. Beweis, Nachweis, Zeugnis; amussamaint A 2, 418, mussamaint B 1, 50. muossar v. zeigen, lehren, darlegen, beweisen; mossar la juventüt, die Jugend unterweisen B 1, 371; mussar las armas, die Waffen vorweisen B 2, 255; mussar, 3. Pers. muossa, beweisen A 2, 418; Kond. mussass A 2, 603. muostra f. Musterung; B 1, 167. muotta f. Milchgebe, Satte; muotta da chütschina, Satte um Kalk auszuteilen, -messen A 1, 634; B 2, 621. muotvill m. Mutwillen; A 2, 521. mür, pl. mürs, älter mürers m. Mauer; pl. mürers A 2, 179, 224; mürs A 2, 262; mürs A 2, 365; mür seck B 2, 475; mürs süts Trockenmauern B 2, 797 (Fil.); moers B 2, 693. mur (per ~) → amur. mürader, Eo. -eder pl. müraduers m. Maurer; müradar, müradur, müraduers A 1, 415. müraglia f. Gemäuer; B 2, 332. mürar v. mauern; B 1, 202; mürer aint, einmauern B 2, 395. murdieu m. Bettler; ir per la murdoia, betteln gehen B 1, 356. murinella f. Krause, Halskrause; B 1, 296. murir v. sterben; 3. Pers. mora A 3, 132; 6. Pers. mouran B 2, 576; Ger. morind, murind A 3, 308; muriond B 1, 296; Part. f. moarta B 2, 446. murra f. Murraspiel; giuver la muorra, nach lat. 'digitorum dimicatio' A 1, 340. murütsch m. Keller; murütz B 2, 394. müschant, -aun m. Mündung eines Baches, Flusses; müschaing dalla resgia, Mündung des Sägebaches B 2, 338. müs-chel m. Moos; müschiol B 2, 570. muscher → mundscher. </p>
       </div>
       <div>
         <p>mus-chet m. Moschette (Gewehr); ls mosketts cun furchetta, nach lat. 'moschetti cum fucillis' A 1, 423; musckiets A 2, 226. muschna f. Steinhaufen, Trümmerhaufen, Haufen von Lesesteinen; musna B 1, 62; muschna B 1, 395; mugschna B 2, 461. musica f. Musik; instrumaints da musica A 1, 340; B 2, 470. musna → muschna. mussada f. Vollmacht, Ausweis, Beweis; A 3, 180. mussamaïnt → muossamaïnt, mussar → muossar. müstà, Eo. müsted f. Verlobung; müstad A 2, 186; mistat A 2, 373; müstedt B 2, 629. mustager → mustriar. mustria f. Zügel; vignan tgnieus in mastria, in Zügel gehalten, nach lat. 'in ordinem redigantur' A 1, 427. mustriar v. mustern (militärisch); mustrager A 2, 225; Perf. mustragio B 2, 268. mütt adj. stumm; sm. Stummer; A 1, 325. muta → multa. muta → munta². mutaziun f. Änderung, Wechsel; mutatiun A 2, 270; mutation B 2, 806; motatiun B 2, 812. mutitsch m. das zum Mahlen bereite Korn; B 1, 66. mütschantar v. zur Flucht verhelfen; A 2, 515. mütschdiv adj. flüchtig, sm. Flüchtling; parsuna mizdiva, nach lat. 'fugitiva'; mütschdiv A 2, 190, 617. mütschir v. fliehen, entkommen; mütscher A 2, 190; 3. Pers. mütscha A 2, 530; 6. Pers. mütschen A 2, 219; Kond. 6. Pers. mütschessan A 2, 288. </p>
@@ -632,19 +1186,7 @@
         <p>netgiar, nettager → nettiar. nettaschia f. Sauberkeit, Reinlichkeit; B 2, 125, 265. nettiar, Eo. nettager v reinigen, putzen; nettiar B 1, 206; netgiar B 1, 271; nattiar B 1, 295; nattier B 1, 623; nattigiar B 1, 646; nettager B 2, 41; nattager B 2, 191; Part. nettia B 1, 197; pl. nettieds B 1, 609. - Merkw. nattager u interlascher lg fuons dalg cummön, nach lat. 'evacuare fundum communis', das Gemeindegebiet verlassen A 1, 414. neutral adj. neutral; neutrel A 1, 314; f. nöütrala A 2, 267; adv. neutrelmaing B 2, 676. nezza f. Nichte; netza A 1, 454. ng, -ng, -ng → gn; im Inund Auslaut selten als n-g gesprochen; cf. lunga. ni (ny) → ne. nianca, nianqua → gnanca. nichtig adj. nichtig; B 1, 541. niderläg f. Niederlage; A 1, 648; niderlegk B 1, 175, 625; Warenniederlage, Nachtlager (Schw. Id. 3, 1199). niebel → nöbel. nigün → ingün. nil, n'il, nilla → nel. ninglur adv. nirgends; A 1, 26. nissitet → necessità. nissun → ingün. nitschoul m. Wiesenbocksbart (Tragopogon pratense); nitschoul B 2, 40; nitschoula B 2, 339; nizoula B 2, 512; nizol B 2, 649. niün → ingün. nizoula → nitschoul. no → nun, nus. noas → nos. noat → not. noata → nota. noazzas → nozzas. nöbel adj. edel, vornehm; A 2, 346; nöbal B 1, 595; nicbel B 2, 745; f. noblas B 1, 354. nociva f. Schaden; B 1, 209. noct → not. noda → nouda. nodar, Eo. nuder v zeichnen (bes. v. Holz), bezeichnen; nuder our, Bäume für den Holzbezug zeichnen B 2, 18; nudar B 1, 147; Part. nodà B 1, 500; nudo B 1, 112; f. nudada B 1, 615. noder → nuder. nof → nouv. nöglia pron. indef. nichts; B 1, 451; nüllga (= nüglia) B 1, 417; gnüglia A 3, 271; nüglia taunt main, nichtsdestoweniger A 2, 605; als adv. nicht; nüglia havair da santentiar, nicht zu richten haben A 2, 595. nolla f. Null, als adv. ungültig, nichtig; esser nolla, null und nichtig sein A 1, 496; la supra letscha ais nolla, obiges Gesetz ist ungültig B 1, 165. nom m. Name; nom A 3, 357; B 1, 487; suot ingün nom u pretext, unter keinerlei Vorwand A 2, 272. noma adv. nur; A 3, 273. noma pron. namens; a numa A 1, 299; a noma B 1, 604; anoma B 1, 177; a nomine B 1, 655; nomine B 1, 649; in noma B 2, 757. nomber → nomer. nomer m. Nummer, Zahl; innumber A 1, 290; innumber A 1, 297; inomber A 1, 437; nomber A 2, 174; numer B 2, 709. - Bes. Bed. pl. nombers, Haufen (Pyramide) von 4-8 Garben auf dem Acker B 1, 78. nomina f. Ernennung; B 1, 3. nomnar, Eo. numner v nennen, ernennen, heissen; nomnar B 1, 3; 6. Pers. refl. s'nomnan A 2, 335. nomrar → dombrar. non → nun. </p>
       </div>
       <div>
-        <p>nona f. Grossmutter; A 3, 308. norma f. Norm, Regel; a norma da, gemäss B 1, 219. nos (-sa) adj. poss., pron. poss. unser; noas B 1, 94; subst. sül nöss, auf dem Unsrigen B 1, 124; sugl nüs B 2, 666. nosch adj. schlecht, böse; nosch B 1, 604; nausch A 3, 242; f. nascha A 3, 229; nauscha A 2, 609. nossaduonna f. Muttergottes; Nossa Donna d'februre B 1, 3; 225; Nossa Duonna B 1, 307. not f. Nacht; noat B 2, 135; nuot B 2, 641. nota f. Nota, Notiz, Aufzeichnung; tegner noata, aufschreiben, aufzeichnen B 2, 786; tegner noat B 2, 37; dar nota, Rechenschaft ablegen B 1, 30. nötager v. nötigen, drängen, veranlassen; nötager, nach lat. 'compellere' A 1, 293; Part. gnir nötagio nach lat. 'urgeri' A 1, 339. notagius adj. drängend, drückend; in notagius bsüing, in drückendster Not B 2, 645; natagius B 2, 409. notanda f. Aufzeichnung, Anmerkung; A 3, 323; B 2, 170. notar v. notieren, aufzeichnen, vermerken; B 1, 240; nuter B 2, 760; Part. nutä B 1, 63; Kond. nutess B 1, 334. notbasögn m. Not, Notstand, Notlage; noat bsögn, nach lat. 'necessitas' A 1, 292; notbsögn B 1, 341; noth bsögn B 1, 350. notificchant m. Angeber, Anzeiger, Denunziant; B 1, 312. notifichar v. mitteilen, anzeigen, kundtun; notificher B 2, 114; natifichar A 3, 266; 3. Pers. notificcha B 2, 201; Part. notificcho B 2, 423; notificcheda A 1, 622. notizzi adv. offenkundig, bekannt; B 2, 722. nouda¹ Zeichen, Hauszeichen, Grenze; noudas dals paurs Hauszeichen B 1, 314; nouda dalla chesa B 2, 515; der aint sia nouda, seine Erklärung einreichen B 2, 93; surpasser las noudas, nach lat. 'metas praeterire', die Grenzen (der Schicklichkeit) überschreiten A 1, 339. nouda² f. Pfund; üna noda d'painch, ein Pfund Butter B 1, 13; üna noda d'lat (Milch) B 1, 230. nouscher v. schaden, Schaden zufügen, schädigen; nouscher A 2, 529; noscher A 2, 551; Kond. muschess A 2, 516; Perf. nuschiü A 2, 611. nou¹ adj. neu; on nouf, Neujahr B 1, 68; instrumaints nouvs, neue Geräte B 2, 18; il nof ellet capo, der neu gewählte Dorfmeister B 1, 255; alla nova, nach neuer Zeitrechnung B 1, 10; f. noua B 1, 560; adz. da növ von Neuem; far da nöff la punt, die Brücke wieder aufbauen B 1, 437; de novo B 1, 525. nou² num. neun; ils nouf, das Neunerkollegium, Gerichtsgemeinderat A 3, 294; B 1, 381. nouvavel, Eo. novevel num. der neunte; la nuefla hura d'noat, nach lat. 'hora nona noctis' A 1, 337. nov(a) → nouv. novamainch adv. von Neuem; novamaindt B 2, 821 (Fil.). novantavel, Eo. nonauntevel, num. der neunzigste; nonauntevel B 2, 75. novità, Eo. novited f. Neuerung; A 1, 506. nozaïnt adj. schuldig; persuna nozainta A 2, 378, 452, 498. nozzas f. pl. Hochzeit; noazzas A 1, 337; nozzas B 2, 103. nu → nus. nu → nun. nua → ingio. nudar → nodar. </p>
-      </div>
-      <div>
         <p>nudaria f. Notariat; gro da nudaria, nach lat. 'gradus notariatus' A 1, 301; uffici da nudaria, nach lat. 'officium tabellionis' A 1, 328. nuder m. Notar; nuder dal cumün, nach lat. 'notarius communis' A 1, 290; nuders publichs A 1, 316; aveart nuder, öffentlicher Notar A 1, 328; public aveart nuder A 2, 235; noder A 2, 527; nuder in civil, im Zivilgericht B 1, 126; ~ ~ criminal, im Strafgericht B 1, 129; noder da comün, der Ortsgemeinde B 1, 461. nudriamaint m. Ernährung; A 2, 464. nudrier v. ernähren; nudrier, nach lat. 'alere' A 1, 328 f.; Part. nudriat A 2, 207. nudrüm, Eo. nudrim m. Zuchtkalb; B 2, 507. nügla → nöglia. nulla keine; nulla persuna, niemand A 3, 176; nulla dimeno, nichtsdestoweniger A 3, 136. → nolla. nulla → nun(+ la). nullà → annullar (Part.). nullamaint → annullar. nullità f. Nichtigkeit, Ungültigkeit; häufig sot pöna da nullità, wie it. bei Nichtigkeitserklärung; nullited A 1, 500; nullità B 1, 120; nullitat A 3, 231. numbrar → dombrar. numbricha conj. andernfalls, sonst; nun bricha A 1, 564; non brich B 1, 76. numer → nomer. numerari → supranumerari. numma → noma. nun, vor Kons. nu adv. nicht; et nun ad otors, nach lat. 'nec aliis' A 1, 290; ün chi n'ais vaschin, einer, der nicht Bürger ist B 1, 227; no po el, kann er nicht B 1, 319; oder nun, oder nicht A 2, 372; nulla (= nun la) B 2, 645; nonfa (= non fa) donn, keinen Schaden verursacht B 1, 330. nunpartischaun adj. unparteiisch; A 1, 514. nunreal adj. unredlich; duels nunriels A 1, 146. nunredlich adj. unredlich; nun redlich fats A 2, 595. nuo → nus. nuom → nom. nuomber → numer. nuorsa f. Mutterschaf, Schafe allg.; nuorsas da marchantia, nach lat. 'oves mercantiæ' A 1, 362; nuorsas da teschins, Bergumaskerschafe B 2, 84. nuot → not. nursa → nuorsa. nurser m. Schafhirt; nurzer B 2, 797. nursera f. Mutterschaf; bescha sco eir nurseras, Schafe sowie Mutterschafe B 1, 131; B 2, 724. nus pron. pers. wir; tiers nu, bei uns A 2, 194; eir a nu, auch uns, taunter nuo, unter uns B 1, 64; nus Eo; no Eb. passim. nüs → nos. nuschaïr → nuoscher. nuschaivel adj. schädlich; consequentia nuschaivla, schädliche Folgen A 1, 506. nuschè m., coll. nuscella Zirbelnüsschen, Arvennüsschen; B 2, 162. nuspigna f. Eo. Arvenzapfen; nuschnignas A 1, 419; nuspinas, nospinas B 2, 66; nuspignas B 2, 811 (Fil.). nutar → notar. nuvel adj. neu, jung; ün bock veider et ün nuvel, ein alter und ein junger Ziegenbock B 1, 118; pors nuvels, junge Schweine B 1, 677. nüz m. Nutzen; a nüz dal cumün B 1, 285, 286, 302; favler da nütz, Nachsicht befürworten, empfehlen B 2, 642. </p>
-      </div>
-      <div>
-        <p>nüzziar <hi rend="italic">u</hi> nützen; nüzgiar B 1, 10; 6. Pers. nützagian B 2, 66. </p>
-      </div>
-      <div>
-        <p>o, Eo. <hi rend="italic">u</hi> <hi rend="italic">conj.</hi> oder; graneza <hi rend="italic">u</hi> pulmaint <hi rend="italic">ut</hi> auter, Korn oder Milchprodukte oder an- deres A 2, 315; luf <hi rend="italic">ud</hi> uors, Wolf oder Bär A 2, 329; od nun, oder nicht B 1, 227; B 1, 234, cf. → oder. oa-, -oa- = o. oacch → ot; oaccheval → ottavel. oackg → ot. oafan → orfen. oarts → tiert (pl.). oast → ost. oat, oaz → ot (8). oaz → hoz. obadir → obedir. obedi <hi rend="italic">adj.</hi> gehorsam, folgsam; iffaunt (Kind) ubeidi A 1, 392; ubedis A 2, 323; obeidi A 2, 599; obédi B 1, 381. obedienza <hi rend="italic">f.</hi> Gehorsam, Folgsamkeit; far obedienza, folgsam sein, sich fügen, sich unterwerfen, Folge leisten; fer ubediy- zcha A 1, 298; fer obedienzia, <hi rend="italic">nach lat.</hi> 'opsequium praestare' A 1, 292; obedientia A 2, 521; obadienzia B 1, 51; ubedintscha B 2, 518; ubedinscha B 2, 519. obedir <hi rend="italic">u</hi> gehorchen, folgen, Folge leisten, befolgen; obedigr a dret, der Gerichtsbar- keit unterstehen A 1, 45; ubadir B 1, 51; obadir B 1, 57; obedir B 1, 294; 6. Pers. obadeschen B 2, 562; Kond. ubadiss, B 1, 607; ubidiss B 2, 510; Ger. obediant B 2, 639. obcidi → obedi. obli → oblig. obliar <hi rend="italic">u</hi> verpflichten, zwingen, nötigen; s'fer ublier fain, <hi rend="italic">nach lat.</hi> 'obligare facere' A 1, 357; oblier flüjas, Feldfrucht pfänden A 1, 578; 3. Pers. oblia A 1, 578; obliagia B 1, 392; Kond. ubliess A 1, 424; Part. ublio A 1, 359; obligià B 1, 9; pl. obligiats A 2, 599; obliats B 1, 257; obligets A 2, 207; f. obligeda A 2, 532. obiaschun → obligaziun. oblig <hi rend="italic">m.</hi> Verpflichtung, Pflicht; oblig B 1, 6; obligo B 1, 443; esser oblig, verpflichtet sein A 2, 200; sajan oblis, seien verpflich- tet A 2, 248; obligas B 1, 471; obli B 1, 690. obligar → obliar. obligaziun <hi rend="italic">f.</hi> Pflicht, Verpflichtung, Ver- bindlichkeit, Schuldverschreibung, Ver- pfändung, Obligation; oblischiun B 2, 651; obligatiun B 2, 761; ubliiaschuns da flüjas, <hi rend="italic">nach lat.</hi> 'obligationes frugum' A 1, 334, la prima obligatiun, die erste Schuld- verschreibung A 1, 578; obligatiuns da pulmants, Verpfändungen von Milchpro- dukten A 1, 582; obligatiuns <hi rend="italic">u</hi> scrittiaras, 'Obligationen oder Schriften' A 2, 428; obliiaschuns A 2, 316. obligiets → oblier (Part.). oblischiun → obligaziun. Obrigkeit <hi rend="italic">f.</hi>; obrikeit A 2, 605. obsack <hi rend="italic">m.</hi> Habesack; per obsacks, <hi rend="italic">nach lat.</hi> 'de obsaccis' A 1, 416. observanza <hi rend="italic">f.</hi> Beachtung, Befolgung, Ein- haltung; observantia A 1, 634; osservanza B 2, 91; lohser vantia B 2, 708. observar <hi rend="italic">u</hi> beobachten, bemerken, befol- gen; observar B 1, 152; opservar B 1, 687; Part. observà B 1, 423; f. observeda B 2, 769. observatur <hi rend="italic">m.</hi> Beobachter, Aufseher; B 2, 272; pl. observatuors B 2, 397; observatore B 2, 818 (Fil.). obstinaziun → ostinaziun. obstinada → ostinà (f.). obtgnair <hi rend="italic">u</hi> erlangen, erhalten, erzielen; Part. obtgnü B 1, 254. </p>
-      </div>
-      <div>
-        <p>obviar v. begegnen, entgegentreten, verbinden; par obvier al disuordan, nach lat. 'ad obviandum confusioni' A 1, 296; A 1, 504; B 1, 280. occasion f. Gelegenheit, Anlass, Veranlassung; zainza gronda ocasion et chiaschun, ohne Grund A 2, 518. occurrenza f. Bedarf, Bedarfsfall, Notfall; occurrenza A 1, 331; occurrenza B 1, 466; occurrenza B 2, 564. occurrenza → occurren. occurren v. verfallen, sich zutragen, eintreten, geschehen; Kond. occurren A 2, 263. oconomia → economia. october m. Oktober; uchuver A 1, 406; october B 2, 159. od → o, oder. oda → udir (3. Pers.). oder conj. oder, überaus häufig statt o, od A 3, 133; schi oder na, ja oder nein B 1, 461. offais → offender (Part.). offender v. (tätlich) angreifen, verletzen, verwunden, an der Ehre verletzen; offender per legitima defensium, aus Notwehr angreifen A 2, 562; 3. Pers. offenda A 2, 549; Kond. 6. Pers. offendessen con pleds (Worten) A 2, 530; offais sün l'honor, an der Ehre verletzt A 2, 233; uffais A 1, 429; offaisa A 1, 566. offensiv adj. offensiv; armas offensivas, Offensivwaffen A 2, 529. offici(al) → uffizi(al). ofniar v. mitteilen, kundgeben, darlegen, eröffnen; ofniar A 2, 355; A 3, 348; ofnizer B 2, 790; ofniser B 2, 819. oglet m. Gegenstand; a tal oglet, diesbezüglich B 1, 44. ogia → avair (Part.). ögl m. Auge; trar in ögls, vor Augen halten, vorwerfen A 1, 468; A 3, 177. ogn → agn. ogni adj. indef. it. jeder; ogni masser, jeder Alpgenosse B 2, 530; ogni ün, jedermann B 1, 122; ognün B 1, 414. ognimöd → inamöd. ognisonch → amisonch. ognünche pron. jeder, it. 'ognunque = qualunque'; ognünche ann B 1, 430. ogouaröl → auaröl. öli m. Öl; B 2, 479. oller m. einbis zweijähriger Ochse oder Stier, wie sie auf den Haller Markt getrieben wurden; oller B 1, 13, 42; olar B 1, 340. ombra → umbra. omicider m. Totschläger; homicider A 2, 206; homicider A 2, 553. omicidi m. Totschlag; homicidi riel, redlicher Zweikampf A 1, 446; 448. omnipotaint adj. allmächtig, sm. der Allmächtige; B 1, 2. on → an. onde adv. it. daher, wodurch, weshalb; ondi B 2, 783. onest adj. redlich, ehrlich, bescheiden; peja huneista, bescheidener Lohn A 1, 411; B 2, 334. onestà f. Ehrbarkeit, Redlichkeit; honestà B 1, 370. onitamaing → unidamaing. onscha, ontzia → uondscha. onur f. Ehre, Ansehen; hunur A 1, 294; honor A 2, 213. onurà, Eo. onuro adj. geehrt, angesehen, ehrbar, ehrsam; undro dret, angesehenes </p>
       </div>
       <div>
         <p>Gericht B 1, 453; hundro B 2, 756; nos honorat comün, unsere ehrsame Gemeinde B 1, 643; adu honoratamaing, ehrsam erweise B 1, 523. onuraivel adj. geehrt, angesehen, ehrbar, ehrsam; hundraivel B 2, 632; f. hundraivla B 2, 1; adu honraivelmaing B 1, 320. onuranza f. Ehrung, Ehrbezeugung, Ehrfurcht; honoranza B 1, 371; honuraunza B 1, 636. opera f. Werk; metter in opera, das Werk, den Bau beginnen B 1, 654. operitun, sainza operitun B 1, 237; korrumpiert für opposition? opposiziun f. Opposition, Widerstand, Einsprache; oppositiun B 1, 285; oppositiun B 2, 572. opponer v opponieren, Widerstand leisten; opponer A 1, 310; Part. opponieu B 2, 71. opulent adj. reichlich, reich; opolent B 2, 157. or m. Gold; A 1, 48, 602. or → our (oder). ora¹ f. Wetter, Wind; buna ora, gutes Wetter B 2, 793; laina bütteda gio dal'ora, Windwurfholz B 2, 238; furtiüna d'aura, Unwetter B 1, 293; büttar ad aura, in den Wind schlagen A 2, 291. ora² adv. it. jetzt; de ore inxea, von nun an B 1, 352; in ora A 3, 309. oradim → ouradim. oraziun → uraziun. orden → orden. ordinanza f. Ordnung, Verordnung, Vorschrift; ir inavant in ordinanza, geordnet fortfahren B 1, 369; die Reihenfolge B 1, 44. ordinar v ordnen, anordnen, verordnen, befehlen; ordiner A 1, 47; urdaner A 1, 292; hurdiner B 2, 676; 6. Pers. urdainan A 1, 367; ordainen B 1, 9; Part. ordinà B 1, 256; ais urdano, nach lat. 'ordinatur' A 1, 314, 'statutum est' A 1, 317; hurdino B 2, 677; f. hurdanedas B 2, 506. – subst. imprasentscha dals ordinads dt. 'in Beysein der Verordneten' A 2, 593. ordinari adj. ordentlich, gewöhnlich, üblich; B 1, 497; adu ordinariamaing B 1, 52. ordinaziun f. Ordnung, Verordnung, Verfügung, Anweisung; ordinatiun A 1, 496; ~ da vischnaunqua, Gemeindeordnung, Gemeindegesetz A 3, 332; ordinatiuns da cumön, Erlasse der Talgemeinde B 2, 405. orfen, f. orfina Waise; pl. oarfans A 1, 328; orphans A 2, 207; orphens A 2, 323; orfens B 2, 366. organist m. Organist; orgelist B 1, 218; orgalist B 1, 274; orgialist B 2, 817. orinavant, d'~ adv. von nun an; d'urinavant B 1, 17. orma f. Seele; pl. hoarmas B 2, 676. orologi m. Turmuhr; horologi B 2, 447. orphan → orfen. ors → üert (pl.). ört, pl. orts, ortz → üert. ospidal m. Hospital, Hospiz, Armenherberge; hospitel B 2, 324; hospital B 2, 134; spitol B 2, 571. öss m., coll. ossa, Knochen, Gebeine; loassa B 2, 102; ossa groba, kräftiges Knochengerüst B 2, 829. ossadüra f. Knochengerüst, Knochenbau; B 2, 158, 824. osservanza → observanza. ost m. Wehr, Abwehr; s'mettar ad oast dt. 'sich zu wehr stellen' A 2, 607. ostaria → ustaria. </p>

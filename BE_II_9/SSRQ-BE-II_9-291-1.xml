@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-01"/>
         <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -43,6 +43,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1540-06-24" calendar="julian">1540 Juni 24</origDate>
@@ -54,7 +63,7 @@
     <encodingDesc>
       <editorialDecl>
         <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
-		Burgdorf, S. 291–424), Nr. 291; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+		Burgdorf, S. 291–425), Nr. 291; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -142,7 +151,34 @@
 <lb/>[3] Desßglichen sōllent ouch die von Nidergraswyl under dem Buchsy wāg
 <lb/>deheinen gwalt noch recht han, ützit zehouwen oder zefellenn. Ōb es sich aber
 </p>
+        <p><pb n="425" facs="0534"/><lb/>zūtragen und schicken, das die von Nidergraswyl buwhōltzer mangelbar und not-
+<lb/>wendig würdent, alldan sōllent die von Seeberg inen das uͤ semlichem teil der
+<lb/>Seehalden verfolgen lassen, doch mit denen gedingen, das die von Nidergraswyl
+<lb/>sy, die von Seeberg, frūntlich darumb zūvor anlangen und bitten und nit selbs
+<lb/>gwalt han, ūtzit zehouwen noch zenemmen. Und doch darby sol es inen nit ab-
+<lb/>geschlagen werdenn.
+<lb/>[4] Zū glicher wyß ist ouch berett, ōb sich ein windfal in semlichem teil der
+<lb/>Seehalden zutragen und fallen wurde, sōllent die von Seeberg denen von Nider-
+<lb/>graswyl ouch aldann erlouben, zeholtzen und ouch nit abgeschlagenn wārdenn,
+<lb/>doch so sōllent sy, die von Seeberg, zūvor, wie obstatt, darumb bitten und frūnt-
+<lb/>lich anlagen.
+<lb/>[5] Und sōllichs alles mit denen gedingen und fürworten, das die von Seeberg
+<lb/>semlichen teil der Seehalden nit sōllent wūstengklich halten noch darjnnen frāvel
+<lb/>brechen inkhainen wāg, sunder in zimligkeit in eeren erhalten.
+<lb/>Jede Partei trägt ihre eigenen Unkosten. Beide Parteien nehmen das Urteil
+<lb/>an und versprechen, es einzuhalten. Zeugen von Seeberg: <persName>Hans Schneeberger</persName>, <persName>Pe</persName>-
+<lb/>ter Schnider, U̇llj Rūf, Bendict Schnider, <persName>Jacob Lūtj</persName>, Cūnj Rūf, Bendict <persName>Arner</persName>
+<lb/>und <persName>Cleuwj</persName> Winistorff zū Winistorff; von Nidergraßwil <persName>Bendict</persName> Blōwer, alt
+<lb/>amman, <persName>Claus Bücher</persName>, Bernhart Christen, Jacob <persName>Knuchel</persName>, <persName>Durs Nenniger</persName>, Hans
+<lb/><persName>Christen</persName>, <persName>Michel Dūscher</persName>, Claus Gārwer und <persName>Hans Gougler</persName>. Urkunds- und Sie-
+<lb/>gelvermerk. Datum. Notarsunterschrift: S[ulpitius] Im Hoff.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Original: OrtsgeA Seeberg, Perg. Urk. 60 x 38 cm, Siegel in Holzkapsel angehängt. </p>
+      </div>
+    </back>
   </text>
 </TEI>
