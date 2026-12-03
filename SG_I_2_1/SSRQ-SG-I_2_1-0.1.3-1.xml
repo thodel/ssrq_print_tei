@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Die Rapperswiler Schiedssprüche der Schirmorte vom Jahre 1525</title>
+        <title>Protokolle über die periodische Überarbeitung durch den Abt und seine Amtleute</title>
         <editor>
           <persName>
             <forename>Walter</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-03"/>
         <date type="print" from-custom="1974-01-01" to-custom="1974-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,19 +30,22 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-SG-I_2_1-0.1.3-1</idno>
-        <idno type="uuid">f2b6cd40-7419-4639-bd22-3f0d9aad1aef</idno>
+        <idno type="uuid">892811cc-40d4-4660-bd2b-464e7734a003</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Die Rapperswiler Schiedssprüche der Schirmorte vom Jahre 1525</head>
+          <head>Protokolle über die periodische Überarbeitung durch den Abt und seine Amtleute</head>
           <msContents>
+            <summary xml:lang="de">
+              <p>über die periodische Überarbeitung des Landmandats (teils auch der Landsatzung) durch den Abt und seine Amtleute mit Beschlüssen über Änderungen, Ergänzungen und Hinweisen auf bei der Verlesung besonders hervorzuhebende Bestimmungen</p>
+            </summary>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1525-01-01" to-custom="1525-12-31" calendar="julian">1525</origDate>
+              <origDate type="content" calendar="unknown"/>
             </origin>
           </history>
         </msDesc>
@@ -50,24 +53,23 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/1 (Die allgemeinen Rechtsquellen der Alten Landschaft), Nr. C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_1/SG_I_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG I/2/1 (Die allgemeinen Rechtsquellen der Alten Landschaft, S. 50–51), Nr. o. Nr.; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/SG_I_2_1/SG_I_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="153" facs="0191"/>
+      <pb n="50" facs="0088"/>
       <div>
         <p>
           <gap/>
         </p>
       </div>
-      <pb facs="0192"/>
-      <pb facs="0193"/>
+      <pb n="51" facs="0089"/>
     </body>
     <back>
       <div>
-        <p>C. Die Rapperswiler Schiedssprüche der Schirmorte vom Jahre 1525 </p>
+        <p>In den Quellen öfters «Ratschlag» oder «Denckzettel» genannt (alle im StiASG) 1534 Band 100, fol. 245 f. 1537 Band 92, fol. 262 f., vgl. Nr. 10 der Edition 1539 Band 92, fol. 297 f. 1540 Band 92, fol. 305 f. 1543 Rubr. 42, Fasz. 11, Nr. 2 1545 Rubr. 42, Fasz. 11, Nr. 5–6 1548 Urkunde W1 A8 und Rubr. 42, Fasz. 11, Nr. 9 1549 um 1550 1553 Rubr. 42, Fasz. 11, Nr. 10–12 1556 1557 1564 1565 1566 Band 850, fol. 2, 38 f., 44, 48 f., 59 1567 (Protokoll des Geheimrates) 1568 1569 1646 Band 1094, fol. 265 ff. (Protokoll des Pfalzrates) </p>
       </div>
     </back>
   </text>

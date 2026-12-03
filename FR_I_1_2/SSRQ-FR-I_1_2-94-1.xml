@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-01"/>
+        <date type="electronic" when-custom="2026-12-03"/>
         <date type="print" from-custom="1932-01-01" to-custom="1932-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -36,9 +36,6 @@
         <msDesc>
           <head>Ordonnances et statuts</head>
           <msContents>
-            <summary xml:lang="fr">
-              <p>[1] à [7] Ordonnances de 1524, art. 1 à 7. [8] Idem, art. 10.</p>
-            </summary>
             <msItem>
               <textLang xml:lang="fr"/>
             </msItem>
@@ -53,14 +50,17 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 188–140), Nr. 94; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 138–140), Nr. 94; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="188" facs="0160"/>
+      <pb n="138" facs="0160"/>
       <div>
+        <p><lb/>[1] à [7] Ordonnances de 1524, art. 1 à 7.
+<lb/>[8] Idem, art. 10.
+</p>
         <p><pb n="139" facs="0161"/><lb/>[9] <hi rend="italic">Idem, art. 11.</hi>
 <lb/>[10] <hi rend="italic">Idem, art. 13.</hi>
 <lb/>[11] <hi rend="italic">Idem, art. 12. L'amende est de 10 sols de jour, et de 20 sols</hi>
@@ -98,15 +98,17 @@
 <lb/><hi rend="italic">gubernatori ville aut scribe ville et defectu predictorum, teneantur 35</hi>
 <lb/><hi rend="italic">dikti hospites petere unum ex dominis consilii, pro banno LX soli-</hi>
 <lb/><hi rend="italic">dorum Lausannensium, solvendo vt supra.</hi>
-<pb n="140" facs="0162"/></p>
+</p>
+        <p><pb n="140" facs="0162"/><lb/>[24] <hi rend="italic">Ordonnances de 1524, art. 25.</hi>
+<lb/>[25] <hi rend="italic">Idem, art. 26.</hi>
+<lb/>[26] <hi rend="italic">Idem, art. 27.</hi>
+<lb/>Arch. d'Estavayer, M. C. vol. 1, fol. liij ss.
+</p>
       </div>
     </body>
     <back>
       <div>
         <p><hi rend="sup">1</hi> Ce mot est répété par erreur dans le texte. <hi rend="sup">2</hi> Sic. </p>
-      </div>
-      <div>
-        <p>[24] <hi rend="italic">Ordonnances de 1524, art. 25.</hi> [25] <hi rend="italic">Idem, art. 26.</hi> [26] <hi rend="italic">Idem, art. 27.</hi> Arch. d'Estavayer, M. C. vol. 1, fol. liij ss. </p>
       </div>
     </back>
   </text>

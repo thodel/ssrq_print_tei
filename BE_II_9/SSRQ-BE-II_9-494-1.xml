@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-01"/>
+        <date type="electronic" when-custom="2026-12-03"/>
         <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -60,7 +60,7 @@
     <encodingDesc>
       <editorialDecl>
         <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
-		Burgdorf, S. 685–687), Nr. 494; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+		Burgdorf, S. 685–687), Nr. 494; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -68,7 +68,7 @@
     <body>
       <pb n="685" facs="0794"/>
       <div>
-        <p><lb/><persName>Peter Imhag</persName> und <persName>Hans Pastor</persName>, alt und neu Venner, des Rats von Bern, sowie
+        <p><lb/><persName ref="per008794">Peter Imhag</persName> und <persName ref="per009330">Hans Pastor</persName>, alt und neu Venner, des Rats von Bern, sowie
 <lb/><persName>Hans</persName> Kohler, Ammann, <persName>Peter</persName> Müller von Goldbach, Michel Äschbacher in
 <lb/>Gomerkinden, alle im Gericht Hasle, und <persName>Hans Lerch</persName> auf dem Brittenwald,
 <lb/>Kirchhöre Oberburg, urkunden als Schiedsleute im Streit zwischen den Baur-
@@ -79,7 +79,7 @@
 <lb/>dåding und sprüch ouch zwüschen jnen ergangen, es sye durch unns, die bemel-
 <lb/>ten zwen rhat sbotten von Bern, oder ander und doch nie dermassen gemacht,
 </p>
-        <p><pb facs="0795"/><lb/>das sy zů aller syt angenommen. Denn das etlich söllichs zůvor iren leechen her-
+        <p><pb n="686" facs="0795"/><lb/>das sy zů aller syt angenommen. Denn das etlich söllichs zůvor iren leechen her-
 <lb/>ren sölten anzügen, die dann nach irer lechenlüten erclagung und sunderlich
 <lb/>junckherr Hanns Rüdolff von Dießbach alls ein lechenherr Hanns Hofers gütt zů
 <lb/>Üttingen sich der sprüchen gewidriget und nit wellen darjn verwiligen, je das
@@ -153,7 +153,7 @@
     </body>
     <back>
       <div>
-        <p><hi rend="italic">Original: StABE, F. Burgdorf, Perg. 50 x 39 cm, Siegel <persName>Peter Imhags</persName> (1) und <persName>Hans Pastors</persName> (2) an-</hi> <hi rend="italic">gehängt, unkenntlich.</hi> </p>
+        <p><hi rend="italic">Original: StABE, F. Burgdorf, Perg. 50 x 39 cm, Siegel <persName ref="per008794">Peter Imhags</persName> (1) und <persName ref="per009330">Hans Pastors</persName> (2) an-</hi> <hi rend="italic">gehängt, unkenntlich.</hi> </p>
       </div>
     </back>
   </text>

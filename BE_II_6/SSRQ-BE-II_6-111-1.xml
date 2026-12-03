@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-03"/>
         <date type="print" from-custom="1957-01-01" to-custom="1957-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -50,15 +50,15 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/6 (Das Recht der Ämter Interlaken und Unterseen, S. 178), Nr. 111; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_6/BE_II_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/6 (Das Recht der Ämter Interlaken und Unterseen, S. 173–174), Nr. 111; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_6/BE_II_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="178" facs="0245"/>
+      <pb n="173" facs="0245"/>
       <div>
-        <p><lb/><persName>Rudolf Hofmeister</persName>, Sch zu Bern, urkundet, daß an dem nehesten
+        <p><lb/><persName ref="per000585">Rudolf Hofmeister</persName>, Sch zu Bern, urkundet, daß an dem nehesten
 <lb/>fritag vor sant Andres tag 1433 für mich und den raute zů Bern
 <lb/>kament . . . herr <persName>Peter</persName> probst des gotzhuss zů Inderlappen, unser
 <lb/>lieber mitburger, in namen sin selbs und des conventz gemeinlichen
@@ -93,11 +93,11 @@
 <lb/>allen anderen iren rechten, güten gewonheiten, fryheiten und privi-
 <lb/>legyen gentzlich unvergriffenlich und unschedlichen. Zeugen: Hans
 </p>
-        <p><pb facs="0246"/><lb/>und Ulrich von Erlach, <persName>Frantz von Scharnachtal</persName>, Rüdlöff von Ring-
-<lb/>goltigen, Ital Hetzel, Peter von Wabren, Hans von <persName>Vifers</persName>, Nycolaus
+        <p><pb n="174" facs="0246"/><lb/>und Ulrich von Erlach, <persName>Frantz von Scharnachtal</persName>, Rüdlöff von Ring-
+<lb/>goltigen, Ital Hetzel, Peter von Wabren, <persName>Hans von Vifers</persName>, Nycolaus
 <lb/>von <persName>Wattenwil</persName>, <persName>Rüff im Wil</persName>, <persName>Gilian Joser</persName>, <persName>Peter Schopffer</persName>, Heintz-
 <lb/>man <persName>Tschachtlan</persName>, <persName>Peter</persName> Bruggler, burgere und rautz zů Bern. Sieg-
-<lb/>ler: Schultheiß Rud. <persName>Hofmeister</persName>. — In dorso: Conportacio inter nos
+<lb/>ler: Schultheiß Rud. <persName ref="per000585">Hofmeister</persName>. — In dorso: Conportacio inter nos
 <lb/>et oppidanos super cetera anniversaria.
 </p>
       </div>

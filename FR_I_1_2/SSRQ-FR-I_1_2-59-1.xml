@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-01"/>
+        <date type="electronic" when-custom="2026-12-03"/>
         <date type="print" from-custom="1932-01-01" to-custom="1932-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -36,9 +36,6 @@
         <msDesc>
           <head>Ordonnances et statuts</head>
           <msContents>
-            <summary xml:lang="fr">
-              <p>[1] Ordonnances de 1478, art. 1. Le gouverneur est Aymonet Goux.</p>
-            </summary>
             <msItem>
               <textLang xml:lang="fr"/>
             </msItem>
@@ -53,7 +50,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 103–107), Nr. 59; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 103–107), Nr. 59; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -61,6 +58,8 @@
     <body>
       <pb n="103" facs="0125"/>
       <div>
+        <p><lb/>[1] Ordonnances de 1478, art. 1. Le gouverneur est <persName>Aymonet Goux</persName>.
+</p>
         <p><lb/>[2] Item quod nullus tabernarius, nec alter quicumque sit, vendat
 <lb/>in villa neque dominio Staniaci vinum in taberna neque ad potum
 <lb/>quin prius antequam ponat dictum vinum ad domum suam, faciat
@@ -102,7 +101,7 @@
 <lb/>per eum qui cessare noluerit domino suo medietatem ipsius banni
 <lb/>et aliam medietatem dicte ville<note>Les mots qui suivent sont d'une autre main.</note> mediante cautione ydonea.
 </p>
-        <p><pb n="103" facs="0127"/><lb/>[9] Item quod quicumque cui apponetur cessus sit adiudicatus
+        <p><pb n="105" facs="0127"/><lb/>[9] Item quod quicumque cui apponetur cessus sit adiudicatus
 <lb/>et exchetus domino suo et ville in duodecim solidis Lausannensium
 <lb/>et debeat villam absentare donec fuerit absolutus et si fuerit rebellis
 <lb/>debeat per dominum sive officiarium suum incarcerari donec pro-

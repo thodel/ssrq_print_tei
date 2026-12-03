@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-03"/>
         <date type="print" from-custom="1972-01-01" to-custom="1972-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -50,13 +50,13 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt, S. 1770–759), Nr. 1386; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.2 (Stadt Zug und ihre Vogteien. Äußeres Amt, S. 758–759), Nr. 1386; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.2/ZG_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1770" facs="0208"/>
+      <pb n="758" facs="0208"/>
       <div>
         <p><lb/>[1] Solle ein jeweiliger seckhelmeister alljährlich infra octav. fest.
 <lb/>S. Agathae auf dem altar S. Agathae ein amt halten lassen und sel-
@@ -94,13 +94,16 @@
 <lb/>[13] Sollen die nachbaren den gewohnten gaumet fleißig besuchen,
 <lb/>und solle von dem weibel der gaumet jedem nachbaren angesagt
 <lb/>werden. Fahls aber einer ohne erhebliche ursach nicht erscheinen
-<pb n="759" facs="0209"/></p>
+</p>
+        <p><pb n="759" facs="0209"/><lb/>wurde, der solle bezahlen 3 s. Der weibel für seinen lohn jedesmahl
+<lb/>solle zu beziehen haben 3 s.
+<lb/>[14] Werden alle nachbaren fleissig ermahnet, bey dem Großen ge-
+<lb/>bett zu erscheinen. Wan aber einer ohne erhebliche ursach nicht
+<lb/>erscheinen wurde, so solle er bezahlen 10 s.
+<lb/><persName>Placidus Antoni Düggleim</persName>, der zeit seckhelmeister
+<lb/><hi rend="italic">KAZug, Th. 91. VI. D. 2.</hi>
+</p>
       </div>
     </body>
-    <back>
-      <div>
-        <p>wurde, der solle bezahlen 3 s. Der weibel für seinen lohn jedesmahl solle zu beziehen haben 3 s. [14] Werden alle nachbaren fleissig ermahnet, bey dem Großen gebett zu erscheinen. Wan aber einer ohne erhebliche ursach nicht erscheinen wurde, so solle er bezahlen 10 s. <persName>Placidus Antoni Düggleim</persName>, der zeit seckhelmeister <hi rend="italic">KAZug, Th. 91. VI. D. 2.</hi> </p>
-      </div>
-    </back>
   </text>
 </TEI>

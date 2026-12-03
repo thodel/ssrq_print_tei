@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-01"/>
+        <date type="electronic" when-custom="2026-12-03"/>
         <date type="print" from-custom="1945-01-01" to-custom="1945-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -59,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 201–203), Nr. 84; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-01; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 201–203), Nr. 84; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -72,7 +72,7 @@
 <lb/>Turgöwe, an statt und in namen --- unser herren von Österrihe, die
 <lb/>wile wir iro lantvögt sint, für si und alle die iren in disen nachge-
 </p>
-        <p><pb facs="0220"/><lb/>schribnen kreissen, und òch für úns selben und alle die únsern in dien
+        <p><pb n="202" facs="0220"/><lb/>schribnen kreissen, und òch für úns selben und alle die únsern in dien
 <lb/>selben kreizen, nach ráte ··· <persName>Johannes</persName> ···, bischofs ze Pritxen, und
 <lb/>anderer únsir herschaft von Österrich ráte, die bi úns waren, und wir,
 <lb/>grave <persName>Hartman</persName> von Kyburg, lantgrave ze <placeName>Burgunden</placeName>, òch also ze
@@ -110,15 +110,17 @@
 <lb/>stein und den <placeName>Lebern</placeName> uff untz in den Losensewe, dü gebirge gegen
 <lb/><placeName>Friburg</placeName> und Berne harabe, als der snew harin gegen úns smiltzet,
 <lb/>untz wider in die Are.
-<pb n="203" facs="0221"/></p>
+</p>
+        <p><pb n="203" facs="0221"/><lb/>[5.] Wir haben och uf allen disen vorgeschriben teilen und teg-
+<lb/>dingen ussgenomen und vorbehebt wissentlich alle unser alten bünde
+<lb/>und eide, die wir vormales zu iemanne getan haben, ane geuerde“.
+<lb/><hi rend="italic">Bekräftigungsformel, Siegelvermerk. Datum.</hi>
+</p>
       </div>
     </body>
     <back>
       <div>
         <p>Original: St. Fach Kiburg. Pergament 32 × 18 und Falz 2,8 cm. Siegel 1) des <persName>Grafen</persName> von Nidau (kleines Bruchstück), 2) der <placeName>Herrschaft Kiburg</placeName>, 3) der Stadt Bern (ab- gefallen), 4) der Stadt <placeName>Fryburg</placeName> (klein), 5) der Stadt <placeName>Solothurn</placeName> (beschädigt). Druck: F. IX. 209 Nr. 405. Rec. dipl. IV. 66 Nr. 138. Regest: Eidg. Absch. I. 51 Nr. 126. </p>
-      </div>
-      <div>
-        <p>[5.] Wir haben och uf allen disen vorgeschriben teilen und tegdingen ussgenomen und vorbehebt wissentlich alle unser alten bünde und eide, die wir vormales zu iemanne getan haben, ane geuerde“. <hi rend="italic">Bekräftigungsformel, Siegelvermerk. Datum.</hi> </p>
       </div>
     </back>
   </text>

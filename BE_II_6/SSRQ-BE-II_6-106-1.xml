@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-11-30"/>
+        <date type="electronic" when-custom="2026-12-03"/>
         <date type="print" from-custom="1957-01-01" to-custom="1957-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -50,7 +50,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/6 (Das Recht der Ämter Interlaken und Unterseen), Nr. 106; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-11-30; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_6/BE_II_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/6 (Das Recht der Ämter Interlaken und Unterseen, S. 156–157), Nr. 106; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_6/BE_II_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -58,7 +58,7 @@
     <body>
       <pb n="156" facs="0228"/>
       <div>
-        <p><lb/><persName>Rudolf Hofmeister</persName>, Edelknecht, Schultheiß zu Bern, urkundet,
+        <p><lb/><persName ref="per000585">Rudolf Hofmeister</persName>, Edelknecht, Schultheiß zu Bern, urkundet,
 <lb/>daß vor ihm und dem Rat erschienen seien die fromen wisen Heintz-
 <lb/>man und Franz von Scharnachtal gebrüder, unser lieber burgere ...
 <lb/>und der dryer dörffer Wilderswil, Mülinon und Grenchen erberi
@@ -92,14 +92,14 @@
 <lb/>wölt aber ieman über ein nacht daselbs ligen, das mögent beidi, die
 <lb/>herrschaft und ouch die dorflüt, werren und semlich koufflüt, wer
 </p>
-        <p><pb facs="0229"/><lb/>die denn sin, heissen fürer varen, als ouch billich ist. [3.] Des Gar-
+        <p><pb n="157" facs="0229"/><lb/>die denn sin, heissen fürer varen, als ouch billich ist. [3.] Des Gar-
 <lb/>tens wegen wird erkant, daß die Herrschaft in dessen Besit blei-
 <lb/>ben soll.
 <lb/>Zeugen: Hanns von Erlach, <persName>Bernhart Balmer</persName>, Vincencys <persName>Matter</persName>,
-<lb/>Itelhetzel von Lindnach, Hanns von <persName>Vifers</persName>, <persName>Niclás von Wattenwil</persName>,
-<lb/><persName>Hanns Grüber</persName>, <persName>Rüff im Wil</persName>, <persName>Hanns Zipper</persName>, <persName>Peter Burgenstein, Peter</persName>
-<lb/>von <persName>Utzingen</persName>, <persName>Simon Archer</persName>, burger und des rätes zú Bern. Siegler:
-<lb/>Schultheiß <persName>Rudolf Hofmeister</persName>. — In dorso: Von Scharnachtal umb
+<lb/>Itelhetzel von Lindnach, <persName>Hanns von Vifers</persName>, <persName>Niclás von Wattenwil</persName>,
+<lb/><persName>Hanns Grüber</persName>, <persName>Rüff im Wil</persName>, <persName ref="per018148">Hanns Zipper</persName>, <persName>Peter Burgenstein, Peter</persName>
+<lb/>von <persName>Utzingen</persName>, <persName ref="per003503">Simon Archer</persName>, burger und des rätes zú Bern. Siegler:
+<lb/>Schultheiß <persName ref="per000585">Rudolf Hofmeister</persName>. — In dorso: Von Scharnachtal umb
 <lb/>die alment ze Wilderswil und hoffstette süllent der herschafft zinsen.
 </p>
       </div>
