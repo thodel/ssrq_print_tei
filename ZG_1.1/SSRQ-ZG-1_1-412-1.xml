@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-03"/>
+        <date type="electronic" when-custom="2026-12-04"/>
         <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -37,7 +37,7 @@
           <head>Hünenbergische Leute zwischen Zürichsee und Sihl</head>
           <msContents>
             <summary xml:lang="de">
-              <p>Or. StAZürich, Stadt und Land Nr. 2820. – Reg.: UBZG Nr. 2437 (367 a). – 1408 Januar 26. Das Johanniterhaus zu Wädenswil urkundet, daß es die hohen und nie- deren Gerichte zwischen Mülibach, Melibach, Zürichsee und Langenegg, Lehen des Gotteshauses Einsiedeln und der Zürcher Abtei, zuerst im Besitze derer von Hünen- berg, dann des Heinrich Meis, auf die Bitte der Leute gekauft hat. Es werden die Rechte und Pflichten der Gerichtsleute neu geregelt. Or. StAZürich, Stadt und Land Nr. 2821. – Reg.: UBZG Nr. 2439 (441 a).</p>
+              <p>412. Götz von Hünenberg und Verena Swendin, seine Gattin, verkaufen ihrem Oheim Heinrich Meys, alt Bürgermeister von Zürich, als Eigen- gut ihre leibeigenen Leute, genannt die Alten lüt, welche zwischen Zürichsee und Sihl sowie den beiden Bächen Mülibach1 und Melibach2 wohnen, und überdiess die Leute, die in den Hof Hinderburg3 gehört haben und diesseits von Sihl und Zürichsee seßhaft sind. Der Kauf umfasst Gerichte, Bänne, Dienste, Steuern und Fälle. Or. StAZürich, Stadt und Land Nr. 2820. – Reg.: UBZG Nr. 2437 (367 a). – 1408 Januar 26. Das Johanniterhaus zu Wädenswil urkundet, daß es die hohen und nie- deren Gerichte zwischen Mülibach, Melibach, Zürichsee und Langenegg, Lehen des Gotteshauses Einsiedeln und der Zürcher Abtei, zuerst im Besitze derer von Hünen- berg, dann des Heinrich Meis, auf die Bitte der Leute gekauft hat. Es werden die Rechte und Pflichten der Gerichtsleute neu geregelt. Or. StAZürich, Stadt und Land Nr. 2821. – Reg.: UBZG Nr. 2439 (441 a).</p>
             </summary>
             <msItem>
               <textLang xml:lang="de"/>
@@ -53,7 +53,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt, S. 235), Nr. 412; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt, S. 235), Nr. 412; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -61,15 +61,15 @@
     <body>
       <pb n="235" facs="0273"/>
       <div>
-        <p><lb/>412. <persName>Götz von Hünenberg</persName> und Verena Swendin, seine Gattin, verkaufen
-<lb/>ihrem Oheim Heinrich <persName>Meys</persName>, alt Bürgermeister von Zürich, als Eigen-
-<lb/>gut ihre leibeigenen Leute, genannt die Alten lüt, welche zwischen
-<lb/>Zürichsee und Sihl sowie den beiden Bächen Mülibach<note>Bei der Garnhänki, Richterswil ZH.</note> und Melibach<note>Meilbach, zwischen Horgen und Au ZH.</note>
-<lb/>wohnen, und überdiess die Leute, die in den Hof Hinderburg<note>Nh.</note>
-<lb/>gehört haben und diesseits von Sihl und Zürichsee seßhaft sind.
-<lb/>Der Kauf umfasst Gerichte, Bänne, Dienste, Steuern und Fälle.
-</p>
+        <p>
+          <gap/>
+        </p>
       </div>
     </body>
+    <back>
+      <div>
+        <p><hi rend="sup">1</hi> Bei der Garnhänki, Richterswil ZH. <hi rend="sup">2</hi> Meilbach, zwischen Horgen und Au ZH. <hi rend="sup">3</hi> Nh. </p>
+      </div>
+    </back>
   </text>
 </TEI>

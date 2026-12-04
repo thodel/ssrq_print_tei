@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-03"/>
+        <date type="electronic" when-custom="2026-12-04"/>
         <date type="print" from-custom="1971-01-01" to-custom="1971-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -36,6 +36,9 @@
         <msDesc>
           <head>Fischenz in der Reuß</head>
           <msContents>
+            <summary xml:lang="de">
+              <p>271. Graf Rudolf von Habsburg verzichtet auf die Fischenz in der Reuß, welche Heinrich von Rüßegg von Gottfried von Hünenberg gekauft und an Ulrich von Hertenstein verkauft hat,</p>
+            </summary>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
@@ -50,7 +53,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt, S. 136), Nr. 271; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZG 1.1 (Grund- und Territorialherren. Stadt und Amt, S. 136), Nr. 271; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZG_1.1/ZG_1.1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -58,9 +61,7 @@
     <body>
       <pb n="136" facs="0174"/>
       <div>
-        <p><lb/>271. <hi rend="italic">Graf <persName>Rudolf von Habsburg</persName> verzichtet auf die Fischenz in der Reuß,</hi>
-<lb/><hi rend="italic">welche Heinrich von Rüßegg von <persName>Gottfried von Hünenberg</persName> gekauft und</hi>
-<lb/><hi rend="italic">an <persName>Ulrich</persName> von Hertenstein verkauft hat, alls sy anfachet an Ryffen</hi>
+        <p><lb/><hi rend="italic">alls sy anfachet an Ryffen</hi>
 <lb/><hi rend="italic">matt, zwüschent Rott unnd Sins, unnd uff ir vischentz stoßet.</hi>
 </p>
       </div>

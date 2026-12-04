@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-03"/>
+        <date type="electronic" when-custom="2026-12-04"/>
         <date type="print" from-custom="1995-01-01" to-custom="1995-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -40,15 +40,6 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
-          <physDesc>
-            <objectDesc>
-              <supportDesc>
-                <support>
-                  <material type="parchment"/>
-                </support>
-              </supportDesc>
-            </objectDesc>
-          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1393-04-09" calendar="julian">1393 April 9</origDate>
@@ -60,7 +51,7 @@
     <encodingDesc>
       <editorialDecl>
         <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/9 (Die Rechtsquellen der Stadt Burgdorf und ihrer Herrschaften und des Schultheißenamts
-		Burgdorf, S. 130–131), Nr. 37; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+		Burgdorf, S. 130–131), Nr. 37; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_9/BE_II_9.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -79,13 +70,14 @@
 <lb/>ōch daruff widerumb ze gemainsamen an allen den stetten, da sy verboten sint.
 <lb/>Und sol noch mag den obgenanten von Burgdorf die selb auch keinen schaden
 <lb/>bringen von der sach wegen nū noch hernāch in dehain wyse. Und verkūnd ōch
-<pb n="131" facs="0240"/></p>
+</p>
+        <p><pb n="131" facs="0240"/><lb/>daruff iro lip und ir gůt usser dem unfriden in den friden und verbůt sy ouch iren
+<lb/>vigenden und erlůb sy den frůnden. Und sint ouch usser dem auchtbůch geschri-
+<lb/>ben.
+<lb/>Siegelvermerk. Datum.
+<lb/>Original: BAB, Perg. 21 x 13 cm, Falz 2 cm, Siegel des Landgerichts angehängt, beschädigt.
+</p>
       </div>
     </body>
-    <back>
-      <div>
-        <p>daruff iro lip und ir gůt usser dem unfriden in den friden und verbůt sy ouch iren vigenden und erlůb sy den frůnden. Und sint ouch usser dem auchtbůch geschriben. Siegelvermerk. Datum. Original: BAB, Perg. 21 x 13 cm, Falz 2 cm, Siegel des Landgerichts angehängt, beschädigt. </p>
-      </div>
-    </back>
   </text>
 </TEI>

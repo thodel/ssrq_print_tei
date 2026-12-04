@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-03"/>
+        <date type="electronic" when-custom="2026-12-04"/>
         <date type="print" from-custom="1932-01-01" to-custom="1932-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -36,6 +36,9 @@
         <msDesc>
           <head>Reversales de Louis Ier, duc de Savoie</head>
           <msContents>
+            <summary xml:lang="fr">
+              <p>39. Le duc Louis I de Savoie déclare que les deux florins d'or par foyer qui lui ont été accordés par les villes de Moudon, Yverdon, Romont, Payerne, Morat, Estavayer, Rue, Cossonay, Morges, Nyon, Les Clées, Saint-Croix, Corbières, Grandcour et Montagny, ainsi que par les châtellenies du Pays de Vaud, constituent une prestation unique et spontanée, destinée à payer ses dettes et spécialement à constituer la dot de sa fille Charlotte qui vient d'épouser Louis, dauphin du Viennois, fils de Charles VII roi de France. Cette prestation ne peut constituer un précédent donnant droit à Louis de Savoie, ou à ses succes- seurs, d'exiger de ces villes de nouvelles contributions. — 1451 V 14.</p>
+            </summary>
             <msItem>
               <textLang xml:lang="fr"/>
             </msItem>
@@ -50,7 +53,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 82), Nr. 39; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/2 (Le droit d'Estavayer, S. 82), Nr. 39; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_2/FR_I_1_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -58,17 +61,9 @@
     <body>
       <pb n="82" facs="0104"/>
       <div>
-        <p><lb/>39. Le duc <persName>Louis</persName> I de Savoie déclare que les deux florins d'or par
-<lb/>foyer qui lui ont été accordés par les villes de <placeName ref="loc007607">Moudon</placeName>, <placeName>Yverdon</placeName>,
-<lb/><placeName ref="loc007647">Romont</placeName>, Payerne, <placeName>Morat</placeName>, Estavayer, Rue, <placeName>Cossonay</placeName>, <placeName>Morges</placeName>, <placeName>Nyon</placeName>,
-<lb/>Les <placeName>Clées</placeName>, <placeName>Saint-Croix</placeName>, <placeName>Corbières</placeName>, <placeName>Grandcour</placeName> et <placeName>Montagny</placeName>, ainsi que
-<lb/>par les châtellenies du Pays de Vaud, constituent une prestation unique
-<lb/>et spontanée, destinée à payer ses dettes et spécialement à constituer
-<lb/>la dot de sa fille <persName>Charlotte</persName> qui vient d'épouser Louis, dauphin du
-<lb/><persName>Viennois</persName>, fils de <persName>Charles VII</persName> roi de France. Cette prestation ne peut
-<lb/>constituer un précédent donnant droit à <persName>Louis</persName> de Savoie, ou à ses succes-
-<lb/>seurs, d'exiger de ces villes de nouvelles contributions. — 1451 V 14.
-</p>
+        <p>
+          <gap/>
+        </p>
       </div>
     </body>
     <back>
