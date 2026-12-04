@@ -36,6 +36,9 @@
         <msDesc>
           <head>Rheinfelden gelobt dem Herzog Albrecht Gehorsam</head>
           <msContents>
+            <summary xml:lang="de">
+              <p>46. Schultheiß, Rat und Bürger von Rheinfelden geloben, dem Herzog Albrecht von Österreich und nach seinem Tode seinen Vettern, den Herzogen Wilhelm und Leupold, und seinen andern Erben zu ge- horchen. Auch sullen wir uns, die wil wir von in nicht erloset sin . . . nynderthin zu herren oder stetn verpinden ane der vorgenanten unserr genedigen herren hertzog Albrechts und nach sinem tode siner vettern und erben, alz vorgeschrieben stet, wissen und wollen. — 1387 VIII. 11. Rheinfelden.</p>
+            </summary>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
@@ -50,18 +53,27 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/7 (Das Stadtrecht von Rheinfelden, S. 42), Nr. 46; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_7/AG_I_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/7 (Das Stadtrecht von Rheinfelden, S. 41–42), Nr. 46; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_7/AG_I_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="42" facs="0058"/>
+      <pb n="41" facs="0057"/>
       <div>
         <p>
           <gap/>
         </p>
       </div>
+      <pb n="42" facs="0058"/>
     </body>
+    <back>
+      <div>
+        <p>Original in Wien. Druck: Thommen II 202 n° 210 (s. Literatur daselbst).<hi rend="sup">1</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> Vgl. auch Anzeiger f. Schweiz. Gesch. VIII (1899) 196. </p>
+      </div>
+    </back>
   </text>
 </TEI>

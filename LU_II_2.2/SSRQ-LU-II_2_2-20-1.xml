@@ -34,6 +34,11 @@
       </seriesStmt>
       <sourceDesc>
         <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000088" xml:lang="de">Luzern</settlement>
+            <repository xml:lang="de">Staatsarchiv Luzern</repository>
+            <idno xml:lang="de">StALU Urk. 394/7277</idno>
+          </msIdentifier>
           <head>Hensli Langa Jenni, genannt der Knab, der vor das Willisauer Landgericht gestellt und schliesslich auf Bitte vieler Leute und namentlich aller Frauen von Willisau begnadigt und am Leben gelassen worden ist, schwört gegenüber den Städten Willisau und Luzern Urfehde</head>
           <msContents>
             <summary xml:lang="de">
@@ -43,6 +48,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1437-01-20" calendar="julian">1437 Januar 20</origDate>
@@ -53,7 +67,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.2 (Vogtei Willisau 1407-1798. Zweiter Halbband: Stadt Willisau, S. 53–54), Nr. 20; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.2/LU_II_2.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.2 (Vogtei Willisau 1407-1798. Zweiter Halbband: Stadt Willisau, S. 53–55), Nr. 20; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.2/LU_II_2.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -143,8 +157,16 @@
 <lb/>uns und unsern erben unschedlich jn all weg, der geben ist uff sant Sebastianus
 <lb/>tag, des heiligen marters, von Cristi geburt, do man zalt tusent vier hundert dris-
 <lb/>sig und syben jar.
-</p>
+<pb n="55" facs="0079"/></p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Original: StALU, Urk. 394/7277. Perg. 56/56,5 x 28/28,5. S. angh. (gut erh.): (1) Heinzmänn Herbort, (2) Hans Schürpf. Hand des Willisauer Stadtschreibers Hans Berchtenbühl. Regest: A. Bickel, Willisau, S. 213 u. 544. </p>
+      </div>
+      <div>
+        <p>a So im Original. </p>
+      </div>
+    </back>
   </text>
 </TEI>

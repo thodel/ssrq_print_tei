@@ -36,6 +36,9 @@
         <msDesc>
           <head>Entretien de l'église</head>
           <msContents>
+            <summary xml:lang="fr">
+              <p>89. La Tour-de-Trême et Neirivue s'étant séparés de la paroisse de Gruyères, les paroissiens décident que les frais d'entretien de l'église de Gruyères devront être supportés pour une moitié, par la commune de Gruyères, et l'autre moitié par Le Pâquier, Enney et Villars-sous-Mont; de cette moitié Villars-sous-Mont en paiera un cinquième, et Enney et Le Pâquier chacun deux cinquièmes. Les châtelains de St Théodule devront être élus en observant les mêmes proportions. — 1611 II 25.</p>
+            </summary>
             <msItem>
               <textLang xml:lang="fr"/>
             </msItem>
@@ -50,18 +53,27 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 133), Nr. 89; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/4 (Le droit de Gruyères, S. 132–133), Nr. 89; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_4/FR_I_1_4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="133" facs="0159"/>
+      <pb n="132" facs="0158"/>
       <div>
         <p>
           <gap/>
         </p>
       </div>
+      <pb n="133" facs="0159"/>
     </body>
+    <back>
+      <div>
+        <p>Originals: A, parch. 31/28 cm.; Arch. de Gruyères n<hi rend="sup">o</hi> 155 a. B, parch. 32,5/30 cm.; Arch. de Gruyères n<hi rend="sup">o</hi> 155 b. <hi rend="italic">Non scellés.</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> <hi rend="italic">En marge Communiens.</hi> <hi rend="sup">2</hi> <hi rend="italic">Ce registre des bourgeois ne se trouve pas aux Arch. de Gruyères.</hi> </p>
+      </div>
+    </back>
   </text>
 </TEI>

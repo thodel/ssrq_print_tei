@@ -36,10 +36,22 @@
         <msDesc>
           <head>Spruch zwischen Zofingen und dem Amt Arburg des Holzhaus im Bonwald und der Erbgüter wegen</head>
           <msContents>
+            <summary xml:lang="de">
+              <p>184. Spruch zwischen Zofingen und dem Amt Arburg des Holzhaus im Bonwald (Erläuterung des Spruches vom 18. VII. 1578, oben n° 168) und der erbguͦteren wegen (in dieser Richtung erklären die Parteien, daß, wie sich die einen gegen den andren verhalten werdint, sy dasselbig auch gleichvals gegen derselben thün wellind; es handelt sich nach der Rückanschrift und der Bestätigung durch Bern um eine lüsterung der erbfhälen halb). 1613 VIII. 14./24. Schultheiss und Rat zu Bern bestätigen den Spruch am 9./19. XI. 1613.</p>
+            </summary>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" from-custom="1613-01-01" to-custom="1613-12-31" calendar="unknown">1613</origDate>
@@ -50,17 +62,32 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen), Nr. 184; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/5 (Das Stadtrecht von Zofingen, S. 289), Nr. 184; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_5/AG_I_5.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
+      <pb n="289" facs="0309"/>
       <div>
         <p>
           <gap/>
         </p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Originals: Perg., durch den Siegelstreifen der Bestätigungsurkunde verbunden, im Stadtarchiv Zofingen: Urkk. 552 und 553. </p>
+      </div>
+      <div>
+        <p>115. <hi rend="sup">a</hi> B_{1,2} weylengricht. <hi rend="sup">b</hi> B_{1} obschon sy. <hi rend="sup">c</hi> sic! A_{2} B_{1,2} fürnämern. <hi rend="sup">d</hi> fehlt B_{1,2} 116. <hi rend="sup">a</hi> fehlt B_{1}, nicht aber B_{2}. <hi rend="sup">b</hi> B_{1,2} thun noch syn. </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> übergegangen in die erneuerte Gerichtssatzung von 1623 Satzg. 99. <hi rend="sup">2</hi> ebens Satzg. 96. </p>
+      </div>
+      <div>
+        <p>Rechtsquellen des K Argau I. 5. 1. 19 </p>
+      </div>
+    </back>
   </text>
 </TEI>

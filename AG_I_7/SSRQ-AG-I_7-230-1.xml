@@ -40,6 +40,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" from-custom="1521-01-01" to-custom="1521-12-31" calendar="julian">1521</origDate>
@@ -50,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/7 (Das Stadtrecht von Rheinfelden, S. 197–198), Nr. 230; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_7/AG_I_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/7 (Das Stadtrecht von Rheinfelden, S. 197–199), Nr. 230; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_7/AG_I_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -83,7 +92,7 @@
 <lb/>iren gewerben, hennnln, hab vnd | guetern besuchen, dahin vnd
 <lb/>daun ziehen, alle gnad, freyhait, ficherhait, recht vnd gerechtigkait,
 <lb/>wie annder jarmarckt in vnsern vordern laͤnden haben, gegeben
-<lb/>vnd tůn das aus<note>aus wiederholt.</note> fuͤrstlicher macht | wissentlich in kraft dits briefs,
+<lb/>vnd tůn das aus fuͤrstlicher macht | wissentlich in kraft dits briefs,
 <lb/>mainen, setzen vnd wellen, das die obgenamnten schulthais, rat vnd
 <lb/>gemainde zu Reinfelden solichen jarmarckt auffrichten, den auch fy
 <lb/>vnd ir nachkumen in ewig zeit | halten vnd vben, darzue für fy vnd
@@ -98,7 +107,38 @@
 <lb/>griffen vnd on schaden, vnnd gebieten | darauf allen vnd yegklichen
 <lb/>fuͤrsten, geistlichen vnd weltlichen, prelaten, grauen, freyen, herren,
 </p>
+        <p><pb n="199" facs="0215"/><lb/>rittern, knechten, haubtleuten, vogten, phlegern, verwesern, ambt-
+<lb/>leuten, schulthaissen, burgermaistern, | richtern, räten, burgern, ge-
+<lb/>mainen vnd sonst allen andern vnsers hauß Osterreich vnnder-
+<lb/>thannen vnd getreuen, was werden, stats oder wesens die sein, ernst-
+<lb/>lich mit disem brief | vnd wellen, das sy die obgenanten schulthais,
+<lb/>rat vnd gemainde zu Reinfelden vnd all ir nachkomen, darzue alle
+<lb/>diehenn, so berurten jarmarckt besuchen, bey obgeschrieben vnsern
+<lb/>erlaubnus, | genaden vnd freihaiten bernublich beleyben, sy der ge-
+<lb/>brauchen vnd geniessen lassen, daran nit hindern, irren, belaidigen,
+<lb/>besweren noch bekomern, noch das yemants zu tun<note>aus wiederholt.</note> gestaten in kein
+<lb/>weise, bey | vermeidung vnser sweren vngnad vnd straff, vnd darzue
+<lb/>verlieffung ainer peen, nemlich zwaintzig marck lottigs goldes, die
+<lb/>ain yeder, so oft er freunnnlich hiewider tete, vnns halb in vnser |
+<lb/>fürstlich camer, vnd den andern halben tail obbemelten denen von
+<lb/>Reinfelden vnd iren nachkumen vnabslossich zu bezaln verfalln sein
+<lb/>soll. Mit vrkund dits briefs. Geben in vnser vnd | des heiligen
+<lb/>reichs statt <placeName>Wormbs</placeName> am sechshundzwaintzigsten tag des monets aprilis
+<lb/>nach Christi geburde funfzehenhundert vnd im ainundzwaintzigsten,
+<lb/>vnserer reiche des Romischen im | andern, vnd aller andrer im
+<lb/>sechsten jaren.
+<lb/>Carl.
+<lb/>G. Lamparter.
+<lb/>Auf dem Falz rechts: Ad mandatum caesareae et
+<lb/>catholice maiestatis proprium
+<lb/><persName>Max: Transylua</persName>.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Original: Perg. 55,5/26,3 cm (inbegr. 10,5 cm Falz), im StARheinfelden Urk. n° 165. An Pergamentstreifen hängt stark beschädigt das Siegel; abgebildet bei Posse III Taf. 12 n° 3. </p>
+      </div>
+    </back>
   </text>
 </TEI>

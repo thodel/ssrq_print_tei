@@ -36,10 +36,22 @@
         <msDesc>
           <head>Ratserkenntnis betreffend das Wasserrecht der Mühle</head>
           <msContents>
+            <summary xml:lang="de">
+              <p>4. BM. und R. der Stadt Zürich erkennen in einem Streite zwischen den Gotteshäusern Allerheiligen in Schaffhausen, Töff, dem Spital zu Rapperswil, Hans Roßnagel zu Winterthur und gemeiner ge- purlamy ze Dorff einer, Ulrich von Gachnang auf Goldenberg anderseits, das Wafferrecht der Mühle in Dorff betreffend, dass es bei dem 1428 ergangenen Spruch⁵ fein Bewenden habe, und beauftragen wegen der Öffnung der Waffergraben den Vogt von Andelfingen und die dortigen Geschwornen mit dem Augenschein.⁶</p>
+            </summary>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1453-05-26" calendar="julian">1453 Mai 26</origDate>
@@ -50,18 +62,27 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 422), Nr. 4; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH AF I/2 (Offnungen und Hofrechte. Binzikon bis Dürnten, S. 421–422), Nr. 4; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_AF_I_2/ZH_AF_I_2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="422" facs="0440"/>
+      <pb n="421" facs="0439"/>
       <div>
         <p>
           <gap/>
         </p>
       </div>
+      <pb n="422" facs="0440"/>
     </body>
+    <back>
+      <div>
+        <p>Or. Perg. St. A. Z., Urk. Töff n° 507. </p>
+      </div>
+      <div>
+        <p>¹ Henggart, südöstlich von Dorff. Topogr. Atl. Bl. 54. ² Hümlikon, östlich von Dorff. Topogr. Atl. a. a. O. ³ Herzog <persName>Leopold III</persName>. von Oesterreich hatte im J. 1377 eine Reihe von Dörfern 35 im Amt Andelfingen an Hugo von der Hohenlandenberg, Beringers Vater, ver- pfändet (Urk. St. und L. n° 2568). ⁴ Das Klofter Töff besaß laut n° 1 die vogtye ze Dorff . . über des gotzhus . . hut und güter mit gericht, twingen, bannen etc. ⁵ Oben n° 2. ⁶ Vgl. die folgende n° 5. 40 </p>
+      </div>
+    </back>
   </text>
 </TEI>

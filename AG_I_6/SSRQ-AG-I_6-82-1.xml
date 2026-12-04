@@ -46,6 +46,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" from-custom="1415-01-01" to-custom="1415-12-31" calendar="julian">1415-05-23</origDate>
@@ -56,7 +65,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 72–73), Nr. 82; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 72–74), Nr. 82; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -114,7 +123,18 @@
 <lb/>Costentz nach Cristi geburt viertzehenhundert iar vnd dornach in
 <lb/>dem funfzte-|hendiften jare, des nechsten donnerstags nach dem heiligen
 </p>
+        <p><pb n="74" facs="0100"/><lb/>pffingstage, vnserr riche des vngrischen etc. in dem newnvndtzwent-
+<lb/>zigiften vnd des romischen | in dem funften jaren.
+<lb/>Auf dem umgesalzenen Pergamentrand:
+<lb/>Ad mandatum domini regis Michel |
+<lb/>de <persName>Prist</persName> canonicius Wratiflauiensis. |
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Original: Perg. 38,3:26 cm (inkl. 8,5 cm Falz), im StALaufenburg Urk. n° 63. An blauer und roter Seidenschnur hängt das wohl erhaltene Siegel, abgebildet bei Posse, Die Siegel der Deutschen Kaiser und Könige, Bd. III Taf. 13 n° 3. Abschrift: Stadtbuch D fol. 73 ff. Regest: Reg. imp. XI n° 1704. </p>
+      </div>
+    </back>
   </text>
 </TEI>

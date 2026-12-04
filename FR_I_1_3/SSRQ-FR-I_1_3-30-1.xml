@@ -36,6 +36,9 @@
         <msDesc>
           <head>Emprisonnements</head>
           <msContents>
+            <summary xml:lang="fr">
+              <p>30. Girard de Bruel, châtelain de Bulle, met en liberté Marguerita, veuve de Cristinus Cornyer, de Bulle, parce qu'elle avait été emprisonnée sans cause raisonnable, donc contrairement aux franchises et libertés de la ville; il la remet citra pontem castrì in signum vere remissionis et liberationis a vinculis. Cette mise en liberté est faite à la demande des syndics de la cathédrale de Lausanne, de la part du chapitre, le siège épiscopal étant vacant. — 1472 VI 21. Actum Buli in introitu pontis in platea castrì.</p>
+            </summary>
             <msItem>
               <textLang xml:lang="fr"/>
             </msItem>
@@ -50,18 +53,24 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/3 (Le droit de Bulle, S. 31), Nr. 30; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_3/FR_I_1_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/3 (Le droit de Bulle, S. 30–31), Nr. 30; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_3/FR_I_1_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="31" facs="0047"/>
+      <pb n="30" facs="0046"/>
       <div>
         <p>
           <gap/>
         </p>
       </div>
+      <pb n="31" facs="0047"/>
     </body>
+    <back>
+      <div>
+        <p>Original: parch. 45,5/25 cm.; Arch. de Bulle, tiroir B n° 41. Non scellé. Impr. partielle: ASHF III p. 134 n° LVI. </p>
+      </div>
+    </back>
   </text>
 </TEI>

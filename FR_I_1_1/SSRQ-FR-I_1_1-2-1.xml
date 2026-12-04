@@ -43,6 +43,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" from-custom="1238-01-01" to-custom="1238-12-31" calendar="julian">1238 XI</origDate>
@@ -53,7 +62,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 1), Nr. 2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/1/1 (Das Stadtrecht von Murten, S. 1–2), Nr. 2; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/FR_I_1_1/FR_I_1_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -79,6 +88,10 @@
 <lb/>conueniunt, quoscuuque inter eos procurator noster | in eisdem
 <lb/>partibus duxerit eligendos. Ad cuius rei memoriam presens scriptum
 </p>
+        <p><pb n="2" facs="0026"/><lb/>sieri et sigillo nostro ius- simuf communis. | Datum apud <placeName>Berne</placeName> anno
+<lb/>dominice incarnationis millesimo CC<hi rend="sup">o</hi> XXX<hi rend="sup">o</hi> VIII<hi rend="sup">o</hi>, mense nouembris,
+<lb/>XII<hi rend="sup">o</hi> indictionis.
+</p>
       </div>
     </body>
     <back>
@@ -87,6 +100,9 @@
       </div>
       <div>
         <p>Rechtsquellen des Kts. Freiburg, 1. 1. 1 </p>
+      </div>
+      <div>
+        <p>Original: Perg., 20,9: 15,9 cm (incl. 3,1 cm Falz), im StAMurten, historische Urkunden, n<hi rend="sup">o</hi> 2. Siegel: Das Siegel hängt, sehr beschädigt, an einer Schnur. Drucke: Engelhard, Joh. Friedr. Ludw., Der Stadt Murten Chronik und Bürger- buch<hi rend="sup">1</hi>, Bern 1828, S. 122 f; FRB II 178. (Engelhard und FRB (Zeile 4 v. u.) lesen un- richtig pensator statt procurator.) </p>
       </div>
     </back>
   </text>

@@ -43,6 +43,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1484-12-15" calendar="julian">1484 Dezember 15</origDate>
@@ -53,7 +62,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.2 (Vogtei Willisau 1407-1798. Zweiter Halbband: Stadt Willisau, S. 127), Nr. 46; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.2/LU_II_2.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ LU II/2.2 (Vogtei Willisau 1407-1798. Zweiter Halbband: Stadt Willisau, S. 127–128), Nr. 46; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/LU_II_2.2/LU_II_2.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -85,14 +94,22 @@
 <lb/>lang, wann unns das eben ist und wir des lennger nit enberen wôllend, und das
 <lb/>ouch als denn uff sôlich unnsre widerrüffen dieselben unnsre lieben getrůwenn
 <lb/>von Willißow unns aber mit solichem fůterhaber und hůnern wie vormâln gehor-
-<lb/>sam und gewertig sin sôllenn, [nach] <hi rend="sup">b</hi> jnnhalt des widerbrieffs, so wir darumb
+<lb/>sam und gewertig sin sôllenn, [nach] <note>Ergänzung des Bearbeiters.</note> jnnhalt des widerbrieffs, so wir darumb
 <lb/>von jnen versiglet, ungevârllich, jn krafft diß unnsers brieve, den wir umb sôlich
 <lb/>unnsre gnad und fryheit denselben unnsren lieben getrůwenn – unns an unnsre
 <lb/>obrikeit und altom hârkomenn unvergriffen – mit unnsre statt anhanggendem
 <lb/>secret versiglet geben haben uff mittwochen nach sant Lucien tag, als mann zalt
 <lb/>von Cristi, unnsers herren geburt vierzechen hundert achtzig und vier jare.
-</p>
+<pb n="128" facs="0152"/></p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Protokolleintrag: Vgl. Vorbemerkungen. Original: KoA Willisau-Stadt, 4. Perg. 48,5/48 x 22 (Falz 7,5) cm. S. angh. (besch.) Abschriften: (1) Ebenda, 52, 27r–28r (1674). (2) Ebenda, 56, 353f. (1741). </p>
+      </div>
+      <div>
+        <p>a So überflüssigerweise in der Vorlage.</p>
+      </div>
+    </back>
   </text>
 </TEI>

@@ -46,6 +46,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" from-custom="1458-01-01" to-custom="1458-12-31" calendar="julian">1458-11-02</origDate>
@@ -56,7 +65,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 120), Nr. 124; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/6 (Die Stadtrechte von Laufenburg und Mellingen, S. 120–121), Nr. 124; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_6/AG_I_6.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -88,7 +97,21 @@
 <lb/>andern vnsern vndertanen vnd getrewen, den diser vnser | brief für-
 <lb/>bracht wirdt, vnd wellen ernstlich, daz si die vorgenanten von
 </p>
+        <p><pb n="121" facs="0147"/><lb/>Lauffenberg bey fōlen iren gnaden, freyhaitten, rechten, gewon-
+<lb/>haitten vnd herkomen be-|leiben lassen vnd fi dawider nicht dringen
+<lb/>oder befweren noch das yemandt zu tun gestatten in dhain weys.
+<lb/>Das ist vnser maynung. Mit vrkund des briefs, | vnder vnserm
+<lb/>fürstlichen anhangendem inssel geben zu <placeName>Reynuelden</placeName> an aller seelen
+<lb/>tag nach Kristi gepūrde im virezehenhundert vnd dem achtig-|
+<lb/>fünffczigsten jare.
+<lb/>d[ominus] d[ux] in conf[ilio].
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Original: Perg. 45:20,3 cm, im StALauffenburg Urk. n° 101. Das Siegel ist nicht mehr vorhanden. Abschrift: Älteres Urkundenbuch fol. 72 f. Regest: Stadtbuch D fol. 92. </p>
+      </div>
+    </back>
   </text>
 </TEI>

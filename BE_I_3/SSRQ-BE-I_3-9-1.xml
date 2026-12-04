@@ -40,6 +40,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1254-11-02" calendar="julian">2. November 1254</origDate>
@@ -50,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 31), Nr. 9; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE I/3 (Das Stadtrecht von Bern III, S. 31–32), Nr. 9; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_I_3/BE_I_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -61,7 +70,29 @@
         <p><lb/>Willermus, Dei gratia Romanorum rex et semper augustus, dilectis
 <lb/>fidelibus suis, sculteto, consiliariis et universis civibus de Berne, gra-
 </p>
+        <p><pb n="32" facs="0050"/><lb/>tiam suam et omne bonum. Ad imitationem predecessorum nostrorum
+<lb/>imperatorum seu regum volentes quibuscumque imperii fidelibus jura
+<lb/>sua necnon et consuetudines approbatas inviolabiliter conservare,
+<lb/>specialius autem dilectam nobis universitatem vestram, quam preclare
+<lb/>fidei strennuitas commendat, prout cognovimus relatis plurimorum,
+<lb/>intendimus ampliori gratia confovere. Promittimus vobis et promisisse
+<lb/>tenore presentium profitemur, quod singula et universa jura vestra,
+<lb/>libertates seu consuetudines bonas vobis illesas conservabimus, prout
+<lb/>indulte vobis sunt ab imperatoria maiestate. Promittimus etiam sin-
+<lb/>ceritati vestre quod nunquam vos ad alicujus suggestionis scrupulum
+<lb/>titulo donationis, inpheodationis seu etiam obligationis alienabimus
+<lb/>ab imperio et a nobis, sed in nostro et imperii dominio perpetuo
+<lb/>curabimus vos habere. Ad cujus promissionis nostre memoriam evi-
+<lb/>dentem presentes litteras conscribi et sigillo celsitudinis nostre jussi-
+<lb/>mus communiiri. Datum apud <placeName>Eckemunden</placeName>, quarto nonas novembris,
+<lb/>indictione tercia decima.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Original: St. Fach Freilheiten. Pergament 26,5×10 cm. Siegel hängt, oben zerbrochen. Druck: Zeerleder I. 451 Nr. 332. F. II. 385 Nr. 360. </p>
+      </div>
+    </back>
   </text>
 </TEI>

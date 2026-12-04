@@ -40,6 +40,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" from-custom="1613-01-01" to-custom="1613-12-31" calendar="unknown">1613</origDate>
@@ -50,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/7 (Das Stadtrecht von Rheinfelden, S. 348–349), Nr. 315; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_7/AG_I_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ AG I/7 (Das Stadtrecht von Rheinfelden, S. 348–350), Nr. 315; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-03; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/AG_I_7/AG_I_7.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -120,7 +129,19 @@
 <lb/>Matthias.
 <lb/>Vice reverendissimi domini Jo. Swicardi,
 </p>
+        <p><pb n="350" facs="0366"/><lb/>archicancellarii Moguntini
+<lb/>Vt. H. L. von Vlm.
+<lb/>Confirmatio priuilegiorum für die statt Reinfelden P. collat.
+<lb/>* Auf dem Falz rechts: Ad mandatum sacrae caesareae
+<lb/>maiestatis proprium
+<lb/>I. R. Pucher.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Original: Perg. 58,8/33,5 cm (inbegr. 9,9 cm Falz), im StARheinfelden Urk. n° 307. An schwarz und gelbseidener Schnur hängt das Siegel wohl erhalten, abgeb. bei Posse III Taf. 42 n° 3. — Auf der Rückseite des Briefes: R[esigra]ta Sartor m. p. — Tax zwoelf vnd für canzley jura drey goldtgulden. <persName>Alb. Mechtl</persName>, taxator. </p>
+      </div>
+    </back>
   </text>
 </TEI>
