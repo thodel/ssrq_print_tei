@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mermet (corr. à tort de Jean) Divitis, bourgeois de Fribourg, vend et concède en fief à Anselme et Jaquet Lombar, frères, bourgeois de Fri- bourg, le neuvième part de la dîme de Guschelmuth (paroisse</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-961-1</idno>
+        <idno type="uuid">a3bf18a7-b356-4a34-915b-3f6034429eb9</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Mermet (corr. à tort de Jean) Divitis, bourgeois de Fribourg, vend et concède en fief à Anselme et Jaquet Lombar, frères, bourgeois de Fri- bourg, le neuvième part de la dîme de Guschelmuth (paroisse</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359), S. 669–670), Nr. 961; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="669" facs="0726"/>
+      <div>
+        <p><lb/><hi rend="italic">[f. 110r (1)] M[er]metus^{a} Divitis^{1}, burgensis de Friburgo, vendit imperpetuum</hi>
+<lb/><hi rend="italic">et concedit ad planum et rectum / feodum Anselmo^{b} Lombar^{2} et [et]^{c} Ja-</hi>
+<lb/><hi rend="italic">queto Lombar^{3}, fratribus, burg[ensibus] de Friburgo, / cuiilibet insolidum no-</hi>
+<lb/><hi rend="italic">vam partem suam^{d} tocius decime ville et territorii de / ^{e}-Cufirmö^{t}^{4}, parochie</hi>
+</p>
+        <p><pb n="670" facs="0727"/><lb/>de Cormonnes<hi rend="sup">5,-e</hi>, cum fructibus et pertinentiis suis universis, videlicet pro
+<lb/>triginta et sex / florenis de Florencia etc.
+<lb/>Devestit se etc. Promittit guerentire etc. Nichil / retinens etc. Testes Aymo
+<lb/>Divitis<note>V. n° 64.</note> et Jaquetus Divitis<note>Il s’agit de Jacques (III) Divitis, v. n° 97.</note>, fratres dicti Johannis[!] / venditoris etc. Laudatum
+<lb/>est XI<note>Corr. de Johannes. b Corr. de Jace… c Répété inutilement. d Corr. de meam. e Corr. de Cora/mant[?].</note> die marcii anno LVIII<hi rend="sup">o</hi>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>669 </p>
+      </div>
+      <div>
+        <p>1 Il s’agit manifestement d’une erreur. L’acte concerne Jean (III) Divitis, frère d’Aymon et de Jacques (III), v. n° 60. Aucun Mermet Divitis n’est d’ailleurs révélé par les sources utilisées par Hubert de Vevey pour établir la généalogie de cette famille. 2 Il s’agit vraisemblablement d’Anserme Lombard, v. n° 847. 3 V. n° 895. 4 Courchelmont (all. Guschelmuth), comm. Cormondes (all. Gurmels), distr. Lac, FR. 5 Cormondes, distr. Lac, FR.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jean de Maggenberg, chevalier, doit aux lombards 20 ℔, payables le 30 novembre 1359. Garant : Mermet de Corpataux l'aîné. 1359 (n. st.) février 21</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-L.202-1</idno>
+        <idno type="uuid">117888d9-d3d5-4c20-80fc-72e644a4dba0</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Jean de Maggenberg, chevalier, doit aux lombards 20 ℔, payables le 30 novembre 1359. Garant : Mermet de Corpataux l'aîné. 1359 (n. st.) février 21</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359), S. 748), Nr. L202; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="748" facs="0805"/>
+      <div>
+        <p><lb/>[ff. 111r (4)] Dominus Johannes de Monmacon<note>V. n° 68.</note>, miles, debet Lombardis viginti
+<lb/>libras / lausannensium ex causa mutui, solvendas in festo beati Andree apostoli,
+<lb/>cum restitutione damp/norum tempore debito non soluti.
+<lb/>Obligat bona sua. Et ad maiorem / caucionem Mermetus[!] de Corpastour
+<lb/>antenatus<note>V. n° 32.</note> fideiussor. Laudatum est / XXI<note>Instrument écrit d'une autre main que celle de Pierre Nonans (?).</note> die mensis februarii anno LVIII<hi rend="sup">o</hi>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Imprimé : Scarcia, p. 149 n° 122. 1.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

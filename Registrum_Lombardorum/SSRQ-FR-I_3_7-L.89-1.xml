@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pierre d’Estavayer, fils de feu Girard d’Estavayer, chevalier, doit aux lombards 8 fl, payables le 12 décembre 1356. Garant: Jean Divitis</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-L.89-1</idno>
+        <idno type="uuid">1f391b83-c365-437f-bd71-b52b9704e8cf</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Pierre d’Estavayer, fils de feu Girard d’Estavayer, chevalier, doit aux lombards 8 fl, payables le 12 décembre 1356. Garant: Jean Divitis</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>1356 juin 12</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359), S. 705–706), Nr. L89; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="705" facs="0762"/>
+      <div>
+        <p><lb/>[ff. 118r (3)] Petrus de Estavaye<hi rend="sup">1</hi>, filius quondam domini Girardi de Estavaye<note>août 1363 (Manuel généalogique, vol. 2, p. 335). V. aussi DHS 4, p. 582. – Estavayer-le-Lac, distr. Broye, FR. Girard (IV) † d'Estavayer est héritier de son père Reynald pour les fiefs de Cugy, Vesin, Granges, Ménières et Fétigny, en févr. 1320. Il est tué à la bataille de Laupen, alors qu'il combattait aux côtés des Fribourgeois, le 21 juin 1339. Sa veuve Isabelle est enterrée le 24 oct. 1379 dans l'église du couvent des dominicaines d'Estavayer-le-Lac (Manuel généalogique, vol. 2, p. 331-332). Il s'agit probablement de Jean (III) Divitis, v. n° 60.</note>,
+<lb/>militis, debet / Lombardis sub obligatione bonorum octo libras lausannensium
+<lb/>ex causa mutui, solvendos XII. / die mensis decembris, cum restitutione damp-
+<lb/>norum etc. Johannes Divitis<hi rend="sup">3</hi> fideiussor etc. Laudatum est / XII[!] mensis junii
+<lb/>anno L<hi rend="sup">o</hi> sexto.
+<pb n="706" facs="0763"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>705 </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Imprimé: Scarcia, p. 110 n° 50. 1.</hi> </p>
+      </div>
+      <div>
+        <p>Pierre (X) d'Estavayer, fils de Girard †, fait probablement partie de la branche des coseigneurs d'Estavayer, seigneurs de Cugy. Il est sous la tutelle de sa mère, Isabelle d'Illens, le 14 août 1339. Il est marié à Catherine de Belp avec qui il a un fils, nommé Girard (VI), lequel est connu pour avoir tué Othon III de Grandson dans un duel à Bourg-en-Bresse (1397) (DHS 5, p. 760). Pierre fait son testament le 25 juillet 1360 et meurt avant le</p>
+      </div>
+    </back>
+  </text>
+</TEI>

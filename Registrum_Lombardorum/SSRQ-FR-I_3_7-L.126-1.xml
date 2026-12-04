@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Aymon, seigneur de Montagny, doit aux lombards 105 fl, payables au prochain carême (1357). Garant: Jean de Vuippens, chevalier. 1356 novembre 16</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-L.126-1</idno>
+        <idno type="uuid">587b853a-2243-4f4a-ab18-9f622ba7d350</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Aymon, seigneur de Montagny, doit aux lombards 105 fl, payables au prochain carême (1357). Garant: Jean de Vuippens, chevalier. 1356 novembre 16</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359), S. 719), Nr. L126; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="719" facs="0776"/>
+      <div>
+        <p><lb/>[ff. 116r (8)] Dominus Aymo<note>V. n° 66.</note>, dominus Montagnyaci<note>Montagny, seigneurie, comm. Montagny, distr. Broye, FR.</note>, debet Lombardis sub obli-
+<lb/>gacione bonorum centum et quinque florenos de / Florencie puri auri et legalis
+<lb/>ponderis [ex causa mutui]<note>Ajouté par l'éditeur.</note>, solvendos in carnisprivio proximo venturo, cum
+<lb/>dampnis / quoquomodo etc. Dominus Johannes de Wippens<note>V. n° 394.</note>, miles, fideiussor.
+<lb/>Laudatum est XVI<note>Rajouté sur la ligne.</note> die novembris / anno LVI<hi rend="sup">o</hi>.<note>Év. LVII^{o}.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Imprimé: Scarcia, p. 123 n° 75. 1 (qui avance, pour la date du paiement, le 3 ou le 8 mars 1357; cette</hi> <hi rend="italic">date est incorrecte puisqu'elle confond le carême des laïcs de deux années différentes: en 1356 il a lieu</hi> <hi rend="italic">le 8 mars; en 1357 il a lieu le 21 février).</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Guillaume de Praroman, veuve de Jacques de Praroman, bourgeois de*** *Fribourg, ainsi que Jean et Guillaume, ses fils, doivent aux lombards* *77 ℔ 5 ß, payables le 24 juin 1357. Garant: J(ean) de Vuip</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-426-1</idno>
+        <idno type="uuid">00c9c9b2-3e4e-4318-a99f-27bc4adade42</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Guillaume de Praroman, veuve de Jacques de Praroman, bourgeois de*** *Fribourg, ainsi que Jean et Guillaume, ses fils, doivent aux lombards* *77 ℔ 5 ß, payables le 24 juin 1357. Garant: J(ean) de Vuip</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359), S. 312–313), Nr. 426; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="312" facs="0369"/>
+      <div>
+        <p><lb/><hi rend="italic">[f. 46r (4)] W[illelm]a de P[ra]romant</hi>, relict a Jacobi de P[ra]romant<hi rend="italic">^{2}, burgen-</hi>
+<lb/><hi rend="italic">sis de Friburgo, ac Johannes</hi><note>V. n° 125.</note> et W[illelmus]<hi rend="italic">^{2}, eiusdem Will[el]me filii et quon-</hi>
+<lb/><hi rend="italic">dam dicti Jacobi, debent quilibet insolidum Lombardis</hi><note>Il s’agit de la banque des lombards fondée à Fribourg par Aymonet Asinerii, François de Medicis et Jaquemin de Saliceto, v. Introduction.</note> septuaginta et septem**
+<lb/><hi rend="font_change">/ libras et quinque solidos lausannensium ex causa mutui, solvendos in festo</hi>
+<lb/><hi rend="font_change">Nativitatis beati Johannis Baptiste, cum / restitutione dampnorum.</hi>
+<lb/>*<hi rend="italic">Obligant[!] bona sua. Dominus Jo. de Wippens</hi><note>V. n° 394.</note>, miles, burgensis Friburgi,*
+<lb/><hi rend="italic">fideiussor etc. / Laudatum est X</hi><note>Instrument écrit d’une autre main que celle de Pierre Nonans (?).</note> die decembris anno LVI<hi rend="italic">^{o} a</hi>
+<pb n="313" facs="0370"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Imprimé: Ammann, p. 9 n° 94; Scarcia, 153 n° III. 1.</p>
+      </div>
+      <div>
+        <p>1 La date des n° 426 et 427 est plus tardive de deux mois que les instruments qui les précèdent et les suitent directement. Ils ont été rajoutés au bas du f. 46r et devraient plutôt figurer dans la partie lombarde du registre RN 9/1.</p>
+      </div>
+      <div>
+        <p>312 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

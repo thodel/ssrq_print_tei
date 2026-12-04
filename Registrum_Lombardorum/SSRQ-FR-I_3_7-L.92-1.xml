@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Guillaume de Praroman le jeune, bourgeois de Fribourg, doit aux lom- bards 7 ℔, payables le 30 novembre 1356. Garant : Conon Zinquilly, bourgeois de Fribourg</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-L.92-1</idno>
+        <idno type="uuid">c1781a6e-e152-4ea7-a09d-7941ceea1fa4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Guillaume de Praroman le jeune, bourgeois de Fribourg, doit aux lom- bards 7 ℔, payables le 30 novembre 1356. Garant : Conon Zinquilly, bourgeois de Fribourg</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>1356 mai 311</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359), S. 707), Nr. L92; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="707" facs="0764"/>
+      <div>
+        <p><lb/>[ƒ. 118r (6)] Will[elm]us de P(er)roman junior<note>V. n° 327.</note>, burgensis de Friburgo, debet
+<lb/>Lombardis sub obligatione / bonorum septem libras lausannensium ex causa
+<lb/>mutui, solvendas in festo beati <persName>Andree</persName> apostoli, / cum restitutione dampnorum
+<lb/>etc. Cono Zinquilli<note>V. n° 235.</note>, burgensis de Friburgo, fideiussor. / Laudatum est ultima
+<lb/>die mensis maii anno L<hi rend="sup">o</hi> sexto.<note>Dépourvu d'indemnité.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Imprimé : Scarcia, p. 111 n° 52.</hi> </p>
+      </div>
+      <div>
+        <p>1 Antérieur aux n° précédents.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

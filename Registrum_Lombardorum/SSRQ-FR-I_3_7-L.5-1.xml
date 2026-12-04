@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Anne, veuve de Jacques Pormon, feu bourgeois de Fribourg, doit aux lombards 10 ß, payables le 22 février 1356. Garant : Berthold de Sely, bourgeois de Fribourg, son gendre</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-L.5-1</idno>
+        <idno type="uuid">94bf40b0-66ae-4335-a0c6-8bde8341ef52</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Anne, veuve de Jacques Pormon, feu bourgeois de Fribourg, doit aux lombards 10 ß, payables le 22 février 1356. Garant : Berthold de Sely, bourgeois de Fribourg, son gendre</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359), S. 673–674), Nr. L5; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="673" facs="0730"/>
+      <div>
+        <p><lb/>[ff. 123r (5)] Anna, relictă Jacobi Pormon<note>V. n^{o} 55.</note>, quondam burgensis de Friburgo,
+<lb/>[debet] Lombardis sub obligatione bonorum decem / florenos de Florencia
+<lb/>etc. ex causa mutui, solvendos in festo beati Petri in cathedra, / cum restituu-
+<lb/>cione dampnorum etc. Bertholdus dictus de Sely<note>Il s'agit de Berchi de Sely, v. n^{o} 122.</note>, burgensis de Friburgo, ge/
+<lb/>ner suus, fideiussor etc. Laudatum est XX<note>Ajouté par l'éditeur.</note> die februarii anno L<hi rend="sup">o</hi> quinto.
+<pb n="674" facs="0731"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p><hi rend="italic">Imprimé : Scarcia, p. 82 n^{o} 3. 1 (indique la date du 18 janv. 1357 pour le paiement).</hi> </p>
+      </div>
+      <div>
+        <p>1 Antérieur aux n^{o} L1-L4. Pour la date et le délai de paiement, v. n^{o} L1. Un autre problème de date se pose : la Cathedra Petri a lieu le 22 févr., mais la Cathedra Petri Rome a lieu le 18 janv., d'où l'erreur, sans doute, de Scarcia. Mais s'agit-il du 22 févr. 1356 ou 1357 ? Étant donné qu'il n'y a pas de précision in unum annum, il semble qu'il faille pencher pour 1356.</p>
+      </div>
+      <div>
+        <p>673 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

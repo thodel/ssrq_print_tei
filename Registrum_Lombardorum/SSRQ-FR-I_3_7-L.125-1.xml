@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jaquemin de Saliceto, lombard, tenant une casane à Fribourg, confesse avoir été payé par dom Jacques Théobald, prêtre, d'une dette de 4 ℔ 14 ß que ce dernier devait à ses maîtres, Aymonet Asinerii et</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-L.125-1</idno>
+        <idno type="uuid">e230561f-729f-4444-a4f2-74cb260e79c4</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Jaquemin de Saliceto, lombard, tenant une casane à Fribourg, confesse avoir été payé par dom Jacques Théobald, prêtre, d'une dette de 4 ℔ 14 ß que ce dernier devait à ses maîtres, Aymonet Asinerii et</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359), S. 718–719), Nr. L125; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="718" facs="0775"/>
+      <div>
+        <p><lb/>[ƒ. 116r (7)] Jaquiminus de Salisetto<note>V. n° 239.</note>, Lombardus, tenens casanam in Friburgo,
+<lb/>confiterur se / recepisse plenam et integram solucionem et satisfactionem a
+<lb/>domino Jacobo / Theobaldi<note>Jacques Théobald, prêtre, semble n'être attesté qu'ici.</note>, presbitero, de quodam debito quatuor librarum et
+<lb/>quatuordecim / solidorum lausannensium, in quo tenebatur Aymoneto Asinerii
+<lb/>et Francisco de Me/dicis<note>V. n° 649.</note>, Lombardis, magistris suis, obligatus etc.
+<lb/>Quare ipsum vice et nomine dictorum / magistrorum suorum necnon W[i]llel-
+<lb/>mu]m de Trevauz<note>V. n° L55.</note>, domicellum, fideiussorem inde obligatum, quitat / super
+</p>
+        <p><pb n="719" facs="0776"/><lb/>dicto debito et super omnibus actionibus sibi contra ipsos ratione dicti debiti
+<lb/>competentibus etc., / et vult quod si reperiatur aliqua littera super dicto debito
+<lb/>confecta, quod nullius / sit valoris etc. Laudatum est XII die novembris anno
+<lb/>LVI<hi rend="sup">o</hi>.<note>Instrument non cancellé.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>718 </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Imprimé: Scarcia, p. 122-123 n° 74.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

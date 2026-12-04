@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jean Divitis, bourgeois de Fribourg, doit aux lombards 40 fl, payables le 1er septembre 1356(?)</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-L.114-1</idno>
+        <idno type="uuid">080090f6-8ec0-4682-96c9-2508c10b2194</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Jean Divitis, bourgeois de Fribourg, doit aux lombards 40 fl, payables le 1er septembre 1356(?)</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>1356 août 301</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359), S. 714–715), Nr. L114; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="714" facs="0771"/>
+      <div>
+        <p><lb/>[f. 117v (4)] Johannes Divitis<note>Il s’agit probablement de Jean (III) Divitis, v. n° 60.</note>, burgensis Friburgi, debet Lombardis sub obli-
+<lb/>gacione bonorum quadraginta florenos ex causa mutui, solvendos prima die
+<lb/>septembris<note>La date du paiement fixée au lendemain parait surprenante (v. n° L1).</note> cum dampnis / etc. Laudatum est XXX die augusti anno LVI<hi rend="sup">o</hi>.<note>En marge gauche vacat.</note>
+<pb n="715" facs="0772"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Imprimé: Scarcia, p. 119 n° 67. </p>
+      </div>
+      <div>
+        <p>1 Antérieur au n° L113.</p>
+      </div>
+      <div>
+        <p>714 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

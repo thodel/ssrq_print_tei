@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jean de Tors, bourgeois de Fribourg, doit aux lombards 23 fl et 3 fl, payables le 10 mai 1359. Garant: Jean Divitis. 1358 novembre 10</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-L.181-1</idno>
+        <idno type="uuid">dc41e2c2-4a9e-4d4f-9208-76be1bc2978d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Jean de Tors, bourgeois de Fribourg, doit aux lombards 23 fl et 3 fl, payables le 10 mai 1359. Garant: Jean Divitis. 1358 novembre 10</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359), S. 739–740), Nr. L181; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="739" facs="0796"/>
+      <div>
+        <p><lb/>[f. 113v (5)] Johannes de Tors<note>V. n° 704.</note>, burgensis de Friburgo, debet Lombardis sub
+<lb/>obligacione bonorum / viginti et tres florenos de Florencia etc. et III fl lausan-
+<lb/>nensium ex causa mutui, / solvendos X die maii, cum restitutione dampnorum.
+<lb/>Johannes Divitis<note>Il s'agit probablement de Jean (III) Divitis, v. n° 60.</note> fideiussor / etc. Laudatum est X die novembris<note>Corr. de octobris.</note> anno LVIII<hi rend="sup">o</hi>.
+<pb n="740" facs="0797"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Imprimé: Scarcia, p. 141 n° 109. 1.</p>
+      </div>
+      <div>
+        <p>739 </p>
+      </div>
+    </back>
+  </text>
+</TEI>

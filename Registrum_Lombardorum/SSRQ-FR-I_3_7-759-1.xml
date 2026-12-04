@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jacques de Seftingen, bourgeois de Berne, vend, alleu pour alleu et fief pour fief, à Jean Küdig, bourgeois de Fribourg, la moitié d'un champ, dit « im Sapeit », pour laquelle Jean paie chaque année u</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-759-1</idno>
+        <idno type="uuid">eab6ed55-948f-42fc-8585-261993a3619d</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Jacques de Seftingen, bourgeois de Berne, vend, alleu pour alleu et fief pour fief, à Jean Küdig, bourgeois de Fribourg, la moitié d'un champ, dit « im Sapeit », pour laquelle Jean paie chaque année u</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359), S. 536–537), Nr. 759; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="536" facs="0593"/>
+      <div>
+        <p><lb/>[f. 83v (4)] Jacobus de Söftingen<hi rend="sup">2</hi>, burgensis de Berno<hi rend="sup">a</hi>, vendit imperpetuum,
+<lb/>scilicet allodium pro / allodio et feudum pro feodo, Johanni<hi rend="sup">b</hi> dicto Küdig<hi rend="sup">o</hi><hi rend="sup">3</hi>,
+<lb/>burgensi de Friburgo, medietatem pro indivi/so totius agri dicti « im Sapeit »,
+<lb/>participantem cum alia medietate Philippi de Söftingen<hi rend="sup">2</hi>, / eius patruī, c- quam
+<lb/>medietatem tenet dictus Johannes<hi rend="sup">d</hi> pro XII dinariis lausannensium-<hi rend="sup">c</hi>, pro qua
+<lb/>quidem medietate idem Johannes dabat et persolvebat annis singulis dicto /
+<lb/>Jacobo duodecim dinarios lausannensium census. Jacet autem dictus ager in-
+<lb/>ter territorium de Giuf/rels<hi rend="sup">4</hi> ex una parte et affrontat loco dicto « Wolfgrüba »,
+<lb/>et inter terram Jacobi / et Philippi de Söftingen, cum fondis etc., videlicet pro
+<lb/>quadraginta solidis lausannensium etc.
+<lb/>Devestit / se etc. Promittit guerentire etc. Laudatum est XV<hi rend="sup">a</hi> die mensis apri-
+<lb/>lis anno LVIII<hi rend="sup">o</hi>. // [f. 84r]
+<pb n="537" facs="0594"/></p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>536 </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Imprimé</hi>: FRB 8, p. 250 n° 673. a <hi rend="italic">Corr. de Fri…</hi> b <hi rend="italic">Corr. de Johannis.</hi> c <hi rend="italic">Rajouté sur la ligne, inutilement car répète l’information qui suit.</hi> d <hi rend="italic">Corr. de Jacobus.</hi> 1 <hi rend="italic">Antérieur aux n° 751-758.</hi> 2 <hi rend="italic">V. n° 513.</hi> 3 <hi rend="italic">V. n° 249.</hi> 4 <hi rend="italic">Chevrilles (all. Giffers), distr. Singine, FR.</hi> </p>
+      </div>
+    </back>
+  </text>
+</TEI>

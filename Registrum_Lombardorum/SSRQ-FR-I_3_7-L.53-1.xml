@@ -1,0 +1,81 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Dom Nicolas (de Cressier), curé de Marly, doit aux lombards 73 ß, payables le 4 octobre 1356. Garants: dom Borcard de Givisiez, prêtre; Berthold de Cressier, père de Nicolas. 1356 avril 41</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-L.53-1</idno>
+        <idno type="uuid">863ee1e4-6310-48ac-9ecf-1a6d646ab16f</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Dom Nicolas (de Cressier), curé de Marly, doit aux lombards 73 ß, payables le 4 octobre 1356. Garants: dom Borcard de Givisiez, prêtre; Berthold de Cressier, père de Nicolas. 1356 avril 41</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359), S. 692), Nr. L53; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="692" facs="0749"/>
+      <div>
+        <p><lb/>[f. 120r (2)] Dominus Nicholaus<note>Nicolas, curé de Marly, est mentionné pour la première fois dans le présent instrument. Il est décédé lorsque sa sœur Metza indique devoir une rente à l'autel de la sainte vierge (dans l'église de Marly), pour l'anniversaire du curé et d'autres fondations (Dellion 8, p. 330).</note>, curatus de Marlie<note>Marly, distr. Sarine, FR. 4 V. no 356.</note>, debet Lombardis sub obli-
+<lb/>gacione bonorum LXXIII solidos / lausannensium ex causa mutui, solvendos
+<lb/>quarta<note>Corr. de sexta. b Corr. de VI.</note> die octobris, cum dampnis etc. Dominus Borcardus / de Juvisie<note>(var. a et b). Or, il n'est pas rare que, dans la partie lombarde du registre RN 9/1, il y ait exactement six mois entre la date de la lettre de change et le terme du paiement.</note>, pres-
+<lb/>biter, et Bertholdus de Crissie<note>V. no 11.</note>, pater dicti curati, fideiussor et debitor quilibet
+<lb/>insolidum. / Laudatum est IIII<hi rend="sup">ab</hi> die aprilis anno LVI<hi rend="sup">o</hi>.<note>En marge gauche a. 1 Antérieurs aux no précédents. À noter qu'aussi bien dans le terme du paiement que dans la date, le 6 est corrigé par</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Imprimé: Scarcia, p. 99 no 30. 1 (1356 avril 8).</p>
+      </div>
+    </back>
+  </text>
+</TEI>

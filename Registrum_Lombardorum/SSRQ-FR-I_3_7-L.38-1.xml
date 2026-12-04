@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Jacques de Düdinger, fils de Jean de Düdinger, doit aux lombards 115 ß, payables le 26 septembre 1356. Garant : Nicolas de Chénens. 1356 mars 26</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-L.38-1</idno>
+        <idno type="uuid">f1b64a57-905b-447a-9bf1-7b410b6d5aa1</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Jacques de Düdinger, fils de Jean de Düdinger, doit aux lombards 115 ß, payables le 26 septembre 1356. Garant : Nicolas de Chénens. 1356 mars 26</head>
+          <msContents>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359), S. 686), Nr. L38; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="686" facs="0743"/>
+      <div>
+        <p><lb/>[ƒ. 121r (3)] Jacobus de Duens<note>Il s'agit de Jacques (VII) de Düdinger, v. n° 476.</note>, filius Johannis de Duens<note>Il s'agit de Jean (III) de Düdinger, v. n° 134.</note>, debet Lombardis
+<lb/>sub obligatione bonorum / centum et quindecim solidos lausannensium ex
+<lb/>causa mutui, solvendos XXVI<hi rend="sup">a</hi> die septembris, / cum dampnis etc. Nicholaus
+<lb/>de Chenens<note>V. n° 63.</note> fideiussor etc. Laudatum est XXVI<hi rend="sup">a</hi> die marcii anno LVI<hi rend="sup">o</hi>.<note>Dépourvu d'indemnité.</note>
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>Imprimé : Scarcia, p. 93 n° 20.</p>
+      </div>
+    </back>
+  </text>
+</TEI>

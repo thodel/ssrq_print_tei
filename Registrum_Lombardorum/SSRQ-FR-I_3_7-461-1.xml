@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="de">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Guillaume de Paroman le jeune, bourgeois de Fribourg, doit à Antoine Mutzo, bourgeois de Fribourg, 40 ℔ pour l'achat de draps gris, dont une moitié payable à Noël 1356 et l'autre à Pâques (9 avril 135</title>
+        <editor>
+          <persName>
+            <forename>Lionel</forename>
+            <surname>Dorthe</surname>
+          </persName>
+        </editor>
+        <editor>
+          <persName>
+            <forename>Kathrin Utz</forename>
+            <surname>Tremp</surname>
+          </persName>
+        </editor>
+        <respStmt>
+          <orgName>ssrq_print</orgName>
+          <resp>Retrodigitalisierung</resp>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>SSRQ-SDS-FDS</publisher>
+        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="print" from-custom="2016-01-01" to-custom="2016-12-31"/>
+        <availability>
+          <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
+        </availability>
+      </publicationStmt>
+      <seriesStmt>
+        <title>Sammlung Schweizerischer Rechtsquellen</title>
+        <respStmt>
+          <orgName>Rechtsquellenstiftung der Schweizerischen Juristischen Gesellschaft</orgName>
+          <resp>Herausgabe</resp>
+        </respStmt>
+        <idno>SSRQ-FR-I_3_7-461-1</idno>
+        <idno type="uuid">f0e552b1-a8b1-40cd-9a7f-3a2e55e5994b</idno>
+      </seriesStmt>
+      <sourceDesc>
+        <msDesc>
+          <head>Guillaume de Paroman le jeune, bourgeois de Fribourg, doit à Antoine Mutzo, bourgeois de Fribourg, 40 ℔ pour l'achat de draps gris, dont une moitié payable à Noël 1356 et l'autre à Pâques (9 avril 135</head>
+          <msContents>
+            <summary xml:lang="de">
+              <p>461. Guillaume de Paroman le jeune, bourgeois de Fribourg, doit à Antoine Mutzo, bourgeois de Fribourg, 40 ℔ pour l'achat de draps gris, dont une moitié payable à Noël 1356 et l'autre à Pâques (9 avril 1357).</p>
+            </summary>
+            <msItem>
+              <textLang xml:lang="de"/>
+            </msItem>
+          </msContents>
+          <history>
+            <origin>
+              <origDate type="content" calendar="unknown"/>
+            </origin>
+          </history>
+        </msDesc>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ FR I/3/7 (Registrum Lombardorum. Le premier registre notarial des Archives de l’État de Fribourg (1356–1359), S. 331–332), Nr. 461; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Registrum_Lombardorum/Registrum_Lombardorum.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+      </editorialDecl>
+    </encodingDesc>
+  </teiHeader>
+  <text type="transcript">
+    <body>
+      <pb n="331" facs="0388"/>
+      <div>
+        <p><lb/><hi rend="italic">[f. 49r (1)] Will[elm]us de P[er]roman junior^{1}, burgensis Friburgi, debet Antho-</hi>
+<lb/><hi rend="italic">nio Mutzo^{2}, burgensi Friburgi, / quadraginta libras lausannensium ex causa</hi>
+</p>
+        <p><pb n="332" facs="0389"/><lb/>empcionis pannorum griseorum, solvendas medietatem in Nativitate Domini /
+<lb/>et aliam medietatem in festo Pasche, cum dampnis etc.
+<lb/>Obligat bona sua etc. Laudatum / est VII<hi rend="sup">a</hi> die novembris anno LVI<hi rend="sup">o</hi>.
+</p>
+      </div>
+    </body>
+    <back>
+      <div>
+        <p>331 </p>
+      </div>
+      <div>
+        <p><hi rend="sup">1</hi> V. n<hi rend="sup">o</hi> 327. <hi rend="sup">2</hi> V. n<hi rend="sup">o</hi> 10. </p>
+      </div>
+    </back>
+  </text>
+</TEI>
