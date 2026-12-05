@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Etzverbot für Frühjahr und Herbst</title>
+        <title>Grosser Einzug für Tagwenleute</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,11 +30,11 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_4-0.3.119-1</idno>
-        <idno type="uuid">249b502f-face-4382-a0e7-e6d640ef9027</idno>
+        <idno type="uuid">b50c8fd0-f911-409b-b877-c527e3bb1e5c</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Etzverbot für Frühjahr und Herbst</head>
+          <head>Grosser Einzug für Tagwenleute</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
@@ -50,21 +50,28 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 2038), Nr. 127C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 2035), Nr. 125E; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="2038" facs="0558"/>
+      <pb n="2035" facs="0555"/>
       <div>
-        <p><lb/>Den 10. juli 1743 ist erkant, das fürhin niemand mehr lantzig und herbst mit
-<lb/>keinerley vich nichts mehr soll etzen wie auch auf den hanff lendern, und soll
-<lb/>ein jeder, der vich oder roß auf den lendern oder allmeinden sicht, soll selbige
-<lb/>forsten bim glübd, auch in den banwelderen alles bey dem landts forst.
-<lb/>Gem. A Niederurnen Nr. 1 Tagwensregeln S. 50v
+        <p><lb/>Anno 1743 an der meyengmeind ist von den herren tagwenleüten einhelig auff
+<lb/>und angenomen, das wann einer mit leib und guot aus unserem tagwen zuge
+<lb/>oder vorher weggezogen wehre und ein solcher über kurtz oder lang wieder-
+<lb/>umb hier kehme gen wohnen, soll ein solcher 20 fl ohn nachleßlich einzug
+<lb/>geben. Was aber der einzug deren, welche niemahls hier gewohnet haben und
+<lb/>das tagwenrecht auffgehalten anbelanget, stehet solcher auff den herren tag-
+<lb/>wenleuten disposition.
 </p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Gem. A Niederurnen Nr. 1 Tagwensregeln S. 49v. 1753 wurde der Einzug auf 40 Gulden erhöht, weil der tagwen viel abzahl hat (ebenda). </p>
+      </div>
+    </back>
   </text>
 </TEI>

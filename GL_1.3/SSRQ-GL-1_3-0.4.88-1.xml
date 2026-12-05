@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Gesellenbriefe</title>
+        <title>Holz und Kohle</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,11 +30,11 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_3-0.4.88-1</idno>
-        <idno type="uuid">fa7b2ac3-9c60-4f19-8d0f-4ef4fa769885</idno>
+        <idno type="uuid">9548debd-8493-4c93-a90d-e95e1841d602</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Gesellenbriefe</head>
+          <head>Holz und Kohle</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
@@ -42,7 +42,7 @@
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1781-01-01" to-custom="1781-12-31" calendar="unknown">1781</origDate>
+              <origDate type="content" from-custom="1721-01-01" to-custom="1721-12-31" calendar="unknown">1721</origDate>
             </origin>
           </history>
         </msDesc>
@@ -50,21 +50,35 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate, S. 1400), Nr. 132D; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate, S. 1396–1397), Nr. 131A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1400" facs="0426"/>
+      <pb n="1396" facs="0422"/>
       <div>
-        <p><lb/><persName>Kupferschmied</persName> Zwicky und allen andern professionisten wurde bewilligt, dass
-<lb/>sie denen bei ihnen in arbeit gestandenen handwerks gesellen der wahrheit
-<lb/>und handwerksbrauch gemäss eingerichtete getruckte kundschaffen verfertigen
-<lb/>mögen.
-<lb/>LGP II S. 289
-</p>
+        <p><lb/>Es ist auch erkendt und angenommen worden, dass in zeit zechen jahren kein
+<lb/>gmeind noch tagwen weniger ein privat, keiner gattung wälder noch holz
+<lb/>ussert landt verkaufen noch fercken sollen bey hundert thalleren buoss,
+<lb/>hierbey aber ohnangerüchet das flötzen, so der mahlen im hangen rechten,
+<lb/>item erkaufte wälder und holz.
+<pb n="1397" facs="0423"/></p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>LGP I S. 220 </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Bemerkungen: Die Landsgemeinde vom 13./24. Mai 1739 bestätigte dieses Verbot. 1739 wurde</hi> <hi rend="italic">weiter bestimmt, dass, wer solches Ausfuhrholz besitze, solches noch während zweier Jahre ausser</hi> <hi rend="italic">Landes verkaufen dürfe, soferne er sich innert 14 Tagen beim Landammann melde (LGP I S. 353).</hi> <hi rend="italic">1743 und 1744 erhielten <placeName>Filzbach</placeName> bzw. <placeName>Bitten</placeName> eine Spezialerlaubnis zur Holzausfuhr (LGP II S. 11</hi> <hi rend="italic">und 17).</hi> </p>
+      </div>
+      <div>
+        <p>Die Landsgemeinde vom 7./18. Mai 1749 erläuterte dann das Holzausfuhrverbot dahin, dass sowohl aus gmeinen als particularen welderen bey hundert thalern buoss solle verboten seyn, holz aussert landes zu fercken und zu verkauffen, und so die übertreter dieses gesetzes die obbeschriebene buoss nicht zu bezahlen hetten, solle von denjenigen, die ihnen das holz zu kauffen gegeben, solch gefordert und mit ernst eingezogen werden. Auch wann in zukönfft jemand sich unterfangen wolte, wider dieseses landtsgesetz holz aus dem landt zu fercken old an frömbde zu verkauffen, soll ein jeweiler herr landsseckelmeister bim eyde alles holz, so im <placeName>Herrengütly</placeName> sich befunde oder anderswo an das wasser gethan wurde, zu oberkeitlichen handen nemen, die fählbaren seinen gh eingeben, damit selbe, wie auch die vor demme wider dieseses gesaz gehandelt, ohne ansehng der persohn abgestraft werden können (LGP II S. 34). </p>
+      </div>
+      <div>
+        <p>1751 erliess die Landsgemeinde folgendes Verbot: Die holz und kohl-ausfuhr ist als eine höchst schädliche und landsverderbliche sach angesehen worden und wollen mgh und gemeine herren landleuth holz und kohl aus dem land zu fercken neuerdings bey ehr und eyd und 100 thaler bus auch confiscation desselben verboten haben, die vorgegangenen übertretungen aber und dasjenige holz, welches bereits durch die Linth hinab und ussert land geferket, sollen der straff ledig gezählt syn. Mithin das gesaz von stund an sinen anfang nemmen (LGP II S. 42). In der darauffolgenden Landsgemeinde vom 3./14. Mai 1752 wurde dieses Verbot dahin gelockert, dass mgh die Vollmacht erhielten, bei Windwurffholz usw. und bei Wäldern an der Landesgrenze die Ausfuhr zu gestatten (LGP II S. 49). 1764 verbot die Landsgemeinde dann auch den Gemeinden <placeName>Bilten</placeName> und Kerenzen die Holzausfuhr (LGP II S. 127). 1768 erhielten mgh die Vollmacht, Bilten, Kerenzen und Linthal die Ausfuhr zu gestatten (LGP II S. 170), und in der Folge erteilte dann die Landsgemeinde auch Einzelbewilligungen für <placeName>Niederurnen</placeName> (LGP II S. 202, 1771), Oberurnen (LGP II S. 209, 1772), <placeName>Näfels</placeName> (LGP II S. 250, 1775) usw. </p>
+      </div>
+    </back>
   </text>
 </TEI>

@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -50,7 +50,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679, S. 710), Nr. 1.310; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.2 (Einzelbeschlüsse bis 1679, S. 710–711), Nr. 1.310; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.2/GL_1.2.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -58,11 +58,23 @@
     <body>
       <pb n="710" facs="0202"/>
       <div>
-        <p><lb/>Uff donstag den 8. tag<hi rend="sup">a</hi> augst anno 1632 hat der lannnamen unnd ganz geseßner
+        <p><lb/>Uff donstag den 8. tag<note>Neuer und gleicher Schreiber für Titel und Text. Vgl. auch Nr. 311–316. Die Schrift ist stark verglüht. b Im GRP ist unter dem 8. August kein 2fRat verzeichnet.</note> augst anno 1632 hat der lannnamen unnd ganz geseßner
 <lb/>zweyfalcher landsrath auß bevelch einer gantzen landtsgmeindt ermeheert unnd
 <lb/>zue einem landtrechten auf unnd angenonmen, daß wan ein außlendische
 </p>
+        <p><pb n="711" facs="0203"/><lb/>frauw einen landtmann zue der ehe hete vnnd der eeman vor ihren absturbe,
+<lb/>er hinderließe glich eliche kinder oder nit, vnnd die hinderlaßne frauw sich
+<lb/>alßdan mit einem landtman oder hinderesen in unketischer liebe oder hurry
+<lb/>(reverenther) vermeschen vnnd glich ein unelichs kind erzügen wurde oder nit,
+<lb/>so solle ein solche ohnverschamte dirn ir ermantis landrecht widerum verschüt-
+<lb/>tet haben vnnd noch darzue gantz ernstlich gestrafft werden etc.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Blatt 68 B, Bl Nr. 304 </p>
+      </div>
+    </back>
   </text>
 </TEI>

@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Entsieglung</title>
+        <title>Vorlass der Söhne</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,11 +30,11 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_3-0.2.41-1</idno>
-        <idno type="uuid">b1de7428-8fb9-411c-aed5-0955c79e3656</idno>
+        <idno type="uuid">d972b69c-8755-4d6c-b8fa-27a9fe5042e4</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Entsieglung</head>
+          <head>Vorlass der Söhne</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
@@ -42,7 +42,7 @@
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1713-01-01" to-custom="1713-12-31" calendar="unknown">1713</origDate>
+              <origDate type="content" from-custom="1767-01-01" to-custom="1767-12-31" calendar="unknown">1767</origDate>
             </origin>
           </history>
         </msDesc>
@@ -50,25 +50,36 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate, S. 1288), Nr. 94B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate, S. 1280), Nr. 89B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1288" facs="0314"/>
+      <pb n="1280" facs="0306"/>
       <div>
-        <p><lb/>Über den artickel wegen endtsiglung abgelöster zinsbrieffen ist erkent, wann
-<lb/>der debitor seinem creditoren umb ein zinsbrieff abkündt, solle der aussgelöste
-<lb/>brieff endtsiglet und, wann nachgehendere brieff, kein anderer in desselben
-<lb/>recht möge gesetzd werden. Wann aber der creditor seinem debitor abkünden
-<lb/>thete und lauth sigill brieffen bezahlen muesste, sollen ohnentkrefftet heraus-
-<lb/>gegeben werden und solcher so lang seine alten recht behalten, solange selbiger
-<lb/>ohnentsiglet ist; nach förmlicher entsiglung aber solle es gehalten werden wie
-<lb/>obstaht.
-<lb/>LGPIS. 164
+        <p><lb/>Als in lang beständiger übung, dass von väterlichen erbmitteln die söhn, sie
+<lb/>bestehen aus einem old mehreren, von jednem hundert zechen gulden vorlass
+<lb/>gehabt und bezogen und darum kein deutliches gesetz ist, so ist disre übung zu
+<lb/>einem hinkünfftigen landtsgesetz auf und angenomen mit dem anfuegen, dass
+<lb/>sie der vorlass nach proportion der mitlen von den besten, mittelsten und
+<lb/>schlechtesten capitalien nehmen und beziehen sollen.
 </p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>LGP II S. 164 </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Im bereits S. 915 publizierten Erbvertrag von 1428 scheint der Vorlass erheblich grösser gewesen zu sein. Ausser dem Harnisch blieben für die Söhne Haus und Hofstatt in Elm und in <placeName>Beglingen</placeName> sowie Alpantheile von Tschingeln, Riseten, <placeName>Valzüber</placeName> und der <placeName>Neuenalp</placeName> ob Mollis reserviert. Dies alles dürfte erheblich mehr als die oben erwähnten zehn Prozent ausgemacht haben. </p>
+      </div>
+      <div>
+        <p>VORMUNDSCHAFTSWESEN </p>
+      </div>
+      <div>
+        <p>90 Vögte </p>
+      </div>
+    </back>
   </text>
 </TEI>

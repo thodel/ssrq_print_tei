@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -40,6 +40,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1533-09-17" calendar="julian">1533 September 17</origDate>
@@ -50,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 995–997), Nr. 580d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 995–997), Nr. 580d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -92,7 +101,14 @@
 <lb/>darzû den wald in der selben herschafft, und so dar inn achron velt, dasselb
 <lb/>hinzlichen, ertheit zû gemeinen jaren einliff guldin [...]
 </p>
-        <p><pb n="996" facs="1099"/><pb n="997" facs="1100"/><lb/>erkauft, gar nützt vorbehalten dann twing und baan, verwaltung der herrlichkeit und minderen
+        <p><pb n="996" facs="1099"/><lb/>khommen [...] und von im in teillung mit minen gebrüdern und geschwüstergit-
+<lb/>ten an mich erblicher gestalt gefallen... Ist alles gantz fry lidig eigen, ußgenom-
+<lb/>men minen gnedigen herren, der statt Bern, ab gantzer herrschafft Strättlingen
+<lb/>16 Pfund und den gotzhüsern zů Thun 5 Pfund, beide jerlichs und ewigs boden
+<lb/>zinses. Der Kauffpreis beträgt 4'500 Pfund Bernwährung. Zeugen. Siegler: Der
+<lb/>Austeller. Schreiber: H. Glaner.
+</p>
+        <p><pb n="997" facs="1100"/><lb/>erkauft, gar nützt vorbehalten dann twing und baan, verwaltung der herrlichkeit und minderen
 <lb/>grichten mit büßen, fräfflen, auch aus kraft derselben <placeName>herrschafft</placeName> von jedem insäßen der herr-
 <lb/>schafft <placeName>Strättligen</placeName> in den g’richten Strättligen, <placeName>Tannenbühl</placeName>, Thieracheren, ein tagwahn und ein
 <lb/>ehrhuene, deßgleichen das holz die Bahnauw zu <placeName>Thieracheren</placeName> vom <placeName>Salzbühl</placeName> auff untz an die
@@ -122,6 +138,12 @@
       </div>
     </body>
     <back>
+      <div>
+        <p>Original: StABE, F. Thun, Perg. 64 x 49 cm, Siegel angehängt. Abschriften: StABE, CIb Nr. 187, 575–584; GdeA Pohlern (Kopie des Vidimus von 1661). Druck: RQ Bern IV, 461, Bem. 5. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN A. Strättlingen unter <persName>Bartlome May</persName> und <persName>Agatha von Diesbach</persName>-von Bonstetten 1. 1507 Mai 25. Agatha von Diesbach, geborene von Bonstetten, verkauft mit Wissen und Wil- len ihres Ehemannes, Ludwig von <persName>Diesbach, an Christoffel</persName> von Diesbach eine Rente von 110 Pfund von ihrer halben Herrschaft Strättlingen, wie dann solichs mich von <persName>Ursulen vom Stein</persName>, meiner eelichen tochter säligen, erblichen angevallen ist, um den Preis von 2'200 Pfund [...] (StABE, A I 323, 535–539). 2. 1513 März 30. Ludwig von Diesbach, Herr von Landshut, Agatha von Diesbach, geborene von Bonstetten, und Bartlome May verleihen als Twingherren der Herrschaft Strättlingen dem Vogt von Strättlingen, <persName>Ruf Rennen</persName>, eine Matte mit Scheune in Thierachern zu freiem Erblehen um den Zins von acht Pfund Bernwährung [...] (StABE, A I 325, 586 f.). B. Strättlingen unter <persName>Glado May</persName> 1. 1533 Januar 10. Glado May, eingesessener BvBern, urkundet, wie er vor kurzem von seinem Bruder <persName>Bendicht May</persName> die Herrschaft Strättlingen mit gericht-satz, thwing und baan, mit ehrtagwahn, mit büßen, vällen, sträffen und voller herrlichkeit untz an das malefitz mit thwinghünernen zu Thierachern, <placeName>Wahlen</placeName>, <placeName>Tannenbühl</placeName>, Schorren, <placeName>Allmendingen</placeName>, von jetlicher hooftstatt dero ein alt hün, mit dem kirchen-satz zu <placeName>Thierachern</placeName>, auch dem holz der Baanauw zu <placeName>Thierachern</placeName> vom <placeName>Saltzbühl</placeName> auff untzit an die <placeName>Scheülen</placeName> mit führungen, diensten, tagwohnen, mit zinsen, steüren, gülten, deßgleichen dem wald in derselben herrschafft in der <placeName>Poleren</placeName>, genembt der <placeName>Forst</placeName>, und aller anderen zugehörd, ehehaffte, anhang, nutz und rechtsamme, derselben herrschafft zuständig, wie sie in der theilung unsers vätterlichen und großvätterlichen güts erblicher gestalt angefallen ist, umb ein summ gelts erkauft und ihn dero vergolten. Hab ich jetzt von grösserer kommlichkeit wegen mein und meiner erben nutz [...] eines auffrechten ewigen freyen unwiderrüfflichen kauffs zekauffen geben [...] den ehrbaren Leuten Rueff Renne zu Thierachern, <persName>Hanßen Seiler</persName> in der Poleren, <persName>Hanßen Winckler</persName> auf der niederen mühli zu Blumenstein, <persName>Cüni Schwendemann</persName>, Peter <persName>Schorer</persName>, ammann zu Übeschi, <persName>Christen</persName> Gurtner auff dem Bühl in der kirchhöri Thierachern und <persName>Ulli</persName> Suter zu Blumenstein säßhafft, die auch allgemeinlich diesen kauff zu ihr und ihr mithafften, auch ihr gemeinen erben handen gethan hand, von und aus sölcher herrschafft, namlichen alle steiwr, rent, zinß und gült, weidgelt und alles ander einkommen, das sich in ein summ (wie sie jähr- lich und ewigklich ab hööffen, güteren und ligenden stucken, so zum theil die käüffer und ander, in der herrschafft geseßen, innhabend, gäng und gäb, auch bißhar durch die schuldner also bezahlt und eigentlich gerechnet sind) von 107 Pfund und 2 1/2 Pfennig, 30 Mütt 6 kleine Maß Dinkel, 20 Mütt 3 kleine Maß Hafer, 17 alte Hühner, 39 junge Hühner, einen Zieger ab der Reichenbach- alp. Er übergibt ihnen die Herrschaft mit allen Rechten und Zugehörden (Pertinenzformel), auch mit dem Kirchensatz von Thierachern, das alles mein lieber großvatter Bartlome Mey [...] selig innegehebt, genutzet, genoßen, nach seinem abscheid an meinen brüder Bendichten erblicher weis und von ihm an mich in kauffsweis gefallen ist. Mir weiter daran und wie ich es von meinem brüder </p>
+      </div>
       <div>
         <p>1 1532 Februar 14. SchuR von Bern verleihen ihrem Burger <persName>Bendicht May</persName>, auch als Vortrager seiner Brüder Jakob, Sulpitius, Claudio, Bartlome, Antoni, Wolfgang und Hans, zu rechtem freien Mannlehen die hochengericht zü Wattenwyl und darzu den dritten teyll des zechenden daselbs, sodenne was sich findet, das in oder von der herschafft Strättlingen lechen ist, welliche stuck an sy von Bartlome Meyen, irem großvatter säligen, erblich gevallen sind, dieselbigen nach lechens und landsrecht inzehaben, ze nutzen und ze niessen unter dem Schutz Berns und bei geschworenem Gehorsam der Mannlehens-Inhaber gegenüber Bern [...] (StABE, A I 334, 515; Druck: RQ Bern IV, 460, Bem. 4). 2 Es handelt sich offenbar um das Datum der Verurkundung; der Kauf hatte früher, vermutlich im Januar desselben Jahres, stattgefunden (siehe Bem. B 1). </p>
       </div>

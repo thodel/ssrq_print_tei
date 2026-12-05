@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -34,6 +34,11 @@
       </seriesStmt>
       <sourceDesc>
         <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000157" xml:lang="de">Bern</settlement>
+            <repository xml:lang="de">Staatsarchiv Bern</repository>
+            <idno xml:lang="de">StABE A I 384, fol. 261–262v</idno>
+          </msIdentifier>
           <head>Steffisburg. Niederlassungsgebühr für Zuzüger und Niederlassungsreglemente – d)</head>
           <msContents>
             <summary xml:lang="de">
@@ -53,7 +58,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 528), Nr. 258d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 528–529), Nr. 258d; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -61,10 +66,37 @@
     <body>
       <pb n="528" facs="0631"/>
       <div>
-        <p>
-          <gap/>
-        </p>
+        <p><pb n="529" facs="0632"/><lb/>[1] Daß sie nit schuldig noch verbunden sein söllind, einichen frömbden oder
+<lb/>einheimbschen zü einem landtman anzünemmen, es seye dan ir gemeiner güter,
+<lb/>ungezwungner will und dem mehreren teil gefellig.
+<lb/>[2] Welcher also gunst und willen bei ihnen finden mag, den sollend sie und
+<lb/>mögend ime (doch mit wißen und gehell unners schuldttheißen zü Thun) aufnem-
+<lb/>men, der gestalt, daß er züvor sein schrifftlich glaubwürdig manrecht darlege,
+<lb/>wohar und wer er, ehelich oder unehelich, frey oder eigen und wie er an anderen
+<lb/>orten abgescheiden seye.
+<lb/>[3] Wan dan ein sölicher dargelegter schein ein schultheißen zü Thun und
+<lb/>gricht zü Stäfißburg gnügsam bedunkt und daruff einer zum landtman angenom-
+<lb/>men wirt, ist er ein ußlender, so soll er das landtrecht erkaußen mit dreißig pfund
+<lb/>pf. und die einem gericht erlegen, ein eidtgnöß aber mit zechen und ein underthan
+<lb/>der statt Bern mit fünff pfunden, welich gelt nit unnützlich verschwendt, sondern
+<lb/>zü gemeinem des grichts nutz angewendt werden soll.
+<lb/>[4] Damit der hochwelden und höltzeren etlicher maßen verschonet und
+<lb/>vilfaltig niü ungewohnlich behausungen abgestelt wernd, so haben wir bewil-
+<lb/>liget, daß keiner, wer der seye, im gricht zü Stäfißburg einiche niüwe hoffstatt,
+<lb/>davor kein hauß uffgestanden, hinfüro behausen solle, es bescheche dan mit
+<lb/>gunst und urlaub eines schuldttheißen zü Thun und einer ehrbarkeit zü Stäfiß-
+<lb/>burg.
+<lb/>Bei disem allem, so obstah, wellen wir die unseren von Stäfißburg schützen,
+<lb/>schirmen und handthaben, doch uns hierin enderung, minderung und mehrung
+<lb/>aller vorgeleüterter puncten jederzeit vorbehalten, wie sich unserem gefallen
+<lb/>nach wirt gebühren, darin und mit zehandlen [...] Datum.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>StABE, A I 384, fol. 261–262v (Druckvorlage). Abschrift: StABE, A I 267 (Abschriftenbuch der Landschaft Steffisburg von 1725), fol. 40–44. </p>
+      </div>
+    </back>
   </text>
 </TEI>

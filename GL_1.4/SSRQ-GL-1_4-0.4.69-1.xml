@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Säubern und Abschlagen des Baches</title>
+        <title>Wildheuen der Alpgenossen</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,19 +30,28 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_4-0.4.69-1</idno>
-        <idno type="uuid">98ff505f-63e3-4725-832d-0bf1ca5a58c5</idno>
+        <idno type="uuid">00aecc02-7508-4baf-825f-de6b22126223</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Säubern und Abschlagen des Baches</head>
+          <head>Wildheuen der Alpgenossen</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
-              <origDate type="content" from-custom="1643-01-01" to-custom="1643-12-31" calendar="unknown">1643</origDate>
+              <origDate type="content" from-custom="1674-01-01" to-custom="1674-12-31" calendar="unknown">1674</origDate>
             </origin>
           </history>
         </msDesc>
@@ -50,27 +59,30 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1858), Nr. 81F; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1849), Nr. 80B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1858" facs="0378"/>
+      <pb n="1849" facs="0369"/>
       <div>
-        <p><lb/>Item auff den 10. tag höümon anno 1643 hand sich gmeini kilchgnoßen erkent
-<lb/>und ermeret, das wan die jenigen, so stampf und sagen inhand, vermeinend,
-<lb/>das es notwändig sige den bachzug zu rumen, so mögend sy den bach abschla-
-<lb/>chen und die anstösser deß bachs den zug heisen rumen, und so den anstösser
-<lb/>deß bachs einer onghorsam und der zug nüt rumpti, der sol den 1 kronen buß
-<lb/>gen, und sol auch den bach sonst niemand abschlachen weder durch fischen
-<lb/>noch andern ursachen willen auch bi einer kronen buß.
+        <p><lb/>Im Streit zwischen den Alpgenossen auf Braunwald und den Tagwenleuten von
+<lb/><placeName>Rüti</placeName> wegen des Heuens der Alpgenossen heisst es im Urteil der Untergänger, daß
+<lb/>die herren alpgnoßen der alp Brunwaldt durch den gantzen sumer den jungen
+<lb/>ohnlengsten entwenten kalberen oder kranknem vich an wildt höüwen fug und
+<lb/>recht haben solendt --- unter anderm auch deswegen, weil in alen alpen im
+<lb/>landt man für krankh vich oder kalbernen, ob glich will die inhaber der alpen,
+<lb/>wo die alpen ligendt, mertheils nit gnoss sind, wildt höüwen mag. Falls dann
+<lb/>aber im August auch den Tagwenleuten das Wildheu offen sei, dürfen die Alpges-
+<lb/>nossen pro Senten nur zwey duch voll Wildheu ernten, das jedoch alles auf der
+<lb/>Alp zu verwenden sei.
 </p>
       </div>
     </body>
     <back>
       <div>
-        <p>Ev. Kirchen A Linthal Gemeines Kirchenbuch 1632 S. 38 </p>
+        <p>Gem. A Diesbach Mappe Alp Braunwald Nr. 198 Orig. Perg. mit Siegel. </p>
       </div>
     </back>
   </text>

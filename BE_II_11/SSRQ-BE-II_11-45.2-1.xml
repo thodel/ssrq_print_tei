@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -40,6 +40,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1428-07-28" calendar="julian">1428 Juli 28</origDate>
@@ -50,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 140–141), Nr. 45b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 140–141), Nr. 45b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -58,6 +67,27 @@
     <body>
       <pb n="140" facs="0243"/>
       <div>
+        <p><lb/><persName ref="per000585">Rudolf Hofmeister</persName>, Edelknecht, Schultheiß von Bern, urkundet, dass sub dato vor
+<lb/>ihn und den Rat von Bern Frau <persName>Katherina</persName>, Ehefrau Hansen Balmers selig,
+<lb/>ByThun, einer-, und Imer Bokess, ByBern, nun sesshaft in Basel, anderseits, auf
+<lb/>den für den Streitfall vom Rat anberaumten Tag kamen. Es klagt Frau Katharina
+<lb/>mit ihrem gegebenen Vogt <persName>Hans Keiser</persName> und mit Fürsprechen auf Imer Bokess,
+<lb/>umb daz er den hoff, gelegen ze Thun an dem Fischmerit, genempt Bokessen
+<lb/>Hoff, mit hus, hoff, garten, spicher, mit der louben und fürschopff und mit aller
+<lb/>rechtsami als für fry ledig eigen umb ein gewiss sume geltes verkauft und hin
+<lb/>geben habi dem obgenanten Hansen Balmer seligen, irem emane. Horte gern, ob
+<lb/>er des kouffes, in sölchen worten beschechen, wolte vergichtig sin oder nit.
+<lb/>Das verantwurt der egenante Imer Bokessen ouch mit fürsprechen und
+<lb/>sprach, wie das war si, das er den vorgemeldeten hoff mit aller siner zugehörunge
+<lb/>dem obgemelten Balmer seligen als für fry lidig eigen verkauft habi. Welle ouch
+<lb/>die selben fröwen des weren nach dem rechten, wand er für gewalt sya nüt be-
+<lb/>schirmen möcht.
+<lb/>Und also nach des selben Imer Bokessen vergicht, bat und vordret die me-
+<lb/>genanten Katherina Balmerin ira umb die vergicht ein urkünd ze gebent, darumb
+<lb/>ouch ich der obgnante schultheiz der digkgenannten Balmerinnen die urkünt mit
+<lb/>minem angehenkten ingesigel geben han versigelt, want ouch das also erckent
+<lb/>wart. Zeugen: Ratsherren von Bern.
+</p>
         <p><pb n="141" facs="0244"/><lb/>diß briefs dem bescheiden <persName>Hennslin Zwimpfer</persName>, BvThun und gesessen in Thun, und der egenanten
 <lb/><persName>Greden</persName> von Bern, jetzo desselben Hennslis ewirtin, das obenant hus und hoff, genempt der Fry-
 <lb/>hoff, gelegen ze Thun an der sinni, mit dem garten und spicher darhinder und allen husrat darinn,
@@ -72,6 +102,12 @@
       </div>
     </body>
     <back>
+      <div>
+        <p>Original: BAT, K 569, Perg. 30 x 14,5 cm, Siegel fehlt. Druck: UbT 220. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN A. Der Freienhof als Gerichtsstätte 1. 1449 Oktober 23. Richter <persName>Janno</persName> Frisching, Venner vom Niedersimmeltal und Obmann in diesem Fall, urkundet, dz ich ze Thun uff der löben des Fryen Hofes offentlich ze gerichte saß von gemeiner dingstette wegen uff Stretlingegge [...] für mich in offen gerichte kam daselbs der be- scheidenden <persName>Cläws Treyer</persName> [...] der zyte vogte des oben <placeName>spitales</placeName> mit sinen schidmannen, an einem, und alle die, so denne teile und gemeinde hetten an dem berge <placeName>Kiley</placeName>, an dem andren [...] (Original: BAT, D 95, Perg. 32 x 22 cm, Siegel des Ausstellers angehängt, beschädigt; Druck: UbT 278 f.; desgleichen Urkunden desselben Tages in BAT, D 96 und 97). B. Beschreibung des Freienhofs in Handänderungsverträgen 1. 1450 Juni 24. <persName>Heinzmann vom Stein</persName>, Edelknecht, sesshaft in Münsingen, urkundet, als mir denn <persName>Cüno Schilling</persName> selig und <persName>Greda</persName> von Bern, wilent sin husfröw, umb ettwas schulden, so si mir schuldig waren, den Fryenhoff, gelegen ze Thun, und ander ir beid güt versetzt hatten nach inhallt eines versigelten briefs, so ich von inen darumb innhat. Die selben güter mir alle mit recht als für min eigen vervallen waren, das ich nu da, fryes willen, unbezwungen und wolbedacht durch mines bessren nutzes willen, meren schaden hie mit ze verkomen, in eines ewigen, steten und unwi- derrüfflichen kouffes wise verkoufft und ze kouffenne geben han und geben vestenlich mit krafft </p>
+      </div>
       <div>
         <p>a–a Schrift abgegriffen, schwer lesbar. </p>
       </div>

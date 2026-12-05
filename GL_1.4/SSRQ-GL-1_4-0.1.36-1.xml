@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Bestossung der Allmende</title>
+        <title>Einkaufstaxe</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,11 +30,11 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_4-0.1.36-1</idno>
-        <idno type="uuid">a528901f-28b8-44cb-84eb-50e587412708</idno>
+        <idno type="uuid">2303bf27-2461-4811-946b-8a6eac34b1d7</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Bestossung der Allmende</head>
+          <head>Einkaufstaxe</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
@@ -42,7 +42,7 @@
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1680-01-01" to-custom="1680-12-31" calendar="unknown">1680</origDate>
+              <origDate type="content" from-custom="1710-01-01" to-custom="1710-12-31" calendar="unknown">1710</origDate>
             </origin>
           </history>
         </msDesc>
@@ -50,28 +50,17 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1743), Nr. 51G; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften), Nr. 55A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1743" facs="0263"/>
       <div>
-        <p><lb/>--- ermeret, daß wan es sich fürderhin begäbe, das einem ein kue auf der
-<lb/>almeind abgieng und er selber keine mer darauf thun wolte, dem so sole man
-<lb/>nach dem zit den zinß geben und sole nit gwalt han anderen kue darauf zu ver-
-<lb/>dingen.
-<lb/>--- ermeret, daß wan einer ein zunbrüchige kuo auf die almeind tüh oder das
-<lb/>man eine sicht für gong, so solle derselbig, deß die kuw ist, den schaden ab-
-<lb/>tragen.
-</p>
+        <p>
+          <gap/>
+        </p>
       </div>
     </body>
-    <back>
-      <div>
-        <p>Gem. A Mitlödi Dorfbuch 2 S. 22 Bemerkungen: 1700 wurde die Bestimmung wegen der zunbrüchigen Kühen bestätigt. 1730 wurde bestimmt, dass, wer den Dorfleuten mehr als 1 Gulden schulde, keine Kuh auftreiben dürfe. Jeder habe auch, wan man auff almeind fart, dem Tagwenvogt die Steuer zu entrichten. 1736 beschlossen die Dorfleute, dass keiner mehr als eine Kuh auf die Allmende treiben dürfe und auch ein Wechsel der Kuh nicht statthaft sei (ebenda S. 23). 1778 bestimmte man, dass, wer keine Kuh auf die Allmende treibe, 4 Gulden erhalten sollte (Dorfbuch 4), und zwei Jahre später wurde die Entschädigung für Tagwenleute, die die Allmendsaaten nicht bezogen, auf 2 Gulden 25 Schilling festgesetzt (Dorfbuch 3 S. 36). 1729 erlaubte man, Kirschbäume auf gewissen Allmendpartien zu pflanzen. Diese sollten während 30 Jahren «Eigentum» des Pflanzers bleiben. Beim Rückfall an die Dorfleute im Jahre 1759 kann pro Tagwenrecht einer einen nähmen (Dorfbuch 2 S. 203). 1760 wurde der Beschluss von 1729 mehr oder weniger erneuert (S. 233), und 1790 erlaubte man jedem Tagwenmann, je sechs Bäume zu setzen, die er während 30 Jahren nutzen dürfe (Dorfbuch 3 S. 69). 1780 gestattete man, die gewinterten Schafe in den oberen bahn zu treiben (Dorfbuch 4). </p>
-      </div>
-    </back>
   </text>
 </TEI>

@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Grosser und kleiner Einzug</title>
+        <title>Gemeinwerk</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,11 +30,11 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_4-0.4.18-1</idno>
-        <idno type="uuid">5c71bfd2-7659-42c8-a2df-56d3f2465a8e</idno>
+        <idno type="uuid">9b265300-b468-4b65-8974-c180a1e7b175</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Grosser und kleiner Einzug</head>
+          <head>Gemeinwerk</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
@@ -42,7 +42,7 @@
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1770-01-01" to-custom="1770-12-31" calendar="unknown">1770</origDate>
+              <origDate type="content" from-custom="1696-01-01" to-custom="1696-12-31" calendar="unknown">1696</origDate>
             </origin>
           </history>
         </msDesc>
@@ -50,27 +50,22 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1594), Nr. 19N; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1590), Nr. 19E; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1594" facs="0114"/>
+      <pb n="1590" facs="0110"/>
       <div>
-        <p><lb/>--- einhellig kändt und angenomen, das wann einer von Glarus oder anderst
-<lb/>wo zue uns käme und das tagmen rächt anträden und erlegen wolte, so sol er
-<lb/>gäben 2 neue dublonen, namlich 20 fl; und am obigen tag habend die tagmen
-<lb/>leüth ermehret, das wen einer der kleine einzug erlegen wolt, sol er geben 2 fl.
-</p>
+        <p>
+          <gap/>
+        </p>
       </div>
     </body>
     <back>
       <div>
-        <p><hi rend="italic">Gem. A Riedern Protokollbuch 1618</hi> </p>
-      </div>
-      <div>
-        <p><hi rend="italic">Bemerkungen: Der kleine Einzug wurde allmählich wie folgt erhöht: 1690 betrug er 18 Schilling</hi> <hi rend="italic">und wurde anscheinend damals eingeführt, da in diesem Jahr jeder Tagwenmann die 18 Schilling</hi> <hi rend="italic">bezahlen musste. 1695 waren 5 Batzen zu bezahlen, 1721 12 Batzen, 1727–1741 40 Schilllinge,</hi> <hi rend="italic">1759 1 Gulden, 1797 4 Gulden (Protokollbuch 1618 und 1777).</hi> </p>
+        <p>Gem. A Riedern Rechenbuch 1682 Bemerkungen: 1726 waren für fehlende Tagwen 5 Schillinge zu enrichten (ebenda). 1789 bestimmte man, daß in zukunft ein jedweders tagmenrecht, welches die tagwerck gägen dem tagmen nicht thun wirt, vor jedes tagwerck 6 bz dem tagmen zu bezahlen schuldig seye (Protokollbuch 1777). </p>
       </div>
     </back>
   </text>

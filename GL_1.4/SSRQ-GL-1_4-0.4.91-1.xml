@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Zurückhaltung der landlichen Genüsse bei fehlenden Waffen</title>
+        <title>Anschaffung einer neuen Tagwensfahne</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,11 +30,11 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_4-0.4.91-1</idno>
-        <idno type="uuid">e13d5c7c-6885-4d74-831b-6af5d0963c5e</idno>
+        <idno type="uuid">02225451-ff8c-4939-971c-61d8f2950ba0</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Zurückhaltung der landlichen Genüsse bei fehlenden Waffen</head>
+          <head>Anschaffung einer neuen Tagwensfahne</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
@@ -42,7 +42,7 @@
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1783-01-01" to-custom="1783-12-31" calendar="unknown">1783</origDate>
+              <origDate type="content" from-custom="1761-01-01" to-custom="1761-12-31" calendar="unknown">1761</origDate>
             </origin>
           </history>
         </msDesc>
@@ -50,22 +50,31 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 2009), Nr. 120C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 2008–2009), Nr. 120A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="2009" facs="0529"/>
+      <pb n="2008" facs="0528"/>
       <div>
-        <p>
-          <gap/>
-        </p>
+        <p><lb/>An gehaltner alljährlichen ordinary tagwensmusterung als den 27. herbst-
+<lb/>monath anno 1761 haben mgh und gesamtbte herren tagwen leuth einhellig
+<lb/>erkänth, das ein neuen krieg und tagwensfähnenn solle angeschafft werden
+<lb/>von mgh denen herren tagwens räthen auf rechnung des neuen fähndrich, so
+<lb/>heut weirt erwehlt werden, und solle der neu erwehlte fähndrich <persName>Johan Jacob</persName>
+<lb/>Müller den fahnen, was selben kosten wirt, bezahlen mit bedingt, das der erst
+<lb/>künftige fähndrich dem jenigen fähndrich Müller die helffte des kostens erset-
+<lb/>zen solle, jedoch ohne zins.
+<pb n="2009" facs="0529"/></p>
       </div>
     </body>
     <back>
       <div>
-        <p>Gem. A Näfels E 47 S. 17 </p>
+        <p>Gem. A Näfels E 45 S. 101a </p>
+      </div>
+      <div>
+        <p>Bemerkungen: 1765 wurde beschlossen, dass jeder neue Fähnrich die Kosten einer halben Tagwensfahne zu entrichten habe und sol dasselbe gält an bangnothen gewidmeth wärden (ebenda S. 101v). </p>
       </div>
     </back>
   </text>

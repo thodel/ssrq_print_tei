@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -43,6 +43,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1478-09-09" calendar="julian">1478 September 9</origDate>
@@ -53,7 +62,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 518–522), Nr. 252; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 518–522), Nr. 252; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -103,7 +112,16 @@
 <lb/>sy mugent erzûgen, als rëcht ist, das ir hochherlikeit daselb als wol den sew als
 <lb/>die landschaft begriffen ist, sôllent sy des geniessen als vil, als rëcht ist. Sôlich
 </p>
-        <p><pb n="520" facs="0623"/><pb n="521" facs="0624"/><lb/>sye gefertiget worden, besunder all zů Thun vor einem schultheisen nach altem harkomen sollent
+        <p><pb n="520" facs="0623"/><lb/>bewisung ze tůnd, zil und tag mit urtel ist bestimpt worden hiezwůschent sant
+<lb/>Martis tag nach datum disß briefs nēchstkūnftig. <hi rend="italic">Der Schultheiß verlangt eine</hi>
+<lb/><hi rend="italic">Urkunde, besiegelt vom Richter.</hi> Zeugen: Cristian <persName>Ffügelli</persName>, Hanns Zenn Bōm,
+<lb/>Rūdi Stēlli, Cūno Rūtiman, Hans Kōr, Niklaus Trāyer, alle des rates, Hans Bur-
+<lb/>ger, <persName>Ūlli</persName> Schifman, <persName>Jacob Pfister</persName> des grossen rātes und der burgeren von Thun
+<lb/>und ander genūg.
+<lb/><hi rend="italic">Dorsal</hi>: Ein urkūnd wegen Peter Ringenberg und j frāfen uff dem Thunsee
+<lb/>beschehen.
+</p>
+        <p><pb n="521" facs="0624"/><lb/>sye gefertiget worden, besunder all zů Thun vor einem schultheisen nach altem harkomen sollent
 <lb/>gefertiget wërden. Spricht ouch sovil mer diser gegenwertig gezüg, das er durch disen herren Hein-
 <lb/>rich Blüm, probst, sye umb kuntschaft der dingen halb angezogen und verhört worden. Hab im dise
 <lb/>kuntschaft geredt, wie obstât. Daruff er im antwurt, er wölte siner kuntschaft nit, wolt ouch darnach
@@ -156,6 +174,12 @@
       </div>
     </body>
     <back>
+      <div>
+        <p><hi rend="italic">Originale</hi>: StABE, F. Thun, A. Perg. 28 x 37, Siegel beschädigt, angehängt; B. 27 x 35 cm, gleiches Siegel, etwas deformiert. <hi rend="italic">Abschrift</hi>: Clb, Nr. 187, 162–167. </p>
+      </div>
+      <div>
+        <p>BEMERKUNGEN 1. 1480 August. Zeugen Aussagen zur Gerichtshoheit bei Freveln auf dem Thunersee: Kuntschaft der frāfen halb allenthalb uff dem Thunsee in schwebenden schiffen beschehen, wa die von altemhar sōllent gefertigt werden, durch Thüring von Erlach, der zit schultheisen zū Thun, durch bevelh unnsr gnādigen herren von Bern uffgenomen in ougsten anno 1480. [1] Am ersten hat bezūget Hansen zer Flū von Undersewen, das uff ein zit, vor xviiij jaren verloffen, hab<hi rend="sup">a</hi> Hansen Undersee<hi rend="sup">a</hi> und Thomi Puren enander geschlagen oben by den roren ze obrest uff dem Thunsee in schwēbenden schiffen, der zit als pro[b]st <persName>Cristian</persName> zū Inderlappen herr was und herr <persName>Nicklauss</persName> von Scharmachtal schultheis zū Thun. Desselben frāfens halb probst Cristian understūnd, beyd partyen zū rēchtferigen. Under im so ferr die sachen an unnsr gnādigen herren von Bern wūchsnt, die dozemal mit probst Cristian so wit reddent, das er von sinem fūrnamē stūnd und allso von im beyd sōlichis frāfens halb unerfordert beliben. Er hab ouch in xl oder daby jaren, der er sich besinnt, nie gesehen noch gehōrt, das je dehein frāfen, so uff dem Thunsee be- schehen was by schwebendem schiff, zū Inderlappen je syent gefertigt worden, dann er von sinen altvordern nie anders gehōrt noch vernomen hat, dann das sōlich frāfen durch einen schultheisen zū Thun und daselbs alle sollent gefertigt werden. Vult jurare. [2] Desglich hat bezūget Thomi Puren die sachen, wie obstāt, syent vergangen und sovīl mer, das im herr Niclaus von Scharmachtal, derzit schultheis zū Thun, verbot, das er darumb zū Inder- lappen nit sōlt ze rēchten stān. Und schribent unnsr gnādigen herren von Bern eim probst, von si- nem fūrnamē zū lassen, und stūdent die sachen allso an wol ij jar, dazwůschent diser gezūgnūst die gericht zū Inderlappen mīden. Zū lest uff ein zit, als probst Cristian personlich mit amman <persName>Gadmer</persName> hinab für gan Bern und diser gezūg ouch hinab für, kament sy mitenander furer rat und redtent min herren von Bern mit dem probst so wit, das er von sinem fūrnamē stūnd und er under- richt wart, das solich frāfen nach alter harkomenheit zū Thun durch einen schultheisen solt gefe- tigt werden. Daruff Thomi Puren haruff kam und richt sich umb den selben frāfen zū Thun, daselbs er den mūst ablegen. Vult jurare. [3] Heini imm <persName>Ritt</persName> von Undersewen, by lxx jaren alt, hāt bezūget, das by xxxvij oder xxxvij jaren verlofflen vor der Baselschlacht uff der <placeName>Fulensee</placeName> kirchwihi, als gesellen von Inderlappen und Undersewen ab der kirchwihi heim fūrent. Und als der gesellen etlich imm schiff gezogen habent von Fulensee untz ffūr <placeName>Nasen</placeName> uff, soltent sy sich enderm. Und als sy sich endrātten, verschlügent sich etlich gesellen den frouwen under ir mentel, das sy nit mūtent ziehen. Des wurden ander ge- sellen gwar, kament zū stosß, hūwent und schlügent zū enander mit schwaren und rūdern so ferr, das die selben knēcht, so sich allso verschlagen hattent, mūtent umb frids willen ob Nasen uff usß dem schiff und mūtent den berg uff louffen gen Undersewen ze fūss. Dozemal war amman Gadmer underougen, der redt zū inen, sōlich und der glich worten: „Ir herren, ir heint hūt dem schultheisen von Thun gewērket, ich welt inn jetz hie vor kosten hūten, im hett ein kū hie gekal- bert“. Die wort redt er uff sōliche meynung, das sōlich ir begangnen frāfen vor im mūtent gefe- tigt werden. Er hab ouch all sin tag nie gehōrt, das die selben frāfen deheiner je zū Inderlappen </p>
+      </div>
       <div>
         <p>a–a Über der Zeile anstatt des durchgestrichenen diese gezüg. </p>
       </div>

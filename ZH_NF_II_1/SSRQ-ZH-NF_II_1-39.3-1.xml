@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1996-01-01" to-custom="1996-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -34,6 +34,11 @@
       </seriesStmt>
       <sourceDesc>
         <msDesc>
+          <msIdentifier>
+            <settlement ref="loc000065" xml:lang="de">Zürich</settlement>
+            <repository xml:lang="de">Staatsarchiv Zürich</repository>
+            <idno xml:lang="de">StAZH G 197 fol. 104v, erw</idno>
+          </msIdentifier>
           <head>Verleihung mit Verpflichtung, ein Stück Wald in einen Acker zurückzuverwandeln</head>
           <msContents>
             <msItem>
@@ -50,17 +55,38 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt), Nr. 39c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ ZH NF II/1 (Das Neuamt, S. 123), Nr. 39c; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/ZH_NF_II_1/ZH_NF_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
+      <pb n="123" facs="0151"/>
       <div>
-        <p>
-          <gap/>
-        </p>
+        <p><lb/>Anno lx^o die xi may hât Cûni Teppeller enpfangen den hoff ze Tytikon drû jar
+<lb/>nach lantzrecht also und mit den gedingen, das er soll geben ze zins anno lxj^o
+<lb/>Martini xij m^t kernen, und anno lxij^o xiiij m^t kernen, und anno lxij^o och xiiij m^t
+<lb/>kernen, dz der alt zins ist. Und sol jegliche zelg jn eren legen; er sol und will och,
+<lb/>wz fûter und strôw uf dem hoff wachs, dar uf etzen, und den buw jn den hoff le-
+<lb/>gen und keren, und den hoff mit graben und zûnnen jn er legen und lassen, och
+<lb/>der vogtstûr, so jetzen gefallet uf sant Martis tag nechstkünftig, solle er gâben ij
+<lb/>lib. haller, j m^t haber, und min heren ij lib. j m^t kernen. Er sol och den acker, der
+<lb/>da heist dz Gerût, der ze holtz worden ist, sûren und rûten und jn den dry jaren
+<lb/>nit me lassen ze gestûd werden. Doch belibt er lenger den dry jar by dem hoff,
+<lb/>so sol er jn jn einen acker machen. Min herren gebent jm x lib. ze hilff, dz er den
+<lb/>hoff dester bas mit aller zû gehört jn eren legen mûg, und lichen jm x lib. Die
+<lb/>selben x lib. sol er jn zwey jaren wider geben. Und für zins und wûstung hât ver-
+<lb/>trôst <persName>Hans Nerracher und Hans</persName> Meyer, bed von Dielstorff. Min herren sollen und
+<lb/>mûgent alle jar schiken und lassen besechen, ob er den hoff jn ere hab und leg als
+<lb/>obstatt. Hie ze gegen waren der undervogt von Reggensperg, <persName>Hans Keller</persName> von
+<lb/>Oberhassle und Hans Bremm von Dielstorff und ander erber lût.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>StAZH G 197 fol. 104v, erw. Kammeramtsurbar. </p>
+      </div>
+    </back>
   </text>
 </TEI>

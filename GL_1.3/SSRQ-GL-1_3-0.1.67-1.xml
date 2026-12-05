@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Anzeigepflicht für Übertretungen des grossen Mandats</title>
+        <title>Polizeistunde in Wirtschaften</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,11 +30,11 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_3-0.1.67-1</idno>
-        <idno type="uuid">27e28645-016a-43af-a07c-c8fbcb359ad7</idno>
+        <idno type="uuid">fc751784-68b6-4fe2-ad2e-9993f83be9f5</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Anzeigepflicht für Übertretungen des grossen Mandats</head>
+          <head>Polizeistunde in Wirtschaften</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
@@ -42,7 +42,7 @@
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1787-01-01" to-custom="1787-12-31" calendar="unknown">1787</origDate>
+              <origDate type="content" from-custom="1756-01-01" to-custom="1756-12-31" calendar="unknown">1756</origDate>
             </origin>
           </history>
         </msDesc>
@@ -50,18 +50,26 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate, S. 1299), Nr. Κ; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate, S. 1313), Nr. 103E; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1299" facs="0325"/>
+      <pb n="1313" facs="0339"/>
       <div>
-        <p>
-          <gap/>
-        </p>
+        <p><lb/>Ware nach anweisung des landsgmeindmemorials in anzug gebracht worden,
+<lb/>dass viele Leute sich fast die ganzen Nächte in den Wirtshäusern aufhielten und
+<lb/>die mgh und oberen deswegen verfügten, dass die Wirtshäuser um zehn Uhr
+<lb/>geschlossen werden sollten. Nach erfolgter Umfrage wurde dann aber mehrheit-
+<lb/>lich beschlossen, man wolle bei der bisherigen Ordnung bleiben.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>LGP II S. 71 Bemerkungen: Am 18./29. Oktober des gleichen Jahres beschloss der 3fRat, die Abgabe von Gassenund Singwein bei Hochzeiten zu verbieten (LGP II S. 78f.). Vgl. auch die allgemeinen Landesmandate. </p>
+      </div>
+    </back>
   </text>
 </TEI>

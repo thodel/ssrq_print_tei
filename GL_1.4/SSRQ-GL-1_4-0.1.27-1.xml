@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Holzschlag in den Bannwäldern usw</title>
+        <title>Kleinvieh in den Wäldern und im Hochgebirge</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,11 +30,11 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_4-0.1.27-1</idno>
-        <idno type="uuid">29a8ca38-9ac4-4e4f-b1b8-1c3faadd2677</idno>
+        <idno type="uuid">41d81389-4227-46a8-96d5-e616d9ce3ce6</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Holzschlag in den Bannwäldern usw</head>
+          <head>Kleinvieh in den Wäldern und im Hochgebirge</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
@@ -42,7 +42,7 @@
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1777-01-01" to-custom="1777-12-31" calendar="unknown">1777</origDate>
+              <origDate type="content" from-custom="1792-01-01" to-custom="1792-12-31" calendar="unknown">1792</origDate>
             </origin>
           </history>
         </msDesc>
@@ -50,29 +50,28 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1705), Nr. 44B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1706), Nr. 44D; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1705" facs="0225"/>
+      <pb n="1706" facs="0226"/>
       <div>
-        <p><lb/>Von wegen dem schneiten in denen ban welderen ist erkeut und zu einem sti-
-<lb/>fen articul auf und angenomen worden, willen in allen unseren welderen zum
-<lb/>grösten schaden überhand genohmen und theils noch ausert den tagmen ist
-<lb/>verkauft worden, so haben die herren tagmenleüth einmütig befunden zu ver-
-<lb/>bieten wie hier folget:
-<lb/>Erstens, das schneiten solle in allen unseren ban welderen verboten sein
-<lb/>ausert den tagmen zu verkaufen, es mag nahmen haben waß es wolle: stecken,
-<lb/>bindest oder bürdeli oder was es were, und das auf jedes mahl bey vier kron-
-<lb/>nen baus und dem kleger solle die helffti gegeben werden, und das noch einwe-
-<lb/>deren darauf loben solle.
-<lb/>2. Grüne stikel zu hauen sind auch verboten bey 2 kronen baus auf jedes
-<lb/>mahl.
-<lb/>Gem. A Ennenda Tagwensbuch I S.
+        <p><lb/>Von wegen geis und schafen in unsere welder und hochgebirg zu treiben ist
+<lb/>erkennt, das keines solle noch möge in unsere welder noch hochgebirg gethan
+<lb/>werde, ausgenohmen die geiswahr, was in unserem tagmen gewinteret worden
+<lb/>ist, ansonsten ist alles verboten bey 12 bz baus, und solle ein jetwederen tag-
+<lb/>men man schuldig sein, daruf zu loben und bim gelübd anzugeben.
+</p>
+        <p><lb/>45 <hi rend="italic">Feuerpolizei</hi>
 </p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Gem. A Ennenda Tagwensbuch 1 S. 188 </p>
+      </div>
+    </back>
   </text>
 </TEI>

@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -40,6 +40,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" from-custom="1623-01-01" to-custom="1623-12-31" calendar="unknown">1623</origDate>
@@ -50,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1532), Nr. 5C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1532–1533), Nr. 5C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -71,7 +80,19 @@
 <lb/>Tagwen Glarus in seiner Ansprache geschützt werden solle in dem Sinne, daß sy
 <lb/>die tagwenlüth zü Glarus ir ansprach zü bemelten persohnen und zü allen
 </p>
+        <p><pb n="1533" facs="0053"/><lb/>denen, so by inen im tagwen Glarus sitzen wellend, bezogen haben sollend,
+<lb/>und sie [die Beklagten] das tagwenrecht, wie es inen uffgelegt oder in das
+<lb/>küntftig nach billichkeit uffgelegt werden möcht, zu bezahlen schuldig sin.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Gem. A Glarus Kl. IV Nr. 28 Orig. Perg. mit Siegel des Landammanns Adam Böniger. Kopie Erkantsbuch 1746 S. 99. </p>
+      </div>
+      <div>
+        <p>Bemerkungen: Am 21. Juli 1670 fasste der GgRat einen ähnlichen Beschluss mit folgendem Wortlaut: und lasen es der landtlüthen halber, so nit tagwaltüth zu Glarus sind, bei dem articul im landtsbuoch verbliben, so lautet, das wan einer ihns mit angemen möchte sin, seye die heren tagwaltüth inne das tagwäracht zu kauffen zu muosen haben soltend. Thuot ers, ist mit heill, wo nit, solle er den fläcken meyden und quittieren bis küntigen sant Gallen tag bey 50 cronen ohnnachlässlicher buoss. Die hinderäss beträffendt --- sollend selbige uff ihr wolverhalten hin fernes geduldet werden. Die jenigen aber, so noch ledigen standts und sich verheuratheten wurden, sollen selbige uff anmuthen der heren tagwaleuten den fläcken auch obermelter massen bis uff sant Gallen tag ze rumen bei 50 cronen ohnnachlässlicher buoss schuldig sein (GRP 40). Am 3. November 1670 beschloss der GgRat in dieser Sache nochmals wie folgt: Mgh lassen es wegen der landtleuthen, so nit tagwaleuth zu Glarus wie den auch der inwohnenden hinderseßen bey dero den 21. juli anno 1670 usgefelten erkantnus bewenden mit dem hinzeuthuon, das die herren tagwaleuth oder dero usgschoßne die ohnghorsamen nochmahlen mahnen sollend und seye hinweg weysen oder aber seye muosen das tagwäracht zu kauffen nach belieben, und so im fahl seye aber nit parieren wolten, sollen seye solche mgh namhaft machen, also dan soll die buoß durch die löuffer ohne gnadt ingezogen werden (GRP 40). </p>
+      </div>
+    </back>
   </text>
 </TEI>

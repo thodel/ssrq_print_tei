@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1942-01-01" to-custom="1942-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -43,6 +43,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1528-11-16" calendar="julian">16. November 1528</origDate>
@@ -53,7 +62,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/3 (Das Statuarrecht der Landschaft Saanen bis 1798, S. 163–164), Nr. 72; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_3/BE_II_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/3 (Das Statuarrecht der Landschaft Saanen bis 1798, S. 163–165), Nr. 72; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_3/BE_II_3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -99,11 +108,24 @@
 <lb/>selbs personlich geschworn und getan hette ye so lang und wit, untz
 <lb/>die lant lüt mit ir urteil und ein gantze <placeName>gemeind</placeName> sölchs vor geschrieben
 </p>
+        <p><pb n="165" facs="0245"/><lb/>nach lassen, als das in disser vor geschribnen urteil und vor dem eid
+<lb/>vor behalten ist. - - -
+<lb/>Do nu dissers - - - also geurteilt und bekent und sölcher eid
+<lb/>beschechen was, ist och des ze sicherheit ein urkünd mit der lanlüten
+<lb/>insigel bekent, dar umb ze legen.“ Zeugen und „urteilsprecher“: „Rüffy
+<lb/>Matty, vender, <persName>Kristen Yans</persName>, <persName>Willo</persName> Haldy, <persName>Peter Reller</persName>, <persName>Kristen</persName> Súmy,
+<lb/>Klawy Súmy, <persName>Úlly</persName> <persName>Grundisch, Hans Frutschy, Hans</persName> <persName>Kropfly</persName>, Klawy
+<lb/>Annen, <persName>Hans Matty</persName> und die gantze gemeind.“ Datum. Unterschrift mit
+<lb/>Handzeichen des J. <persName>Linder</persName>.
+</p>
       </div>
     </body>
     <back>
       <div>
         <p><hi rend="sup">1</hi>) = Weihen? </p>
+      </div>
+      <div>
+        <p>Original: Pergament 45×36 cm. Siegel, beschädigt, hängt. Gemeindearchiv <persName>Saanen</persName>. 10 Auszug: Dok. Urbar S. 32. Druck der vollständigen Urkunde in Aktenammlung zur Gesch. der Berner Refor- mation, hsg. R. Steck und G. Tobler, I (1923) S. 903 f., Nr. 2023. Zur Vorgeschichte der Landsatzung vgl. Steck und Tobler aa O. S. 215 (Nr. 661 vom 8. Juni 1525), 312 (Nr. 891 vom 20. Mai 1526), 411 (Nr. 1205 vom 23. Mai 1527), 15 551 (Nr. 1422 vom 26. Dezember 1527; Tschachtlan, Venner und „gemeine landlütt zu Sa- nen, üwer getrüwen burger“ an Bern: zu der Disputation haben wir keinen gelehrten Predikanten zu senden; wir wollen dabei bleiben, „wie die sach mit den sieben orten zu Bern uf den pfingstentag [1526] verlassen ward, das auch unsre ganze gemeind do zermal von üwerm entfelens wegen zu gott und den heiligen geschworen hat ze halten und dabei 20 ze bleiben“; dazu Anshelm V 146–149), 710 (Nr. 1662 vom 6. Mai 1528), 719 (Nr. 1683 vom 15. Mai 1528) und die dort angegebenen Quellenstellen. </p>
       </div>
     </back>
   </text>

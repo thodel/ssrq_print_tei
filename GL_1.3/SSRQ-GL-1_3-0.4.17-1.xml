@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Diskussion um die Grösse</title>
+        <title>Ratsherren als Richter</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,11 +30,11 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_3-0.4.17-1</idno>
-        <idno type="uuid">d8c9e6b5-56d1-47cf-b357-9127544ab105</idno>
+        <idno type="uuid">bcfdc09c-ded6-42da-91c0-9b3e43fc386f</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Diskussion um die Grösse</head>
+          <head>Ratsherren als Richter</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
@@ -42,7 +42,7 @@
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1688-01-01" to-custom="1688-12-31" calendar="unknown">1688</origDate>
+              <origDate type="content" from-custom="1721-01-01" to-custom="1721-12-31" calendar="unknown">1721</origDate>
             </origin>
           </history>
         </msDesc>
@@ -50,29 +50,22 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate, S. 1053), Nr. 18A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate, S. 1052), Nr. 17M; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1053" facs="0079"/>
+      <pb n="1052" facs="0078"/>
       <div>
-        <p><lb/>Wegen dem vermischten straff gricht ist erkent, dass unsern lieben landt-
-<lb/>leuthen soll anzeigt wärdenn, dass wir auch zue friden, dass es bei der
-<lb/>abgeredten anzahl der herren richteren, als der neunen auf die 8 näben den
-<lb/>beiden obherren und dem fünfer gericht auf die 4 gestelt auch bei den alten
-<lb/>gerichts kosten verbleiben solle etc. Was aber die zahl der herren strafräthen
-<lb/>betreffen thüe, so wäre unns lieb, dass solche auf ein mindere als zue beiden
-<lb/>teilen auf die 14 gesezt wurde.
-<lb/>KLGPI S. 52
+        <p><lb/>Es ist in anzug gebracht worden bi erwöllung der richteren, und haben mgh
+<lb/>und die gemeinen herren landtleuth erkant, dass man hinfüro sollen allwegen
+<lb/>so wohlern ins 9 er gericht als 5 er gericht aus dem rath darzu ernambse und
+<lb/>erwöllen, so fehren man es finden kan.
+</p>
+        <p><lb/>KLGPI S. 232
 </p>
       </div>
     </body>
-    <back>
-      <div>
-        <p>Bemerkungen: Auch der kath. Rat trat am 23. März 1688 nochmals für eine Verminderung des gemeinen Strafrats ein (KRP 4). Ebenso befasste sich die kath. Landsgemeinde vom 22. April 1688 damit (KLGPI S. 54). Von der hier angekündeten Sitzung des Rats, an der solche Landssachen zur Sprache kommen sollten, fehlt das Protokoll. Es scheint dann aber bei den oben genannten Zahlen sein Bewenden gehabt zu haben. Lediglich über die Grösse des vermischten Strafrats ging die Diskussion weiter. Am 24. April 1701 beschloss die kath. Landsgemeinde, den paritet oder vermischten straaffrath von catholischerseits neben herrn ambtsman auf 12 herren zu setzen (KLGPI). </p>
-      </div>
-    </back>
   </text>
 </TEI>

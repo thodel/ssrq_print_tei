@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Nutzung des Tagwenrechts</title>
+        <title>Säubern und Abschlagen des Baches</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,11 +30,11 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_4-0.4.70-1</idno>
-        <idno type="uuid">340cca12-0b42-49ec-a2b3-dad0bb996f99</idno>
+        <idno type="uuid">98ff505f-63e3-4725-832d-0bf1ca5a58c5</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Nutzung des Tagwenrechts</head>
+          <head>Säubern und Abschlagen des Baches</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
@@ -42,7 +42,7 @@
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1767-01-01" to-custom="1767-12-31" calendar="unknown">1767</origDate>
+              <origDate type="content" from-custom="1643-01-01" to-custom="1643-12-31" calendar="unknown">1643</origDate>
             </origin>
           </history>
         </msDesc>
@@ -50,29 +50,27 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1865–1866), Nr. 84A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1858), Nr. 81F; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1865" facs="0385"/>
+      <pb n="1858" facs="0378"/>
       <div>
-        <p><lb/>Auff den 2. februari anno 1767 als an gehaltner tagmes rechnung der hern
-<lb/>thagmen lüten im Dorf ist ermehret old vast einhelig erchänt worden, daß wan
-<lb/>ein tagmen man das tagmen recht nutzen und gebruchen wolen, sölle ehr
-<lb/>schuldig und pflichtig sein, 3 möhnet lang in dem tagmen zu wohnen auch mit
-<lb/>siner haushaltung führ und rauch zu unterhalten; widrigen fahls aber solches,
-<lb/>von eint old anderem nicht geschehen thäte, solle ehr das selbig jahr von dem
-<lb/>jahrmutzen lediglich abgewisen sein. Aus befehl der herren tagmen lüten und
-<lb/>in anwesenheit herrn rahtsherr Jakob Zwifel, herrn kirchvogt <persName>Fridolin Legler</persName>
-<lb/>und herrn tagmenvogt Fridolin Legler als der mahlen regierender tagmenvogt.
-<pb n="1866" facs="0386"/></p>
+        <p><lb/>Item auff den 10. tag höümon anno 1643 hand sich gmeini kilchgnoßen erkent
+<lb/>und ermeret, das wan die jenigen, so stampf und sagen inhand, vermeinend,
+<lb/>das es notwändig sige den bachzug zu rumen, so mögend sy den bach abschla-
+<lb/>chen und die anstösser deß bachs den zug heisen rumen, und so den anstösser
+<lb/>deß bachs einer onghorsam und der zug nüt rumpti, der sol den 1 kronen buß
+<lb/>gen, und sol auch den bach sonst niemand abschlachen weder durch fischen
+<lb/>noch andern ursachen willen auch bi einer kronen buß.
+</p>
       </div>
     </body>
     <back>
       <div>
-        <p>Gem. A Linthal Tagwen Dorf Tagwensbuch M 1 Bemerkungen: 1754 und 1755 betrug die Einkaufstaxe im Tagwen Linthal-Dorf 100 Gulden (ebenda). </p>
+        <p>Ev. Kirchen A Linthal Gemeines Kirchenbuch 1632 S. 38 </p>
       </div>
     </back>
   </text>

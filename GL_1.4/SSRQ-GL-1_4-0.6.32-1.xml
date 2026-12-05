@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Sechten nur in Sechthäusern</title>
+        <title>Einlagerung von Pulver</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,19 +30,22 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_4-0.6.32-1</idno>
-        <idno type="uuid">90f7d6a0-4c33-4e32-b990-7536639e4174</idno>
+        <idno type="uuid">58bafb11-95fa-4110-96d5-ad5f6e177fde</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Sechten nur in Sechthäusern</head>
+          <head>Einlagerung von Pulver</head>
           <msContents>
+            <summary xml:lang="de">
+              <p>B Es wurden im Haus von Melchior Tschudi 103 Pfund Pulver für den Tag- wen eingelagert. Tschudi wurde deswegen gmein werch fry erklärt.</p>
+            </summary>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1728-01-01" to-custom="1728-12-31" calendar="unknown">1728</origDate>
+              <origDate type="content" from-custom="1731-01-01" to-custom="1731-12-31" calendar="unknown">1731</origDate>
             </origin>
           </history>
         </msDesc>
@@ -50,23 +53,22 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1787–1788), Nr. 65B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1786), Nr. 64B; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1787" facs="0307"/>
+      <pb n="1786" facs="0306"/>
       <div>
-        <p><lb/>Es darf nur in den drei Sechthäusern gesechzet werden, mit dem Anhang, dass,
-<lb/>wer nur die laug anschüttet, es seye gleich in einem grösseren oder kleineren
-<lb/>geschirr und selbige ablaufen lass, solle jedesmahl 12 Batzen gebüsset werden.
-<pb n="1788" facs="0308"/></p>
+        <p>
+          <gap/>
+        </p>
       </div>
     </body>
     <back>
       <div>
-        <p>Gem. A Schwanden Artikelbuch A S. 22 Bemerkungen: 1731 wurde bestimmt, dass man bei Eingang von Klagen die Frauen oder Töchter zitieren und diese beim Eidsgelübdf befragen solle. 1733 beschloss man, dass in den Sechthäusern ohne Entschädigung geschenkt werden dürfe (ebenda). 1749 wurde für das Sechten in den Sechthäusern eine Gebühr eingeführt, und 1751 erlaubte man, in den Wohnhäusern ein löugli in einer gelten zu machen (ebenda S. 12). 1756 wurde für jedes Sechten in den Tagwensechthäusern 1 Batzen verlangt (Artikelbuch J S. 78). 1785 verbot man Einwohnern, die eigene Sechthäuser besassen, andere Leute darin sechten zu lassen (ebenda S. 141v.). </p>
+        <p>Gem. A Schwanden Artikelbuch A S. 47 Bemerkungen: 1732 wurden dem Tagwenvogt an bley und mit nammen an kuglen 104 Pfund zugewogen. </p>
       </div>
     </back>
   </text>

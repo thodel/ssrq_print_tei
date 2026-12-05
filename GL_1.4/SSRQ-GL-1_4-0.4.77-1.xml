@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Räumliche Umgrenzung</title>
+        <title>Kleiner Einzug</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,11 +30,11 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_4-0.4.77-1</idno>
-        <idno type="uuid">548440e1-f7c8-4533-9724-f14b7e6507b6</idno>
+        <idno type="uuid">b5be1136-5543-46ef-96ad-5e60a6f2bbbc</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Räumliche Umgrenzung</head>
+          <head>Kleiner Einzug</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
@@ -42,7 +42,7 @@
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1775-01-01" to-custom="1775-12-31" calendar="unknown">1775</origDate>
+              <origDate type="content" from-custom="1632-01-01" to-custom="1632-12-31" calendar="unknown">1632</origDate>
             </origin>
           </history>
         </msDesc>
@@ -50,23 +50,27 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1899), Nr. 91G; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1898), Nr. 91C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1899" facs="0419"/>
+      <pb n="1898" facs="0418"/>
       <div>
-        <p><lb/>Den 1. brachmonat 1775 ist wegen denjenigen, so außert dem tagmen wohnen,
-<lb/>erkennt, das diejenigen, so zwischen der Weßner und Netstallerbrucch wohn-
-<lb/>nen, das tagmenrecht genießen können.
+        <p><lb/>Item es hand die dagmalüth zu Mulis am 15. tag meien im 1632 jar midt ein
+<lb/>anderen uf und angenomen und ermeredt, das wan einer das dagmarech wil an
+<lb/>fon bruchen und die hey kü driben, der sol zu vor den dagmenlüden erlegen
+<lb/>1 fl. Das sol weren fünf jar lang. Den sol es wider uf syn.
 </p>
       </div>
     </body>
     <back>
       <div>
-        <p>Gem. A Mollis Tagwensbuch 3 S. 307 </p>
+        <p><hi rend="italic">Gem. A Mollis Tagwensbuch 2 S. 89</hi> </p>
+      </div>
+      <div>
+        <p><hi rend="italic">Bemerkungen: 1638 wurde der Gulden für weitere fünf Jahre beschlossen (ebenda S. 122), ebenso</hi> <hi rend="italic">1643 (S. 151); 1651 erhöhte man die Gebühr auf 4 Gulden (S. 201) und 1671 auf 12 Gulden</hi> <hi rend="italic">(S. 352).</hi> </p>
       </div>
     </back>
   </text>

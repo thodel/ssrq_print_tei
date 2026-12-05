@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Vorschriften über den Inhalt</title>
+        <title>Durch Sturm weggetragene Gegenstände</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,11 +30,11 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_3-0.8.21-1</idno>
-        <idno type="uuid">30b50c30-a754-41f2-a5f4-f64ad8c98877</idno>
+        <idno type="uuid">cd5bfeb9-3f12-491a-af67-5d4d22207fd4</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Vorschriften über den Inhalt</head>
+          <head>Durch Sturm weggetragene Gegenstände</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
@@ -42,7 +42,7 @@
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1706-01-01" to-custom="1706-12-31" calendar="unknown">1706</origDate>
+              <origDate type="content" from-custom="1770-01-01" to-custom="1770-12-31" calendar="unknown">1770</origDate>
             </origin>
           </history>
         </msDesc>
@@ -50,28 +50,29 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate, S. 1287–1288), Nr. 94A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate, S. 1285–1286), Nr. 92D; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1287" facs="0313"/>
+      <pb n="1285" facs="0311"/>
       <div>
-        <p><lb/>Die verschreibungen sollen alle gleich und nach landtrechten gemacht werden
-<lb/>und mit keinen scherperen conditionen den landtschreibern solche zumachen
-<lb/>beim eidt und, wo verschreibungen mit conditionen wider das landtrecht
+        <p><lb/>Haben mgh und die herren landtleuth zu einem landsgesetz auf und angenoh-
+<lb/>men, dass, wann durch sturm oder andere starke winde jemanden ställ, tächer,
 </p>
-        <p><pb n="1288" facs="0314"/><lb/>gemacht woren, sollen solche schweren conditiones annullirt und aufgehobt
-<lb/>sin und die verschreibungen in mehreren nidt gelten als weit das landtrecht sich
-<lb/>erstreckt.
-<lb/>Auch mögen die verschreibungen weiter nit allss auf die pfand, welche
-<lb/>specificierd und der verschreibung einverleibt sind, gestelt werden, auf übrige
-<lb/>das debitoren mittel aber nit; die alten aber bleiben bis dato annoch in diesem
-<lb/>letzteren specifico gültig.
-<lb/>LGPIS. 143
+        <p><pb n="1286" facs="0312"/><lb/>bäum oder anderes holz ab dem seinen getragen und auf des anderen
+<lb/>eigenthum geworffen wurden, dass dergleichen vertragene sachen dem eigen-
+<lb/>thümer ohne entgelt überlassen werden und zugehören sollen, in der meinung
+<lb/>jedoch, dass derselbige das gesüedell hievon aufsäubern lasse und den hier-
+<lb/>durch entstehen möchtenden schaden vergüete.
 </p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>LGP II S. 191 </p>
+      </div>
+    </back>
   </text>
 </TEI>

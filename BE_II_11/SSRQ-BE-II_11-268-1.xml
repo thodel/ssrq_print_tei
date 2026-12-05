@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="2004-01-01" to-custom="2004-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -40,6 +40,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" when-custom="1525-07-21" calendar="julian">1525 Juli 21</origDate>
@@ -50,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 543), Nr. 268; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ BE II/11 (Das Recht der Stadt Thun und der Ämter Thun und Oberhofen, S. 543–544), Nr. 268; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/BE_II_11/BE_II_11.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -96,7 +105,22 @@
 <lb/>ziehen, sonder gentzlich ohnergengt lasen by gedachter bûß der feldfart halb,
 <lb/>das dieselbig also, wie von altarhår gesin, belibe und die ussren die innhaber der
 </p>
+        <p><pb n="544" facs="0647"/><lb/>mebestimpten gütttern anderst, dann von jewåltten hår gebrucht, mitt tribner rûten
+<lb/>ongeirt und gerûwigett lasen, by vorgesagter straff der drû pfûnd buß.
+<lb/>[6] Ob aber sich begeb, daß den von Stêvißburg under ziten harûber onge-
+<lb/>farlich ettwas vech entlüff, sôllen alldann die innhaber der bestimpten gütter das
+<lb/>selbig vech on witer schätzen oder pfandung anzoûgen und güttlich widerumb
+<lb/>triben.
+<lb/>Mit diesem Entscheid sollen die Parteien versöhnt sein. Diesen bestätigen
+<lb/>SchuR von Bern. Die Schiedsleute besiegeln die den Parteien ausgestellte Ur-
+<lb/>kunde mit ihren Siegeln. Datum.
+</p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Original: BAT, K 793, Perg. 59,5 x 29,5 cm, von den vier angehängten Siegeln sind 1, 3 und 4 defekt, 2 fehlt. Abschriften: 1. StABE, A I 267 (Abschriftenbuch der Landschaft Steffisburg von 1725), fol. 23r–27r (Vorlage); 2. BAT, I (Abschriftenbuch 1, fol. 136v–139v). UBT 398–200. </p>
+      </div>
+    </back>
   </text>
 </TEI>

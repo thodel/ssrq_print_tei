@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Abgabe von Boden für Hausbau</title>
+        <title>Ausweisung bei Verheiratung</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,11 +30,11 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_4-0.3.88-1</idno>
-        <idno type="uuid">6178e770-6e10-48da-8338-547d190dcb16</idno>
+        <idno type="uuid">84035d0c-9f20-4dd8-a73a-854d36e8305a</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Abgabe von Boden für Hausbau</head>
+          <head>Ausweisung bei Verheiratung</head>
           <msContents>
             <msItem>
               <textLang xml:lang="de"/>
@@ -42,7 +42,7 @@
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1609-01-01" to-custom="1609-12-31" calendar="unknown">1609</origDate>
+              <origDate type="content" from-custom="1722-01-01" to-custom="1722-12-31" calendar="unknown">1722</origDate>
             </origin>
           </history>
         </msDesc>
@@ -50,20 +50,26 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1904), Nr. 95C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.4 (Gemeinden und private Genossenschaften, S. 1903), Nr. 94C; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.4/GL_1.4.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1904" facs="0424"/>
+      <pb n="1903" facs="0423"/>
       <div>
-        <p><lb/>Item im 1609. jar haben die dawanlüt [!] mit ein anderen ermeret, wan einer
-<lb/>det ein huß buwen, so sönd die dagwenlüt ym schuldig seyn blatz zegeben zu
-<lb/>eim huß und garten, das clafler um 6 bz, doch hinder der <placeName ref="loc008953">Rüfi</placeName>.
-<lb/>Gem. A Mollis Tagwensbuch 2 S. 47
+        <p><lb/>C An der meyen gemeind 1722 ist ein helig erkänt, das [wenn ein] hindersäß
+<lb/>heiraten tätte, so soll er von stund an aus dem tagmen verweisen sin.
 </p>
       </div>
     </body>
+    <back>
+      <div>
+        <p>Gem. A Mollis Tagwensbuch 3 S. 181 </p>
+      </div>
+      <div>
+        <p>Bemerkungen: 1783 wurde bestimmt, dass ein Fremder, der heirate, von nun an verweisen seyn solle, wan drey ehrlich man darwider sind (Tagwensbuch 3 S. 261). </p>
+      </div>
+    </back>
   </text>
 </TEI>

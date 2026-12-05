@@ -3,7 +3,7 @@
   <teiHeader>
     <fileDesc>
       <titleStmt>
-        <title>Alpurbar von 1710</title>
+        <title>Mehlablieferung der Müller</title>
         <editor>
           <persName>
             <forename>Fritz</forename>
@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-05"/>
         <date type="print" from-custom="1984-01-01" to-custom="1984-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -30,22 +30,19 @@
           <resp>Herausgabe</resp>
         </respStmt>
         <idno>SSRQ-GL-1_3-0.2.59-1</idno>
-        <idno type="uuid">53e9ade5-6946-43d9-a40c-fbdd0a77fbd2</idno>
+        <idno type="uuid">b631548a-40b0-4969-9865-603c9fe6433e</idno>
       </seriesStmt>
       <sourceDesc>
         <msDesc>
-          <head>Alpurbar von 1710</head>
+          <head>Mehlablieferung der Müller</head>
           <msContents>
-            <summary xml:lang="de">
-              <p>A Nach dem 1710 neu erstellten Alpurbar zählten die Glarner Alpen total 12 548 Stösse, nämlich 11 596 Rinder- und 4760 Schafstösse.</p>
-            </summary>
             <msItem>
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
           <history>
             <origin>
-              <origDate type="content" from-custom="1710-01-01" to-custom="1710-12-31" calendar="unknown">1710</origDate>
+              <origDate type="content" from-custom="1768-01-01" to-custom="1768-12-31" calendar="unknown">1768</origDate>
             </origin>
           </history>
         </msDesc>
@@ -53,25 +50,25 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate, S. 1385), Nr. 124A; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GL 1.3 (Einzelbeschlüsse 1680–1798. Allgemeine Landesmandate, S. 1381), Nr. 121E; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-05; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GL_1.3/GL_1.3.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
   <text type="transcript">
     <body>
-      <pb n="1385" facs="0411"/>
+      <pb n="1381" facs="0407"/>
       <div>
-        <p>
-          <gap/>
-        </p>
+        <p><lb/>Ingleichen sollen die müller denen pfisteren und anderen landleuthen vermöge
+<lb/>landtsmandat vom korn dz mehl, so viel es abwirft, in natura bestellen, auch
+<lb/>andern particularen auf gleiche weis von ihrem eigenen korn das mehl, so wan
+<lb/>korn abfallet, ohnveränderet zukommen lassen und nicht mehr beym gewicht
+<lb/>geben.
+</p>
       </div>
     </body>
     <back>
       <div>
-        <p>Druck: Tschudi Joh. Heinrich Chronik S. 925-948, Schatzmann Alpwirtschaft S. 18-28, Bábler Alpwirtschaft S. 280-290, Gemälde S. 405-411. </p>
-      </div>
-      <div>
-        <p>Bemerkungen: Noch 1749 wurde dieses Urbar von der Landsgemeinde bestätigt, es sye dann sach, dass einer deutlich zeigen könne, daß 1710 syn alp nicht währre bestossen worden (LGP II S. 36). </p>
+        <p>LGP II S. 175f. Bemerkungen: Am 30. August 1692 konnten 18 Müller vor dem ev. Rat nicht loben, die Satzungen gehalten zu haben (ERP 1a). </p>
       </div>
     </back>
   </text>
