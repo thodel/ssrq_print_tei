@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-06"/>
         <date type="print" from-custom="1985-01-01" to-custom="1985-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -59,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GR B II/1 (Gericht Langwies, S. 409–415), Nr. 179; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GR_B_II_1/GR_B_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ GR B II/1 (Gericht Langwies, S. 409–415), Nr. 179; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-06; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/GR_B_II_1/GR_B_II_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -75,7 +75,7 @@
 <lb/>II batz
 <lb/>Dt Gorius Neth
 <lb/>II batz
-<lb/>Dt <persName>Berchtolds</persName> <persName>Hans</persName>
+<lb/>Dt <persName>Berchtolds Hans</persName>
 <lb/>III lihr., XVIII½ den.
 <lb/>Dt <persName>Hans Walkmeister</persName>
 <lb/>Dt <persName>Hans Held</persName>
@@ -113,8 +113,8 @@
 </p>
         <p><pb n="410" facs="0438"/><lb/>Dt Hartman
 <lb/>Dt <persName>Disch Rieder</persName>
-<lb/>Dt Disch Schmid
-<lb/>Dt <persName>Thoman</persName> Sprécher
+<lb/>Dt Disch <persName>Schmid</persName>
+<lb/>Dt <persName>Thoman Sprécher</persName>
 <lb/>Dt <persName>Lucy</persName> Sprecher
 <lb/>Dt <persName>Knebys Hans</persName>
 <lb/>Dt <persName>Jôry</persName> Schmid
@@ -124,9 +124,9 @@
 <lb/>Dt Bartly <persName>Mathis</persName>
 <lb/>Dt Symon Clauadetscher
 <lb/>Dt Felix Netth
-<lb/>Dt Hans Michel
+<lb/>Dt <persName>Hans Michel</persName>
 <lb/>Dt Lucy <persName>Petter</persName>
-<lb/>Dt <persName>Junghans</persName> Metyer
+<lb/>Dt <persName>Junghans Metyer</persName>
 <lb/>Dt Christen Metyer
 <lb/>Dt Petermans Marty
 <lb/>Dt Salaman Jacob
@@ -141,7 +141,7 @@
 <lb/>V lih. IIII ß. III den.
 <lb/>Dt Lucys Peter
 <lb/>V lih. IIII ß III den.
-<lb/>Dt Berchtolds Hans sol by dem zug
+<lb/>Dt <persName>Berchtolds Hans</persName> sol by dem zug
 <lb/>III ß 1 den.
 <lb/>Dt Mathiew sol by dem zug
 <lb/>IIII ß 1 den.
@@ -153,16 +153,16 @@
 <lb/>Christen Metyer
 <lb/>V lih. IIII ß. III den.
 </p>
-        <p><pb n="411" facs="0439"/><lb/>Dt aber <persName>Christen</persName> Metyer ze Clefen
+        <p><pb n="411" facs="0439"/><lb/>Dt aber <persName>Christen</persName> <persName>Metyer</persName> ze Clefen
 <lb/>dient, sol man jm V Rinischen gl. IIII ß vnd III den.
 <lb/>Dt <persName>Thoman Engensun</persName> X ß XI den.
 <lb/>Am herbst jn <placeName>Valtlin</placeName>
 <lb/>Dt <persName>Hansen sun</persName>
 <lb/>Dt der Schinder 1 spieß
 <lb/>Dt <persName>Symolis Andres</persName> 1 spieß
-<lb/>Dt Christlj Schmid
+<lb/>Dt Christlj <persName ref="per007540">Schmid</persName>
 <lb/>Petter Zipper dt
-<lb/>Dt Hans Michël
+<lb/>Dt <persName>Hans Michël</persName>
 <lb/>V lihr. minus X den.
 <lb/>Dt <persName>Lucys Peter</persName>
 <lb/>Dt Symon Clauadetscher
@@ -170,10 +170,10 @@
 <lb/>Dt <persName>Florin Held</persName>
 <lb/>Dt <persName>Thoman Bûb</persName> 1 spieß
 <lb/>1 spieß
-<lb/><persName>Gallus</persName> Schmid sol 1 kronen von fêren vnd 1 spieß
+<lb/>Gallus Schmid sol 1 kronen von fêren vnd 1 spieß
 <lb/>Bartly Mathis 1 spieß
 <lb/>Dt Marty Schmid
-<lb/>Dt <persName>Jos</persName> Sprechers sun
+<lb/>Dt <persName>Jos Sprechers</persName> sun
 <lb/>1 batz Marty Niggen Peter VI wochen 1 tag, 1 spieß
 <lb/>Dt Mathiew Schmid 1 spieß
 <lb/>Dt Hans Held 1 spieß
@@ -197,19 +197,19 @@
         <p><pb n="412" facs="0440"/><lb/>Dt 1 spieß <persName>Peter Rieder</persName>, V lihr. minus X den.
 <lb/>Dt <persName>Bastian Brunolt</persName> 1 spieß.
 <lb/>Dt <placeName>Schimun</placeName>
-<lb/>1 batz Dt <persName>Hansy</persName> Schmid, VI wochen 1 tag
-<lb/>Dt <persName>Christen</persName> Metyer
+<lb/>1 batz Dt <persName>Hansy Schmid</persName>, VI wochen 1 tag
+<lb/>Dt <persName>Christen</persName> <persName>Metyer</persName>
 <lb/>Dt Peter Sprecher 1 spieß
 <lb/>1 batz Dt <persName>Disch</persName> Schmid, VI wochen 1 tag
 <lb/>Dt <persName>Steffen Winckler</persName>
 <lb/>Dt <persName>Lucy</persName> <persName>Nigger</persName> sun 1 spieß
-<lb/>Dt Hans Thoman
+<lb/>Dt <persName>Hans Thoman</persName>
 <lb/>Dt Christlj Josen 1 spieß
 <lb/>Dt Jöry Schmid
 <lb/>Dt <persName>Barlen Hans</persName>
 <lb/>Dt <persName>Heinis Martis Hanß</persName>
 <lb/>VI lib. VIII ß. X den. Dt Gorius Neth, VI wochen III tag
-<lb/><persName>Michel</persName> Metyer 1 spieß
+<lb/>Michel Metyer 1 spieß
 <lb/>Dt Heinis Martis Peter sol III ß.
 <lb/>Dt Hans Neth sol III ß.
 <lb/>2 <placeName>Prader</placeName> güter vyer tusent vnd sybentzig pfund Haller. – Prader zins sech-
@@ -231,22 +231,22 @@
 <lb/>Dt <persName>Bernen Joss</persName> wib CCCCXX lihr.
 <lb/>Dt <persName>Berchtold</persName> <persName>Vlj</persName> CCLXXX lihr.
 <lb/>Dt Bircheri m lihr. minus XXX lihr.
-<lb/>Dt <persName>Jos</persName> <persName>Sprecher</persName> XVI lihr. XL II lihr. C lihr. minus V ½ lihr. bargelt.<note>Ende S. 2. -</note>
+<lb/>Dt <persName>Jos Sprecher</persName> XVI lihr. XL II lihr. C lihr. minus V ½ lihr. bargelt.<note>Ende S. 2. -</note>
 <lb/>Dt Bärnen <persName>Hans</persName> CC lihr. vnd XXX lihr.
-<lb/>Dt Der jung Hans Metyer CCC lihr. vnd XII lihr.
+<lb/>Dt Der jung Hans <persName>Metyer</persName> CCC lihr. vnd XII lihr.
 <lb/>Dt Hans V̄lrichs chind CCCC lihr. XXII lihr.
 <lb/>Dt Symon Metyer VIII XVIII lihr.
-<lb/>Dt <persName>Hênnslis</persName> <persName>Martis</persName> chind CC XXX lihr.
+<lb/>Dt <persName>Hênnslis Martis</persName> chind CC XXX lihr.
 <lb/>Dt <persName>Peterly</persName> Sprecher CCLII lihr.
 <lb/>Dt <persName>Heinrich</persName> Sprecher D lihr.
 <lb/>Dt Nigklis Hanß Trina V vnd X lihr.
 <lb/>Dt <persName>Josch Peter</persName> VIII LXXXI lihr., XXX lihr. bargelt.
-<lb/>Dt Hans Michel C XX lihr.
+<lb/>Dt <persName>Hans Michel</persName> C XX lihr.
 <lb/>Dt Êrnen Elsa CCCC LXXXVI lihr.
 <lb/>Dt Josch Jôry LXX lihr.<note>davor</note>
 <lb/>Dt <persName>Lucys Thoman</persName> CCCCL minus lihr. III
 <lb/>Dt Lucys Peter L lihr.
-<lb/>Dt <persName>Lienhart</persName> Sprêcher VIX L III lihr., VII lihr. minus II lihr.
+<lb/>Dt Lienhart Sprêcher VIX L III lihr., VII lihr. minus II lihr.
 <lb/>Dt Lienhartz dôchtern VIIIIII lihr., VIII lihr. XVII ½ lihr.
 <lb/>Dt Disch Schmid VII lihr. 1 lihr.
 <lb/>Dt <persName>Symon Tschuggo</persName> CCC XXVII lihr.
@@ -300,9 +300,9 @@
 <lb/>Dt Symon Pregelzer CCCC XL lihr.
 </p>
         <p><lb/><placeName>Sappün</placeName>
-<lb/>Dt Der jung <persName>Peterman</persName> VIIIXXI lihr.
+<lb/>Dt Der jung Peterman VIIIXXI lihr.
 <lb/>Dt Hanns Brunoltz Nesa LXXVII lihr.
-<lb/>Dt Peterman Schmid 1549 lihr. – XV XXXXVIII lihr.
+<lb/>Dt <persName>Peterman Schmid</persName> 1549 lihr. – XV XXXXVIII lihr.
 <lb/>Dt Hansy Schmid XVIIXXV lihr.
 <lb/>Dt Hans <persName>Niggen</persName> sun XII XXVI lihr.
 <lb/>Dt Paul Neth CCCCLV lihr.
@@ -316,8 +316,8 @@
 <lb/>Dt <persName>Marty</persName> Meisser der jünger<note>II batz durchgestrichen. – Einzelne Posten sind bereits in A durch Klammeren zusammengefasst. Kürzung lihr. = lib. Haller.; –</note> jn Sappün CCCLXXXXXI lihr.
 <lb/>Dt Grethen Christly XII X lihr.
 <lb/>Dt Heintz Christlis Trina C XV lihr.
-<lb/>Dt Gallus Schmid CV lihr.
-<lb/>Dt <persName>Jôrg</persName> Schmid L lihr.<note>Zeitangabe durchgestrichen. -</note>
+<lb/>Dt Gallus <persName>Schmid</persName> CV lihr.
+<lb/>Dt Jôrg Schmid L lihr.<note>Zeitangabe durchgestrichen. -</note>
 <lb/>Dt <persName>Marty Zippers Hans</persName> CCC lihr.
 <lb/>Dt <persName>Florin Jônnis Trina</persName> CCCVIII lihr.
 <lb/>Dt Salamon Jacob CCCLXXII lihr.
@@ -331,7 +331,7 @@
 <lb/>Dt Küpfen Thoman CC lihr.
 <lb/>Dt Christen Zippers sun XIII XC lihr.
 <lb/>Dt <placeName>Schimun</placeName> m<note>Ende S. 12. – p am Rande nachgetragen. – q der jünger von Hd. 3 des LB I über der Zeile nachgetragen. – r Ende S. 13. – s Ende S. 14. – t viertzig – vnd von Hd. 3 des LB I nachgetragen, Pap. abgerissen. – u Ende S. 15. – v Name durchgestrichen. – w Pap. abgerissen.</note> XXXXV lihr.
-<lb/>Dt Jagen <persName>Nesa</persName> CCCLXXXXX lihr.
+<lb/>Dt <persName>Jagen Nesa</persName> CCCLXXXXX lihr.
 <lb/>Dt <persName>Firster</persName> VII<note>Name durchgestri-</note>LIII lihr.<note>Ende S. 3. -</note>
 <lb/>Viertzig tusant III hundert LXXX lihr. vnd VII tusant
 <lb/><placeName>Praden</placeName> . . iger IIII tusant vnd sybentzig . . . res sech . . hundert vnd<note>spieß. -</note> . . .

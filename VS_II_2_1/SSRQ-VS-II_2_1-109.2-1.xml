@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-06"/>
         <date type="print" from-custom="2017-01-01" to-custom="2017-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -59,7 +59,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VS II/2/1 (Le gouvernement de Monthey (XIIIe s. – 1798), S. 271–274), Nr. 109b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VS_II_2_1/VS_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ VS II/2/1 (Le gouvernement de Monthey (XIIIe s. – 1798), S. 271–274), Nr. 109b; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-06; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/VS_II_2_1/VS_II_2_1.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -73,10 +73,10 @@
 <lb/>terii dicti loci, / in camera reverendi in Christo patris domini Johannis Sostionis,
 <lb/>abbatis dicti monasterii, coram me notario publico et testibus infrascripsitis / fue-
 <lb/>runt propter infrascripta specialiter et personaliter constituti : nobilis Franciscus
-<lb/>Sostionis, filius viri venerabilis et egregii domini Jacobi / Sostionis de Sancto
+<lb/><persName>Sostionis</persName>, filius viri venerabilis et egregii domini Jacobi / <persName>Sostionis</persName> de Sancto
 <lb/>Mauricio Agan[ensi], legum doctoris quondam, nomine suo proprio ac tutorio et
-<lb/>administratorio nominibus, ut asserit, Anthonii, Mar/tini et <persName>Marguarete</persName>, fratrum
-<lb/>et sororis suorum paternorum, ex una parte ; et <persName>Boso de Nuce</persName>, <persName>Jaquetus</persName> Genevey
+<lb/>administratorio nominibus, ut asserit, Anthonii, Mar/tini et Marguarete, fratrum
+<lb/>et sororis suorum paternorum, ex una parte ; et <persName>Boso de Nuce</persName>, <persName>Jaquetus Genevey</persName>
 <lb/>de Vuvriaco et / <persName>Johannes</persName> Ogueys de <placeName>Chamossins</placeName>, parrochie Vuvriaci, nomini-
 <lb/>bus suis propriis ac eciam tanquam procuratores et procuratorio nominibus, ut
 <lb/>asserabant, / omnium et singulorum proborum hominum tocius parrochie Vu-
@@ -112,12 +112,12 @@
 <lb/>suis retentis eiusdem census frumenti et vini, si que forent, prout predicta sic vel
 <lb/>aliter plus / vel minus in quodam alio publico instrumento manibus dictorum
 <lb/>notariorum recepto, die et anno in instrumento superius designato declaratis, /
-<lb/>continentur. Hinc est quod dictus Franciscus Sostionis, nomine suo et quo supra,
+<lb/>continentur. Hinc est quod dictus Franciscus <persName>Sostionis</persName>, nomine suo et quo supra,
 <lb/>non vi, non dolo, non metu ad hec inductus, / non coactus nec in aliquo, ut asse-
 <lb/>rit, circumventus sed sciens et eius spontanea voluntate motus, nomine suo pro-
 <lb/>prio et tanquam / procurator et procuratorio nomine ac administratorio nomine
-<lb/>Anthonií, <persName>Martini</persName> et <persName>Marguarete</persName>, fratrum suorum et sororis supra / nominatorum,
-<lb/>ut asserabat, ad instanciam et interrogacionem dictorum <persName>Jaqueti</persName>, Bosonis et <persName>Jo</persName>-
+<lb/>Anthonií, Martini et Marguarete, fratrum suorum et sororis supra / nominatorum,
+<lb/>ut asserabat, ad instanciam et interrogacionem dictorum Jaqueti, Bosonis et <persName>Jo</persName>-
 <lb/>hannis Oguey confitetur et in / verbo veritatis publice ac si esset in iudicio prop-
 <lb/>ter hoc personaliter constitutus, pro se et suis heredibus et successoribus univer-
 <lb/>sis, recog/noscit se habuisse integre et realiter recepisse a dictis Jaqueto, Bosone
@@ -147,7 +147,7 @@
 <lb/>sentibus, stipulantibus et recipientibus pro se et suis quibus supra et procuratorio
 <lb/>nomine quo supra, et cum me notario infrascripto, / nomine quo supra stipulante
 <lb/>et recipiente, pactum expressum, firmum, sollemni stipulacione cum iuramento
-<lb/>vallatum, / de ulterius racione premissorum a dictis <persName>Jaqueto</persName>, Bosone et <persName>Iohanne</persName>
+<lb/>vallatum, / de ulterius racione premissorum a dictis Jaqueto, Bosone et <persName>Iohanne</persName>
 <lb/>et aliis probis hominibus dicte parrochie Vuvriaci aliquid / non petendo. Acto
 <lb/>inter dictas partes, pro se et suis quibus supra, pacto expresso, sollemni stipula-
 <lb/>cione vallato, quod dictus Franciscus / teneatur et debeat dictos probos homines
@@ -161,11 +161,11 @@
 <lb/>petue tenere, actendere et contra ipsam, per se vel per alium, in iudicio vel ex-
 <lb/>tra, / clam vel palam seu eciam modo aliquo alio de cetero non facere vel venire,
 <lb/>nec alicui contravenire volenti in aliquo consentire, / aliqua causa vel ingenio de
-<lb/>iure vel de facto, sed dictos <persName>Jaquetum</persName>, Bosonem et <persName>Iohannem</persName> et me notarium
+<lb/>iure vel de facto, sed dictos Jaquetum, Bosonem et <persName>Iohannem</persName> et me notarium
 <lb/>infrascriptum, nomine / quo supra stipulantem, ac dictos homines Vuvriaci,
 <lb/>omnes et singulos, de dictis ducentis florenis et duobus modii / frumenti et vini
 <lb/>erga dictos fratres suos et sororem liberare et indempenes penitus totaliter obser-
-<lb/>vare. Renuncians dictus / Franciscus Sostionis, pro se et suis quibus supra et tu-
+<lb/>vare. Renuncians dictus / <persName>Franciscus Sostionis</persName>, pro se et suis quibus supra et tu-
 <lb/>torio ac administratorio nomine quo supra, sub vi sui prestiti iuramenti omni
 <lb/>exceptioni / doli mali, vis, metus et in factum actioni omnium et singulorum
 <lb/>premissorum bene, legitime et non ita factorum, exceptioni / dicte pecunie dic-
