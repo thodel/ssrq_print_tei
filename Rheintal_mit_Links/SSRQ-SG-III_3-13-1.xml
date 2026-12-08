@@ -17,7 +17,7 @@
       </titleStmt>
       <publicationStmt>
         <publisher>SSRQ-SDS-FDS</publisher>
-        <date type="electronic" when-custom="2026-12-04"/>
+        <date type="electronic" when-custom="2026-12-08"/>
         <date type="print" from-custom="2018-01-01" to-custom="2018-12-31"/>
         <availability>
           <licence target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</licence>
@@ -43,6 +43,15 @@
               <textLang xml:lang="de"/>
             </msItem>
           </msContents>
+          <physDesc>
+            <objectDesc>
+              <supportDesc>
+                <support>
+                  <material type="parchment"/>
+                </support>
+              </supportDesc>
+            </objectDesc>
+          </physDesc>
           <history>
             <origin>
               <origDate type="content" calendar="unknown"/>
@@ -53,7 +62,7 @@
     </fileDesc>
     <encodingDesc>
       <editorialDecl>
-        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/3 (Die allgemeinen Rechtsquellen des Rheintals, S. 26–32), Nr. 13; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-04; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Rheintal_mit_Links/Rheintal_mit_Links.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
+        <p>Maschinelle Neulesung des gedruckten Bandes SSRQ SG III/3 (Die allgemeinen Rechtsquellen des Rheintals, S. 26–32), Nr. 13; nicht die autoritative Edition. Erzeugt von ssrq_print am 2026-12-08; Titel und Datierung aus dem Stückverzeichnis, Text und Paratexte aus der OCR (OCR qwen3.8-27b über GPUStack, Gliederung und Etiketten gpt-oss-120b), ungeprüft. pb/@facs ist die Seite im PDF des Bandes (ab 1 gezählt, vierstellig), pb/@n die gedruckte Seite. Druck: https://www.ssrq-sds-fds.ch/online/Rheintal_mit_Links/Rheintal_mit_Links.pdf Richtlinien der SSRQ: <ref target="https://p.ssrq-sds-fds.ch/guidelines/transcription">Transkriptionsrichtlinien</ref>; der Text dieser Datei ist die maschinelle Lesung des Drucks und folgt ihnen nicht.</p>
       </editorialDecl>
     </encodingDesc>
   </teiHeader>
@@ -176,7 +185,28 @@
 <lb/>Zürich gast ist, dz ôch der billich sin insigel zû des gerichtz insigel henken sôlt
 <lb/>an disen brief. Her über ze einem offenen, waren urkünd, so han ich, der vor-
 </p>
-        <p><pb n="29" facs="0197"/><pb n="30" facs="0198"/><lb/>Wilhelmen von Enne und Agnesen von Bussnang, siner elichen husfrowen, zů der egenamten un-
+        <p><pb n="29" facs="0197"/><lb/>genante schultheß, min insigel von des gerichtz wegen offenlich gehenkt an
+<lb/>disen brief, der geben ist an dem viertzêchenden tag hõymanodes nach Cristus
+<lb/>geburt viertzêhen hundert und in dem achtzêhenden jar.
+<lb/>Hie ze gegen waren Heinrich Kamrer, Heinrich Úsinkon, Johans Fründ, Jo-
+<lb/>hans von Wengy, Lûtolt Grebel, Johans Brunner, Johans Stuky, Heinrich Brenn-
+<lb/>isen, Rûtschman Widmer und ander erber lûten.
+<lb/>Ich, Jõry von End, vorgenant, vergich ûch alles des, so von mir an disem brief
+<lb/>geschrieben stâtt und lobe ûch, dz alles wâr und stâtt ze hallten und ze vollfûren
+<lb/>und da wider niemer ze reden, ze werben oder ze tûn ald schaffen gethân, weder
+<lb/>mit gericht noch ân gericht noch mit dekeinen andern sachen ân all arg list und
+<lb/>ân geverd. Und des ze urkûnt, so han ich min insigel zû des gerichtz insigel
+<lb/>offenlich gehenkt an disen brief, wan es mir mit urtel erteilt ist an dem tag und
+<lb/>in dem jar, als vorgeschrieben stâtt.
+</p>
+        <p><lb/>Wir, der burgermaister, raut und gemain burger zû Santgallen, tûnd kund und verjeihin aller-
+<lb/>mengglich mit disem briefe allen den, die in ansehent, lesen alder hõrrent lesen, das wir mit anhel-
+<lb/>lem raute und zittlicher vorbetrahtunge und zû den ziten, do wir es mit reht wol getûn mohten, durch
+<lb/>unser, unser gemeinen statt und unser nachkomen meres und bessers nutzes willen und meren und
+<lb/>grössern schaden hiemit ze verkõment, disu nachgeschriebnen gericht, zwing, benn, vorstreht, zehen-
+<lb/>den, lût und güter mit allen rehten und zugehõrden, als das alles vor ziten
+</p>
+        <p><pb n="30" facs="0198"/><lb/>Wilhelmen von Enne und Agnesen von Bussnang, siner elichen husfrowen, zů der egenamten un-
 <lb/>ser statt handen und gewalt erkouffet haben nach des hoptbrieses lut und sag, von inen darumb
 <lb/>besigelt geben:
 <lb/>Des ersten sechz pfund pfenning güter Costentzer müns und werung ewigz geltz und jârlichz
@@ -286,6 +316,12 @@
       </div>
       <div>
         <p>28 </p>
+      </div>
+      <div>
+        <p>Original: StadtASG, SpitalA B.15.37, Perg. 52 × 32,5/33 cm, Falz 5 cm, Seitenränder verschmutzt (wohl von häufigen Gebrauch), Faltschäden, Tinte teilweise verblasst, Flecken; ursprünglich 2 Siegel: 1. Eberhart Stagel (Wachs, rund, nur ca. drei Viertel erhalten, stark abgeschliffen, an Perg.streifen angehängt), 2. Jõry von End (ab und fehlend, Perg.streifen hängt). Dorsualnotizen [15. Jh.]: Ein brief umb Hõst Sant Marg[rethen] und umb vj ℔ pfening geltz bom […]^b hof enend Rins; andere Hand [15. Jh.]: Hõchst; andere Hand [wohl 16. Jh.]: Item Úrl[ich] zum Brend, Jõry Giger zur Schurtan, Hans und Joß die Kuntzel zû Waltzenhusen, Frantz und Joß Pfiffer zû Tachenruttí und Úlrich und Cunrat Giger in der Wurzen hand abgelost uß dem hof Tachenruttí viiiij ℔ ⅄ Costentzer j malter haiber Rineggermeß nach lutt ainß briefs alle gerechtikaitt, so der spital gehept hât der zinsen halb. Und ist der verkouff beschechen uff 1 tag mertzen im 86 jar; andere Hand [wohl 16. Jh.]: 99. Umb alle zins und zehend zu S. Margrethen; Notizen von anderer Hand: A.° 1418. 4961; andere Hand: S^tt. Margretten; andere Hände: A. No. 37. Tr. B. 15. n.° 37. Urb. I. f°. 166. Lit. B. 14. 7. 1418. 413 2725. Teildruck: UBSG V, Nr. 2725. Literatur: Wyssmann, Rechtsgeschichte, S. 46; Scheyer, Gemeinde St. Margrethen, S. 44, 85, 159. </p>
+      </div>
+      <div>
+        <p>1. Vgl. auch die späteren Quellen von 1418–1419 zu diesem Verkauf (UBSG V, zu Nr. 2725, a–l), insbesondere diejenigen, die auf die Verschuldung als Verkaufsgrund hinweisen: Am 17. Jan. 1419 einigte sich Freiherr Georg von Enne mit Ulrich von Landenberg, der für Georg von Enne bei Juden und anderen Leuten Schulden gemacht hatte; am 26. Februar 1419 quittierten Lienhard von Jungingen und die Brüder Ulrich und Konrad Payer für 240 Rheinische Gulden, die ihnen Georg von Enne schuldig gewesen war. 2. 1433 Mai 21. St. Gallen: Bürgermeister, Rat und Bürger der Stadt St. Gallen verkaufen dem dortigen Heiliggeistspital die Burg Grimmenstein in St. Margrethen mit verschiedenen Rechten. Die Angaben in dieser Urkunde korrespondieren in weiten Teilen mit denjenigen im obigen Hauptstück. Wegen einigen interessanten Abweichungen, der wirtschaftlichen Bedeutung des Heiliggeistspitals im Rheintal und der Fülle von Flurnamen drängte sich die vollständige Transkription auf. </p>
       </div>
       <div>
         <p>30 </p>
